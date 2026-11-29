@@ -2325,6 +2325,14 @@
           "slug": "textomap"
         },
         {
+          "title": "TRELLIS 2",
+          "body": "Generates textured 3D meshes from images.",
+          "tag": "Freemium",
+          "url": "https://trellis2.com/?ref=riseofmachine.com",
+          "date-added": "2026-11-29",
+          "slug": "trellis-2"
+        },
+        {
           "title": "Tripo",
           "body": "Generate 3D models with text or images.",
           "tag": "Freemium",
