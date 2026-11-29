@@ -1,0 +1,19 @@
+{
+  "title": "Fork",
+  "description": "Shared, tested fixes for AI agents.",
+  "category": "developer",
+  "url": "https://fork.zone/?ref=riseofmachine.com",
+  "tag": "Free",
+  "date-added": "2026-11-27",
+  "slug": "fork",
+  "related": [
+    "artigram",
+    "agent-qa",
+    "sqlmate",
+    "markitdown",
+    "not-human-search",
+    "nat-checker",
+    "tensorblock-forge",
+    "create-apidev"
+  ]
+}

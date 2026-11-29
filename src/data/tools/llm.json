@@ -8,20 +8,20 @@
     "slug": "agents-by-athena"
   },
   {
+    "title": "Agents List",
+    "body": "AI agents to complete workflows.",
+    "tag": "Free",
+    "url": "https://aiagentslist.com/?ref=riseofmachine.com",
+    "date-added": "2024-10-23",
+    "slug": "ai-agents-list"
+  },
+  {
     "title": "Agents Live",
     "body": "Discover AI Agents & services for your business.",
     "tag": "Free",
     "url": "https://aiagentslive.com/?ref=riseofmachine.com",
     "date-added": "2025-02-19",
     "slug": "ai-agents-live"
-  },
-  {
-    "title": "AI Agents List",
-    "body": "AI agents to complete workflows.",
-    "tag": "Free",
-    "url": "https://aiagentslist.com/?ref=riseofmachine.com",
-    "date-added": "2024-10-23",
-    "slug": "ai-agents-list"
   },
   {
     "title": "Archetype",
@@ -168,6 +168,14 @@
     "slug": "helicone"
   },
   {
+    "title": "Imagera LLM API",
+    "body": "One API for 320+ models from 48 labs.",
+    "tag": "Paid",
+    "url": "https://imagera.ai/llm-api?ref=riseofmachine.com",
+    "date-added": "2026-11-10",
+    "slug": "imagera-llm-api"
+  },
+  {
     "title": "LangChain",
     "body": "LLM app from prototype to prod.",
     "tag": "Beta",
@@ -310,14 +318,6 @@
     "url": "https://teapotrouter.com/en?ref=riseofmachine.com",
     "date-added": "2026-11-07",
     "slug": "teapot-router"
-  },
-  {
-    "title": "Thinkbuddy",
-    "body": "Native ChatGPT for MacOS with voice & vision.",
-    "tag": "Freemium",
-    "url": "https://thinkbuddy.ai/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "thinkbuddy"
   },
   {
     "title": "UberLLM",

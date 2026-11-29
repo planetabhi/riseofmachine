@@ -8,12 +8,12 @@
   "slug": "continue",
   "related": [
     "orbi",
+    "imagera-code",
     "forge",
     "blackbox-ai",
     "builderio",
     "cody-by-sourcegraph",
     "developer-pal",
-    "codestream",
-    "qodo"
+    "codestream"
   ]
 }

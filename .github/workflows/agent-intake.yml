@@ -189,7 +189,7 @@ jobs:
               '',
               `**AI/ML judgement:** ${result.reason} (confidence ${result.confidence}).`,
               '',
-              `Refs #${issue_number}`,
+              `Closes #${issue_number}`,
             ].join('\n');
 
             let pr;

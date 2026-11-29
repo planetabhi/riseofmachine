@@ -8,12 +8,12 @@
   "slug": "hotpot",
   "related": [
     "ideogramai",
-    "svg-generator",
     "image-to-anime",
     "makeimg",
     "makify-ai",
     "meigen-ai",
     "cpages",
-    "mycoloringai"
+    "mycoloringai",
+    "imgstyler"
   ]
 }

@@ -7,13 +7,13 @@
   "date-added": "2025-06-06",
   "slug": "frontend",
   "related": [
+    "scalekit",
+    "router",
     "cooper-email",
     "sitepatent",
     "aident-loadout",
     "curlshot",
     "elva",
-    "cactal",
-    "chartcraft",
-    "screenshot-to-code"
+    "cactal"
   ]
 }

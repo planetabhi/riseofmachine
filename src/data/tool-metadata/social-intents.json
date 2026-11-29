@@ -11,9 +11,9 @@
     "chatclient",
     "kommunicate",
     "albus",
+    "genaya",
     "corpusiq",
     "deedspring",
-    "naoma-ai",
-    "raykolabs"
+    "naoma-ai"
   ]
 }

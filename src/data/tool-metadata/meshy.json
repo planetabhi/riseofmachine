@@ -8,12 +8,12 @@
   "slug": "meshy",
   "related": [
     "roleplayr",
+    "ai-game-makers",
     "saga",
     "scanchess",
+    "sprite-sheet-tool",
     "sprite-maker",
     "rolechar",
-    "game-generator",
-    "chub",
-    "pinpoint-answer"
+    "game-generator"
   ]
 }

@@ -11,9 +11,9 @@
     "audjust-ai",
     "audio-muse",
     "mix-audio",
+    "scribvoice",
     "trint",
     "sync",
-    "wellsaid-labs",
-    "transcribe-video-to-the-text"
+    "wellsaid-labs"
   ]
 }

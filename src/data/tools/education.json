@@ -1,19 +1,19 @@
 [
   {
-    "title": "AiCoursify",
-    "body": "AI course creator.",
-    "tag": "From $49/mo",
-    "url": "https://www.aicoursify.com/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "aicoursify"
-  },
-  {
     "title": "Bevinzey",
     "body": "Learning platform for students and educators.",
     "tag": "From $13/mo",
     "url": "https://bevinzey.com/?ref=riseofmachine.com",
     "date-added": "2024-05-02",
     "slug": "bevinzey"
+  },
+  {
+    "title": "Coursify",
+    "body": "AI course creator.",
+    "tag": "From $49/mo",
+    "url": "https://www.aicoursify.com/?ref=riseofmachine.com",
+    "date-added": "2025-06-06",
+    "slug": "aicoursify"
   },
   {
     "title": "Eduaide",

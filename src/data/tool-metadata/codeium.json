@@ -7,13 +7,13 @@
   "date-added": "2023-12-15",
   "slug": "codeium",
   "related": [
+    "imagera-code",
     "orbi",
     "forge",
     "blackbox-ai",
     "builderio",
     "cody-by-sourcegraph",
     "developer-pal",
-    "codestream",
-    "qodo"
+    "codestream"
   ]
 }

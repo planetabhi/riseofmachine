@@ -9,11 +9,11 @@
   "related": [
     "meshy",
     "rosebud-ai",
+    "ai-game-makers",
     "saga",
+    "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
-    "rolechar",
-    "game-generator",
-    "chub"
+    "rolechar"
   ]
 }

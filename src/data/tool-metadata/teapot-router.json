@@ -10,10 +10,10 @@
     "gpt4o",
     "ferryapi",
     "chat100",
+    "imagera-llm-api",
     "uberllm",
     "artificialwatch",
     "gptgeminigrokai",
-    "coderplan",
-    "deepseekv4dev"
+    "coderplan"
   ]
 }

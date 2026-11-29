@@ -10,10 +10,10 @@
     "gpt-prompts",
     "webprompts-dev",
     "prompt-library",
-    "gemini-photo-prompt",
     "smartgpt",
     "openart",
     "prompthero",
-    "img2prompt"
+    "img2prompt",
+    "prompt-generator"
   ]
 }

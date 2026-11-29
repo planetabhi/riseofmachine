@@ -40,6 +40,14 @@
     "slug": "highperformr"
   },
   {
+    "title": "Influence",
+    "body": "Social media scheduling with AI drafting.",
+    "tag": "From $19/mo",
+    "url": "https://influence.so/?ref=riseofmachine.com",
+    "date-added": "2026-11-18",
+    "slug": "influence"
+  },
+  {
     "title": "InstaClip",
     "body": "Advertising creation.",
     "tag": "Freemium",
@@ -192,6 +200,14 @@
     "slug": "timetotok"
   },
   {
+    "title": "Tweenery",
+    "body": "Carousels and TikTok slideshows from ideas.",
+    "tag": "Freemium",
+    "url": "https://tweenery.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-27",
+    "slug": "tweenery"
+  },
+  {
     "title": "Uplodio",
     "body": "Your AI creator manager.",
     "tag": "Freemium",
@@ -206,5 +222,13 @@
     "url": "https://videolulu.com/?ref=riseofmachine.com",
     "date-added": "2024-09-11",
     "slug": "videolulu"
+  },
+  {
+    "title": "Wavegrain",
+    "body": "Curated slideshows and carousels for brands.",
+    "tag": "Freemium",
+    "url": "https://wavegrain.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-12",
+    "slug": "wavegrain"
   }
 ]

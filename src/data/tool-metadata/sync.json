@@ -7,13 +7,13 @@
   "date-added": "2023-12-29",
   "slug": "sync",
   "related": [
+    "scribvoice",
     "trint",
     "audjust-ai",
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio",
     "transcribe-video-to-the-text",
-    "remove-audio",
-    "wellsaid-labs"
+    "remove-audio"
   ]
 }

@@ -7,13 +7,13 @@
   "date-added": "2025-06-24",
   "slug": "makehub",
   "related": [
+    "router",
     "elva",
     "poe-api",
-    "builduo",
     "vellum",
     "cooper-email",
     "pythagora-20",
     "curlshot",
-    "sitepatent"
+    "scalekit"
   ]
 }

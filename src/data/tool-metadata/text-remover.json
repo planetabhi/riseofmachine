@@ -8,12 +8,12 @@
   "slug": "text-remover",
   "related": [
     "helix",
+    "scalekit",
+    "router",
     "cooper-email",
     "sitepatent",
     "aident-loadout",
     "curlshot",
-    "elva",
-    "cactal",
-    "chartcraft"
+    "elva"
   ]
 }

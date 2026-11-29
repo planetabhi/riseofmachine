@@ -9,11 +9,11 @@
   "related": [
     "game-generator",
     "soga-ai",
+    "ai-game-makers",
     "saga",
+    "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
-    "rolechar",
-    "chub",
-    "meshy"
+    "rolechar"
   ]
 }

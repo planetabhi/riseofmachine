@@ -1,13 +1,5 @@
 [
   {
-    "title": "AI Rapper",
-    "body": "Generate your own rap songs",
-    "tag": "Free",
-    "url": "https://rapper.im/?ref=riseofmachine.com",
-    "date-added": "2026-05-13",
-    "slug": "ai-rapper"
-  },
-  {
     "title": "Akkio",
     "body": "No-code AI for predictive analytics and models.",
     "tag": "Freemium",
@@ -150,6 +142,22 @@
     "url": "https://pageai.pro/?ref=riseofmachine.com",
     "date-added": "2025-06-17",
     "slug": "pageai"
+  },
+  {
+    "title": "Pageree",
+    "body": "AI landing pages published by assistants.",
+    "tag": "Freemium",
+    "url": "https://pageree.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-26",
+    "slug": "pageree"
+  },
+  {
+    "title": "Rapper",
+    "body": "Generate your own rap songs",
+    "tag": "Free",
+    "url": "https://rapper.im/?ref=riseofmachine.com",
+    "date-added": "2026-05-13",
+    "slug": "ai-rapper"
   },
   {
     "title": "Riku",

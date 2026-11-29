@@ -7,13 +7,13 @@
   "date-added": "2026-11-03",
   "slug": "sprite-maker",
   "related": [
+    "ai-game-makers",
+    "sprite-sheet-tool",
     "scanchess",
     "rolechar",
     "game-generator",
     "chub",
     "meshy",
-    "pinpoint-answer",
-    "roleplayr",
-    "soga-ai"
+    "pinpoint-answer"
   ]
 }

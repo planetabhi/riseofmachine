@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "helix",
   "related": [
-    "builduo",
     "text-remover",
     "portia-ai",
     "smythos",
     "zen-agents",
     "buildship",
     "amazon-sagemaker",
-    "cooper-email"
+    "scalekit",
+    "router"
   ]
 }

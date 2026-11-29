@@ -8,12 +8,12 @@
   "slug": "sqlmate",
   "related": [
     "oss-insight",
+    "fork",
     "artigram",
     "agent-qa",
     "markitdown",
     "not-human-search",
     "nat-checker",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ]
 }

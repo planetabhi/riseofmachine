@@ -80,14 +80,6 @@
     "slug": "buildship"
   },
   {
-    "title": "Builduo",
-    "body": "Build API backends.",
-    "tag": "Freemium",
-    "url": "https://builduo.com/?ref=riseofmachine.com",
-    "date-added": "2025-07-16",
-    "slug": "builduo"
-  },
-  {
     "title": "Cactal",
     "body": "Website platform for AI agents.",
     "tag": "Freemium",
@@ -216,12 +208,36 @@
     "slug": "fitten-code"
   },
   {
+    "title": "Fork",
+    "body": "Shared, tested fixes for AI agents.",
+    "tag": "Free",
+    "url": "https://fork.zone/?ref=riseofmachine.com",
+    "date-added": "2026-11-27",
+    "slug": "fork"
+  },
+  {
     "title": "Frontend",
     "body": "UI generated from prompts or images by AI.",
     "tag": "Freemium",
     "url": "https://frontend.ai/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "frontend"
+  },
+  {
+    "title": "Go Code",
+    "body": "Subscription-based API platform for AI models.",
+    "tag": "Not available",
+    "url": "https://www.aigocode.net/?utm_source=riseofmachine.com&utm_medium=directory&utm_campaign=2026q4-backlink&utm_content=20261114-aigocode&ref=riseofmachine.com",
+    "date-added": "2026-11-13",
+    "slug": "aigocode"
+  },
+  {
+    "title": "Great Work Labs",
+    "body": "AI task models behind one API.",
+    "tag": "From $0.005/1K calls",
+    "url": "https://labs.greatwork.company/?ref=riseofmachine.com",
+    "date-added": "2026-11-24",
+    "slug": "great-work-labs"
   },
   {
     "title": "Helix",
@@ -456,6 +472,14 @@
     "slug": "rork-app"
   },
   {
+    "title": "Router",
+    "body": "Unified API for AI models.",
+    "tag": "Freemium",
+    "url": "https://01router.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-12",
+    "slug": "router"
+  },
+  {
     "title": "RunPod",
     "body": "Develop, train, and scale AI apps.",
     "tag": "From $0.2/hr",
@@ -486,6 +510,14 @@
     "url": "https://www.scade.pro/?ref=riseofmachine.com",
     "date-added": "2023-12-24",
     "slug": "scade"
+  },
+  {
+    "title": "Scalekit",
+    "body": "MCP gateway for AI agent integrations.",
+    "tag": "Freemium",
+    "url": "https://www.scalekit.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-26",
+    "slug": "scalekit"
   },
   {
     "title": "Screenshot to Code",
@@ -694,6 +726,14 @@
     "url": "https://websparks.ai/?ref=riseofmachine.com",
     "date-added": "2025-06-01",
     "slug": "websparks"
+  },
+  {
+    "title": "Wiro AI",
+    "body": "Unified API for 1,000+ AI models.",
+    "tag": "From $5/mo",
+    "url": "https://wiro.ai/?ref=riseofmachine.com",
+    "date-added": "2026-11-21",
+    "slug": "wiro-ai"
   },
   {
     "title": "X Note Writer API",

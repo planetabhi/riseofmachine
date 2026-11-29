@@ -12,8 +12,8 @@
     "helicone",
     "langfuse",
     "litellm",
+    "imagera-llm-api",
     "teapot-router",
-    "uberllm",
-    "artificialwatch"
+    "uberllm"
   ]
 }

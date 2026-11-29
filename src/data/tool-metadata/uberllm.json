@@ -7,13 +7,13 @@
   "date-added": "2026-11-04",
   "slug": "uberllm",
   "related": [
+    "imagera-llm-api",
     "coderplan",
     "openrouter",
     "llamaindex",
     "teapot-router",
     "artificialwatch",
     "gptgeminigrokai",
-    "ferryapi",
-    "deepseekv4dev"
+    "ferryapi"
   ]
 }

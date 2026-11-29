@@ -12,8 +12,8 @@
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio",
+    "scribvoice",
     "blogaudio",
-    "remove-audio",
-    "trint"
+    "remove-audio"
   ]
 }

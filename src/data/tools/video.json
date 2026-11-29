@@ -1,13 +1,5 @@
 [
   {
-    "title": "airapvideo",
-    "body": "Turns two photos into rap videos.",
-    "tag": "Freemium",
-    "url": "https://ai-rap-video.me/?ref=riseofmachine.com",
-    "date-added": "2026-11-03",
-    "slug": "airapvideo"
-  },
-  {
     "title": "Anam",
     "body": "Real-time AI avatars that talk",
     "tag": "Freemium",
@@ -254,6 +246,14 @@
     "url": "https://www.genmo.ai/?ref=riseofmachine.com",
     "date-added": "2023-12-31",
     "slug": "genmo"
+  },
+  {
+    "title": "GetYouTubeTranscript",
+    "body": "YouTube transcripts with AI summaries and chat.",
+    "tag": "Freemium",
+    "url": "https://getyoutubetranscript.com?ref=riseofmachine.com",
+    "date-added": "2026-11-15",
+    "slug": "getyoutubetranscript"
   },
   {
     "title": "Google Veo",
@@ -544,6 +544,14 @@
     "slug": "opusclip"
   },
   {
+    "title": "PawMambo",
+    "body": "Turns dog photos into dance videos.",
+    "tag": "Freemium",
+    "url": "https://pawmambo.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-20",
+    "slug": "pawmambo"
+  },
+  {
     "title": "Picloft",
     "body": "Transform text & images into professional videos.",
     "tag": "From $2.99",
@@ -624,6 +632,14 @@
     "slug": "qudemo"
   },
   {
+    "title": "Rap Video",
+    "body": "Turns two photos into rap videos.",
+    "tag": "Freemium",
+    "url": "https://ai-rap-video.me/?ref=riseofmachine.com",
+    "date-added": "2026-11-03",
+    "slug": "airapvideo"
+  },
+  {
     "title": "Rask AI",
     "body": "Translate video & audio.",
     "tag": "From $50/mo",
@@ -680,7 +696,7 @@
     "slug": "seedance"
   },
   {
-    "title": "Seedance 2 AI Video Generator",
+    "title": "Seedance 2 Video",
     "body": "Multimodal AI video generator tool.",
     "tag": "Freemium",
     "url": "https://tryseedance2.com?ref=riseofmachine.com",
@@ -694,6 +710,14 @@
     "url": "https://seedancenow.com?ref=riseofmachine.com",
     "date-added": "2026-11-03",
     "slug": "seedance-now"
+  },
+  {
+    "title": "Seedance Video",
+    "body": "Free-to-try browser AI video generator.",
+    "tag": "Freemium",
+    "url": "https://www.seeddance.io/?ref=riseofmachine.com",
+    "date-added": "2026-11-27",
+    "slug": "seedance-ai-video-generator"
   },
   {
     "title": "SeedClip",
@@ -816,12 +840,28 @@
     "slug": "transcribe-video-ai"
   },
   {
+    "title": "TryRapVideo",
+    "body": "Generates personalized rap videos from photos.",
+    "tag": "From $17.9/mo",
+    "url": "https://tryrapvideo.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-12",
+    "slug": "tryrapvideo"
+  },
+  {
     "title": "TryVeo3",
     "body": "Cinematic videos from text/images, synced audio.",
     "tag": "Free",
     "url": "https://tryveo3.ai/?ref=riseofmachine.com",
     "date-added": "2025-06-17",
     "slug": "tryveo3"
+  },
+  {
+    "title": "Twistavo",
+    "body": "Character swap and AI influencer videos.",
+    "tag": "From $3.99/mo",
+    "url": "https://twistavo.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-21",
+    "slug": "twistavo"
   },
   {
     "title": "UGCad AI",

@@ -1,0 +1,19 @@
+{
+  "title": "Great Work Labs: Frontier task-specific models.",
+  "description": "35 task-specific models behind one API: moderation, prompt-injection checks, embeddings, transcripts, OCR and JSON extraction, from $0.005 per 1,000 calls.",
+  "category": "developer",
+  "url": "https://labs.greatwork.company/?ref=riseofmachine.com",
+  "tag": "From $0.005/1K calls",
+  "date-added": "2026-11-24",
+  "slug": "great-work-labs",
+  "related": [
+    "poe-api",
+    "tensorblock-forge",
+    "aigocode",
+    "router",
+    "wiro-ai",
+    "elva",
+    "specstream",
+    "cooper-email"
+  ]
+}

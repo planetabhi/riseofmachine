@@ -12,8 +12,8 @@
     "webprompts-dev",
     "prompt-library",
     "smartgpt",
-    "gemini-photo-prompt",
     "eye-for-ai",
-    "promptvibe"
+    "promptvibe",
+    "goodprompts"
   ]
 }

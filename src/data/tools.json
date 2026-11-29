@@ -37,14 +37,6 @@
           "slug": "banana-ai-1"
         },
         {
-          "title": "Banana Pro",
-          "body": "Professional text-to-image creation model.",
-          "tag": "Freemium",
-          "url": "https://banana-pro.io?ref=riseofmachine.com",
-          "date-added": "2026-01-12",
-          "slug": "banana-pro"
-        },
-        {
           "title": "Best Coloring Pages",
           "body": "Photo/idea to printable coloring pages.",
           "tag": "Freemium",
@@ -685,14 +677,6 @@
           "slug": "stockimg"
         },
         {
-          "title": "SVG Generator",
-          "body": "Text prompts to scalable SVG graphics.",
-          "tag": "Freemium",
-          "url": "https://aisvggenerator.net?ref=riseofmachine.com",
-          "date-added": "2026-04-07",
-          "slug": "svg-generator"
-        },
-        {
           "title": "TattooCoverUp.AI",
           "body": "AI tattoo cover-up generator.",
           "tag": "Freemium",
@@ -778,14 +762,6 @@
       "title": "Audio",
       "category": "audio",
       "content": [
-        {
-          "title": "Aimakesong",
-          "body": "AI song generator.",
-          "tag": "Freemium",
-          "url": "https://www.aimakesong.com/?ref=riseofmachine.com",
-          "date-added": "2025-07-20",
-          "slug": "aimakesong"
-        },
         {
           "title": "Altered",
           "body": "Change your voice to AI voices.",
@@ -953,6 +929,14 @@
           "url": "https://lyricstosongai.com/?ref=riseofmachine.com",
           "date-added": "2025-06-17",
           "slug": "lyricstosong"
+        },
+        {
+          "title": "Make Song",
+          "body": "AI song generator.",
+          "tag": "Freemium",
+          "url": "https://www.aimakesong.com/?ref=riseofmachine.com",
+          "date-added": "2025-07-20",
+          "slug": "aimakesong"
         },
         {
           "title": "Mix Audio",
@@ -1909,7 +1893,7 @@
           "slug": "new-ui-templates"
         },
         {
-          "title": "AI3DGen",
+          "title": "3D Gen",
           "body": "Converts 2D images into 3D models.",
           "tag": "Freemium",
           "url": "https://www.ai3dgen.com/?ref=riseofmachine.com",
@@ -2451,14 +2435,6 @@
           "slug": "aident-loadout"
         },
         {
-          "title": "AIGoCode",
-          "body": "Subscription-based API platform for AI models.",
-          "tag": "Not available",
-          "url": "https://www.aigocode.net/?utm_source=riseofmachine.com&utm_medium=directory&utm_campaign=2026q4-backlink&utm_content=20261114-aigocode&ref=riseofmachine.com",
-          "date-added": "2026-11-13",
-          "slug": "aigocode"
-        },
-        {
           "title": "Amazon Codewhisperer",
           "body": "A code writing assistant developed by Amazon",
           "tag": "Freemium",
@@ -2521,14 +2497,6 @@
           "url": "https://buildship.com/?ref=riseofmachine.com",
           "date-added": "2023-12-29",
           "slug": "buildship"
-        },
-        {
-          "title": "Builduo",
-          "body": "Build API backends.",
-          "tag": "Freemium",
-          "url": "https://builduo.com/?ref=riseofmachine.com",
-          "date-added": "2025-07-16",
-          "slug": "builduo"
         },
         {
           "title": "Cactal",
@@ -2673,6 +2641,14 @@
           "url": "https://frontend.ai/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "frontend"
+        },
+        {
+          "title": "Go Code",
+          "body": "Subscription-based API platform for AI models.",
+          "tag": "Not available",
+          "url": "https://www.aigocode.net/?utm_source=riseofmachine.com&utm_medium=directory&utm_campaign=2026q4-backlink&utm_content=20261114-aigocode&ref=riseofmachine.com",
+          "date-added": "2026-11-13",
+          "slug": "aigocode"
         },
         {
           "title": "Great Work Labs",
@@ -3217,20 +3193,20 @@
       "category": "education",
       "content": [
         {
-          "title": "AiCoursify",
-          "body": "AI course creator.",
-          "tag": "From $49/mo",
-          "url": "https://www.aicoursify.com/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "aicoursify"
-        },
-        {
           "title": "Bevinzey",
           "body": "Learning platform for students and educators.",
           "tag": "From $13/mo",
           "url": "https://bevinzey.com/?ref=riseofmachine.com",
           "date-added": "2024-05-02",
           "slug": "bevinzey"
+        },
+        {
+          "title": "Coursify",
+          "body": "AI course creator.",
+          "tag": "From $49/mo",
+          "url": "https://www.aicoursify.com/?ref=riseofmachine.com",
+          "date-added": "2025-06-06",
+          "slug": "aicoursify"
         },
         {
           "title": "Eduaide",
@@ -4051,14 +4027,6 @@
       "category": "gaming",
       "content": [
         {
-          "title": "AI Game Makers",
-          "body": "AI Roblox game maker from text.",
-          "tag": "Freemium",
-          "url": "https://aigamemakers.com/?ref=riseofmachine.com",
-          "date-added": "2026-11-21",
-          "slug": "ai-game-makers"
-        },
-        {
           "title": "Chub",
           "body": "Create and roleplay with AI characters.",
           "url": "https://chub.ai/?ref=riseofmachine.com",
@@ -4081,6 +4049,14 @@
           "url": "https://ai-game-generator.com/?ref=riseofmachine.com",
           "date-added": "2025-10-27",
           "slug": "game-generator"
+        },
+        {
+          "title": "Game Makers",
+          "body": "AI Roblox game maker from text.",
+          "tag": "Freemium",
+          "url": "https://aigamemakers.com/?ref=riseofmachine.com",
+          "date-added": "2026-11-21",
+          "slug": "ai-game-makers"
         },
         {
           "title": "Meshy",
@@ -4255,20 +4231,20 @@
           "slug": "agents-by-athena"
         },
         {
+          "title": "Agents List",
+          "body": "AI agents to complete workflows.",
+          "tag": "Free",
+          "url": "https://aiagentslist.com/?ref=riseofmachine.com",
+          "date-added": "2024-10-23",
+          "slug": "ai-agents-list"
+        },
+        {
           "title": "Agents Live",
           "body": "Discover AI Agents & services for your business.",
           "tag": "Free",
           "url": "https://aiagentslive.com/?ref=riseofmachine.com",
           "date-added": "2025-02-19",
           "slug": "ai-agents-live"
-        },
-        {
-          "title": "AI Agents List",
-          "body": "AI agents to complete workflows.",
-          "tag": "Free",
-          "url": "https://aiagentslist.com/?ref=riseofmachine.com",
-          "date-added": "2024-10-23",
-          "slug": "ai-agents-list"
         },
         {
           "title": "Archetype",
@@ -4567,14 +4543,6 @@
           "slug": "teapot-router"
         },
         {
-          "title": "Thinkbuddy",
-          "body": "Native ChatGPT for MacOS with voice & vision.",
-          "tag": "Freemium",
-          "url": "https://thinkbuddy.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "thinkbuddy"
-        },
-        {
           "title": "UberLLM",
           "body": "One API for LLMs and video.",
           "tag": "Paid",
@@ -4595,14 +4563,6 @@
           "url": "https://www.adalat.ai/?ref=riseofmachine.com",
           "date-added": "2025-09-16",
           "slug": "adalat"
-        },
-        {
-          "title": "AI Lawyer",
-          "body": "Personal legal AI assistant.",
-          "tag": "Freemium",
-          "url": "https://ailawyer.pro/?ref=riseofmachine.com",
-          "date-added": "2024-09-28",
-          "slug": "ai-lawyer"
         },
         {
           "title": "Draftlex",
@@ -4628,6 +4588,14 @@
           "url": "https://www.lawschoolai.com/?ref=riseofmachine.com",
           "date-added": "2023-12-26",
           "slug": "law-school-ai"
+        },
+        {
+          "title": "Lawyer",
+          "body": "Personal legal AI assistant.",
+          "tag": "Freemium",
+          "url": "https://ailawyer.pro/?ref=riseofmachine.com",
+          "date-added": "2024-09-28",
+          "slug": "ai-lawyer"
         },
         {
           "title": "Spellbook",
@@ -4930,14 +4898,6 @@
       "category": "nocode",
       "content": [
         {
-          "title": "AI Rapper",
-          "body": "Generate your own rap songs",
-          "tag": "Free",
-          "url": "https://rapper.im/?ref=riseofmachine.com",
-          "date-added": "2026-05-13",
-          "slug": "ai-rapper"
-        },
-        {
           "title": "Akkio",
           "body": "No-code AI for predictive analytics and models.",
           "tag": "Freemium",
@@ -5090,6 +5050,14 @@
           "slug": "pageree"
         },
         {
+          "title": "Rapper",
+          "body": "Generate your own rap songs",
+          "tag": "Free",
+          "url": "https://rapper.im/?ref=riseofmachine.com",
+          "date-added": "2026-05-13",
+          "slug": "ai-rapper"
+        },
+        {
           "title": "Riku",
           "body": "Build & deploy.",
           "tag": "From $29/mo",
@@ -5158,22 +5126,6 @@
           "url": "https://aiagefilter.net/?ref=riseofmachine.com",
           "date-added": "2026-11-10",
           "slug": "age-filter"
-        },
-        {
-          "title": "AI Image Combiner",
-          "body": "Merge multiple photos with AI.",
-          "tag": "Freemium",
-          "url": "https://aiimagecombiner.app?ref=riseofmachine.com",
-          "date-added": "2026-08-02",
-          "slug": "ai-image-combiner"
-        },
-        {
-          "title": "AIChristmas",
-          "body": "Generate festive Christmas portraits from selfies.",
-          "tag": "$2.99 One-time",
-          "url": "https://aichristmas.pro/?ref=riseofmachine.com",
-          "date-added": "2026-11-29",
-          "slug": "aichristmas"
         },
         {
           "title": "Anime Generator",
@@ -5310,6 +5262,14 @@
           "url": "https://cartoon2real.com/?ref=riseofmachine.com",
           "date-added": "2025-09-27",
           "slug": "cartoon-to-real"
+        },
+        {
+          "title": "Christmas",
+          "body": "Generate festive Christmas portraits from selfies.",
+          "tag": "$2.99 One-time",
+          "url": "https://aichristmas.pro/?ref=riseofmachine.com",
+          "date-added": "2026-11-29",
+          "slug": "aichristmas"
         },
         {
           "title": "Clipdrop",
@@ -5480,14 +5440,6 @@
           "slug": "gemini-flash-image"
         },
         {
-          "title": "Ghostface",
-          "body": "Add the iconic Ghostface to your photos.",
-          "tag": "Freemium",
-          "url": "https://ai-ghostface.org/?ref=riseofmachine.com",
-          "date-added": "2025-10-11",
-          "slug": "ghostface"
-        },
-        {
           "title": "Giffaceswap",
           "body": "Free unlimited GIF face swap, transform animations.",
           "tag": "Free",
@@ -5558,6 +5510,14 @@
           "url": "https://aiimagechanger.app/?ref=riseofmachine.com",
           "date-added": "2026-07-31",
           "slug": "image-changer-app"
+        },
+        {
+          "title": "Image Combiner",
+          "body": "Merge multiple photos with AI.",
+          "tag": "Freemium",
+          "url": "https://aiimagecombiner.app?ref=riseofmachine.com",
+          "date-added": "2026-08-02",
+          "slug": "ai-image-combiner"
         },
         {
           "title": "Image Describer",
@@ -6931,14 +6891,6 @@
           "slug": "flowgpt"
         },
         {
-          "title": "Gemini Photo Prompt",
-          "body": "Copy-paste templates for stunning AI portraits.",
-          "tag": "Freemium",
-          "url": "https://www.geminiaiphotoprompt.org/?ref=riseofmachine.com",
-          "date-added": "2025-10-18",
-          "slug": "gemini-photo-prompt"
-        },
-        {
           "title": "GoodPrompts",
           "body": "Curated prompts.",
           "tag": "Free",
@@ -7249,14 +7201,6 @@
           "slug": "morphikai"
         },
         {
-          "title": "Ontosight.ai",
-          "body": "AI research assistant for smarter insights.",
-          "tag": "Freemium",
-          "url": "https://ontosight.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-01",
-          "slug": "ontosightai"
-        },
-        {
           "title": "Osum",
           "body": "Market research.",
           "tag": "Freemium",
@@ -7358,14 +7302,6 @@
       "category": "seo",
       "content": [
         {
-          "title": "AITDK",
-          "body": "Free AI SEO tools & generators to enhance SEO strategies.",
-          "tag": "Free",
-          "url": "https://aitdk.com/?ref=riseofmachine.com",
-          "date-added": "2025-06-02",
-          "slug": "aitdk"
-        },
-        {
           "title": "AltoRank",
           "body": "Open-source SEO content software that drafts sourced articles.",
           "tag": "Freemium",
@@ -7454,14 +7390,6 @@
           "slug": "nimtai"
         },
         {
-          "title": "Prompt Tracker",
-          "body": "Monitor mentions in AI-generated answers.",
-          "tag": "From $59/mo",
-          "url": "https://prompttracker.io/?ref=riseofmachine.com",
-          "date-added": "2025-09-06",
-          "slug": "prompt-tracker"
-        },
-        {
           "title": "Promptwatch",
           "body": "Answer engine optimization.",
           "tag": "Freemium",
@@ -7524,6 +7452,14 @@
           "tag": "Contact for pricing",
           "date-added": "2025-07-31",
           "slug": "snoika"
+        },
+        {
+          "title": "TDK",
+          "body": "Free AI SEO tools & generators to enhance SEO strategies.",
+          "tag": "Free",
+          "url": "https://aitdk.com/?ref=riseofmachine.com",
+          "date-added": "2025-06-02",
+          "slug": "aitdk"
         },
         {
           "title": "Tool Disk",
@@ -7793,14 +7729,6 @@
       "title": "Video",
       "category": "video",
       "content": [
-        {
-          "title": "airapvideo",
-          "body": "Turns two photos into rap videos.",
-          "tag": "Freemium",
-          "url": "https://ai-rap-video.me/?ref=riseofmachine.com",
-          "date-added": "2026-11-03",
-          "slug": "airapvideo"
-        },
         {
           "title": "Anam",
           "body": "Real-time AI avatars that talk",
@@ -8434,6 +8362,14 @@
           "slug": "qudemo"
         },
         {
+          "title": "Rap Video",
+          "body": "Turns two photos into rap videos.",
+          "tag": "Freemium",
+          "url": "https://ai-rap-video.me/?ref=riseofmachine.com",
+          "date-added": "2026-11-03",
+          "slug": "airapvideo"
+        },
+        {
           "title": "Rask AI",
           "body": "Translate video & audio.",
           "tag": "From $50/mo",
@@ -8490,20 +8426,12 @@
           "slug": "seedance"
         },
         {
-          "title": "Seedance 2 AI Video Generator",
+          "title": "Seedance 2 Video",
           "body": "Multimodal AI video generator tool.",
           "tag": "Freemium",
           "url": "https://tryseedance2.com?ref=riseofmachine.com",
           "date-added": "2026-03-05",
           "slug": "seedance-2-ai-video-generator"
-        },
-        {
-          "title": "Seedance AI Video Generator",
-          "body": "Free-to-try browser AI video generator.",
-          "tag": "Freemium",
-          "url": "https://www.seeddance.io/?ref=riseofmachine.com",
-          "date-added": "2026-11-27",
-          "slug": "seedance-ai-video-generator"
         },
         {
           "title": "Seedance Now",
@@ -8512,6 +8440,14 @@
           "url": "https://seedancenow.com?ref=riseofmachine.com",
           "date-added": "2026-11-03",
           "slug": "seedance-now"
+        },
+        {
+          "title": "Seedance Video",
+          "body": "Free-to-try browser AI video generator.",
+          "tag": "Freemium",
+          "url": "https://www.seeddance.io/?ref=riseofmachine.com",
+          "date-added": "2026-11-27",
+          "slug": "seedance-ai-video-generator"
         },
         {
           "title": "SeedClip",

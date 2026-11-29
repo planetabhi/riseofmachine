@@ -8,12 +8,12 @@
   "slug": "game-generator",
   "related": [
     "soga-ai",
+    "ai-game-makers",
     "pinpoint-answer",
     "saga",
+    "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
-    "rolechar",
-    "chub",
-    "meshy"
+    "rolechar"
   ]
 }

@@ -10,10 +10,10 @@
     "synthetic",
     "poe-api",
     "roboto",
+    "scalekit",
     "teable",
     "tensorblock-forge",
     "strata",
-    "pythagora-20",
-    "oss-insight"
+    "pythagora-20"
   ]
 }
