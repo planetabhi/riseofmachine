@@ -9,11 +9,11 @@
   "related": [
     "buildai",
     "vectorize-ai",
+    "pageree",
     "kleap",
     "make-song-ai",
     "musikso",
     "song-lyrics-review",
-    "unideck-beta",
-    "easysite"
+    "unideck-beta"
   ]
 }

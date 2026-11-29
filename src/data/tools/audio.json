@@ -1,13 +1,5 @@
 [
   {
-    "title": "Aimakesong",
-    "body": "AI song generator.",
-    "tag": "Freemium",
-    "url": "https://www.aimakesong.com/?ref=riseofmachine.com",
-    "date-added": "2025-07-20",
-    "slug": "aimakesong"
-  },
-  {
     "title": "Altered",
     "body": "Change your voice to AI voices.",
     "tag": "Freemium",
@@ -176,6 +168,14 @@
     "slug": "lyricstosong"
   },
   {
+    "title": "Make Song",
+    "body": "AI song generator.",
+    "tag": "Freemium",
+    "url": "https://www.aimakesong.com/?ref=riseofmachine.com",
+    "date-added": "2025-07-20",
+    "slug": "aimakesong"
+  },
+  {
     "title": "Mix Audio",
     "body": "Multimodal AI music generator.",
     "tag": "Freemium",
@@ -262,6 +262,14 @@
     "url": "https://www.ringfoods.com?ref=riseofmachine.com",
     "date-added": "2026-04-07",
     "slug": "ringfoods"
+  },
+  {
+    "title": "ScribVoice",
+    "body": "Transcribe audio and video recordings.",
+    "tag": "Freemium",
+    "url": "https://scribvoice.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-10",
+    "slug": "scribvoice"
   },
   {
     "title": "Song Maker",

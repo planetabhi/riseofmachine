@@ -8,12 +8,12 @@
   "slug": "ai2sql",
   "related": [
     "viseal",
+    "scalekit",
+    "router",
     "cooper-email",
     "sitepatent",
     "aident-loadout",
     "curlshot",
-    "elva",
-    "cactal",
-    "chartcraft"
+    "elva"
   ]
 }

@@ -11,9 +11,6 @@
   "banana-ai-1": [
     "art"
   ],
-  "banana-pro": [
-    "art"
-  ],
   "best-coloring-pages": [
     "art"
   ],
@@ -254,9 +251,6 @@
   "stockimg": [
     "art"
   ],
-  "svg-generator": [
-    "art"
-  ],
   "tattoocoverupai": [
     "art"
   ],
@@ -286,9 +280,6 @@
   ],
   "zzo-ai": [
     "art"
-  ],
-  "aimakesong": [
-    "audio"
   ],
   "altered": [
     "audio"
@@ -353,6 +344,9 @@
   "lyricstosong": [
     "audio"
   ],
+  "aimakesong": [
+    "audio"
+  ],
   "mix-audio": [
     "audio"
   ],
@@ -384,6 +378,9 @@
     "audio"
   ],
   "ringfoods": [
+    "audio"
+  ],
+  "scribvoice": [
     "audio"
   ],
   "song-maker": [
@@ -471,6 +468,9 @@
     "code"
   ],
   "forge": [
+    "code"
+  ],
+  "imagera-code": [
     "code"
   ],
   "melty": [
@@ -764,6 +764,12 @@
   "kinetix": [
     "design"
   ],
+  "kitchen-interior-design-ai": [
+    "design"
+  ],
+  "kite-new": [
+    "design"
+  ],
   "kittl": [
     "design"
   ],
@@ -848,6 +854,9 @@
   "textomap": [
     "design"
   ],
+  "trellis-2": [
+    "design"
+  ],
   "tripo": [
     "design"
   ],
@@ -914,9 +923,6 @@
   "buildship": [
     "developer"
   ],
-  "builduo": [
-    "developer"
-  ],
   "cactal": [
     "developer"
   ],
@@ -965,7 +971,16 @@
   "fitten-code": [
     "developer"
   ],
+  "fork": [
+    "developer"
+  ],
   "frontend": [
+    "developer"
+  ],
+  "aigocode": [
+    "developer"
+  ],
+  "great-work-labs": [
     "developer"
   ],
   "helix": [
@@ -1055,6 +1070,9 @@
   "rork-app": [
     "developer"
   ],
+  "router": [
+    "developer"
+  ],
   "runpod": [
     "developer"
   ],
@@ -1065,6 +1083,9 @@
     "developer"
   ],
   "scade": [
+    "developer"
+  ],
+  "scalekit": [
     "developer"
   ],
   "screenshot-to-code": [
@@ -1145,6 +1166,9 @@
   "websparks": [
     "developer"
   ],
+  "wiro-ai": [
+    "developer"
+  ],
   "x-note-writer-api": [
     "developer"
   ],
@@ -1157,10 +1181,10 @@
   "zeno": [
     "developer"
   ],
-  "aicoursify": [
+  "bevinzey": [
     "education"
   ],
-  "bevinzey": [
+  "aicoursify": [
     "education"
   ],
   "eduaide": [
@@ -1287,6 +1311,9 @@
     "enterprise"
   ],
   "flowla": [
+    "enterprise"
+  ],
+  "genaya": [
     "enterprise"
   ],
   "glean": [
@@ -1469,6 +1496,9 @@
   "game-generator": [
     "gaming"
   ],
+  "ai-game-makers": [
+    "gaming"
+  ],
   "meshy": [
     "gaming"
   ],
@@ -1499,6 +1529,9 @@
   "sprite-maker": [
     "gaming"
   ],
+  "sprite-sheet-tool": [
+    "gaming"
+  ],
   "hypnotheraai": [
     "health"
   ],
@@ -1526,10 +1559,10 @@
   "agents-by-athena": [
     "llm"
   ],
-  "ai-agents-live": [
+  "ai-agents-list": [
     "llm"
   ],
-  "ai-agents-list": [
+  "ai-agents-live": [
     "llm"
   ],
   "archetype": [
@@ -1586,6 +1619,9 @@
   "helicone": [
     "llm"
   ],
+  "imagera-llm-api": [
+    "llm"
+  ],
   "langchain": [
     "llm"
   ],
@@ -1640,16 +1676,10 @@
   "teapot-router": [
     "llm"
   ],
-  "thinkbuddy": [
-    "llm"
-  ],
   "uberllm": [
     "llm"
   ],
   "adalat": [
-    "legal"
-  ],
-  "ai-lawyer": [
     "legal"
   ],
   "draftlex": [
@@ -1659,6 +1689,9 @@
     "legal"
   ],
   "law-school-ai": [
+    "legal"
+  ],
+  "ai-lawyer": [
     "legal"
   ],
   "spellbook": [
@@ -1697,6 +1730,9 @@
   "lyricsgift": [
     "music"
   ],
+  "makeasong": [
+    "music"
+  ],
   "mubert": [
     "music"
   ],
@@ -1710,6 +1746,9 @@
     "music"
   ],
   "music-generator": [
+    "music"
+  ],
+  "no-stairs-please": [
     "music"
   ],
   "raplyrics": [
@@ -1751,6 +1790,9 @@
   "tracksy": [
     "music"
   ],
+  "tunedgift": [
+    "music"
+  ],
   "vocal-remover": [
     "music"
   ],
@@ -1759,9 +1801,6 @@
   ],
   "words-into-music": [
     "music"
-  ],
-  "ai-rapper": [
-    "nocode"
   ],
   "akkio": [
     "nocode"
@@ -1817,6 +1856,12 @@
   "pageai": [
     "nocode"
   ],
+  "pageree": [
+    "nocode"
+  ],
+  "ai-rapper": [
+    "nocode"
+  ],
   "riku": [
     "nocode"
   ],
@@ -1838,7 +1883,7 @@
   "add-person-to-photo": [
     "photos"
   ],
-  "ai-image-combiner": [
+  "age-filter": [
     "photos"
   ],
   "anime-generator": [
@@ -1890,6 +1935,9 @@
     "photos"
   ],
   "cartoon-to-real": [
+    "photos"
+  ],
+  "aichristmas": [
     "photos"
   ],
   "clipdrop": [
@@ -1955,9 +2003,6 @@
   "gemini-flash-image": [
     "photos"
   ],
-  "ghostface": [
-    "photos"
-  ],
   "giffaceswap": [
     "photos"
   ],
@@ -1983,6 +2028,9 @@
     "photos"
   ],
   "image-changer-app": [
+    "photos"
+  ],
+  "ai-image-combiner": [
     "photos"
   ],
   "image-describer": [
@@ -2099,10 +2147,16 @@
   "remove-background-by-picsart": [
     "photos"
   ],
+  "removebackgroundme": [
+    "photos"
+  ],
   "removebg": [
     "photos"
   ],
   "restore-photos": [
+    "photos"
+  ],
+  "saypix": [
     "photos"
   ],
   "sceneyouart": [
@@ -2151,6 +2205,9 @@
     "productivity"
   ],
   "caesr-ai": [
+    "productivity"
+  ],
+  "callforme": [
     "productivity"
   ],
   "callzero": [
@@ -2486,9 +2543,6 @@
   "flowgpt": [
     "prompts"
   ],
-  "gemini-photo-prompt": [
-    "prompts"
-  ],
   "goodprompts": [
     "prompts"
   ],
@@ -2561,6 +2615,9 @@
   "dc-hub": [
     "research"
   ],
+  "ddscore": [
+    "research"
+  ],
   "disconfirmai": [
     "research"
   ],
@@ -2568,6 +2625,12 @@
     "research"
   ],
   "equibles": [
+    "research"
+  ],
+  "flowfeed": [
+    "research"
+  ],
+  "frank-ai-researcher": [
     "research"
   ],
   "gaabstract": [
@@ -2594,9 +2657,6 @@
   "morphikai": [
     "research"
   ],
-  "ontosightai": [
-    "research"
-  ],
   "osum": [
     "research"
   ],
@@ -2604,6 +2664,9 @@
     "research"
   ],
   "pulse": [
+    "research"
+  ],
+  "questionpunk": [
     "research"
   ],
   "resea-ai": [
@@ -2630,9 +2693,6 @@
   "wokelo": [
     "research"
   ],
-  "aitdk": [
-    "seo"
-  ],
   "altorank": [
     "seo"
   ],
@@ -2654,6 +2714,9 @@
   "keywordsearch": [
     "seo"
   ],
+  "lanesra-ai": [
+    "seo"
+  ],
   "lognorm": [
     "seo"
   ],
@@ -2661,9 +2724,6 @@
     "seo"
   ],
   "nimtai": [
-    "seo"
-  ],
-  "prompt-tracker": [
     "seo"
   ],
   "promptwatch": [
@@ -2690,6 +2750,9 @@
   "snoika": [
     "seo"
   ],
+  "aitdk": [
+    "seo"
+  ],
   "tool-disk": [
     "seo"
   ],
@@ -2712,6 +2775,9 @@
     "social"
   ],
   "highperformr": [
+    "social"
+  ],
+  "influence": [
     "social"
   ],
   "instaclip": [
@@ -2771,14 +2837,17 @@
   "timetotok": [
     "social"
   ],
+  "tweenery": [
+    "social"
+  ],
   "uplodio": [
     "social"
   ],
   "videolulu": [
     "social"
   ],
-  "airapvideo": [
-    "video"
+  "wavegrain": [
+    "social"
   ],
   "anam": [
     "video"
@@ -2871,6 +2940,9 @@
     "video"
   ],
   "genmo": [
+    "video"
+  ],
+  "getyoutubetranscript": [
     "video"
   ],
   "google-veo": [
@@ -2981,6 +3053,9 @@
   "opusclip": [
     "video"
   ],
+  "pawmambo": [
+    "video"
+  ],
   "picloft": [
     "video"
   ],
@@ -3011,6 +3086,9 @@
   "qudemo": [
     "video"
   ],
+  "airapvideo": [
+    "video"
+  ],
   "rask-ai": [
     "video"
   ],
@@ -3036,6 +3114,9 @@
     "video"
   ],
   "seedance-now": [
+    "video"
+  ],
+  "seedance-ai-video-generator": [
     "video"
   ],
   "seedclip": [
@@ -3083,7 +3164,13 @@
   "transcribe-video-ai": [
     "video"
   ],
+  "tryrapvideo": [
+    "video"
+  ],
   "tryveo3": [
+    "video"
+  ],
+  "twistavo": [
     "video"
   ],
   "ugcad-ai": [

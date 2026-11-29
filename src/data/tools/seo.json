@@ -1,13 +1,5 @@
 [
   {
-    "title": "AITDK",
-    "body": "Free AI SEO tools & generators to enhance SEO strategies.",
-    "tag": "Free",
-    "url": "https://aitdk.com/?ref=riseofmachine.com",
-    "date-added": "2025-06-02",
-    "slug": "aitdk"
-  },
-  {
     "title": "AltoRank",
     "body": "Open-source SEO content software that drafts sourced articles.",
     "tag": "Freemium",
@@ -64,6 +56,14 @@
     "slug": "keywordsearch"
   },
   {
+    "title": "Lanesra AI",
+    "body": "Analytics layer for AI search visibility.",
+    "tag": "Not available",
+    "url": "https://lanesra.ai/?ref=riseofmachine.com",
+    "date-added": "2026-11-24",
+    "slug": "lanesra-ai"
+  },
+  {
     "title": "LogNorm",
     "body": "Hands SEO backlog to coding agents.",
     "tag": "Freemium",
@@ -86,14 +86,6 @@
     "tag": "Freemium",
     "date-added": "2025-07-31",
     "slug": "nimtai"
-  },
-  {
-    "title": "Prompt Tracker",
-    "body": "Monitor mentions in AI-generated answers.",
-    "tag": "From $59/mo",
-    "url": "https://prompttracker.io/?ref=riseofmachine.com",
-    "date-added": "2025-09-06",
-    "slug": "prompt-tracker"
   },
   {
     "title": "Promptwatch",
@@ -158,6 +150,14 @@
     "tag": "Contact for pricing",
     "date-added": "2025-07-31",
     "slug": "snoika"
+  },
+  {
+    "title": "TDK",
+    "body": "Free AI SEO tools & generators to enhance SEO strategies.",
+    "tag": "Free",
+    "url": "https://aitdk.com/?ref=riseofmachine.com",
+    "date-added": "2025-06-02",
+    "slug": "aitdk"
   },
   {
     "title": "Tool Disk",

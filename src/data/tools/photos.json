@@ -8,12 +8,12 @@
     "slug": "add-person-to-photo"
   },
   {
-    "title": "AI Image Combiner",
-    "body": "Merge multiple photos with AI.",
+    "title": "Age Filter",
+    "body": "Age progression filter for adult portraits.",
     "tag": "Freemium",
-    "url": "https://aiimagecombiner.app?ref=riseofmachine.com",
-    "date-added": "2026-08-02",
-    "slug": "ai-image-combiner"
+    "url": "https://aiagefilter.net/?ref=riseofmachine.com",
+    "date-added": "2026-11-10",
+    "slug": "age-filter"
   },
   {
     "title": "Anime Generator",
@@ -150,6 +150,14 @@
     "url": "https://cartoon2real.com/?ref=riseofmachine.com",
     "date-added": "2025-09-27",
     "slug": "cartoon-to-real"
+  },
+  {
+    "title": "Christmas",
+    "body": "Generate festive Christmas portraits from selfies.",
+    "tag": "$2.99 One-time",
+    "url": "https://aichristmas.pro/?ref=riseofmachine.com",
+    "date-added": "2026-11-29",
+    "slug": "aichristmas"
   },
   {
     "title": "Clipdrop",
@@ -320,14 +328,6 @@
     "slug": "gemini-flash-image"
   },
   {
-    "title": "Ghostface",
-    "body": "Add the iconic Ghostface to your photos.",
-    "tag": "Freemium",
-    "url": "https://ai-ghostface.org/?ref=riseofmachine.com",
-    "date-added": "2025-10-11",
-    "slug": "ghostface"
-  },
-  {
     "title": "Giffaceswap",
     "body": "Free unlimited GIF face swap, transform animations.",
     "tag": "Free",
@@ -398,6 +398,14 @@
     "url": "https://aiimagechanger.app/?ref=riseofmachine.com",
     "date-added": "2026-07-31",
     "slug": "image-changer-app"
+  },
+  {
+    "title": "Image Combiner",
+    "body": "Merge multiple photos with AI.",
+    "tag": "Freemium",
+    "url": "https://aiimagecombiner.app?ref=riseofmachine.com",
+    "date-added": "2026-08-02",
+    "slug": "ai-image-combiner"
   },
   {
     "title": "Image Describer",
@@ -704,6 +712,14 @@
     "slug": "remove-background-by-picsart"
   },
   {
+    "title": "removebackground.me",
+    "body": "Free background removal for image cutouts.",
+    "tag": "Freemium",
+    "url": "https://removebackground.me/?ref=riseofmachine.com",
+    "date-added": "2026-11-25",
+    "slug": "removebackgroundme"
+  },
+  {
     "title": "Removebg",
     "body": "Remove image background.",
     "tag": "Pay-as-you-go",
@@ -718,6 +734,14 @@
     "url": "https://www.restorephotos.io/?ref=riseofmachine.com",
     "date-added": "2023-12-15",
     "slug": "restore-photos"
+  },
+  {
+    "title": "Saypix",
+    "body": "AI photo editor using plain-word instructions.",
+    "tag": "Freemium",
+    "url": "https://saypix.io/?ref=riseofmachine.com",
+    "date-added": "2026-11-17",
+    "slug": "saypix"
   },
   {
     "title": "SceneYou.art",

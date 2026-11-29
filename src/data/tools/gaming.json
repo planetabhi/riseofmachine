@@ -24,6 +24,14 @@
     "slug": "game-generator"
   },
   {
+    "title": "Game Makers",
+    "body": "AI Roblox game maker from text.",
+    "tag": "Freemium",
+    "url": "https://aigamemakers.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-21",
+    "slug": "ai-game-makers"
+  },
+  {
     "title": "Meshy",
     "body": "Turn simple text prompts or images into full 3D models.",
     "url": "https://www.meshy.ai/?ref=riseofmachine.com",
@@ -102,5 +110,13 @@
     "url": "https://spritemaker.app/?ref=riseofmachine.com",
     "date-added": "2026-11-03",
     "slug": "sprite-maker"
+  },
+  {
+    "title": "Sprite Sheet Tool",
+    "body": "Generate four-direction RPG walking sprites.",
+    "tag": "Freemium",
+    "url": "https://spritesheettool.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-19",
+    "slug": "sprite-sheet-tool"
   }
 ]

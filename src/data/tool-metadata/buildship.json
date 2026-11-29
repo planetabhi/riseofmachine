@@ -7,13 +7,13 @@
   "date-added": "2023-12-29",
   "slug": "buildship",
   "related": [
-    "builduo",
     "helix",
     "portia-ai",
     "smythos",
     "zen-agents",
     "amazon-sagemaker",
-    "cooper-email",
-    "sitepatent"
+    "scalekit",
+    "router",
+    "cooper-email"
   ]
 }

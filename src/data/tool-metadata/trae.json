@@ -7,13 +7,13 @@
   "date-added": "2025-06-14",
   "slug": "trae",
   "related": [
+    "fork",
     "artigram",
     "agent-qa",
     "sqlmate",
     "markitdown",
     "not-human-search",
     "nat-checker",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ]
 }

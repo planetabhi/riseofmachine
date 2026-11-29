@@ -1,0 +1,19 @@
+{
+  "title": "CallForMe: your AI agent makes phone calls to businesses for you",
+  "description": "Give Claude, ChatGPT, Codex or any AI agent a phone. It calls businesses for quotes, bookings and cancellations, then reports back. $1 per answered call.",
+  "category": "productivity",
+  "url": "https://callforme.tel/?ref=riseofmachine.com",
+  "tag": "From $1/call",
+  "date-added": "2026-11-24",
+  "slug": "callforme",
+  "related": [
+    "cognosysai",
+    "placecall",
+    "neverapply",
+    "meteor-ai",
+    "zyler-ai",
+    "vocalscribe",
+    "fireflies",
+    "remio"
+  ]
+}

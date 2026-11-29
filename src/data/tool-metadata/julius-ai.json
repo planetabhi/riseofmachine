@@ -7,13 +7,13 @@
   "date-added": "2025-06-06",
   "slug": "julius-ai",
   "related": [
+    "ddscore",
     "pulse",
     "heronai",
+    "flowfeed",
     "chat4data",
     "rivalout",
     "datviz",
-    "marketalertsai",
-    "ontosightai",
-    "dc-hub"
+    "marketalertsai"
   ]
 }

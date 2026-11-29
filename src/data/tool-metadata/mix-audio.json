@@ -11,9 +11,9 @@
     "audjust-ai",
     "lami",
     "cleanaudio-ai",
+    "scribvoice",
     "remove-audio",
     "trint",
-    "sync",
-    "wellsaid-labs"
+    "sync"
   ]
 }

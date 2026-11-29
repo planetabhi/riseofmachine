@@ -8,14 +8,6 @@
     "slug": "adalat"
   },
   {
-    "title": "AI Lawyer",
-    "body": "Personal legal AI assistant.",
-    "tag": "Freemium",
-    "url": "https://ailawyer.pro/?ref=riseofmachine.com",
-    "date-added": "2024-09-28",
-    "slug": "ai-lawyer"
-  },
-  {
     "title": "Draftlex",
     "body": "Contract drafts.",
     "tag": "$18 One-time",
@@ -39,6 +31,14 @@
     "url": "https://www.lawschoolai.com/?ref=riseofmachine.com",
     "date-added": "2023-12-26",
     "slug": "law-school-ai"
+  },
+  {
+    "title": "Lawyer",
+    "body": "Personal legal AI assistant.",
+    "tag": "Freemium",
+    "url": "https://ailawyer.pro/?ref=riseofmachine.com",
+    "date-added": "2024-09-28",
+    "slug": "ai-lawyer"
   },
   {
     "title": "Spellbook",

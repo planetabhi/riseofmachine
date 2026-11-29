@@ -9,11 +9,11 @@
   "related": [
     "tensorblock-forge",
     "x-note-writer-api",
+    "fork",
     "artigram",
     "agent-qa",
     "sqlmate",
     "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "not-human-search"
   ]
 }

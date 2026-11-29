@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "qmai",
   "related": [
+    "ai-game-makers",
+    "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
     "rolechar",
     "game-generator",
     "chub",
-    "meshy",
-    "pinpoint-answer",
-    "roleplayr"
+    "meshy"
   ]
 }

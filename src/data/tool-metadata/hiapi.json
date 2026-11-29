@@ -10,10 +10,10 @@
     "callmemcp",
     "capmonster-cloud",
     "blaze-sql",
+    "router",
+    "wiro-ai",
+    "aigocode",
     "poe-api",
-    "rysana",
-    "tensorblock-forge",
-    "teachable-machine",
-    "buildship"
+    "rysana"
   ]
 }

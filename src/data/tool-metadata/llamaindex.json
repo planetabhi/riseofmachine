@@ -13,7 +13,7 @@
     "openrouter",
     "uberllm",
     "coderplan",
-    "teapot-router",
-    "artificialwatch"
+    "imagera-llm-api",
+    "teapot-router"
   ]
 }

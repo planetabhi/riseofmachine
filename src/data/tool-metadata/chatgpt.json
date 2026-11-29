@@ -9,11 +9,11 @@
   "related": [
     "smarter-chatgpt-by-athena",
     "ferryapi",
-    "thinkbuddy",
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
     "deepseek",
-    "potpie-aipotpie"
+    "potpie-aipotpie",
+    "agents-by-athena"
   ]
 }

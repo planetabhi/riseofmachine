@@ -10,10 +10,10 @@
     "callmemcp",
     "hiapi",
     "capmonster-cloud",
+    "aigocode",
     "fitten-code",
     "lintrule",
     "sqlmate",
-    "ai2sql",
-    "screenshot-to-code"
+    "ai2sql"
   ]
 }

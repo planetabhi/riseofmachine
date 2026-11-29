@@ -10,10 +10,10 @@
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio",
+    "scribvoice",
     "remove-audio",
     "trint",
     "sync",
-    "wellsaid-labs",
-    "transcribe-video-to-the-text"
+    "wellsaid-labs"
   ]
 }

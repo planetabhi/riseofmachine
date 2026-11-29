@@ -8,7 +8,7 @@
     "slug": "new-ui-templates"
   },
   {
-    "title": "AI3DGen",
+    "title": "3D Gen",
     "body": "Converts 2D images into 3D models.",
     "tag": "Freemium",
     "url": "https://www.ai3dgen.com/?ref=riseofmachine.com",
@@ -182,6 +182,22 @@
     "url": "https://www.kinetix.tech/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "kinetix"
+  },
+  {
+    "title": "Kitchen Interior Design AI",
+    "body": "Remodel kitchen concepts from uploaded photos.",
+    "tag": "Freemium",
+    "url": "https://kitcheninteriordesignai.online/?ref=riseofmachine.com",
+    "date-added": "2026-11-19",
+    "slug": "kitchen-interior-design-ai"
+  },
+  {
+    "title": "Kite",
+    "body": "Shared design canvas for AI agents.",
+    "tag": "Freemium",
+    "url": "https://kite.new?ref=riseofmachine.com",
+    "date-added": "2026-11-24",
+    "slug": "kite-new"
   },
   {
     "title": "Kittl",
@@ -406,6 +422,14 @@
     "url": "https://www.textomap.com/?ref=riseofmachine.com",
     "date-added": "2023-12-15",
     "slug": "textomap"
+  },
+  {
+    "title": "TRELLIS 2",
+    "body": "Generates textured 3D meshes from images.",
+    "tag": "Freemium",
+    "url": "https://trellis2.com/?ref=riseofmachine.com",
+    "date-added": "2026-11-29",
+    "slug": "trellis-2"
   },
   {
     "title": "Tripo",

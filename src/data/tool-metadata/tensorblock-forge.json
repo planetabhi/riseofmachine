@@ -11,9 +11,9 @@
     "create-apidev",
     "x-note-writer-api",
     "poe-api",
+    "fork",
     "artigram",
     "agent-qa",
-    "sqlmate",
-    "markitdown"
+    "sqlmate"
   ]
 }

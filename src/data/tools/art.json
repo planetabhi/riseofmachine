@@ -32,14 +32,6 @@
     "slug": "banana-ai-1"
   },
   {
-    "title": "Banana Pro",
-    "body": "Professional text-to-image creation model.",
-    "tag": "Freemium",
-    "url": "https://banana-pro.io?ref=riseofmachine.com",
-    "date-added": "2026-01-12",
-    "slug": "banana-pro"
-  },
-  {
     "title": "Best Coloring Pages",
     "body": "Photo/idea to printable coloring pages.",
     "tag": "Freemium",
@@ -678,14 +670,6 @@
     "url": "https://stockimg.ai/?ref=riseofmachine.com",
     "date-added": "2023-12-25",
     "slug": "stockimg"
-  },
-  {
-    "title": "SVG Generator",
-    "body": "Text prompts to scalable SVG graphics.",
-    "tag": "Freemium",
-    "url": "https://aisvggenerator.net?ref=riseofmachine.com",
-    "date-added": "2026-04-07",
-    "slug": "svg-generator"
   },
   {
     "title": "TattooCoverUp.AI",

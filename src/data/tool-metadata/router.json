@@ -1,0 +1,19 @@
+{
+  "title": "Router",
+  "description": "Unified API for AI models.",
+  "category": "developer",
+  "url": "https://01router.com/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-11-12",
+  "slug": "router",
+  "related": [
+    "poe-api",
+    "elva",
+    "cooper-email",
+    "amazon-sagemaker",
+    "wiro-ai",
+    "makehub",
+    "curlshot",
+    "scalekit"
+  ]
+}

@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "delphi",
   "related": [
+    "imagera-llm-api",
     "teapot-router",
     "uberllm",
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
     "ferryapi",
-    "deepseekv4dev",
-    "chatgpt"
+    "deepseekv4dev"
   ]
 }

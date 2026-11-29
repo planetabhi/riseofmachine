@@ -8,12 +8,12 @@
   "slug": "rosebud-ai",
   "related": [
     "combos-ai",
+    "ai-game-makers",
+    "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
     "rolechar",
     "game-generator",
-    "chub",
-    "meshy",
-    "pinpoint-answer"
+    "chub"
   ]
 }

@@ -13,7 +13,7 @@
     "webprompts-dev",
     "prompthero",
     "smartgpt",
-    "gemini-photo-prompt",
-    "goodprompts"
+    "goodprompts",
+    "flowgpt"
   ]
 }

@@ -8,12 +8,12 @@
   "slug": "askcodebase",
   "related": [
     "cursor",
+    "imagera-code",
     "orbi",
     "forge",
     "blackbox-ai",
     "builderio",
     "cody-by-sourcegraph",
-    "developer-pal",
-    "codestream"
+    "developer-pal"
   ]
 }

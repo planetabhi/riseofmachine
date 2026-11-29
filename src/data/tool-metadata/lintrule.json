@@ -7,13 +7,13 @@
   "date-added": "2023-12-29",
   "slug": "lintrule",
   "related": [
+    "aigocode",
     "fitten-code",
     "vellum",
     "screenshot-to-code",
     "amazon-codewhisperer",
     "blaze-sql",
     "open-interpreter",
-    "makehub",
-    "artigram"
+    "makehub"
   ]
 }

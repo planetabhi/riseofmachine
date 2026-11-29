@@ -7,13 +7,13 @@
   "date-added": "2025-12-14",
   "slug": "evolink",
   "related": [
+    "aigocode",
+    "router",
     "poe-api",
+    "wiro-ai",
     "hiapi",
     "tensorblock-forge",
     "lobe-chat",
-    "helix",
-    "teachable-machine",
-    "ollama-desktop-app",
-    "pythagora-20"
+    "helix"
   ]
 }

@@ -7,13 +7,13 @@
   "date-added": "2026-06-03",
   "slug": "add-person-to-photo",
   "related": [
-    "ghostface",
     "photo-extender",
     "photo-style",
     "photify",
     "photoleap",
     "pebblely",
     "hama",
-    "fromimage-ai"
+    "fromimage-ai",
+    "ai-image-combiner"
   ]
 }

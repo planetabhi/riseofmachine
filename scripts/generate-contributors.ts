@@ -47,8 +47,12 @@ function ghHeaders(): Record<string, string> {
     return headers;
 }
 
-function hasNextPage(link: string | string[] | undefined): boolean {
-    return typeof link === 'string' && link.includes('rel="next"');
+function nextPageUrl(link: string | string[] | undefined): string | null {
+    const value = Array.isArray(link) ? link.join(',') : link;
+    const next = value?.match(/<([^>]+)>;\s*rel="next"/)?.[1];
+    if (!next) return null;
+    // Only follow links back to the same API to avoid being redirected elsewhere.
+    return next.startsWith(`${API}/`) || next.startsWith('https://api.github.com/repositories/') ? next : null;
 }
 
 // Lowercase, turn "[bot]" into "-bot", drop anything outside [a-z0-9-] so the
@@ -82,26 +86,36 @@ async function getJson<T>(url: string): Promise<{ data: T; link: string | string
 
 async function fetchContributors(): Promise<any[]> {
     const out: any[] = [];
-    for (let page = 1; ; page++) {
-        const { data, link } = await getJson<any[]>(`${API}/contributors?per_page=100&anon=0&page=${page}`);
+    let url: string | null = `${API}/contributors?per_page=100&anon=0`;
+    while (url) {
+        const { data, link } = await getJson<any[]>(url);
         if (!Array.isArray(data) || data.length === 0) break;
         out.push(...data);
-        if (!hasNextPage(link)) break;
+        url = nextPageUrl(link);
     }
     return out;
 }
 
 async function fetchIssueAuthors(): Promise<Map<string, GhUser>> {
     const authors = new Map<string, GhUser>();
-    for (let page = 1; ; page++) {
-        const { data, link } = await getJson<any[]>(`${API}/issues?state=all&per_page=100&page=${page}`);
+    let url: string | null = `${API}/issues?state=all&per_page=100`;
+    while (url) {
+        let page: { data: any[]; link: string | string[] | undefined };
+        try {
+            page = await getJson<any[]>(url);
+        } catch (error) {
+            if (authors.size === 0) throw error;
+            console.warn(`  ! issues pagination stopped early: ${(error as Error)?.message ?? error}`);
+            break;
+        }
+        const { data, link } = page;
         if (!Array.isArray(data) || data.length === 0) break;
         for (const item of data) {
             // The issues endpoint also returns PRs; those carry a pull_request field.
             if (item.pull_request || !item.user) continue;
             if (!authors.has(item.user.login)) authors.set(item.user.login, item.user);
         }
-        if (!hasNextPage(link)) break;
+        url = nextPageUrl(link);
     }
     return authors;
 }

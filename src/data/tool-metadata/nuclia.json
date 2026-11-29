@@ -12,8 +12,8 @@
     "glean",
     "corpusiq",
     "security-questionnaire",
+    "genaya",
     "deedspring",
-    "naoma-ai",
-    "raykolabs"
+    "naoma-ai"
   ]
 }

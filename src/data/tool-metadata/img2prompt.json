@@ -11,9 +11,9 @@
     "gpt-prompts",
     "eye-for-ai",
     "prompt-library",
-    "gemini-photo-prompt",
     "shottoprompt",
     "webprompts-dev",
-    "xprompts"
+    "xprompts",
+    "banana-prompts"
   ]
 }
