@@ -1059,6 +1059,14 @@
           "slug": "sonicker"
         },
         {
+          "title": "Sound Tools",
+          "body": "Browser-based audio editing and conversion tools.",
+          "tag": "Free",
+          "url": "https://soundtools.app/?ref=riseofmachine.com",
+          "date-added": "2026-12-02",
+          "slug": "sound-tools"
+        },
+        {
           "title": "SpeechLab",
           "body": "AI dubbing.",
           "tag": "Freemium",
