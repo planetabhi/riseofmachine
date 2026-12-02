@@ -4565,6 +4565,14 @@
           "url": "https://uberllm.dev/?ref=riseofmachine.com",
           "date-added": "2026-11-04",
           "slug": "uberllm"
+        },
+        {
+          "title": "Whizi",
+          "body": "Multi-model AI chat workspace with images.",
+          "tag": "From $15.99/mo",
+          "url": "https://whizi.io/?ref=riseofmachine.com",
+          "date-added": "2026-12-02",
+          "slug": "whizi"
         }
       ]
     },
@@ -7774,7 +7782,8 @@
           "body": "Photo templates and AI video generator.",
           "tag": "From $9.90",
           "url": "https://aimakevideo.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-01"
+          "date-added": "2026-12-01",
+          "slug": "aimakevideo"
         },
         {
           "title": "Anam",
