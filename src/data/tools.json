@@ -875,6 +875,14 @@
           "slug": "f5-tts"
         },
         {
+          "title": "FullCastBook",
+          "body": "Full-cast audiobook generation with distinct voices.",
+          "tag": "Freemium",
+          "url": "https://fullcastbook.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-02",
+          "slug": "fullcastbook"
+        },
+        {
           "title": "Goose Pod",
           "body": "AI news podcast.",
           "tag": "Freemium",
