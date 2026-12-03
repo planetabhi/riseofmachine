@@ -7366,6 +7366,14 @@
       "category": "seo",
       "content": [
         {
+          "title": "Akii: SEO & AI Search Optimizer",
+          "body": "Claude Code plugin for SEO audits.",
+          "tag": "Free",
+          "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer?ref=riseofmachine.com",
+          "date-added": "2026-12-03",
+          "slug": "akii-seo-ai-search-optimizer"
+        },
+        {
           "title": "AltoRank",
           "body": "Open-source SEO content software that drafts sourced articles.",
           "tag": "Freemium",
