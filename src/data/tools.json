@@ -5464,6 +5464,14 @@
           "slug": "freemaker-ai"
         },
         {
+          "title": "FreeUpscaler",
+          "body": "Upscale images and videos locally.",
+          "tag": "Free",
+          "url": "https://freeupscaler.app/?ref=riseofmachine.com",
+          "date-added": "2026-12-03",
+          "slug": "freeupscaler"
+        },
+        {
           "title": "FromImage AI",
           "body": "Transforms reference photos with prompts.",
           "tag": "Freemium",
