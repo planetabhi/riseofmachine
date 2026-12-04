@@ -2157,6 +2157,14 @@
           "slug": "mewdesign"
         },
         {
+          "title": "Mint",
+          "body": "Generates production-ready 3D models from prompts.",
+          "tag": "Not available",
+          "url": "https://mint.gg/?ref=riseofmachine.com",
+          "date-added": "2026-12-04",
+          "slug": "mint"
+        },
+        {
           "title": "Mixboard",
           "body": "A new way to visualize your ideas.",
           "url": "https://www.mixboard.com/?ref=riseofmachine.com",
