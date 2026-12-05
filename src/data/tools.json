@@ -2475,6 +2475,14 @@
           "slug": "amazon-sagemaker"
         },
         {
+          "title": "Apify MCP Servers",
+          "body": "Hosted MCP servers for AI agents.",
+          "tag": "Freemium",
+          "url": "https://craftcamp1.github.io/apify-mcp-servers/?ref=riseofmachine.com",
+          "date-added": "2026-12-05",
+          "slug": "apify-mcp-servers"
+        },
+        {
           "title": "ArtiGram",
           "body": "Free gallery of interactive HTML artifacts, with MCP.",
           "tag": "Free",
