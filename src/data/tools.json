@@ -2611,6 +2611,14 @@
           "slug": "curlshot"
         },
         {
+          "title": "Desearch",
+          "body": "Web search API for AI agents.",
+          "tag": "Not available",
+          "url": "https://www.desearch.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-07",
+          "slug": "desearch"
+        },
+        {
           "title": "Destiny by Nandai Jewels",
           "body": "Native macOS AI workspace suite.",
           "tag": "Freemium",
