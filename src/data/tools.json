@@ -2069,6 +2069,14 @@
           "slug": "illustroke"
         },
         {
+          "title": "ImageBranch",
+          "body": "Create matching emote packs from characters.",
+          "tag": "Freemium",
+          "url": "https://imagebranch.com/?utm_source=riseofmachine&utm_medium=directory&ref=riseofmachine.com",
+          "date-added": "2026-12-08",
+          "slug": "imagebranch"
+        },
+        {
           "title": "IMGto3D",
           "body": "Converts 2D images to 3D.",
           "tag": "Freemium",
@@ -8294,7 +8302,8 @@
           "body": "Chat-based AI video and image studio.",
           "tag": "Freemium",
           "url": "https://kleooai.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-08"
+          "date-added": "2026-12-08",
+          "slug": "kleo"
         },
         {
           "title": "Kling 3.0",
