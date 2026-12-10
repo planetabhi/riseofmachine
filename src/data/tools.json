@@ -8402,6 +8402,14 @@
           "slug": "magiclight-ai"
         },
         {
+          "title": "MICT",
+          "body": "Generates videos from prompts or images.",
+          "tag": "From $15/mo",
+          "url": "https://mict.io/?ref=riseofmachine.com",
+          "date-added": "2026-12-09",
+          "slug": "mict"
+        },
+        {
           "title": "Moonvalley",
           "body": "Text-to-video generative AI model.",
           "tag": "Beta",
