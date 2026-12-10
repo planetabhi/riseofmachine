@@ -2475,6 +2475,14 @@
           "slug": "aident-loadout"
         },
         {
+          "title": "AlphaOSINT MCP Servers",
+          "body": "YouTube transcript and Google data MCPs.",
+          "tag": "Freemium",
+          "url": "https://alphaosint.com/mcp/?ref=riseofmachine.com",
+          "date-added": "2026-12-09",
+          "slug": "alphaosint-mcp-servers"
+        },
+        {
           "title": "Amazon Codewhisperer",
           "body": "A code writing assistant developed by Amazon",
           "tag": "Freemium",
