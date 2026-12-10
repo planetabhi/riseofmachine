@@ -357,6 +357,14 @@
           "slug": "imagefx"
         },
         {
+          "title": "ImgDesk",
+          "body": "Create and edit images from text.",
+          "tag": "Not available",
+          "url": "https://imgdesk.org/?ref=riseofmachine.com",
+          "date-added": "2026-12-10",
+          "slug": "imgdesk"
+        },
+        {
           "title": "Imgkits",
           "body": "AI image and video editor.",
           "tag": "Freemium",
