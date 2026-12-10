@@ -5200,6 +5200,14 @@
       "category": "photos",
       "content": [
         {
+          "title": "AI Christmas",
+          "body": "Combine 1-6 separate family and pet photos into one Christmas portrait, printable 5x7 card, or 10s holiday video",
+          "tag": "Freemium",
+          "url": "https://aichristmas.io/?ref=riseofmachine.com",
+          "date-added": "2026-12-10",
+          "slug": "ai-christmas"
+        },
+        {
           "title": "Add Person to Photo",
           "body": "Add people into photos with AI",
           "tag": "Freemium",
@@ -5256,6 +5264,14 @@
           "slug": "background"
         },
         {
+          "title": "BeFunky",
+          "body": "Edit photos,create graphics & collages.",
+          "tag": "Freemium",
+          "url": "https://www.befunky.com/?ref=riseofmachine.com",
+          "date-added": "2023-12-24",
+          "slug": "befunky"
+        },
+        {
           "title": "BeardStyles",
           "body": "Preview beard styles on uploaded photos.",
           "tag": "Freemium",
@@ -5278,14 +5294,6 @@
           "url": "https://beautycamai.com/?ref=riseofmachine.com",
           "date-added": "2025-06-21",
           "slug": "beautycam-image-master"
-        },
-        {
-          "title": "BeFunky",
-          "body": "Edit photos,create graphics & collages.",
-          "tag": "Freemium",
-          "url": "https://www.befunky.com/?ref=riseofmachine.com",
-          "date-added": "2023-12-24",
-          "slug": "befunky"
         },
         {
           "title": "Betterpic",
@@ -5600,14 +5608,6 @@
           "slug": "holiday-portraits"
         },
         {
-          "title": "iLook",
-          "body": "Photo-based face shape and symmetry analysis.",
-          "tag": "Free",
-          "url": "https://www.ilook.fit/?ref=riseofmachine.com",
-          "date-added": "2026-11-05",
-          "slug": "ilook"
-        },
-        {
           "title": "Image Changer App",
           "body": "Edit images with plain-language prompts.",
           "tag": "Freemium",
@@ -5768,6 +5768,14 @@
           "slug": "nanopic"
         },
         {
+          "title": "PS Nano Banana",
+          "body": "AI photo editing plugin.",
+          "tag": "From $8",
+          "url": "https://www.psnanobanana.site/?ref=riseofmachine.com",
+          "date-added": "2025-09-19",
+          "slug": "ps-nano-banana"
+        },
+        {
           "title": "Palette",
           "body": "Colorize pictures.",
           "tag": "Pay-as-you-go",
@@ -5824,20 +5832,20 @@
           "slug": "photo-style"
         },
         {
-          "title": "Photoleap",
-          "body": "Photo editing app.",
-          "tag": "Freemium",
-          "url": "https://www.photoleapapp.com/?ref=riseofmachine.com",
-          "date-added": "2023-12-29",
-          "slug": "photoleap"
-        },
-        {
           "title": "PhotoRoom",
           "body": "Remove & change background.",
           "tag": "Freemium",
           "url": "https://www.photoroom.com/?ref=riseofmachine.com",
           "date-added": "2023-12-15",
           "slug": "photoroom"
+        },
+        {
+          "title": "Photoleap",
+          "body": "Photo editing app.",
+          "tag": "Freemium",
+          "url": "https://www.photoleapapp.com/?ref=riseofmachine.com",
+          "date-added": "2023-12-29",
+          "slug": "photoleap"
         },
         {
           "title": "Photoshoot.si",
@@ -5864,20 +5872,20 @@
           "slug": "pictcraft"
         },
         {
-          "title": "Pixelfox Objects Remover",
-          "body": "Object removal.",
-          "tag": "Freemium",
-          "url": "https://pixelfox.ai/image/objects-remover?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "pixelfox-objects-remover"
-        },
-        {
           "title": "PixImagen",
           "body": "Free AI background removal tool",
           "tag": "Free",
           "url": "https://piximagen.com/remove-background?ref=riseofmachine.com",
           "date-added": "2026-05-29",
           "slug": "piximagen"
+        },
+        {
+          "title": "Pixelfox Objects Remover",
+          "body": "Object removal.",
+          "tag": "Freemium",
+          "url": "https://pixelfox.ai/image/objects-remover?ref=riseofmachine.com",
+          "date-added": "2025-06-06",
+          "slug": "pixelfox-objects-remover"
         },
         {
           "title": "PortraitArt",
@@ -5904,14 +5912,6 @@
           "slug": "profile-picture-ai"
         },
         {
-          "title": "PS Nano Banana",
-          "body": "AI photo editing plugin.",
-          "tag": "From $8",
-          "url": "https://www.psnanobanana.site/?ref=riseofmachine.com",
-          "date-added": "2025-09-19",
-          "slug": "ps-nano-banana"
-        },
-        {
           "title": "Quitarfondo",
           "body": "AI tool to remove image backgrounds.",
           "tag": "Free",
@@ -5934,14 +5934,6 @@
           "url": "https://picsart.io/remove-background/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "remove-background-by-picsart"
-        },
-        {
-          "title": "removebackground.me",
-          "body": "Free background removal for image cutouts.",
-          "tag": "Freemium",
-          "url": "https://removebackground.me/?ref=riseofmachine.com",
-          "date-added": "2026-11-25",
-          "slug": "removebackgroundme"
         },
         {
           "title": "Removebg",
@@ -6030,6 +6022,22 @@
           "url": "https://www.wishhush.com/?ref=riseofmachine.com",
           "date-added": "2024-11-17",
           "slug": "wishhush"
+        },
+        {
+          "title": "iLook",
+          "body": "Photo-based face shape and symmetry analysis.",
+          "tag": "Free",
+          "url": "https://www.ilook.fit/?ref=riseofmachine.com",
+          "date-added": "2026-11-05",
+          "slug": "ilook"
+        },
+        {
+          "title": "removebackground.me",
+          "body": "Free background removal for image cutouts.",
+          "tag": "Freemium",
+          "url": "https://removebackground.me/?ref=riseofmachine.com",
+          "date-added": "2026-11-25",
+          "slug": "removebackgroundme"
         }
       ]
     },
