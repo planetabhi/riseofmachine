@@ -5200,14 +5200,6 @@
       "category": "photos",
       "content": [
         {
-          "title": "AI Christmas",
-          "body": "Combine 1-6 separate family and pet photos into one Christmas portrait, printable 5x7 card, or 10s holiday video",
-          "tag": "Freemium",
-          "url": "https://aichristmas.io/?ref=riseofmachine.com",
-          "date-added": "2026-12-10",
-          "slug": "ai-christmas"
-        },
-        {
           "title": "Add Person to Photo",
           "body": "Add people into photos with AI",
           "tag": "Freemium",
@@ -5366,6 +5358,14 @@
           "url": "https://aichristmas.pro/?ref=riseofmachine.com",
           "date-added": "2026-11-29",
           "slug": "aichristmas"
+        },
+        {
+          "title": "Christmas",
+          "body": "Combine separate family and pet photos into one Christmas portrait.",
+          "tag": "Freemium",
+          "url": "https://aichristmas.io/?ref=riseofmachine.com",
+          "date-added": "2026-12-10",
+          "slug": "ai-christmas"
         },
         {
           "title": "Clipdrop",
