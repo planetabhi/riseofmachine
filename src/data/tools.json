@@ -7192,6 +7192,13 @@
       "category": "research",
       "content": [
         {
+          "title": "Adspy",
+          "body": "Ad research inside your AI assistant.",
+          "tag": "Paid",
+          "url": "https://www.adspy.sh/?ref=riseofmachine.com",
+          "date-added": "2026-12-11"
+        },
+        {
           "title": "Alphaxiv",
           "body": "An open academic discussion community.",
           "tag": "Free",
