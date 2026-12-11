@@ -1305,6 +1305,14 @@
           "slug": "forge"
         },
         {
+          "title": "Graphify",
+          "body": "Knowledge graphs for AI coding assistants.",
+          "tag": "Free",
+          "url": "https://graphify.homes/en?ref=riseofmachine.com",
+          "date-added": "2026-12-11",
+          "slug": "graphify"
+        },
+        {
           "title": "Imagera Code",
           "body": "Terminal coding agent with 276 models.",
           "tag": "Paid",
