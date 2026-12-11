@@ -2365,6 +2365,14 @@
           "slug": "textomap"
         },
         {
+          "title": "to3dmodel",
+          "body": "Convert images into downloadable 3D models.",
+          "tag": "Freemium",
+          "url": "https://to3dmodel.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-11",
+          "slug": "to3dmodel"
+        },
+        {
           "title": "TRELLIS 2",
           "body": "Generates textured 3D meshes from images.",
           "tag": "Freemium",
@@ -6146,7 +6154,8 @@
           "body": "AI career agent for job applications.",
           "tag": "Freemium",
           "url": "https://careerboom.ai?ref=riseofmachine.com",
-          "date-added": "2026-12-11"
+          "date-added": "2026-12-11",
+          "slug": "careerboom"
         },
         {
           "title": "ChatGPT Writer",
