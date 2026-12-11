@@ -237,6 +237,14 @@
           "slug": "gencolorai"
         },
         {
+          "title": "Generowanie obrazów AI",
+          "body": "Generator obrazów AI z polskich promptów.",
+          "tag": "Freemium",
+          "url": "https://generowanieobrazow.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-11",
+          "slug": "generowanie-obrazw-ai"
+        },
+        {
           "title": "GenXi",
           "body": "Create realistic images from text.",
           "tag": "Freemium",
@@ -4159,7 +4167,8 @@
           "body": "Generates 2D game sprite sheet animations.",
           "tag": "Freemium",
           "url": "https://www.framesprite.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-11"
+          "date-added": "2026-12-11",
+          "slug": "framesprite"
         },
         {
           "title": "Game Generator",
@@ -7196,7 +7205,8 @@
           "body": "Ad research inside your AI assistant.",
           "tag": "Paid",
           "url": "https://www.adspy.sh/?ref=riseofmachine.com",
-          "date-added": "2026-12-11"
+          "date-added": "2026-12-11",
+          "slug": "adspy"
         },
         {
           "title": "Alphaxiv",
