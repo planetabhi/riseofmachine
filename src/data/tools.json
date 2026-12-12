@@ -779,6 +779,14 @@
           "slug": "altered"
         },
         {
+          "title": "AnyScript",
+          "body": "Video transcripts, translation, and analysis.",
+          "tag": "Freemium",
+          "url": "https://anyscript.app/?ref=riseofmachine.com",
+          "date-added": "2026-12-12",
+          "slug": "anyscript"
+        },
+        {
           "title": "Audio Muse",
           "body": "Online audio tools with AI music generation.",
           "tag": "Freemium",
@@ -4159,7 +4167,8 @@
           "body": "Generates 2D game sprite sheet animations.",
           "tag": "Freemium",
           "url": "https://www.framesprite.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-11"
+          "date-added": "2026-12-11",
+          "slug": "framesprite"
         },
         {
           "title": "Game Generator",
@@ -7196,7 +7205,8 @@
           "body": "Ad research inside your AI assistant.",
           "tag": "Paid",
           "url": "https://www.adspy.sh/?ref=riseofmachine.com",
-          "date-added": "2026-12-11"
+          "date-added": "2026-12-11",
+          "slug": "adspy"
         },
         {
           "title": "Alphaxiv",
