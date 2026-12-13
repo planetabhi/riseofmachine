@@ -4391,6 +4391,14 @@
           "slug": "artificialwatch"
         },
         {
+          "title": "Atlara",
+          "body": "Local-first OpenAI-compatible API for LLMs.",
+          "tag": "Paid",
+          "url": "https://atlara.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-13",
+          "slug": "atlara"
+        },
+        {
           "title": "Character",
           "body": "Next generation conversational AI.",
           "tag": "Freemium",
