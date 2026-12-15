@@ -7868,6 +7868,14 @@
           "slug": "schedpilot"
         },
         {
+          "title": "SeedTopic",
+          "body": "Self-serve Reddit rule pre-checks, free brand diagnosis, and OpenAPI 3.1 REST API.",
+          "tag": "Freemium",
+          "url": "https://seedtopic.com/en/home",
+          "date-added": "2026-12-15",
+          "slug": "seedtopic"
+        },
+        {
           "title": "Selljam AI",
           "body": "AI marketing content creation and scheduling.",
           "tag": "From $5",
