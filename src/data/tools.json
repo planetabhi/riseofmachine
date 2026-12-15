@@ -4281,6 +4281,13 @@
       "category": "health",
       "content": [
         {
+          "title": "Health Vietnam",
+          "body": "Medical knowledge API and MCP server.",
+          "tag": "Free",
+          "url": "https://healthvietnam.com/en/ai-agent?ref=riseofmachine.com",
+          "date-added": "2026-12-15"
+        },
+        {
           "title": "Hypnothera.ai",
           "body": "AI-created hypnotherapy for mental wellness.",
           "tag": "Freemium",
