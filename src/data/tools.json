@@ -4962,6 +4962,14 @@
           "slug": "songburst"
         },
         {
+          "title": "Songella",
+          "body": "Custom songs with lyrics from descriptions.",
+          "tag": "Paid",
+          "url": "https://songella.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-15",
+          "slug": "songella"
+        },
+        {
           "title": "Soundraw",
           "body": "AI-generated, customizable royalty-free music.",
           "tag": "Freemium",
