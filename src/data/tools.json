@@ -7534,6 +7534,14 @@
           "slug": "coframe"
         },
         {
+          "title": "Competitor SEO Research MCP",
+          "body": "MCP server for competitor keyword research.",
+          "tag": "Paid",
+          "url": "https://github.com/siopenany/just-mcps/tree/main/packages/competitor-seo-research-mcp?ref=riseofmachine.com",
+          "date-added": "2026-12-16",
+          "slug": "competitor-seo-research-mcp"
+        },
+        {
           "title": "Dr checker",
           "body": "Build trust with DR checker.",
           "tag": "Freemium",
