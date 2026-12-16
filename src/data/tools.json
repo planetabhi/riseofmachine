@@ -3139,6 +3139,14 @@
           "slug": "stringcom"
         },
         {
+          "title": "Super Agent",
+          "body": "Always-on agent for multiple computers.",
+          "tag": "Freemium",
+          "url": "https://super-agent.team/?ref=riseofmachine.com",
+          "date-added": "2026-12-16",
+          "slug": "super-agent"
+        },
+        {
           "title": "Synexa",
           "body": "AI model integration.",
           "tag": "Freemium",
