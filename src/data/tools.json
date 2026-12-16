@@ -6310,6 +6310,13 @@
           "slug": "everyday"
         },
         {
+          "title": "Find Hiring Manager",
+          "body": "Claude skill that finds hiring managers.",
+          "tag": "Freemium",
+          "url": "https://github.com/johnisanerd/claude-skill-find-hiring-manager?ref=riseofmachine.com",
+          "date-added": "2026-12-16"
+        },
+        {
           "title": "Fireflies",
           "body": "Transcribe, search & analyze voice convos.",
           "tag": "Freemium",
