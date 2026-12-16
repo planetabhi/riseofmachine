@@ -5003,6 +5003,14 @@
           "slug": "tera-studio"
         },
         {
+          "title": "TinyMusic",
+          "body": "AI music generator with AI vocals.",
+          "tag": "Freemium",
+          "url": "https://tinymusic.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-15",
+          "slug": "tinymusic"
+        },
+        {
           "title": "ToMusic",
           "body": "Text to music generator.",
           "tag": "Freemium",
