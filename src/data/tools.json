@@ -2081,7 +2081,8 @@
           "body": "Suggests wall art from room photos.",
           "tag": "Free",
           "url": "https://hangamasterpiece.com/your-room?ref=riseofmachine.com",
-          "date-added": "2026-12-15"
+          "date-added": "2026-12-15",
+          "slug": "hang-a-masterpiece"
         },
         {
           "title": "Illostration AI",
@@ -2160,7 +2161,8 @@
           "body": "AI-assisted PCB placement and routing.",
           "tag": "Free Trial",
           "url": "https://knitpcb.com/en/?ref=riseofmachine.com",
-          "date-added": "2026-12-17"
+          "date-added": "2026-12-17",
+          "slug": "knit"
         },
         {
           "title": "LandscapioAI",
@@ -2797,7 +2799,16 @@
           "body": "Routine document decisions through one API.",
           "tag": "Free",
           "url": "https://inola.ai/?ref=riseofmachine.com",
-          "date-added": "2026-12-16"
+          "date-added": "2026-12-16",
+          "slug": "inola"
+        },
+        {
+          "title": "Keenable",
+          "body": "Independent web search API for AI.",
+          "tag": "Freemium",
+          "url": "https://keenable.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-17",
+          "slug": "keenable"
         },
         {
           "title": "KitOps",
@@ -5585,7 +5596,8 @@
           "body": "AI image and video generator.",
           "tag": "Freemium",
           "url": "https://flux3-ai.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-17"
+          "date-added": "2026-12-17",
+          "slug": "flux-3"
         },
         {
           "title": "Flux AI",
@@ -8874,7 +8886,8 @@
           "body": "AI spokesperson video and marketing workspace.",
           "tag": "From $49/mo",
           "url": "https://www.spokesx.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-16"
+          "date-added": "2026-12-16",
+          "slug": "spokesx"
         },
         {
           "title": "Step Video T2V",
@@ -9081,7 +9094,8 @@
           "body": "Hosted AI video editor, chat-driven.",
           "tag": "Freemium",
           "url": "https://www.vidmoat.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-14"
+          "date-added": "2026-12-14",
+          "slug": "vidmoat"
         },
         {
           "title": "Vidney",
