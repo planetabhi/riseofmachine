@@ -4876,6 +4876,14 @@
           "slug": "lrc-generator"
         },
         {
+          "title": "LocalSong AI",
+          "body": "Turns lyrics or humming into songs.",
+          "tag": "Free",
+          "url": "https://localsongai.com?ref=riseofmachine.com",
+          "date-added": "2026-12-18",
+          "slug": "localsong-ai"
+        },
+        {
           "title": "Lyrics to Song",
           "body": "Create songs from your lyrics using AI.",
           "tag": "Freemium",
