@@ -349,6 +349,14 @@
           "slug": "image-to-prompt"
         },
         {
+          "title": "image2ai",
+          "body": "Generate and edit images from text.",
+          "tag": "Freemium",
+          "url": "https://image2ai.cloud/?ref=riseofmachine.com",
+          "date-added": "2026-12-18",
+          "slug": "image2ai"
+        },
+        {
           "title": "ImageFX",
           "body": "AI-powered platform for stunning art creation.",
           "tag": "Freemium",
