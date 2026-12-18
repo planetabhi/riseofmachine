@@ -4431,6 +4431,14 @@
           "slug": "ai-agents-live"
         },
         {
+          "title": "ai-panel",
+          "body": "Self-hosted AI API gateway for LLMs.",
+          "tag": "Open-source",
+          "url": "https://github.com/ai-dashboad/ai-panel?ref=riseofmachine.com",
+          "date-added": "2026-12-18",
+          "slug": "ai-panel"
+        },
+        {
           "title": "Archetype",
           "body": "AI foundation model.",
           "tag": "Early Access",
