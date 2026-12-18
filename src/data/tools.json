@@ -4868,20 +4868,20 @@
           "slug": "jen"
         },
         {
-          "title": "LRC Generator",
-          "body": "Creates editable synchronized lyrics from audio.",
-          "tag": "Freemium",
-          "url": "https://ailrcgenerator.online/?ref=riseofmachine.com",
-          "date-added": "2026-10-26",
-          "slug": "lrc-generator"
-        },
-        {
           "title": "LocalSong AI",
           "body": "Turns lyrics or humming into songs.",
           "tag": "Free",
           "url": "https://localsongai.com?ref=riseofmachine.com",
           "date-added": "2026-12-18",
           "slug": "localsong-ai"
+        },
+        {
+          "title": "LRC Generator",
+          "body": "Creates editable synchronized lyrics from audio.",
+          "tag": "Freemium",
+          "url": "https://ailrcgenerator.online/?ref=riseofmachine.com",
+          "date-added": "2026-10-26",
+          "slug": "lrc-generator"
         },
         {
           "title": "Lyrics to Song",
