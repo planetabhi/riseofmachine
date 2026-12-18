@@ -8554,6 +8554,14 @@
           "slug": "lip-sync"
         },
         {
+          "title": "LiveSwapAI",
+          "body": "Real-time face swap for webcam streams.",
+          "tag": "Freemium",
+          "url": "https://liveswapai.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-18",
+          "slug": "liveswapai"
+        },
+        {
           "title": "LobbyClip",
           "body": "Creates hotel lobby videos from photos.",
           "tag": "Paid",
