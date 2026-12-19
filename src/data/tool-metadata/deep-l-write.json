@@ -15,5 +15,9 @@
     "wordtune",
     "hyperwrite",
     "writego"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/deepl",
+    "x": "https://x.com/DeepLcom"
+  }
 }

@@ -15,5 +15,8 @@
     "dola-calendar-assistant",
     "careerboom",
     "tivrin"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.floworks.ai/pricing"
+  }
 }

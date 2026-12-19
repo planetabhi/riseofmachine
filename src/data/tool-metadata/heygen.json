@@ -15,5 +15,11 @@
     "funy-video-image",
     "lyric-video-studio",
     "vmeg-clips-to-videos"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/heygen",
+    "pricing": "https://www.heygen.com/pricing",
+    "x": "https://x.com/HeyGen",
+    "youtube": "https://www.youtube.com/@heygen_official"
+  }
 }

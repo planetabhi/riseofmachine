@@ -15,5 +15,9 @@
     "potpie-aipotpie",
     "agents-by-athena",
     "character"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/patronus-ai-inc",
+    "x": "https://x.com/PatronusAI"
+  }
 }

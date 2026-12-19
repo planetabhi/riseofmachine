@@ -15,5 +15,9 @@
     "writesonic",
     "pptdetector",
     "yahini"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/copyai",
+    "x": "https://x.com/copy_ai"
+  }
 }

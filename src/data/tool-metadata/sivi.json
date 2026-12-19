@@ -15,5 +15,11 @@
     "ogimage",
     "rizz-line-generator",
     "uplodio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/sivi-ai",
+    "pricing": "https://sivi.ai/pricing",
+    "x": "https://x.com/sivi_ai",
+    "youtube": "https://www.youtube.com/@sivi_ai"
+  }
 }

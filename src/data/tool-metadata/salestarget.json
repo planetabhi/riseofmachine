@@ -15,5 +15,11 @@
     "flowla",
     "corpusiq",
     "ellie"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/salestarget-ai",
+    "pricing": "https://salestarget.ai/pricing",
+    "x": "https://x.com/Salestargetai",
+    "youtube": "https://www.youtube.com/@SalestargetAI"
+  }
 }

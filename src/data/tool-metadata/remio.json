@@ -15,5 +15,8 @@
     "neverapply",
     "context",
     "zyler-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.remio.ai/pricing"
+  }
 }

@@ -15,5 +15,10 @@
     "scalekit",
     "router",
     "cooper-email"
-  ]
+  ],
+  "links": {
+    "pricing": "https://starterbest.com/pricing",
+    "x": "https://x.com/nogeek_cn",
+    "youtube": "https://www.youtube.com/@nogeek_cn"
+  }
 }

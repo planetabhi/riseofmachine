@@ -15,5 +15,9 @@
     "fromimage-ai",
     "ai-image-combiner",
     "blur-background"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/magicstudiohq",
+    "x": "https://x.com/MagicStudio"
+  }
 }

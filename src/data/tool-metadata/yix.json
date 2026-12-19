@@ -15,5 +15,8 @@
     "lexica",
     "sdxl-turbo",
     "fastimage"
-  ]
+  ],
+  "links": {
+    "pricing": "https://yix.ai/pricing"
+  }
 }

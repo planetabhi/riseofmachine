@@ -15,5 +15,10 @@
     "corpusiq",
     "naoma-ai",
     "superai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/ellie-technologies",
+    "pricing": "https://www.ellie.ai/pricing",
+    "x": "https://x.com/Elliedata"
+  }
 }

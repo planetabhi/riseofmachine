@@ -15,5 +15,8 @@
     "novastart",
     "screenpipe",
     "orkas"
-  ]
+  ],
+  "links": {
+    "pricing": "https://you.com/pricing"
+  }
 }

@@ -15,5 +15,9 @@
     "altorank",
     "aeonut",
     "tool-disk"
-  ]
+  ],
+  "links": {
+    "pricing": "https://writetext.ai/pricing",
+    "youtube": "https://www.youtube.com/@writetext-ai"
+  }
 }

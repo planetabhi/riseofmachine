@@ -15,5 +15,8 @@
     "stackgen",
     "keenable",
     "atla"
-  ]
+  ],
+  "links": {
+    "pricing": "https://getelva.ai/pricing"
+  }
 }

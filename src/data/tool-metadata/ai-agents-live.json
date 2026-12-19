@@ -15,5 +15,10 @@
     "qwen",
     "chat100",
     "agents-by-athena"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/ai-agents-live",
+    "x": "https://x.com/AIAgentsLive",
+    "youtube": "https://www.youtube.com/@AIAgentsLive"
+  }
 }

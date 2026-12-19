@@ -15,5 +15,10 @@
     "bylo-ai",
     "skybox-ai",
     "image-to-prompt"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/stockimg-ai",
+    "pricing": "https://stockimg.ai/pricing",
+    "x": "https://x.com/stockimgAI"
+  }
 }

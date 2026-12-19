@@ -15,5 +15,8 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://instalab.ai/pricing"
+  }
 }

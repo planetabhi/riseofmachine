@@ -15,5 +15,9 @@
     "picrafts",
     "image-to-image-maker",
     "ptool"
-  ]
+  ],
+  "links": {
+    "pricing": "https://fluxcontextai.com/pricing",
+    "x": "https://x.com/ai_kungfu_net"
+  }
 }

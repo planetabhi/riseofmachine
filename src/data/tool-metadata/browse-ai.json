@@ -15,5 +15,10 @@
     "musikso",
     "song-lyrics-review",
     "unideck-beta"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/browseai",
+    "pricing": "https://www.browse.ai/pricing",
+    "x": "https://x.com/browseai"
+  }
 }

@@ -15,5 +15,8 @@
     "aichristmas",
     "removebackgroundme",
     "saypix"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.betterpic.io/pricing"
+  }
 }

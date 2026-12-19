@@ -15,5 +15,8 @@
     "dr-checker",
     "keywordsearch",
     "meroid"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.nimt.ai/pricing"
+  }
 }

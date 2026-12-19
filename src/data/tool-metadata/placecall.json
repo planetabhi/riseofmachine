@@ -15,5 +15,9 @@
     "tivrin",
     "novastart",
     "gtlds-si"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/voygr-tech",
+    "x": "https://x.com/VoygrTech"
+  }
 }

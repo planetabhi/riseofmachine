@@ -15,5 +15,10 @@
     "anyword",
     "closerscopy",
     "woocommerce-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/writesonic",
+    "x": "https://x.com/WriteSonic",
+    "youtube": "https://www.youtube.com/@WritesonicAI"
+  }
 }

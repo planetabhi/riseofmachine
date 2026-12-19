@@ -15,5 +15,8 @@
     "nano-banana",
     "luma-ai",
     "napkin-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://flux2ai.org/pricing"
+  }
 }

@@ -15,5 +15,8 @@
     "luma-ai",
     "flux2ai",
     "imagebranch"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.ai3dgen.com/pricing"
+  }
 }

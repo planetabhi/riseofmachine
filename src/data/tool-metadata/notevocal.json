@@ -15,5 +15,9 @@
     "transcribe-video-to-the-text",
     "lyricstosong",
     "blogaudio"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/notevocal_audio",
+    "youtube": "https://www.youtube.com/channel/UC2NaGXoTZQ-LHvVg-KmfpxQ"
+  }
 }

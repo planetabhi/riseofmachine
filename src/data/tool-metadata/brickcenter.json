@@ -15,5 +15,9 @@
     "meigen-ai",
     "cpages",
     "mycoloringai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.brickcenter.net/pricing",
+    "x": "https://x.com/BrickCenterNet"
+  }
 }

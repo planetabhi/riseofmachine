@@ -15,5 +15,8 @@
     "scalekit",
     "router",
     "cooper-email"
-  ]
+  ],
+  "links": {
+    "pricing": "https://ai2sql.io/pricing"
+  }
 }

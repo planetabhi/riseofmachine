@@ -15,5 +15,8 @@
     "transcribe-video-to-the-text",
     "remove-audio",
     "audjust-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.aimakesong.com/pricing"
+  }
 }

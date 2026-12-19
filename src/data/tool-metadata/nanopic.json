@@ -15,5 +15,8 @@
     "image-text-editor",
     "imggen-ai",
     "flux-3"
-  ]
+  ],
+  "links": {
+    "pricing": "https://nanopic.ai/pricing"
+  }
 }

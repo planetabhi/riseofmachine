@@ -15,5 +15,11 @@
     "image-to-video",
     "vivago",
     "decohere"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/opusclip",
+    "pricing": "https://www.opus.pro/pricing",
+    "x": "https://x.com/opusclip",
+    "youtube": "https://www.youtube.com/@opusclip"
+  }
 }

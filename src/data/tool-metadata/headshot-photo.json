@@ -15,5 +15,9 @@
     "cozaiphoto",
     "hama",
     "faceswapfree"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.headshotphoto.io/pricing",
+    "x": "https://x.com/headshotphoto_"
+  }
 }

@@ -15,5 +15,8 @@
     "builderio",
     "qodo",
     "cursor"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/blackboxai"
+  }
 }

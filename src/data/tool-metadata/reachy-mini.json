@@ -15,5 +15,9 @@
     "ollama-desktop-app",
     "open-interpreter",
     "beiluo-api"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/pollen-robotics",
+    "x": "https://x.com/pollenrobotics"
+  }
 }

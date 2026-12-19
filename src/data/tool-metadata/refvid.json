@@ -15,5 +15,10 @@
     "funy-video-image",
     "lyric-video-studio",
     "vmeg-clips-to-videos"
-  ]
+  ],
+  "links": {
+    "pricing": "https://refvid.com/pricing",
+    "x": "https://x.com/ref_vid",
+    "youtube": "https://www.youtube.com/channel/UC1T3DO38om1NO5Jp8RItpLQ"
+  }
 }

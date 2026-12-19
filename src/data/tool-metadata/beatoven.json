@@ -15,5 +15,10 @@
     "tinymusic",
     "murekaai",
     "wondera"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.beatoven.ai/pricing",
+    "x": "https://x.com/beatovenai",
+    "youtube": "https://www.youtube.com/channel/UC7g8H9kQDvSska-H2tg0Y7A"
+  }
 }

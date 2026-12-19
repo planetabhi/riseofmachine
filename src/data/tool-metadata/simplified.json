@@ -15,5 +15,11 @@
     "ryter-pro",
     "proofwrite-ai",
     "manga-ai-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/simplifiedhq",
+    "pricing": "https://simplified.com/pricing",
+    "x": "https://x.com/sosimplified",
+    "youtube": "https://www.youtube.com/@SimplifiedAI"
+  }
 }

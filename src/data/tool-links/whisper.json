@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "links": {
+    "api": "https://openai.com/api",
+    "discord": "https://discord.com/invite/openai",
+    "github": "https://github.com/openai",
+    "linkedin": "https://www.linkedin.com/company/openai",
+    "status": "https://status.openai.com/",
+    "x": "https://x.com/OpenAI"
+  },
+  "status": "ok"
+}

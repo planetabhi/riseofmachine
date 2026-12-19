@@ -15,5 +15,9 @@
     "bulkpublish",
     "ogimage",
     "authorscale"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.rizzagic.ai/pricing",
+    "x": "https://x.com/rizzagicai"
+  }
 }

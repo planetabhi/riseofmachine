@@ -15,5 +15,11 @@
     "helicone",
     "imagera-llm-api",
     "kunavo"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/langfuse",
+    "pricing": "https://langfuse.com/pricing",
+    "x": "https://x.com/langfuse",
+    "youtube": "https://www.youtube.com/@langfuse"
+  }
 }

@@ -15,5 +15,9 @@
     "srefhunter",
     "promptvibe",
     "gpt-prompts"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/banana-prompts",
+    "pricing": "https://bananaprompts.fun/pricing"
+  }
 }

@@ -15,5 +15,8 @@
     "router",
     "cooper-email",
     "sitepatent"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.chartcraft.dev/pricing"
+  }
 }

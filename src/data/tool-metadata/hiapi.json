@@ -15,5 +15,8 @@
     "wiro-ai",
     "aigocode",
     "poe-api"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/hiapi_ai"
+  }
 }

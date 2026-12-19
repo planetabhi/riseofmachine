@@ -15,5 +15,8 @@
     "removebackgroundme",
     "saypix",
     "age-filter"
-  ]
+  ],
+  "links": {
+    "pricing": "https://animegen.ai/pricing"
+  }
 }

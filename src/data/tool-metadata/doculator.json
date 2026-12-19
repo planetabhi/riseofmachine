@@ -15,5 +15,8 @@
     "screenpipe",
     "orkas",
     "onetwo-resume"
-  ]
+  ],
+  "links": {
+    "pricing": "https://doculator.org/pricing"
+  }
 }

@@ -15,5 +15,8 @@
     "wavegrain",
     "bulkpublish",
     "ogimage"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.authorscale.com/pricing"
+  }
 }

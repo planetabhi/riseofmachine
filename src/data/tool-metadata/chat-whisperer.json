@@ -15,5 +15,8 @@
     "lead-scorer",
     "naoma-ai",
     "ellie"
-  ]
+  ],
+  "links": {
+    "pricing": "https://chatwhisperer.ai/pricing"
+  }
 }

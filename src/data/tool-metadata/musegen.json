@@ -15,5 +15,8 @@
     "tinymusic",
     "wondera",
     "imagetomusic"
-  ]
+  ],
+  "links": {
+    "pricing": "https://musegen.org/pricing"
+  }
 }

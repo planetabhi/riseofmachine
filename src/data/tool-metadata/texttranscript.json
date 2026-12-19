@@ -15,5 +15,8 @@
     "remove-audio",
     "audjust-ai",
     "cleanaudio-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://texttranscript.com/pricing"
+  }
 }

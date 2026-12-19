@@ -15,5 +15,10 @@
     "ipulse-ai",
     "gaabstract",
     "research"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/arcmira",
+    "pricing": "https://arcmira.com/pricing",
+    "x": "https://x.com/arcmiraAI"
+  }
 }

@@ -15,5 +15,8 @@
     "image-to-video",
     "vivago",
     "decohere"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.cleanbleep.com/pricing"
+  }
 }

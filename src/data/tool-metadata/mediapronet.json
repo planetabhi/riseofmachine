@@ -15,5 +15,10 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/mediapronetsrl",
+    "pricing": "https://mediapronet.com/pricing",
+    "x": "https://x.com/MediaProNetCom"
+  }
 }

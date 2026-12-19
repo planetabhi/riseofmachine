@@ -15,5 +15,9 @@
     "coderplan",
     "chatgpt",
     "deepseek"
-  ]
+  ],
+  "links": {
+    "pricing": "https://replicate.com/pricing",
+    "x": "https://x.com/replicate"
+  }
 }

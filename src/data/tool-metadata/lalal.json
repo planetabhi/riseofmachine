@@ -15,5 +15,11 @@
     "transcribe-video-to-the-text",
     "yap",
     "remove-audio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/lalal-ai",
+    "pricing": "https://www.lalal.ai/pricing",
+    "x": "https://x.com/ai_lalal",
+    "youtube": "https://www.youtube.com/channel/UCawy7BDDJ62QwQeeRjYmEtQ"
+  }
 }

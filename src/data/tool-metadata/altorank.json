@@ -15,5 +15,8 @@
     "lognorm",
     "aeonut",
     "tool-disk"
-  ]
+  ],
+  "links": {
+    "pricing": "https://altorank.co/pricing"
+  }
 }

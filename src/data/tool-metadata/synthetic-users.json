@@ -15,5 +15,11 @@
     "ddscore",
     "disconfirmai",
     "dc-hub"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/syntheticusers",
+    "pricing": "https://www.syntheticusers.com/pricing",
+    "x": "https://x.com/SyntheticUsers",
+    "youtube": "https://www.youtube.com/@SyntheticUsers"
+  }
 }

@@ -15,5 +15,11 @@
     "decohere",
     "video-to-video-ai",
     "grok-video-maker"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/deepbrain-global",
+    "pricing": "https://www.aistudios.com/pricing",
+    "x": "https://x.com/DeepBrain_ai",
+    "youtube": "https://www.youtube.com/channel/UCgK6WBvIGtWqf5wA-meT8nQ"
+  }
 }

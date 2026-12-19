@@ -15,5 +15,8 @@
     "lyricstosong",
     "trint",
     "unreal-speech"
-  ]
+  ],
+  "links": {
+    "pricing": "https://lami.ai/pricing"
+  }
 }

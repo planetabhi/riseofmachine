@@ -15,5 +15,8 @@
     "bulkgen-ai",
     "magnific",
     "removebackgroundme"
-  ]
+  ],
+  "links": {
+    "pricing": "https://muapi.ai/pricing"
+  }
 }

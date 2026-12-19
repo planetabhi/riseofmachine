@@ -7,15 +7,24 @@ import type { IncomingHttpHeaders } from 'node:http';
 
 const REDIRECT_STATUSES = new Set([301, 302, 303, 307, 308]);
 
-export interface SafeHttpResponse {
+interface RawResponse {
     status: number;
     headers: IncomingHttpHeaders;
     body: Buffer;
 }
 
+export interface SafeHttpResponse extends RawResponse {
+    // Final URL after redirects.
+    url: string;
+    // True if any hop used plain http.
+    insecure: boolean;
+}
+
 interface SafeHttpOptions {
     method: 'GET' | 'HEAD';
     timeoutMs: number;
+    // Optional cap across all hops; each hop still has `timeoutMs`.
+    totalTimeoutMs?: number;
     maxBytes: number;
     maxRedirects?: number;
     headers?: Record<string, string>;
@@ -77,7 +86,7 @@ function requestOnce(
     url: URL,
     address: LookupAddress,
     options: SafeHttpOptions,
-): Promise<SafeHttpResponse> {
+): Promise<RawResponse> {
     return new Promise((resolve, reject) => {
         const pinnedLookup = (_hostname: string, lookupOptions: any, callback: any) => {
             if (lookupOptions?.all) callback(null, [address]);
@@ -100,7 +109,7 @@ function requestOnce(
             clearTimeout(timer);
             reject(error);
         };
-        const finish = (response: SafeHttpResponse) => {
+        const finish = (response: RawResponse) => {
             if (settled) return;
             settled = true;
             clearTimeout(timer);
@@ -146,17 +155,26 @@ export async function safeHttpRequest(url: string, options: SafeHttpOptions): Pr
         throw errorWithCode('EINVAL', 'Invalid URL');
     }
     const maxRedirects = options.maxRedirects ?? 0;
+    const deadline = options.totalTimeoutMs ? Date.now() + options.totalTimeoutMs : Infinity;
+    let insecure = false;
 
     for (let redirects = 0; ; redirects++) {
         if ((current.protocol !== 'http:' && current.protocol !== 'https:') || current.username || current.password) {
             throw errorWithCode('EINVAL', 'Only credential-free HTTP(S) URLs are allowed');
         }
-        const address = await resolvePublicAddress(current.hostname, options.timeoutMs);
-        const response = await requestOnce(current, address, options);
-        if (!REDIRECT_STATUSES.has(response.status) || redirects >= maxRedirects) return response;
+        if (current.protocol === 'http:') insecure = true;
+        const remaining = deadline - Date.now();
+        if (remaining <= 0) throw errorWithCode('ETIMEDOUT', 'Total time limit exceeded');
+        const hopTimeout = Math.min(options.timeoutMs, remaining);
+        const hopOptions = hopTimeout === options.timeoutMs ? options : { ...options, timeoutMs: hopTimeout };
+        const address = await resolvePublicAddress(current.hostname, hopTimeout);
+        const response = await requestOnce(current, address, hopOptions);
+        if (!REDIRECT_STATUSES.has(response.status) || redirects >= maxRedirects) {
+            return { ...response, url: current.href, insecure };
+        }
 
         const location = response.headers.location;
-        if (typeof location !== 'string') return response;
+        if (typeof location !== 'string') return { ...response, url: current.href, insecure };
         try {
             current = new URL(location, current);
         } catch {

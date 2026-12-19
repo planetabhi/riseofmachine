@@ -15,5 +15,8 @@
     "image-to-image",
     "graficai",
     "photify"
-  ]
+  ],
+  "links": {
+    "pricing": "https://pictcraft.com/pricing"
+  }
 }

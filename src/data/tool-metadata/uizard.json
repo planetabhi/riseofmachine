@@ -15,5 +15,11 @@
     "shape-of-ai",
     "lovspark-ai",
     "wonder"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/uizard",
+    "pricing": "https://uizard.io/pricing",
+    "x": "https://x.com/uizard",
+    "youtube": "https://www.youtube.com/@uizardio"
+  }
 }

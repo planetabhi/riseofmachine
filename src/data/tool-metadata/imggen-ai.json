@@ -15,5 +15,9 @@
     "freeupscaler",
     "faceswapfree",
     "ilook"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/imggen-ai",
+    "x": "https://x.com/imggenai"
+  }
 }

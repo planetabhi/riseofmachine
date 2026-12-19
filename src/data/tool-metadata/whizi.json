@@ -15,5 +15,8 @@
     "atlara",
     "imagera-llm-api",
     "teapot-router"
-  ]
+  ],
+  "links": {
+    "pricing": "https://whizi.io/pricing"
+  }
 }

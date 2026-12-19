@@ -15,5 +15,10 @@
     "resea-ai",
     "marketalertsai",
     "capgo-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/equibles",
+    "pricing": "https://equibles.com/pricing",
+    "x": "https://x.com/EquiblesAI"
+  }
 }

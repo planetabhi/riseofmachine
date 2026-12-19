@@ -15,5 +15,11 @@
     "lxiai",
     "quillbot",
     "remagine-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/othersideai",
+    "pricing": "https://www.hyperwriteai.com/pricing",
+    "x": "https://x.com/HyperWriteAI",
+    "youtube": "https://www.youtube.com/@hyperwriteai"
+  }
 }

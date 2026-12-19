@@ -15,5 +15,10 @@
     "typli",
     "fastwrite",
     "heynds"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/hypotenuse-ai",
+    "pricing": "https://www.hypotenuse.ai/pricing",
+    "x": "https://x.com/hypotenuseai"
+  }
 }

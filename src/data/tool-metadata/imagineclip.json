@@ -15,5 +15,8 @@
     "video-to-video-ai",
     "grok-video-maker",
     "seedance-2-ai-video-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imagineclip.com/pricing"
+  }
 }

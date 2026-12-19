@@ -15,5 +15,9 @@
     "sync",
     "fullcastbook",
     "remove-audio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://anyscript.app/pricing",
+    "youtube": "https://www.youtube.com/@anyscript-app"
+  }
 }

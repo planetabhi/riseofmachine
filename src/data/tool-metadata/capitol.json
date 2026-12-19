@@ -15,5 +15,9 @@
     "dupdub",
     "remagine-ai",
     "justdone-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/capitolai",
+    "x": "https://x.com/capitolai"
+  }
 }

@@ -15,5 +15,8 @@
     "scribvoice",
     "remove-audio",
     "trint"
-  ]
+  ],
+  "links": {
+    "pricing": "https://audiomuse.ai/pricing"
+  }
 }

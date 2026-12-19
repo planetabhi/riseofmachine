@@ -15,5 +15,11 @@
     "novastart",
     "screenpipe",
     "orkas"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/getaiform",
+    "pricing": "https://getaiform.com/pricing",
+    "x": "https://x.com/getaiform",
+    "youtube": "https://www.youtube.com/@dashform-ai"
+  }
 }

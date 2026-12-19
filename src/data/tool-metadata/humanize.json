@@ -15,5 +15,8 @@
     "sickleaveemail",
     "news-article-gen",
     "newsletter-name-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://humanize.im/pricing"
+  }
 }

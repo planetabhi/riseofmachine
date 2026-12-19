@@ -15,5 +15,10 @@
     "social-hub",
     "ocoya",
     "maeve-social"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/selljam",
+    "x": "https://x.com/selljamai",
+    "youtube": "https://www.youtube.com/@selljam"
+  }
 }

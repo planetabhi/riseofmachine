@@ -15,5 +15,11 @@
     "destiny-by-nandai-jewels",
     "scalekit",
     "router"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/browserbasehq",
+    "pricing": "https://www.browserbase.com/pricing",
+    "x": "https://x.com/browserbase",
+    "youtube": "https://www.youtube.com/@browserbase"
+  }
 }

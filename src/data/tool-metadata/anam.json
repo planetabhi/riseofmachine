@@ -15,5 +15,11 @@
     "vidmoat",
     "canvasseed",
     "kleo"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/anam-ai",
+    "pricing": "https://anam.ai/pricing",
+    "x": "https://x.com/Anam__ai",
+    "youtube": "https://www.youtube.com/@Anam_AI_Video"
+  }
 }

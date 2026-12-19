@@ -15,5 +15,9 @@
     "lexica",
     "sdxl-turbo",
     "image-to-prompt"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imgstyler.com/pricing",
+    "x": "https://x.com/Imgstyler"
+  }
 }

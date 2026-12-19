@@ -15,5 +15,9 @@
     "ellie",
     "superai",
     "conduit"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/rebillion-ai",
+    "pricing": "https://rebillion.ai/pricing"
+  }
 }

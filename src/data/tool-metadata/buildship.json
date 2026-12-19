@@ -15,5 +15,11 @@
     "keenable",
     "super-agent",
     "alphaosint-mcp-servers"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/buildship",
+    "pricing": "https://buildship.com/pricing",
+    "x": "https://x.com/BuildShipApp",
+    "youtube": "https://www.youtube.com/@buildshipapp"
+  }
 }

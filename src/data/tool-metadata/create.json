@@ -15,5 +15,8 @@
     "song-lyrics-review",
     "unideck-beta",
     "easysite"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.create.xyz/pricing"
+  }
 }

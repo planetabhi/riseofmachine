@@ -15,5 +15,9 @@
     "imgstyler",
     "gpt-image-2-1",
     "zilivo-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://picrafts.com/pricing",
+    "x": "https://x.com/PiC_rafts"
+  }
 }

@@ -15,5 +15,11 @@
     "kunavo",
     "atlara",
     "whizi"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/langchain",
+    "pricing": "https://www.langchain.com/pricing",
+    "x": "https://x.com/LangChain",
+    "youtube": "https://www.youtube.com/@LangChain"
+  }
 }

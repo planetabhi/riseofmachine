@@ -15,5 +15,10 @@
     "snap-ai-studio",
     "codetrendy",
     "mediapronet"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/omnara",
+    "pricing": "https://www.omnara.com/pricing",
+    "x": "https://x.com/omnara"
+  }
 }

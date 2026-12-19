@@ -15,5 +15,10 @@
     "runbear",
     "careerboom",
     "tivrin"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/orchso",
+    "pricing": "https://orch.so/pricing",
+    "x": "https://x.com/orchso"
+  }
 }

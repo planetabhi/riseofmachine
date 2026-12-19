@@ -15,5 +15,8 @@
     "no-stairs-please",
     "lrc-generator",
     "words-into-music"
-  ]
+  ],
+  "links": {
+    "pricing": "https://terastudio.co/pricing"
+  }
 }

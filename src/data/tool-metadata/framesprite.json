@@ -15,5 +15,10 @@
     "saga",
     "scanchess",
     "rolechar"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.framesprite.com/pricing",
+    "x": "https://x.com/FrameSprite",
+    "youtube": "https://www.youtube.com/@FrameSpriteAI"
+  }
 }

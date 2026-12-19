@@ -15,5 +15,8 @@
     "destiny-by-nandai-jewels",
     "scalekit",
     "router"
-  ]
+  ],
+  "links": {
+    "pricing": "https://screenshottocode.net/pricing"
+  }
 }

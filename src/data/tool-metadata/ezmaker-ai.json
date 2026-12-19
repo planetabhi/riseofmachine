@@ -15,5 +15,10 @@
     "realistic-image-generator",
     "freeupscaler",
     "pictcraft"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/ezmaker-ai",
+    "x": "https://x.com/EzMakerAI",
+    "youtube": "https://www.youtube.com/@EzMakerAI"
+  }
 }

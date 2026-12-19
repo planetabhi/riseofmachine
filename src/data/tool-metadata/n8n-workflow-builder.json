@@ -15,5 +15,11 @@
     "axflow",
     "rysana",
     "tinygrad"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/n8n",
+    "pricing": "https://n8n.io/pricing",
+    "x": "https://x.com/n8n_io",
+    "youtube": "https://www.youtube.com/c/n8n-io"
+  }
 }

@@ -15,5 +15,10 @@
     "cactal",
     "director",
     "aigocode"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/desearch-ai",
+    "pricing": "https://www.desearch.ai/pricing",
+    "x": "https://x.com/desearch_ai"
+  }
 }

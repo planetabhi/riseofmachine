@@ -15,5 +15,9 @@
     "supaboard",
     "credal-ai",
     "dropshiphunt"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/scaleai",
+    "x": "https://x.com/scale_ai"
+  }
 }

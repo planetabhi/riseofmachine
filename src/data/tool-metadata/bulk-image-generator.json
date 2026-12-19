@@ -15,5 +15,9 @@
     "image-changer-app",
     "photo",
     "flux-ai-online"
-  ]
+  ],
+  "links": {
+    "pricing": "https://bulkimagegeneration.com/pricing",
+    "x": "https://x.com/bulkgen"
+  }
 }

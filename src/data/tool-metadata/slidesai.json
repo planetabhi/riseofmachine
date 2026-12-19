@@ -15,5 +15,11 @@
     "google-translate",
     "decktopus",
     "humanize-ai-text"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/slidesai",
+    "pricing": "https://www.slidesai.io/pricing",
+    "x": "https://x.com/slidesai_io",
+    "youtube": "https://www.youtube.com/@slidesai"
+  }
 }

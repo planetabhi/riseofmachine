@@ -15,5 +15,11 @@
     "neverapply",
     "screenpipe",
     "orkas"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/cloudairy",
+    "pricing": "https://cloudairy.com/pricing",
+    "x": "https://x.com/cloudairyhq",
+    "youtube": "https://www.youtube.com/@cloudairyhq"
+  }
 }

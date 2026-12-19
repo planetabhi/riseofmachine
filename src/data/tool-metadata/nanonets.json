@@ -15,5 +15,10 @@
     "credal-ai",
     "dropshiphunt",
     "electe"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/nanonets",
+    "pricing": "https://nanonets.com/pricing",
+    "x": "https://x.com/nanonets"
+  }
 }

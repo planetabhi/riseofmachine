@@ -15,5 +15,9 @@
     "higgsfield",
     "looksky",
     "uwear"
-  ]
+  ],
+  "links": {
+    "pricing": "https://colorseasonai.com/pricing",
+    "x": "https://x.com/colorseasonai"
+  }
 }

@@ -52,11 +52,18 @@ import DetailVisitButton from './DetailVisitButton.tsx';
         <div class="detail-snapshot">
             <article class="detail-fact">
                 <p class="detail-label">Pricing</p>
-                <p class="detail-value" id="detail-tag"></p>
+                <div class="detail-pricing-row">
+                    <p class="detail-value" id="detail-tag"></p>
+                    <span class="detail-value detail-pricing-extra" id="detail-pricing-extra" hidden>(<a class="detail-link" id="detail-pricing-link" target="_blank" rel="noopener noreferrer nofollow">See plans</a>)</span>
+                </div>
             </article>
             <article class="detail-fact">
                 <p class="detail-label">Official site</p>
                 <a class="detail-value detail-link" id="detail-site" target="_blank" rel="noopener noreferrer nofollow"></a>
+            </article>
+            <article class="detail-fact" id="detail-community" hidden>
+                <p class="detail-label">Community</p>
+                <div class="detail-value detail-community-list" id="detail-community-list"></div>
             </article>
         </div>
 
@@ -223,6 +230,49 @@ import DetailVisitButton from './DetailVisitButton.tsx';
         text-decoration: underline;
     }
 
+    .detail-link:focus-visible,
+    :global(.detail-community-list a:focus-visible) {
+        outline: 1px solid var(--button-primary);
+        outline-offset: 2px;
+        border-radius: var(--spacing-01);
+    }
+
+    .detail-pricing-row {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: var(--spacing-02);
+    }
+
+    .detail-community-list {
+        display: block;
+    }
+
+    /* Separators are created in JS, so they miss Astro's scope attribute. */
+    :global(.detail-community-sep) {
+        margin: 0 var(--spacing-02);
+        color: var(--content-secondary-alt);
+    }
+
+    .detail-pricing-extra[hidden] {
+        display: none;
+    }
+
+    /* Community links are created in JS, so they miss Astro's scope attribute. */
+    :global(.detail-community-list a) {
+        color: var(--accent);
+        text-decoration: none;
+    }
+
+    :global(.detail-community-list a:hover) {
+        text-decoration: underline;
+    }
+
+    .detail-fact[hidden],
+    .detail-link[hidden] {
+        display: none;
+    }
+
     .detail-actions {
         display: flex;
         flex-direction: column;
@@ -365,6 +415,86 @@ import DetailVisitButton from './DetailVisitButton.tsx';
 
     const panelEl = () => document.getElementById('detail-panel');
     const isOpen = () => !!panelEl()?.classList.contains('is-open');
+
+    // Per-tool links from /tool-links/{slug}.json (~200 bytes), fetched on open and cached.
+    // The file is already gate-checked at build; this re-checks before anything reaches an href.
+    type Links = { pricing?: string; x?: string; linkedin?: string; youtube?: string };
+    const SLUG_RE = /^[a-z0-9-]+$/;
+    const LINK_HOSTS: Record<keyof Links, string[] | null> = {
+        pricing: null,
+        x: ['x.com'],
+        linkedin: ['www.linkedin.com'],
+        youtube: ['www.youtube.com'],
+    };
+    const COMMUNITY: [keyof Links, string][] = [['x', 'X (Twitter)'], ['linkedin', 'LinkedIn'], ['youtube', 'YouTube']];
+    const linksCache = new Map<string, Promise<Links>>();
+
+    function cleanLinks(raw: unknown): Links {
+        const out: Links = {};
+        if (!raw || typeof raw !== 'object') return out;
+        for (const key of Object.keys(LINK_HOSTS) as (keyof Links)[]) {
+            const value = (raw as Record<string, unknown>)[key];
+            if (typeof value !== 'string' || value.length > 300) continue;
+            try {
+                const u = new URL(value);
+                const hosts = LINK_HOSTS[key];
+                if (u.protocol === 'https:' && !u.username && !u.password && (!hosts || hosts.includes(u.hostname))) {
+                    out[key] = u.href;
+                }
+            } catch { /* invalid URL */ }
+        }
+        return out;
+    }
+
+    function loadLinks(slug: string): Promise<Links> {
+        if (!SLUG_RE.test(slug)) return Promise.resolve({});
+        let p = linksCache.get(slug);
+        if (!p) {
+            p = fetch(`/tool-links/${slug}.json`)
+                .then((r) => (r.ok ? r.json() : {}))
+                .then(cleanLinks)
+                .catch(() => ({}));
+            linksCache.set(slug, p);
+        }
+        return p;
+    }
+
+    function renderLinks(links: Links, title: string) {
+        const pricing = document.getElementById('detail-pricing-link') as HTMLAnchorElement | null;
+        const pricingExtra = document.getElementById('detail-pricing-extra');
+        if (pricingExtra) pricingExtra.hidden = !links.pricing;
+        if (pricing) {
+            if (links.pricing) {
+                pricing.setAttribute('href', links.pricing);
+                pricing.setAttribute('aria-label', `See ${title} pricing plans (opens in new tab)`);
+            } else {
+                pricing.removeAttribute('href');
+            }
+        }
+        const section = document.getElementById('detail-community');
+        const list = document.getElementById('detail-community-list');
+        if (!section || !list) return;
+        list.replaceChildren();
+        for (const [key, label] of COMMUNITY) {
+            const href = links[key];
+            if (!href) continue;
+            const a = document.createElement('a');
+            a.setAttribute('href', href);
+            a.setAttribute('target', '_blank');
+            a.setAttribute('rel', 'noopener noreferrer nofollow');
+            a.setAttribute('aria-label', `${title} on ${label} (opens in new tab)`);
+            a.textContent = label;
+            if (list.childElementCount) {
+                const sep = document.createElement('span');
+                sep.className = 'detail-community-sep';
+                sep.setAttribute('aria-hidden', 'true');
+                sep.textContent = '·';
+                list.appendChild(sep);
+            }
+            list.appendChild(a);
+        }
+        section.hidden = !list.childElementCount;
+    }
 
     const dateFmt = new Intl.DateTimeFormat('en-US', {
         year: 'numeric',
@@ -517,8 +647,13 @@ import DetailVisitButton from './DetailVisitButton.tsx';
 
         // Swap in the fuller fetched description when available (instant if cached).
         currentSlug = d.slug ?? '';
+        renderLinks({}, d.title ?? '');
         if (d.slug) {
             const slug = d.slug;
+            const title = d.title ?? '';
+            void loadLinks(slug).then((links) => {
+                if (currentSlug === slug) renderLinks(links, title);
+            });
             if (descMap?.[slug]?.d) {
                 setText('detail-body', descMap[slug]!.d!);
             } else {

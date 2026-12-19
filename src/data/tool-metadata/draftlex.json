@@ -13,5 +13,10 @@
     "westaway-ace",
     "law-school-ai",
     "spellbook"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/draftlex",
+    "pricing": "https://draftlex.com/pricing",
+    "x": "https://x.com/draftlexAI"
+  }
 }

@@ -15,5 +15,8 @@
     "image2ai",
     "makeimg",
     "makify-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://oc-maker.org/pricing"
+  }
 }

@@ -14,5 +14,8 @@
     "hoox",
     "supermaker",
     "genmo"
-  ]
+  ],
+  "links": {
+    "pricing": "https://vidney.ai/pricing"
+  }
 }

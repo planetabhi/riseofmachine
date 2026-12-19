@@ -15,5 +15,8 @@
     "picrafts",
     "ptool",
     "imgnai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://makeimg.ai/pricing"
+  }
 }

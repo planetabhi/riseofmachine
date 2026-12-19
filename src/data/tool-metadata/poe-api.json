@@ -15,5 +15,8 @@
     "pythagora-20",
     "amazon-sagemaker",
     "tensorblock-forge"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/poe_platform"
+  }
 }

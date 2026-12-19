@@ -15,5 +15,8 @@
     "essaybot",
     "miss-formula",
     "teachany"
-  ]
+  ],
+  "links": {
+    "pricing": "https://mathai.chat/pricing"
+  }
 }

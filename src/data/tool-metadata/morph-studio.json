@@ -15,5 +15,9 @@
     "pixwit",
     "popugc",
     "haiper-ai-video-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.morphstudio.com/pricing",
+    "x": "https://x.com/morphaistudio"
+  }
 }

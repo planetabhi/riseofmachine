@@ -15,5 +15,8 @@
     "superai",
     "conduit",
     "salestarget"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.marblism.com/pricing"
+  }
 }

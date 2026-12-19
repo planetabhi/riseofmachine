@@ -15,5 +15,8 @@
     "tivrin",
     "novastart",
     "neverapply"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.wudpecker.io/pricing"
+  }
 }

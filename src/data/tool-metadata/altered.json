@@ -15,5 +15,9 @@
     "voicemod",
     "openwispr",
     "fullcastbook"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/AlteredAI",
+    "youtube": "https://www.youtube.com/channel/UCOAEey7whQSiR61Boh-Fp7g"
+  }
 }

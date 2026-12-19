@@ -15,5 +15,10 @@
     "scribvoice",
     "transcribe-video-to-the-text",
     "remove-audio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.aisongmaker.io/pricing",
+    "x": "https://x.com/aisongmaker",
+    "youtube": "https://www.youtube.com/channel/UCBcfpbhPV2h8uJ9ZAdm9ozw"
+  }
 }

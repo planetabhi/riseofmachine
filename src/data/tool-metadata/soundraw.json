@@ -15,5 +15,10 @@
     "song-generator",
     "tinymusic",
     "murekaai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://soundraw.io/pricing",
+    "x": "https://x.com/soundraw_music",
+    "youtube": "https://www.youtube.com/@soundraw_music"
+  }
 }

@@ -15,5 +15,10 @@
     "subframe",
     "shape-of-ai",
     "uizard"
-  ]
+  ],
+  "links": {
+    "pricing": "https://paper.design/pricing",
+    "x": "https://x.com/paper",
+    "youtube": "https://www.youtube.com/@paperdesign"
+  }
 }

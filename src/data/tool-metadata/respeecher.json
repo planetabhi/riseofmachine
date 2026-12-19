@@ -15,5 +15,10 @@
     "voicemod",
     "openwispr",
     "monologue"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/respeecher",
+    "x": "https://x.com/respeecher",
+    "youtube": "https://www.youtube.com/channel/UCLqrGkp6hHgIjY8GzlXXpqg"
+  }
 }

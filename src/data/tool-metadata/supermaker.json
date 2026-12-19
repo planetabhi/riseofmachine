@@ -15,5 +15,10 @@
     "lyric-video-studio",
     "vmeg-clips-to-videos",
     "creatify"
-  ]
+  ],
+  "links": {
+    "pricing": "https://supermaker.ai/pricing",
+    "x": "https://x.com/supermakerai",
+    "youtube": "https://www.youtube.com/@SuperMaker.AI-Video"
+  }
 }

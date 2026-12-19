@@ -15,5 +15,11 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/101480516",
+    "pricing": "https://krater.ai/pricing",
+    "x": "https://x.com/KraterAI",
+    "youtube": "https://www.youtube.com/@KraterAI"
+  }
 }

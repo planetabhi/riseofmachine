@@ -15,5 +15,11 @@
     "tool-disk",
     "dr-checker",
     "nimtai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/writerzen",
+    "pricing": "https://writerzen.net/pricing",
+    "x": "https://x.com/writerzenseo",
+    "youtube": "https://www.youtube.com/channel/UCJNgVrKp8PHG8rmP0bz1gzQ"
+  }
 }

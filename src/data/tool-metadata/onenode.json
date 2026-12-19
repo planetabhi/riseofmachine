@@ -15,5 +15,8 @@
     "super-agent",
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.onenode.ai/pricing"
+  }
 }

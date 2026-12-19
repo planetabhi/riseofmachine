@@ -15,5 +15,8 @@
     "potpie-aipotpie",
     "agents-by-athena",
     "character"
-  ]
+  ],
+  "links": {
+    "pricing": "https://resolveai.co/pricing"
+  }
 }

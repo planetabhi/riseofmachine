@@ -15,5 +15,8 @@
     "ptool",
     "makify-ai",
     "imgstyler"
-  ]
+  ],
+  "links": {
+    "pricing": "https://gptimage2.tools/pricing"
+  }
 }

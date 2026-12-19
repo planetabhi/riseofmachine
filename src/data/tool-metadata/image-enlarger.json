@@ -15,5 +15,8 @@
     "freeupscaler",
     "gemini-flash-image",
     "realistic-image-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imglarger.com/pricing"
+  }
 }

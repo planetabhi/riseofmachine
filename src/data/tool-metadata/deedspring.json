@@ -15,5 +15,8 @@
     "genaya",
     "corpusiq",
     "naoma-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://deedspring.com/pricing"
+  }
 }

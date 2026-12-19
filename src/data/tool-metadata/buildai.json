@@ -15,5 +15,10 @@
     "kleap",
     "make-song-ai",
     "musikso"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/buildaispace",
+    "pricing": "https://www.buildai.space/pricing",
+    "x": "https://x.com/buildaispace"
+  }
 }

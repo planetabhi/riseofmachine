@@ -15,5 +15,11 @@
     "objektoio",
     "svg-animation",
     "ai3dgen"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/mixo-io",
+    "pricing": "https://www.mixo.io/pricing",
+    "x": "https://x.com/mixoteam",
+    "youtube": "https://www.youtube.com/@mixoapp"
+  }
 }

@@ -15,5 +15,10 @@
     "ogimage",
     "rizz-line-generator",
     "authorscale"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/bestever-ai",
+    "x": "https://x.com/besteverai",
+    "youtube": "https://www.youtube.com/@bestever_ai"
+  }
 }

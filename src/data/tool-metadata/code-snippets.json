@@ -15,5 +15,8 @@
     "graphify",
     "orbi",
     "forge"
-  ]
+  ],
+  "links": {
+    "pricing": "https://codesnippets.ai/pricing"
+  }
 }

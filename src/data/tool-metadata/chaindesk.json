@@ -15,5 +15,9 @@
     "make-song-ai",
     "musikso",
     "song-lyrics-review"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/chaindesk",
+    "pricing": "https://www.chaindesk.ai/pricing"
+  }
 }

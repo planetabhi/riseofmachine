@@ -15,5 +15,10 @@
     "funy-video-image",
     "kleo",
     "vidu-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://plimo.ai/pricing",
+    "x": "https://x.com/plimoai",
+    "youtube": "https://www.youtube.com/@PlimoAI"
+  }
 }

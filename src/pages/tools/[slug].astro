@@ -57,6 +57,17 @@ try {
 const seoTitle = meta.title || tool.title;
 const seoDescription = meta.description || tool.body;
 
+// Gate-checked at build by scripts/generate-tool-links.ts; labels are ours, never the page's text.
+const LINK_LABELS: [string, string][] = [
+  ["pricing", "Pricing plans"],
+  ["x", "X (Twitter)"],
+  ["linkedin", "LinkedIn"],
+  ["youtube", "YouTube"],
+];
+const toolLinks = LINK_LABELS
+  .map(([key, label]) => ({ label, href: meta.links?.[key] }))
+  .filter((l): l is { label: string; href: string } => typeof l.href === "string" && l.href.startsWith("https://"));
+
 // Precomputed alternatives, resolved to titles for a crawlable static list.
 const relatedSlugs: string[] = Array.isArray(meta.related) ? meta.related : [];
 const relatedTools = (
@@ -116,6 +127,13 @@ const breadcrumbs = [
         <h2>{tool.title}</h2>
         <p>{seoDescription}</p>
         <a href={tool.url} target="_blank" rel="noopener noreferrer nofollow">Visit {tool.title} ↗</a>
+        {toolLinks.length > 0 && (
+          <ul>
+            {toolLinks.map((l) => (
+              <li><a href={l.href} target="_blank" rel="noopener noreferrer nofollow">{l.label}</a></li>
+            ))}
+          </ul>
+        )}
       </section>
     </noscript>
     {relatedTools.length > 0 && (

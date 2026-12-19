@@ -15,5 +15,8 @@
     "learnfast",
     "toeflhub",
     "summarizai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://physicsai.chat/pricing"
+  }
 }

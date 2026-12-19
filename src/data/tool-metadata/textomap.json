@@ -15,5 +15,9 @@
     "flux2ai",
     "to3dmodel",
     "imagebranch"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/textomap",
+    "pricing": "https://www.textomap.com/pricing"
+  }
 }

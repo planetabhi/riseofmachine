@@ -15,5 +15,8 @@
     "suno",
     "localsong-ai",
     "makeasong"
-  ]
+  ],
+  "links": {
+    "pricing": "https://aibirthdaysong.com/pricing"
+  }
 }

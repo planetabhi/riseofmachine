@@ -15,5 +15,9 @@
     "vidu-studio",
     "viralrot",
     "step-video-t2v"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.neuralframes.com/pricing",
+    "youtube": "https://www.youtube.com/@neuralframes"
+  }
 }

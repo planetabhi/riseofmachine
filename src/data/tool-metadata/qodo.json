@@ -15,5 +15,11 @@
     "cursor",
     "cursor-directory",
     "bito"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/qodoai",
+    "pricing": "https://www.qodo.ai/pricing",
+    "x": "https://x.com/QodoAI",
+    "youtube": "https://www.youtube.com/@QodoAI"
+  }
 }

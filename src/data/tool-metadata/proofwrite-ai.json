@@ -15,5 +15,10 @@
     "humanize-2",
     "digital-love-letter",
     "seosortedai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://proofwrite.ai/pricing",
+    "x": "https://x.com/ProofWriteAI",
+    "youtube": "https://www.youtube.com/@ProofWriteAI"
+  }
 }

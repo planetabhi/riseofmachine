@@ -15,5 +15,8 @@
     "imagetomusic",
     "music-ai",
     "tracksy"
-  ]
+  ],
+  "links": {
+    "pricing": "https://musicgeneratorai.com/pricing"
+  }
 }

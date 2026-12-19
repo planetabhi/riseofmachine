@@ -15,5 +15,11 @@
     "imagebranch",
     "mint",
     "trellis-2"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/designs-ai",
+    "pricing": "https://designs.ai/pricing",
+    "x": "https://x.com/DesignsdotAI",
+    "youtube": "https://www.youtube.com/@DesignsAiOfficial"
+  }
 }

@@ -15,5 +15,8 @@
     "superai",
     "conduit",
     "salestarget"
-  ]
+  ],
+  "links": {
+    "pricing": "https://invoicemama.com/pricing"
+  }
 }

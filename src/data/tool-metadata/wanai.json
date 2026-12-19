@@ -15,5 +15,8 @@
     "ghibli-app",
     "ghibli-art-ai",
     "image-generator-nsfw"
-  ]
+  ],
+  "links": {
+    "pricing": "https://wanai.dev/pricing"
+  }
 }

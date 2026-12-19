@@ -15,5 +15,9 @@
     "pxzai",
     "how-attractive-am-i",
     "neuportal"
-  ]
+  ],
+  "links": {
+    "pricing": "https://snapaistudio.com/pricing",
+    "youtube": "https://www.youtube.com/@snapaistudioapp"
+  }
 }

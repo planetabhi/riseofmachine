@@ -15,5 +15,8 @@
     "imagine2",
     "add-person-to-photo",
     "picsart"
-  ]
+  ],
+  "links": {
+    "pricing": "https://saypix.io/pricing"
+  }
 }

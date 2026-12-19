@@ -15,5 +15,8 @@
     "easysite",
     "akkio",
     "browse-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://musik.so/pricing"
+  }
 }

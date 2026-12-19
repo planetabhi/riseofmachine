@@ -15,5 +15,8 @@
     "pixwit",
     "popugc",
     "lyric-video-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imagera.ai/pricing"
+  }
 }

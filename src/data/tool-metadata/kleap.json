@@ -15,5 +15,8 @@
     "make-song-ai",
     "musikso",
     "song-lyrics-review"
-  ]
+  ],
+  "links": {
+    "pricing": "https://kleap.co/pricing"
+  }
 }

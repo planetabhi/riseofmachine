@@ -15,5 +15,11 @@
     "mimikflow",
     "corpusiq",
     "deedspring"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/111622655",
+    "pricing": "https://www.genaya.com/pricing",
+    "x": "https://x.com/goGenaya",
+    "youtube": "https://www.youtube.com/@goGenaya"
+  }
 }

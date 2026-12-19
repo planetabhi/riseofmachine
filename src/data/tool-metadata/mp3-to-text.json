@@ -15,5 +15,8 @@
     "unreal-speech",
     "wellsaid-labs",
     "anyscript"
-  ]
+  ],
+  "links": {
+    "pricing": "https://mp3totext.net/pricing"
+  }
 }

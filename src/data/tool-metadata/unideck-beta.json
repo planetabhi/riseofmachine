@@ -15,5 +15,10 @@
     "pageree",
     "kleap",
     "make-song-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/unideckapp",
+    "pricing": "https://unideck.app/pricing",
+    "x": "https://x.com/unideckapp"
+  }
 }

@@ -15,5 +15,10 @@
     "uizard",
     "lovspark-ai",
     "wonder"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/subframeapp",
+    "x": "https://x.com/SubframeApp",
+    "youtube": "https://www.youtube.com/@SubframeApp"
+  }
 }
