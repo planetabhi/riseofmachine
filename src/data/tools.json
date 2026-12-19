@@ -2595,6 +2595,14 @@
           "slug": "axflow"
         },
         {
+          "title": "Beiluo API",
+          "body": "Unified gateway for multiple AI models.",
+          "tag": "Paid",
+          "url": "https://beiluoxi.xyz/?ref=riseofmachine.com",
+          "date-added": "2026-12-19",
+          "slug": "beiluo-api"
+        },
+        {
           "title": "Blaze SQL",
           "body": "AI-driven, no-code SQL query generation.",
           "tag": "Paid",
