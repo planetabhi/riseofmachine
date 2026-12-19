@@ -8,12 +8,12 @@
   "slug": "audio-transcriber-ai",
   "related": [
     "f5-tts",
+    "sound-tools",
     "kyutai-tts",
     "voqusa",
     "sonicker",
     "nicevoice",
     "eleven-ai",
-    "dubbing-ai",
-    "blogaudio"
+    "dubbing-ai"
   ]
 }

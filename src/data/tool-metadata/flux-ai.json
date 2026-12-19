@@ -9,11 +9,11 @@
   "related": [
     "flux-ai-online",
     "image-changer-app",
+    "flux-3",
     "gemini-flash-image",
     "preset-generator",
     "befunky",
-    "removebackgroundme",
-    "saypix",
-    "age-filter"
+    "pictcraft",
+    "removebackgroundme"
   ]
 }

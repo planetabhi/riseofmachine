@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "magnific",
   "related": [
+    "flux-3",
     "image-to-image",
     "graficai",
+    "pictcraft",
     "bulkgen-ai",
     "removebackgroundme",
     "imagine2",
-    "ai-image-combiner",
-    "blur-background",
-    "image-describer"
+    "ai-image-combiner"
   ]
 }

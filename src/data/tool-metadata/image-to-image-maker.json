@@ -7,13 +7,13 @@
   "date-added": "2026-01-14",
   "slug": "image-to-image-maker",
   "related": [
-    "gempix2",
     "image-to-3d-ai",
     "image-generator-nsfw",
     "z-image",
     "picture-generator",
     "comicsai",
     "wanai",
-    "comfy"
+    "comfy",
+    "ghibli-app"
   ]
 }

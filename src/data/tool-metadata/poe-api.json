@@ -9,11 +9,11 @@
   "related": [
     "router",
     "elva",
+    "keenable",
     "cooper-email",
     "strata",
     "pythagora-20",
     "amazon-sagemaker",
-    "tensorblock-forge",
-    "aident-loadout"
+    "tensorblock-forge"
   ]
 }

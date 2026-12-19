@@ -9,11 +9,11 @@
   "related": [
     "realistic-image-generator",
     "food-generator",
+    "freeupscaler",
     "faceswapfree",
     "ilook",
     "freemaker-ai",
     "interior-design-planner",
-    "ezmaker-ai",
-    "ez-img-editor"
+    "ezmaker-ai"
   ]
 }

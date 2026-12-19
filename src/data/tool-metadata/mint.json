@@ -1,0 +1,19 @@
+{
+  "title": "Mint — 3D models, a 3D generation API, and an MCP server",
+  "description": "Mint (mint.gg) is an AI 3D model platform: generate GLB models from text or images, download free CC0 3D assets, or connect ChatGPT, Claude & Cursor via MCP.",
+  "category": "design",
+  "url": "https://mint.gg/?ref=riseofmachine.com",
+  "tag": "Not available",
+  "date-added": "2026-12-04",
+  "slug": "mint",
+  "related": [
+    "new-ui-templates",
+    "v0",
+    "ai3dgen",
+    "tripo",
+    "to3dmodel",
+    "trellis-2",
+    "magicpath",
+    "kaedim"
+  ]
+}

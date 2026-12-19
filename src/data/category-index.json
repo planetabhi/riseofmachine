@@ -1,15 +1,15 @@
 {
   "art": {
     "title": "Art",
-    "count": 94
+    "count": 93
   },
   "audio": {
     "title": "Audio",
-    "count": 50
+    "count": 54
   },
   "code": {
     "title": "Code",
-    "count": 18
+    "count": 19
   },
   "copywriting": {
     "title": "Copywriting",
@@ -17,23 +17,23 @@
   },
   "design": {
     "title": "Design",
-    "count": 66
+    "count": 70
   },
   "developer": {
     "title": "Developer",
-    "count": 96
+    "count": 100
   },
   "education": {
     "title": "Education",
-    "count": 24
+    "count": 25
   },
   "enterprise": {
     "title": "Enterprise",
-    "count": 67
+    "count": 69
   },
   "fashion": {
     "title": "Fashion",
-    "count": 11
+    "count": 10
   },
   "gaming": {
     "title": "Gaming",
@@ -45,7 +45,7 @@
   },
   "llm": {
     "title": "LLMs",
-    "count": 41
+    "count": 42
   },
   "legal": {
     "title": "Legal",
@@ -53,7 +53,7 @@
   },
   "music": {
     "title": "Music",
-    "count": 34
+    "count": 37
   },
   "nocode": {
     "title": "No Code",
@@ -61,11 +61,11 @@
   },
   "photos": {
     "title": "Photos",
-    "count": 101
+    "count": 105
   },
   "productivity": {
     "title": "Productivity",
-    "count": 116
+    "count": 114
   },
   "prompts": {
     "title": "Prompts",
@@ -73,22 +73,22 @@
   },
   "research": {
     "title": "Research",
-    "count": 34
+    "count": 33
   },
   "seo": {
     "title": "SEO",
-    "count": 23
+    "count": 25
   },
   "social": {
     "title": "Social Media",
-    "count": 29
+    "count": 31
   },
   "video": {
     "title": "Video",
-    "count": 132
+    "count": 146
   },
   "xtras": {
     "title": "Xtras",
-    "count": 69
+    "count": 71
   }
 }

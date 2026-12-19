@@ -7,13 +7,13 @@
   "date-added": "2026-11-16",
   "slug": "specstream",
   "related": [
+    "desearch",
+    "keenable",
     "elva",
     "curlshot",
     "cooper-email",
     "cactal",
     "director",
-    "aigocode",
-    "router",
-    "poe-api"
+    "aigocode"
   ]
 }

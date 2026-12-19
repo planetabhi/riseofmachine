@@ -11,9 +11,9 @@
     "ai-game-makers",
     "saga",
     "scanchess",
+    "framesprite",
     "sprite-sheet-tool",
     "sprite-maker",
-    "rolechar",
-    "game-generator"
+    "rolechar"
   ]
 }

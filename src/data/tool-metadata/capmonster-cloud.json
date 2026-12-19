@@ -7,13 +7,13 @@
   "date-added": "2025-06-17",
   "slug": "capmonster-cloud",
   "related": [
+    "beiluo-api",
     "callmemcp",
     "hiapi",
     "blaze-sql",
     "stackgen",
     "droidrun",
     "tinq",
-    "fork",
-    "scalekit"
+    "keenable"
   ]
 }

@@ -90,7 +90,17 @@ jobs:
             // URL Standard compliant): must be https and have a dotted host. All other fields
             // are left for human review.
             const isHttpsUrl = (v) => { try { const u = new URL(v); return u.protocol === 'https:' && /[^.]\.[^.]/.test(u.hostname); } catch { return false; } };
-            if (!isHttpsUrl(field('Website URL') || findUrl(body))) fails.push('Website URL must be a valid `https://` link.');
+            const submittedUrl = field('Website URL') || findUrl(body);
+            if (!isHttpsUrl(submittedUrl)) {
+              fails.push('Website URL must be a valid `https://` link.');
+            } else {
+              // CONTRIBUTING.md: the tool must live on its own domain, not a code host or platform subdomain.
+              const host = new URL(submittedUrl).hostname.toLowerCase();
+              const blocked = ['github.com', 'github.io', 'gitlab.com', 'vercel.app', 'pages.dev', 'workers.dev', 'netlify.app', 'herokuapp.com'];
+              if (blocked.some((d) => host === d || host.endsWith(`.${d}`))) {
+                fails.push('Website URL must be the tool\'s own domain. GitHub links and third-party platform subdomains (Vercel, Cloudflare, Netlify, etc.) are not accepted.');
+              }
+            }
 
             const marker = '<!-- triage-bot -->';
             const label = fails.length ? 'needs-changes' : 'validated';

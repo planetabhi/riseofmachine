@@ -1,0 +1,19 @@
+{
+  "title": "Atlara — Local-First Private AI for You and Your Company",
+  "description": "Free private AI that runs on your own machine, works offline, goes to the cloud only when needed, and earns when idle. Companies build private AI networks with local-first APIs.",
+  "category": "llm",
+  "url": "https://atlara.ai/?ref=riseofmachine.com",
+  "tag": "Paid",
+  "date-added": "2026-12-13",
+  "slug": "atlara",
+  "related": [
+    "uberllm",
+    "imagera-llm-api",
+    "kunavo",
+    "coderplan",
+    "chatgpt",
+    "openrouter",
+    "litellm",
+    "llamaindex"
+  ]
+}

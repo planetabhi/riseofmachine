@@ -16,14 +16,6 @@
     "slug": "autotab"
   },
   {
-    "title": "Bank Statement Converter",
-    "body": "Converts bank statement PDFs and images.",
-    "tag": "Free",
-    "url": "https://bank-statement-converter.online/?ref=riseofmachine.com",
-    "date-added": "2026-11-03",
-    "slug": "bank-statement-converter"
-  },
-  {
     "title": "BankingNewsAI",
     "body": "AI-curated daily banking news.",
     "tag": "Free",
@@ -78,6 +70,14 @@
     "url": "https://callzero.ai/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "callzero"
+  },
+  {
+    "title": "CareerBoom",
+    "body": "AI career agent for job applications.",
+    "tag": "Freemium",
+    "url": "https://careerboom.ai?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "careerboom"
   },
   {
     "title": "ChatGPT Writer",
@@ -328,14 +328,6 @@
     "slug": "intellibar"
   },
   {
-    "title": "Jigso",
-    "body": "Optimize tasks, automate alerts, retrieve data.",
-    "tag": "Freemium",
-    "url": "https://www.jigso.io/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "jigso"
-  },
-  {
     "title": "JobBuddy",
     "body": "Your AI copilot for job searching.",
     "tag": "Freemium",
@@ -517,14 +509,6 @@
     "tag": "Freemium",
     "date-added": "2025-09-22",
     "slug": "notion"
-  },
-  {
-    "title": "Noty",
-    "body": "Meetings into action items & follow-ups.",
-    "tag": "Freemium",
-    "url": "https://noty.ai/?ref=riseofmachine.com",
-    "date-added": "2023-12-15",
-    "slug": "noty"
   },
   {
     "title": "Novastart",
@@ -823,12 +807,12 @@
     "slug": "thinkfill"
   },
   {
-    "title": "TimeOS",
-    "body": "Automate meetings.",
+    "title": "Tivrin",
+    "body": "AI job search and hiring platform.",
     "tag": "Freemium",
-    "url": "https://www.timeos.ai/?ref=riseofmachine.com",
-    "date-added": "2023-12-24",
-    "slug": "timeos"
+    "url": "https://tivrin.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-04",
+    "slug": "tivrin"
   },
   {
     "title": "TL;DV",

@@ -9,11 +9,11 @@
   "related": [
     "cursor",
     "imagera-code",
+    "graphify",
     "orbi",
     "forge",
     "blackbox-ai",
     "builderio",
-    "cody-by-sourcegraph",
-    "developer-pal"
+    "cody-by-sourcegraph"
   ]
 }

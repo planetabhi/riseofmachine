@@ -16,6 +16,14 @@
     "slug": "combos-ai"
   },
   {
+    "title": "FrameSprite",
+    "body": "Generates 2D game sprite sheet animations.",
+    "tag": "Freemium",
+    "url": "https://www.framesprite.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "framesprite"
+  },
+  {
     "title": "Game Generator",
     "body": "AI-powered game generation.",
     "tag": "Freemium",
@@ -38,14 +46,6 @@
     "tag": "Freemium",
     "date-added": "2025-10-22",
     "slug": "meshy"
-  },
-  {
-    "title": "Pinpoint Answer",
-    "body": "AI-powered LinkedIn Pinpoint game analysis.",
-    "tag": "Freemium",
-    "url": "https://pinpointanswer.online/?ref=riseofmachine.com",
-    "date-added": "2025-08-01",
-    "slug": "pinpoint-answer"
   },
   {
     "title": "Qmai",

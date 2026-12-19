@@ -10,10 +10,10 @@
     "magicblocks",
     "explee",
     "multimodal",
+    "lead-scorer",
     "naoma-ai",
     "flowla",
     "corpusiq",
-    "ellie",
-    "superai"
+    "ellie"
   ]
 }

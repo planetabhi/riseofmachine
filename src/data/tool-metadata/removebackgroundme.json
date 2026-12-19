@@ -10,10 +10,10 @@
     "remove-background-by-picsart",
     "blur-background",
     "background",
+    "flux-3",
     "image-to-image",
     "graficai",
-    "bulkgen-ai",
-    "magnific",
-    "photoroom"
+    "pictcraft",
+    "bulkgen-ai"
   ]
 }

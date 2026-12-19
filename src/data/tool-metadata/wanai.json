@@ -11,9 +11,9 @@
     "image-to-image-maker",
     "picture-generator",
     "comicsai",
-    "gempix2",
     "comfy",
     "ghibli-app",
-    "ghibli-art-ai"
+    "ghibli-art-ai",
+    "image-generator-nsfw"
   ]
 }

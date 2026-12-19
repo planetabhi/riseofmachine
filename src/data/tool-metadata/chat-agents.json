@@ -10,10 +10,10 @@
     "multimodal",
     "chat-whisperer",
     "conduit",
+    "lead-scorer",
     "corpusiq",
     "naoma-ai",
     "ellie",
-    "superai",
-    "salestarget"
+    "superai"
   ]
 }

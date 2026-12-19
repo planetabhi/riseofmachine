@@ -40,14 +40,6 @@
     "slug": "best-coloring-pages"
   },
   {
-    "title": "Blimey",
-    "body": "Build 3D scene, generate images.",
-    "tag": "From $9",
-    "url": "https://blimeycreate.com/?ref=riseofmachine.com",
-    "date-added": "2023-12-26",
-    "slug": "blimey"
-  },
-  {
     "title": "BrickCenter",
     "body": "Generate custom brick sets.",
     "tag": "Freemium",
@@ -62,14 +54,6 @@
     "url": "https://bylo.ai?ref=riseofmachine.com",
     "date-added": "2025-06-02",
     "slug": "bylo-ai"
-  },
-  {
-    "title": "Coloring Page",
-    "body": "Create and export coloring pages.",
-    "tag": "Freemium",
-    "url": "https://aicolor.page?ref=riseofmachine.com",
-    "date-added": "2026-01-22",
-    "slug": "coloring-page"
   },
   {
     "title": "ColorPage.ai",
@@ -216,14 +200,6 @@
     "slug": "furryai"
   },
   {
-    "title": "Gempix2",
-    "body": "Free AI image generator.",
-    "tag": "Free",
-    "url": "https://gempix2ai.art/?ref=riseofmachine.com",
-    "date-added": "2025-11-10",
-    "slug": "gempix2"
-  },
-  {
     "title": "GenColor.ai",
     "body": "AI platform for personalized coloring pages.",
     "tag": "Freemium",
@@ -344,12 +320,28 @@
     "slug": "image-to-prompt"
   },
   {
+    "title": "image2ai",
+    "body": "Generate and edit images from text.",
+    "tag": "Freemium",
+    "url": "https://image2ai.cloud/?ref=riseofmachine.com",
+    "date-added": "2026-12-18",
+    "slug": "image2ai"
+  },
+  {
     "title": "ImageFX",
     "body": "AI-powered platform for stunning art creation.",
     "tag": "Freemium",
     "url": "https://imgfx.dev/?ref=riseofmachine.com",
     "date-added": "2025-06-01",
     "slug": "imagefx"
+  },
+  {
+    "title": "ImgDesk",
+    "body": "Create and edit images from text.",
+    "tag": "Not available",
+    "url": "https://imgdesk.org/?ref=riseofmachine.com",
+    "date-added": "2026-12-10",
+    "slug": "imgdesk"
   },
   {
     "title": "Imgkits",

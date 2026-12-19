@@ -9,11 +9,11 @@
   "related": [
     "scanchess",
     "meshy",
+    "framesprite",
     "ai-game-makers",
     "sprite-sheet-tool",
     "sprite-maker",
     "rolechar",
-    "game-generator",
-    "chub"
+    "game-generator"
   ]
 }

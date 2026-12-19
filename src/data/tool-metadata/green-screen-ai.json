@@ -13,7 +13,7 @@
     "blur-background",
     "background",
     "imggen-ai",
-    "image-to-image",
-    "piximagen"
+    "flux-3",
+    "image-to-image"
   ]
 }

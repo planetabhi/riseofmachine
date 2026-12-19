@@ -8,12 +8,12 @@
   "slug": "flux-ai-online",
   "related": [
     "flux-ai",
+    "flux-3",
     "gemini-flash-image",
     "preset-generator",
     "image-changer-app",
+    "pictcraft",
     "removebackgroundme",
-    "saypix",
-    "age-filter",
-    "photoshootsi"
+    "saypix"
   ]
 }

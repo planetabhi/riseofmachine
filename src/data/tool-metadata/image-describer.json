@@ -8,12 +8,12 @@
   "slug": "image-describer",
   "related": [
     "image-text-editor",
+    "flux-3",
     "image-to-image",
     "graficai",
+    "pictcraft",
     "bulkgen-ai",
     "magnific",
-    "removebackgroundme",
-    "imagine2",
-    "ai-image-combiner"
+    "removebackgroundme"
   ]
 }

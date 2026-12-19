@@ -1,0 +1,19 @@
+{
+  "title": "Remote MCP Servers for Business and OSINT Data | AlphaOSINT",
+  "description": "AlphaOSINT’s servers in the official MCP Registry, with tool names, parameters, outputs and client setup. Paid, hosted on Apify’s MCP endpoint.",
+  "category": "developer",
+  "url": "https://alphaosint.com/mcp/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-09",
+  "slug": "alphaosint-mcp-servers",
+  "related": [
+    "roboto",
+    "scalekit",
+    "teable",
+    "strata",
+    "sitepatent",
+    "aident-loadout",
+    "curlshot",
+    "keenable"
+  ]
+}

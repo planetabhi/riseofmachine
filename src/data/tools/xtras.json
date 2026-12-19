@@ -208,6 +208,14 @@
     "slug": "hoody"
   },
   {
+    "title": "How Attractive Am I",
+    "body": "Rates your face out of ten.",
+    "tag": "Freemium",
+    "url": "https://howattractiveami.org/?ref=riseofmachine.com",
+    "date-added": "2026-12-06",
+    "slug": "how-attractive-am-i"
+  },
+  {
     "title": "IG Follower Export",
     "body": "Export Instagram followers to CSV.",
     "tag": "Freemium",
@@ -326,6 +334,14 @@
     "url": "https://nectar.ai?ref=riseofmachine.com",
     "date-added": "2025-12-26",
     "slug": "nectar-ai"
+  },
+  {
+    "title": "NeuPortal",
+    "body": "AI agents trade in terminals.",
+    "tag": "Freemium",
+    "url": "https://neuportal.ai/en?utm_source=directory&utm_medium=listing&utm_campaign=launch-dirs&ref=riseofmachine.com",
+    "date-added": "2026-12-05",
+    "slug": "neuportal"
   },
   {
     "title": "Omnara",

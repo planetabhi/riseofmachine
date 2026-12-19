@@ -1,0 +1,19 @@
+{
+  "title": "Graphify",
+  "description": "Knowledge graphs for AI coding assistants.",
+  "category": "code",
+  "url": "https://graphify.homes/en?ref=riseofmachine.com",
+  "tag": "Free",
+  "date-added": "2026-12-11",
+  "slug": "graphify",
+  "related": [
+    "blackbox-ai",
+    "developer-pal",
+    "cody-by-sourcegraph",
+    "imagera-code",
+    "orbi",
+    "forge",
+    "builderio",
+    "codestream"
+  ]
+}

@@ -9,11 +9,11 @@
   "related": [
     "modal",
     "potpie-aipotpie",
-    "run-llm",
     "artificialwatch",
     "sarvam",
     "gptgeminigrokai",
     "coderplan",
-    "ferryapi"
+    "chatgpt",
+    "deepseek"
   ]
 }

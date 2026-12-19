@@ -11,9 +11,9 @@
     "chat-agents",
     "convozen",
     "normal",
+    "lead-scorer",
     "corpusiq",
     "naoma-ai",
-    "ellie",
-    "superai"
+    "ellie"
   ]
 }

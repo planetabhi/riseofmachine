@@ -8,12 +8,12 @@
   "slug": "chatgpt",
   "related": [
     "smarter-chatgpt-by-athena",
-    "ferryapi",
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
     "deepseek",
     "potpie-aipotpie",
-    "agents-by-athena"
+    "agents-by-athena",
+    "character"
   ]
 }

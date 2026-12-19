@@ -71,6 +71,11 @@ git push origin add-tool/tool-name
 
 The URL `ref` parameter is mandatory. If the URL already has query params, append `&ref=riseofmachine.com`.
 
+The URL must point to the tool's own domain, such as `https://example.com`. The following aren't accepted:
+
+- GitHub repositories or any other code-hosting links.
+- Tools hosted on third-party platform subdomains, such as `*.vercel.app`, `*.pages.dev`, `*.workers.dev`, or `*.netlify.app`.
+
 ## Ordering
 
 Entries in each category's `content` array are **alphabetical by `title`**. Insert your tool in the correct position. `bun run add-slugs` normalizes order, but submit it sorted to keep diffs clean.
@@ -86,7 +91,7 @@ Pick the single best fit. **If you're unsure which category applies, add it to `
 ## Acceptance bar
 
 - The tool is genuinely **AI or ML powered**. Non-AI tools are closed automatically.
-- The tool is live and reachable.
+- The tool is live and reachable on its own domain. GitHub links and third-party platform subdomains are rejected.
 - No duplicates. Check the category before adding.
 - `bun run check-data` passes with no errors.
 
@@ -106,6 +111,7 @@ INPUTS (fill these in):
 Do this:
 1. Read CONTRIBUTING.md in the repo root and follow it exactly. It is the source of truth.
 2. Verify the tool is genuinely AI or ML powered by checking its site. If it is not, stop and tell me why.
+   Also verify the URL is the tool's own domain. If it is a GitHub repo or a third-party platform subdomain (vercel.app, pages.dev, workers.dev, netlify.app, etc.), stop and tell me.
 3. Open the tool URL and write a factual five to six word body ending with a period. No marketing.
 4. Pick the best category from CONTRIBUTING.md's list. If unsure, use xtras. Never invent a category.
 5. Check src/data/tools.json for a duplicate (same URL or same title in that category). If it exists, stop and tell me.

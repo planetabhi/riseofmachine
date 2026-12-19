@@ -9,11 +9,11 @@
   "related": [
     "voicetype",
     "unreal-speech",
+    "anyscript",
+    "texttranscript",
+    "fullcastbook",
     "scribvoice",
     "transcribe-video-to-the-text",
-    "remove-audio",
-    "audjust-ai",
-    "cleanaudio-ai",
-    "mp3-to-text"
+    "remove-audio"
   ]
 }

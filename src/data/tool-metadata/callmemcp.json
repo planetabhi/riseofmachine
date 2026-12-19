@@ -7,13 +7,13 @@
   "date-added": "2026-10-30",
   "slug": "callmemcp",
   "related": [
+    "beiluo-api",
     "hiapi",
     "capmonster-cloud",
     "blaze-sql",
     "curlshot",
     "cactal",
     "elva",
-    "fork",
-    "specstream"
+    "desearch"
   ]
 }

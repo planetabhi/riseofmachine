@@ -12,8 +12,8 @@
     "image-optimizer",
     "bg-eraser",
     "lets-enhance",
+    "freeupscaler",
     "gemini-flash-image",
-    "realistic-image-generator",
-    "image-changer-app"
+    "realistic-image-generator"
   ]
 }

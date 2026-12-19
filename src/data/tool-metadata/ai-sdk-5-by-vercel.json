@@ -8,12 +8,12 @@
   "slug": "ai-sdk-5-by-vercel",
   "related": [
     "axflow",
-    "orcareplay",
     "yylo",
     "new-ui",
     "n8n-workflow-builder",
     "rybbit",
     "ollama-desktop-app",
-    "rysana"
+    "rysana",
+    "tinygrad"
   ]
 }

@@ -9,11 +9,11 @@
   "related": [
     "z-image",
     "fastimage",
-    "gempix2",
     "mirrorize",
     "image-to-3d-ai",
     "banana-ai-1",
     "picrafts",
-    "image-to-image-maker"
+    "image-to-image-maker",
+    "ptool"
   ]
 }

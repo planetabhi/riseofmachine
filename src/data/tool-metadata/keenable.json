@@ -1,0 +1,19 @@
+{
+  "title": "Keenable.ai — Independent Web Search API for AI",
+  "description": "Keenable is independent web search infrastructure for AI: our own crawler, index and ranking, and it gets better the more agents use it.",
+  "category": "developer",
+  "url": "https://keenable.ai/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-17",
+  "slug": "keenable",
+  "related": [
+    "curlshot",
+    "director",
+    "router",
+    "elva",
+    "poe-api",
+    "cooper-email",
+    "lightning",
+    "makehub"
+  ]
+}

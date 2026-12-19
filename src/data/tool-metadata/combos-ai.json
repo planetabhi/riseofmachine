@@ -11,9 +11,9 @@
     "rosebud-ai",
     "ai-game-makers",
     "saga",
+    "framesprite",
     "sprite-sheet-tool",
     "scanchess",
-    "sprite-maker",
-    "rolechar"
+    "sprite-maker"
   ]
 }

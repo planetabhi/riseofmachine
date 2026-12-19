@@ -7,13 +7,13 @@
   "date-added": "2025-06-06",
   "slug": "blaze-sql",
   "related": [
+    "beiluo-api",
     "callmemcp",
     "hiapi",
     "capmonster-cloud",
     "aigocode",
     "fitten-code",
     "lintrule",
-    "sqlmate",
-    "ai2sql"
+    "sqlmate"
   ]
 }

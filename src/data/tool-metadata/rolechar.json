@@ -9,11 +9,11 @@
   "related": [
     "chub",
     "soga-ai",
+    "framesprite",
     "ai-game-makers",
     "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
-    "game-generator",
-    "meshy"
+    "game-generator"
   ]
 }

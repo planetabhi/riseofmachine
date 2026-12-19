@@ -128,20 +128,20 @@
     "slug": "gamma"
   },
   {
-    "title": "Graffiti",
-    "body": "Neon-styled creative OS for visuals.",
-    "tag": "Freemium",
-    "url": "https://aigraffiti.net?ref=riseofmachine.com",
-    "date-added": "2025-12-14",
-    "slug": "graffiti"
-  },
-  {
     "title": "Graffiti Generator",
     "body": "Graffiti art creator with 50+ fonts.",
     "tag": "Freemium",
     "url": "https://graffiti-generator.org?ref=riseofmachine.com",
     "date-added": "2026-02-14",
     "slug": "graffiti-generator"
+  },
+  {
+    "title": "Hang a Masterpiece",
+    "body": "Suggests wall art from room photos.",
+    "tag": "Free",
+    "url": "https://hangamasterpiece.com/your-room?ref=riseofmachine.com",
+    "date-added": "2026-12-15",
+    "slug": "hang-a-masterpiece"
   },
   {
     "title": "Illostration AI",
@@ -158,6 +158,14 @@
     "url": "https://illustroke.com/?ref=riseofmachine.com",
     "date-added": "2023-12-12",
     "slug": "illustroke"
+  },
+  {
+    "title": "ImageBranch",
+    "body": "Create matching emote packs from characters.",
+    "tag": "Freemium",
+    "url": "https://imagebranch.com/?utm_source=riseofmachine&utm_medium=directory&ref=riseofmachine.com",
+    "date-added": "2026-12-08",
+    "slug": "imagebranch"
   },
   {
     "title": "IMGto3D",
@@ -208,6 +216,14 @@
     "slug": "kittl"
   },
   {
+    "title": "Knit",
+    "body": "AI-assisted PCB placement and routing.",
+    "tag": "Free Trial",
+    "url": "https://knitpcb.com/en/?ref=riseofmachine.com",
+    "date-added": "2026-12-17",
+    "slug": "knit"
+  },
+  {
     "title": "LandscapioAI",
     "body": "Free AI landscape design generator for yards and gardens.",
     "tag": "Free",
@@ -254,6 +270,14 @@
     "url": "https://mew.design?ref=riseofmachine.com",
     "date-added": "2025-07-14",
     "slug": "mewdesign"
+  },
+  {
+    "title": "Mint",
+    "body": "Generates production-ready 3D models from prompts.",
+    "tag": "Not available",
+    "url": "https://mint.gg/?ref=riseofmachine.com",
+    "date-added": "2026-12-04",
+    "slug": "mint"
   },
   {
     "title": "Mixboard",
@@ -422,6 +446,14 @@
     "url": "https://www.textomap.com/?ref=riseofmachine.com",
     "date-added": "2023-12-15",
     "slug": "textomap"
+  },
+  {
+    "title": "to3dmodel",
+    "body": "Convert images into downloadable 3D models.",
+    "tag": "Freemium",
+    "url": "https://to3dmodel.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "to3dmodel"
   },
   {
     "title": "TRELLIS 2",

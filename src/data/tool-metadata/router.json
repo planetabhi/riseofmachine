@@ -9,11 +9,11 @@
   "related": [
     "poe-api",
     "elva",
+    "keenable",
     "cooper-email",
     "amazon-sagemaker",
     "wiro-ai",
     "makehub",
-    "curlshot",
-    "scalekit"
+    "curlshot"
   ]
 }
