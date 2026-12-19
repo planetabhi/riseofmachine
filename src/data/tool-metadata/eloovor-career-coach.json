@@ -15,5 +15,10 @@
     "neverapply",
     "screenpipe",
     "orkas"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/eloovor",
+    "pricing": "https://www.eloovor.com/pricing",
+    "x": "https://x.com/eloovor"
+  }
 }

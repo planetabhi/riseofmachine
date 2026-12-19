@@ -15,5 +15,9 @@
     "saypix",
     "age-filter",
     "photoshootsi"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/briaai",
+    "x": "https://x.com/bria_ai_"
+  }
 }

@@ -15,5 +15,9 @@
     "fitten-code",
     "lintrule",
     "sqlmate"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/blaze-sql",
+    "x": "https://x.com/blazesql"
+  }
 }

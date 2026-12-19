@@ -15,5 +15,10 @@
     "naoma-ai",
     "ellie",
     "superai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/credal-ai",
+    "pricing": "https://credal.ai/pricing",
+    "youtube": "https://www.youtube.com/@CredalAI"
+  }
 }

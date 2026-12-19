@@ -15,5 +15,10 @@
     "scalekit",
     "router",
     "cooper-email"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/stackgenai",
+    "x": "https://x.com/stackgenai",
+    "youtube": "https://www.youtube.com/@stackgen"
+  }
 }

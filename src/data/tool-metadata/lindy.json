@@ -15,5 +15,10 @@
     "corpusiq",
     "deedspring",
     "naoma-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.lindy.ai/pricing",
+    "x": "https://x.com/getlindy",
+    "youtube": "https://www.youtube.com/@Lindy-AI"
+  }
 }

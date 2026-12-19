@@ -15,5 +15,10 @@
     "lognorm",
     "robot-speed",
     "altorank"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/rankyak",
+    "pricing": "https://rankyak.com/pricing",
+    "x": "https://x.com/rankyak_com"
+  }
 }

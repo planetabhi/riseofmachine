@@ -15,5 +15,10 @@
     "tivrin",
     "novastart",
     "neverapply"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/tl-dv",
+    "x": "https://x.com/tldview",
+    "youtube": "https://www.youtube.com/@tldv.io_yt"
+  }
 }

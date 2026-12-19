@@ -15,5 +15,11 @@
     "freeupscaler",
     "holiday-portraits",
     "pictcraft"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/aragonai",
+    "pricing": "https://www.aragon.ai/pricing",
+    "x": "https://x.com/aragon_ai",
+    "youtube": "https://www.youtube.com/@Aragon_AI"
+  }
 }

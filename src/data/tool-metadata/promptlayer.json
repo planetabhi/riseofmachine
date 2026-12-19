@@ -15,5 +15,10 @@
     "openart",
     "promptbase",
     "webprompts-dev"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/promptlayer",
+    "pricing": "https://www.promptlayer.com/pricing",
+    "x": "https://x.com/promptlayer"
+  }
 }

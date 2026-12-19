@@ -14,5 +14,9 @@
     "mealschat",
     "rex",
     "mealbymeal"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/noetik-inc",
+    "x": "https://x.com/noetik_ai"
+  }
 }

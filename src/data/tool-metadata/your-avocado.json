@@ -14,5 +14,8 @@
     "mealschat",
     "noetik",
     "mealbymeal"
-  ]
+  ],
+  "links": {
+    "pricing": "https://youravocado.app/pricing"
+  }
 }

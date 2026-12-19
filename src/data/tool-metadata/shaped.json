@@ -15,5 +15,9 @@
     "keenable",
     "inola",
     "super-agent"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/shapedai",
+    "x": "https://x.com/shapedai"
+  }
 }

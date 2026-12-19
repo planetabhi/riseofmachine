@@ -15,5 +15,9 @@
     "line-drawing-converter",
     "anyimg",
     "mediaai-art"
-  ]
+  ],
+  "links": {
+    "pricing": "https://faceto3d.com/pricing",
+    "x": "https://x.com/faceto3dai"
+  }
 }

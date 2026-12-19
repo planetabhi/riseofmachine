@@ -15,5 +15,8 @@
     "langchain",
     "modal",
     "helicone"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imagera.ai/pricing"
+  }
 }

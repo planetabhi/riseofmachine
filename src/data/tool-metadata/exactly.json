@@ -15,5 +15,9 @@
     "makify-ai",
     "meigen-ai",
     "cpages"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/exactly-ai",
+    "pricing": "https://exactly.ai/pricing"
+  }
 }

@@ -15,5 +15,10 @@
     "careerboom",
     "tivrin",
     "novastart"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/lyra-so",
+    "pricing": "https://lyra.so/pricing",
+    "x": "https://x.com/trylyra"
+  }
 }

@@ -15,5 +15,11 @@
     "ollama-desktop-app",
     "rysana",
     "tinygrad"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/vercel",
+    "pricing": "https://vercel.com/pricing",
+    "x": "https://x.com/vercel",
+    "youtube": "https://www.youtube.com/@VercelHQ"
+  }
 }

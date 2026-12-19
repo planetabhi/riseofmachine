@@ -15,5 +15,8 @@
     "authorscale",
     "uplodio",
     "schedpilot"
-  ]
+  ],
+  "links": {
+    "pricing": "https://wavegrain.com/pricing"
+  }
 }

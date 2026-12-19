@@ -15,5 +15,10 @@
     "lyric-video-studio",
     "vmeg-clips-to-videos",
     "creatify"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/hoox-video",
+    "pricing": "https://www.hoox.video/pricing",
+    "x": "https://x.com/hooxapp"
+  }
 }

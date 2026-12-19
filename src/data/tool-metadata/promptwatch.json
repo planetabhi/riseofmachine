@@ -15,5 +15,11 @@
     "tool-disk",
     "dr-checker",
     "nimtai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/promptwatch",
+    "pricing": "https://promptwatch.com/pricing",
+    "x": "https://x.com/promptwatch",
+    "youtube": "https://www.youtube.com/@Promptwatch"
+  }
 }

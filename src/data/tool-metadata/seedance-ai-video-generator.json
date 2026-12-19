@@ -15,5 +15,8 @@
     "seedance",
     "viralrot",
     "image-to-video"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.seeddance.io/pricing"
+  }
 }

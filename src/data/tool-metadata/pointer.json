@@ -15,5 +15,9 @@
     "tivrin",
     "novastart",
     "neverapply"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.getpointer.ai/pricing",
+    "x": "https://x.com/whoisrade"
+  }
 }

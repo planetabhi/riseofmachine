@@ -15,5 +15,9 @@
     "novastart",
     "neverapply",
     "screenpipe"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.taskade.com/pricing",
+    "x": "https://x.com/taskade"
+  }
 }

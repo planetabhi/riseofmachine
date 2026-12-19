@@ -15,5 +15,8 @@
     "deepseek",
     "potpie-aipotpie",
     "agents-by-athena"
-  ]
+  ],
+  "links": {
+    "pricing": "https://coderplan.ai/pricing"
+  }
 }

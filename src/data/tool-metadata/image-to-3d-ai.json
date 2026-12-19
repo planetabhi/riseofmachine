@@ -15,5 +15,9 @@
     "z-image",
     "comicsai",
     "wanai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://image-to-3d.ai/pricing",
+    "x": "https://x.com/3d_image_AI"
+  }
 }

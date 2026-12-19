@@ -15,5 +15,8 @@
     "scribli",
     "snoika",
     "aitdk"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.sprites.ai/pricing"
+  }
 }

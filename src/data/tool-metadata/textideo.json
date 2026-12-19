@@ -15,5 +15,10 @@
     "haiper-ai-video-generator",
     "openseedance",
     "wan-22-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://textideo.com/pricing",
+    "x": "https://x.com/TextideoAI",
+    "youtube": "https://www.youtube.com/@textideo-com"
+  }
 }

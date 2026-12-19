@@ -15,5 +15,9 @@
     "goodprompts",
     "webprompts-dev",
     "promptvibe"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/stepfun-ai",
+    "x": "https://x.com/StepFun_ai"
+  }
 }

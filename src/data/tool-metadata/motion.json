@@ -15,5 +15,10 @@
     "lobbyclip",
     "spokesx",
     "studios-by-deepbrain-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/mosaic-so",
+    "pricing": "https://motion.so/pricing",
+    "x": "https://x.com/motion_so"
+  }
 }

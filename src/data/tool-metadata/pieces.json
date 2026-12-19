@@ -15,5 +15,10 @@
     "not-human-search",
     "nat-checker",
     "tensorblock-forge"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/getpieces",
+    "pricing": "https://pieces.app/pricing",
+    "x": "https://x.com/getpieces"
+  }
 }

@@ -15,5 +15,10 @@
     "teachable-machine",
     "new-ui",
     "nora"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/runpod-io",
+    "pricing": "https://www.runpod.io/pricing",
+    "x": "https://x.com/runpod"
+  }
 }

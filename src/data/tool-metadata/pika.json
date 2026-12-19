@@ -15,5 +15,11 @@
     "video-to-video-ai",
     "grok-video-maker",
     "happyhorse"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/pika-labs",
+    "pricing": "https://pika.art/pricing",
+    "x": "https://x.com/pika_labs",
+    "youtube": "https://www.youtube.com/@pika_labs"
+  }
 }

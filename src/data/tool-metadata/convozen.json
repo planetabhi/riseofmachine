@@ -15,5 +15,9 @@
     "corpusiq",
     "naoma-ai",
     "ellie"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/convozen-ai",
+    "x": "https://x.com/ConvoZen"
+  }
 }

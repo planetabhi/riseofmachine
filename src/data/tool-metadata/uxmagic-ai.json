@@ -15,5 +15,11 @@
     "uizard",
     "lovspark-ai",
     "wonder"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/uxmagicai",
+    "pricing": "https://uxmagic.ai/pricing",
+    "x": "https://x.com/UXMagic_ai",
+    "youtube": "https://www.youtube.com/@uxmagic_ai"
+  }
 }

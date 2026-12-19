@@ -15,5 +15,8 @@
     "game-generator",
     "chub",
     "meshy"
-  ]
+  ],
+  "links": {
+    "pricing": "https://spritemaker.app/pricing"
+  }
 }

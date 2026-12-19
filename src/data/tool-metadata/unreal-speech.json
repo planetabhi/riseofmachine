@@ -15,5 +15,8 @@
     "lyricstosong",
     "elevenlabs",
     "whisper"
-  ]
+  ],
+  "links": {
+    "pricing": "https://unrealspeech.com/pricing"
+  }
 }

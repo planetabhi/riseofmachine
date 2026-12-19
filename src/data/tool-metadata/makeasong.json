@@ -15,5 +15,8 @@
     "tera-studio",
     "lrc-generator",
     "image-to-music-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://makeasong.io/pricing"
+  }
 }

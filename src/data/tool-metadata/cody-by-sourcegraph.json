@@ -15,5 +15,9 @@
     "forge",
     "builderio",
     "cursor"
-  ]
+  ],
+  "links": {
+    "pricing": "https://sourcegraph.com/pricing",
+    "x": "https://x.com/sourcegraphcody"
+  }
 }

@@ -15,5 +15,11 @@
     "kitchen-interior-design-ai",
     "objektoio",
     "svg-animation"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/pixelesq",
+    "pricing": "https://www.pixelesq.com/pricing",
+    "x": "https://x.com/pixelesq",
+    "youtube": "https://www.youtube.com/@pixelesq"
+  }
 }

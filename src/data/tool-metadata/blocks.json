@@ -15,5 +15,10 @@
     "neverapply",
     "screenpipe",
     "orkas"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/use-blocks",
+    "pricing": "https://useblocks.io/pricing",
+    "youtube": "https://www.youtube.com/@UseBlocks"
+  }
 }

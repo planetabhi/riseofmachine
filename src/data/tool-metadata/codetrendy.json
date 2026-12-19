@@ -15,5 +15,9 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/codetrendy",
+    "pricing": "https://codetrendy.com/pricing"
+  }
 }

@@ -15,5 +15,8 @@
     "smartgpt",
     "promptvibe",
     "goodprompts"
-  ]
+  ],
+  "links": {
+    "pricing": "https://webprompts.dev/pricing"
+  }
 }

@@ -15,5 +15,9 @@
     "stack",
     "brancher-ai",
     "pageree"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.grigora.co/pricing",
+    "x": "https://x.com/thegrigora"
+  }
 }

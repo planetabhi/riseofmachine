@@ -15,5 +15,9 @@
     "remove-audio",
     "trint",
     "sync"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/mixaudio_",
+    "youtube": "https://www.youtube.com/@mixaudio_official"
+  }
 }

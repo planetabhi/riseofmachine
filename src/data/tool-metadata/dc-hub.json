@@ -15,5 +15,9 @@
     "equibles",
     "ipulse-ai",
     "gaabstract"
-  ]
+  ],
+  "links": {
+    "pricing": "https://dchub.cloud/pricing",
+    "x": "https://x.com/dchubcloud"
+  }
 }

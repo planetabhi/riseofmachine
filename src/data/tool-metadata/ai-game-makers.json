@@ -15,5 +15,8 @@
     "meshy",
     "sprite-sheet-tool",
     "scanchess"
-  ]
+  ],
+  "links": {
+    "pricing": "https://aigamemakers.com/pricing"
+  }
 }

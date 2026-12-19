@@ -15,5 +15,11 @@
     "blackbox-ai",
     "builderio",
     "cody-by-sourcegraph"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/askcodebase",
+    "pricing": "https://askcodebase.com/pricing",
+    "x": "https://x.com/askcodebase",
+    "youtube": "https://www.youtube.com/@askcodebase"
+  }
 }

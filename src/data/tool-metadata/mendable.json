@@ -15,5 +15,9 @@
     "superai",
     "conduit",
     "salestarget"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.mendable.ai/pricing",
+    "x": "https://x.com/mendableai"
+  }
 }

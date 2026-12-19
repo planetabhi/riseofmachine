@@ -15,5 +15,8 @@
     "sitepatent",
     "cactal",
     "director"
-  ]
+  ],
+  "links": {
+    "pricing": "https://curlshot.com/pricing"
+  }
 }

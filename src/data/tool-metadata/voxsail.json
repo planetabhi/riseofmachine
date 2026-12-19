@@ -15,5 +15,9 @@
     "reelpeat",
     "transcribe-video-ai",
     "grok-video-generator"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/Voxsail",
+    "youtube": "https://www.youtube.com/channel/UCh5Mz7SV-Vr9tBtj97Wh1yw"
+  }
 }

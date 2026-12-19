@@ -14,5 +14,10 @@
     "disconfirmai",
     "dc-hub",
     "arcmira"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/106810778",
+    "pricing": "https://www.questionpunk.com/pricing",
+    "x": "https://x.com/questionpunk"
+  }
 }

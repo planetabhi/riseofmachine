@@ -15,5 +15,10 @@
     "callforme",
     "novastart",
     "gtlds-si"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/genppt",
+    "pricing": "https://genppt.com/pricing",
+    "x": "https://x.com/GenPPT"
+  }
 }

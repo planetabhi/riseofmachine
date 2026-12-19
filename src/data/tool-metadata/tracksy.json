@@ -15,5 +15,8 @@
     "tomusic",
     "imagetomusic",
     "music-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.tracksy.ai/pricing"
+  }
 }

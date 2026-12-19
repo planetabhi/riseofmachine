@@ -15,5 +15,8 @@
     "ollama-desktop-app",
     "axflow",
     "tinygrad"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/rysana"
+  }
 }

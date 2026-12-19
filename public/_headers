@@ -14,6 +14,9 @@
 /woffs/*
   Cache-Control: public, max-age=31536000, immutable
 
+/tool-links/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /.well-known/*
   Access-Control-Allow-Origin: *
 

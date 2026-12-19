@@ -15,5 +15,8 @@
     "mediapronet",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://matrix-destiny.net/pricing"
+  }
 }

@@ -15,5 +15,10 @@
     "cooper-email",
     "lightning",
     "makehub"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/keenableai",
+    "pricing": "https://keenable.ai/pricing",
+    "x": "https://x.com/KeenableAI"
+  }
 }

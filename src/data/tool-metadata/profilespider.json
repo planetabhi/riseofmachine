@@ -15,5 +15,11 @@
     "mediapronet",
     "palmscanner-ai",
     "mee-manga-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/profilespider",
+    "pricing": "https://profilespider.com/pricing",
+    "x": "https://x.com/profilespider",
+    "youtube": "https://www.youtube.com/@ProfileSpider"
+  }
 }

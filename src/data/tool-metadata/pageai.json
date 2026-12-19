@@ -15,5 +15,9 @@
     "make-song-ai",
     "musikso",
     "song-lyrics-review"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/page-ai",
+    "pricing": "https://pageai.pro/pricing"
+  }
 }

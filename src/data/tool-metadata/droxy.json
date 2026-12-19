@@ -15,5 +15,11 @@
     "akkio",
     "makeform",
     "unideck-beta"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/droxy-ai",
+    "pricing": "https://www.droxy.ai/pricing",
+    "x": "https://x.com/DroxyAI",
+    "youtube": "https://www.youtube.com/channel/UCEqsrOs2unWV5vrZk4nNU5g"
+  }
 }

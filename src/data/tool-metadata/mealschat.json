@@ -14,5 +14,8 @@
     "noetik",
     "rex",
     "mealbymeal"
-  ]
+  ],
+  "links": {
+    "pricing": "https://meals.chat/pricing"
+  }
 }

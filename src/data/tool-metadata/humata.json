@@ -15,5 +15,11 @@
     "lazy-20",
     "pointer",
     "orchestra"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/humata",
+    "pricing": "https://www.humata.ai/pricing",
+    "x": "https://x.com/HumataAI",
+    "youtube": "https://www.youtube.com/@HumataAI"
+  }
 }

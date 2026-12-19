@@ -15,5 +15,10 @@
     "sprites",
     "lanesra-ai",
     "scribli"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/snoika",
+    "pricing": "https://snoika.com/pricing",
+    "x": "https://x.com/snoika__com"
+  }
 }

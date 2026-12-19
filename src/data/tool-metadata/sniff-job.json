@@ -15,5 +15,10 @@
     "lead-scorer",
     "corpusiq",
     "naoma-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/sniff-job",
+    "x": "https://x.com/SniffJob",
+    "youtube": "https://www.youtube.com/@sniffjob"
+  }
 }

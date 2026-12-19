@@ -15,5 +15,8 @@
     "ltx2",
     "step-video-t2v",
     "hoox"
-  ]
+  ],
+  "links": {
+    "pricing": "https://lumen5.com/pricing"
+  }
 }

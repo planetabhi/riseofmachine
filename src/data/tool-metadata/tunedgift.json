@@ -15,5 +15,8 @@
     "makeasong",
     "lrc-generator",
     "words-into-music"
-  ]
+  ],
+  "links": {
+    "pricing": "https://tunedgift.com/pricing"
+  }
 }

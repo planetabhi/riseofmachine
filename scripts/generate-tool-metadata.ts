@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import type { ToolsConfig, Category, Tool } from '../src/types/index.ts';
 import { computeRelated } from './lib/related.ts';
+import { readRecord, SLUG_RE, sortedLinks, validateLinks } from './lib/tool-links.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -57,6 +58,9 @@ try {
 
             // Get metadata if available
             const meta = metadataMap[tool.slug] || {};
+            const links = SLUG_RE.test(tool.slug)
+                ? sortedLinks(validateLinks(readRecord(tool.slug)?.links, tool.url))
+                : {};
 
             // Create minimal metadata object
             const toolMetadata = {
@@ -67,7 +71,8 @@ try {
                 tag: tool.tag,
                 'date-added': tool['date-added'],
                 slug: tool.slug,
-                related: relatedMap[tool.slug] ?? []
+                related: relatedMap[tool.slug] ?? [],
+                ...(Object.keys(links).length ? { links } : {}),
             };
 
             // Write to individual file

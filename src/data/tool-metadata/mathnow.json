@@ -15,5 +15,8 @@
     "math-ai",
     "toeflhub",
     "summarizai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://math.now/pricing"
+  }
 }

@@ -1,9 +1,13 @@
+// Refreshes favicons, metadata.json, and per-tool links. Each homepage is fetched once per run.
+// Usage: bun run update-metadata [--only metadata|links] [--dry-run] [--limit <n>] [--refresh-older-than <days>]
+
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { parse } from 'node-html-parser';
-import type { ToolsConfig, Tool, MetadataEntry, MetadataMap } from '../src/types/index.ts';
-import { safeHttpRequest } from './lib/safe-http.ts';
+import type { ToolsConfig, Tool, MetadataMap } from '../src/types/index.ts';
+import { CONCURRENCY, crawl, pool, USER_AGENT, type CrawlTool, type Extractor } from './lib/homepage-crawl.ts';
+import { createMetadataExtractor } from './extractors/metadata.ts';
+import { createLinksExtractor, LINKS_SOURCE_DIR, pruneDir } from './lib/tool-links.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -12,12 +16,30 @@ const toolsPath = path.join(__dirname, '../src/data/tools.json');
 const metadataPath = path.join(__dirname, '../src/data/metadata.json');
 const faviconsDir = path.join(__dirname, '../public/favicons');
 
-const CONCURRENCY_LIMIT = 25;
 const TIMEOUT_MS = 6000;
-const USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
+
+function flag(name: string): string | undefined {
+    const i = process.argv.indexOf(`--${name}`);
+    return i >= 0 ? process.argv[i + 1] : undefined;
+}
+function positiveInt(name: string): number | undefined {
+    const value = flag(name);
+    if (value === undefined) return undefined;
+    const n = Number(value);
+    if (!Number.isInteger(n) || n < 0) throw new Error(`--${name} must be a non-negative integer`);
+    return n;
+}
+
+const only = flag('only');
+if (only !== undefined && only !== 'metadata' && only !== 'links') throw new Error('--only must be "metadata" or "links"');
+const dryRun = process.argv.includes('--dry-run');
+const limit = positiveInt('limit');
+const refreshOlderThanDays = positiveInt('refresh-older-than');
+const runMetadata = only !== 'links';
+const runLinks = only !== 'metadata';
 
 // Ensure favicons directory exists
-if (!fs.existsSync(faviconsDir)) {
+if (runMetadata && !dryRun && !fs.existsSync(faviconsDir)) {
     fs.mkdirSync(faviconsDir, { recursive: true });
     console.log(`📁 Created favicons directory: ${faviconsDir}`);
 }
@@ -72,126 +94,65 @@ async function fetchFavicon(tool: Tool): Promise<boolean> {
     }
 }
 
-async function fetchMetadata(tool: Tool): Promise<MetadataEntry | null> {
-    const url = tool.url;
-    if (!url) return null;
-
-    try {
-        const response = await safeHttpRequest(url, {
-            method: 'GET',
-            timeoutMs: TIMEOUT_MS,
-            maxBytes: 2_000_000,
-            maxRedirects: 5,
-            headers: { "User-Agent": USER_AGENT },
-        });
-
-        if (response.status < 200 || response.status >= 300) return null;
-
-        const contentType = response.headers['content-type'];
-        if (contentType && !String(contentType).includes("text/html")) return null;
-
-        const html = response.body.toString('utf-8');
-        const root = parse(html);
-
-        const title =
-            root.querySelector('title')?.text?.trim() ||
-            root.querySelector('meta[property="og:title"]')?.getAttribute('content')?.trim();
-
-        const description =
-            root.querySelector('meta[name="description"]')?.getAttribute('content')?.trim() ||
-            root.querySelector('meta[property="og:description"]')?.getAttribute('content')?.trim();
-
-        // Extract OG image for preview
-        const ogImage = root.querySelector('meta[property="og:image"]')?.getAttribute('content')?.trim();
-
-        // Only return if we found something useful
-        if (!title && !description && !ogImage) return null;
-
-        return {
-            slug: tool.slug || '',
-            title: title || undefined,
-            description: description || undefined,
-            ogImage: ogImage || undefined,
-        };
-
-    } catch {
-        return null;
-    }
-}
-
 async function main() {
-    console.log("🚀 Starting metadata and favicon update...\n");
-    console.log("Reading tools.json...");
+    console.log(`🚀 Starting update (${only ?? 'metadata + links'}${dryRun ? ', dry run' : ''})...\n`);
     const data: ToolsConfig = JSON.parse(fs.readFileSync(toolsPath, 'utf-8'));
+    const allTools: Tool[] = data.tools.flatMap((cat) => cat.content).filter((t) => t.slug && t.url);
+    const crawlTools: CrawlTool[] = allTools.map((t) => ({ slug: t.slug!, title: t.title, url: t.url }));
+    console.log(`Found ${allTools.length} tools (concurrency ${CONCURRENCY}).`);
 
-    const allTools = data.tools.flatMap(cat => cat.content).filter(t => t.slug && t.url);
-    console.log(`Found ${allTools.length} tools. Starting fetch (Concurrency: ${CONCURRENCY_LIMIT})...\n`);
-
-    let completed = 0;
-    let metadataFetched = 0;
+    // Favicons: fetched once, then self-hosted. Existing files are skipped.
     let faviconsFetched = 0;
-    let existingMetadata: MetadataMap = {};
+    if (runMetadata && !dryRun) {
+        await pool(allTools, CONCURRENCY, async (tool) => {
+            if (await fetchFavicon(tool)) faviconsFetched++;
+        });
+    }
 
+    let existingMetadata: MetadataMap = {};
     if (fs.existsSync(metadataPath)) {
         try {
             existingMetadata = JSON.parse(fs.readFileSync(metadataPath, 'utf-8'));
-        } catch (e) {
-            console.log("Could not read existing metadata, starting fresh.");
+        } catch {
+            console.log('Could not read existing metadata, starting fresh.');
         }
     }
 
-    // Initialize results as empty to prune stale keys
-    const results: MetadataMap = {};
+    const metadata = runMetadata ? createMetadataExtractor(existingMetadata) : null;
+    const links = runLinks ? createLinksExtractor({ dryRun, refreshOlderThanDays }) : null;
+    const extractors = [metadata, links].filter((e): e is NonNullable<typeof e> => !!e) as Extractor[];
 
-    for (let i = 0; i < allTools.length; i += CONCURRENCY_LIMIT) {
-        const chunk = allTools.slice(i, i + CONCURRENCY_LIMIT);
-        const promises = chunk.map(async (tool) => {
-            const slug = tool.slug as string;
+    const fetched = await crawl(crawlTools, extractors, {
+        limit,
+        onProgress: (done, total) => {
+            if (done % 50 === 0 || done === total) process.stdout.write(`\rFetched ${done}/${total} homepages`);
+        },
+    });
+    console.log(`\n\n✨ Fetched ${fetched} homepage(s).`);
 
-            // Fetch favicon (always attempt, will skip if exists)
-            const faviconSuccess = await fetchFavicon(tool);
-            if (faviconSuccess) faviconsFetched++;
-
-            // If we have valid existing metadata, keep it and skip fetch
-            if (existingMetadata[slug] && existingMetadata[slug].title) {
-                results[slug] = existingMetadata[slug];
-                completed++;
-                return;
-            }
-
-            // Otherwise, fetch fresh metadata
-            const res = await fetchMetadata(tool);
-            completed++;
-            if (completed % 50 === 0) {
-                process.stdout.write(`\rProgress: ${completed}/${allTools.length} | Metadata: ${metadataFetched} | Favicons: ${faviconsFetched}`);
-            }
-            const prev = existingMetadata[slug];
-            if (res && res.slug) {
-                // Merge over any curated fields (featured, githubUrl, twitterHandle).
-                results[res.slug] = {
-                    ...prev,
-                    slug: res.slug,
-                    title: res.title ?? prev?.title,
-                    description: res.description ?? prev?.description,
-                    ogImage: res.ogImage ?? prev?.ogImage,
-                };
-                metadataFetched++;
-            } else if (prev) {
-                // Fetch failed but the entry exists (e.g. only `featured: true`) — keep it.
-                results[slug] = prev;
-            }
-        });
-
-        await Promise.all(promises);
+    if (metadata) {
+        const results = metadata.finalize(crawlTools);
+        console.log(`📊 Metadata entries: ${Object.keys(results).length} (${metadata.fetchedCount()} refreshed)`);
+        console.log(`🎨 Favicons stored: ${faviconsFetched}`);
+        if (!dryRun) {
+            fs.writeFileSync(metadataPath, JSON.stringify(results, null, 2));
+            console.log(`💾 Saved metadata to ${metadataPath}`);
+        }
     }
 
-    console.log(`\n\n✨ Update complete!`);
-    console.log(`📊 Metadata entries: ${Object.keys(results).length}`);
-    console.log(`🎨 Favicons stored: ${faviconsFetched}`);
-    console.log(`📁 Favicon directory: ${faviconsDir}`);
-
-    fs.writeFileSync(metadataPath, JSON.stringify(results, null, 2));
-    console.log(`\n💾 Saved metadata to ${metadataPath}`);
+    if (links) {
+        const pruned = pruneDir(LINKS_SOURCE_DIR, new Set(crawlTools.map((t) => t.slug)), dryRun);
+        const s = links.stats;
+        console.log(`🔗 Links: ok ${s.ok}, empty ${s.empty}, redirected ${s.redirected}, failed ${s.failed}; pruned ${pruned}`);
+        if (links.changed.length) {
+            console.log(`   Changed links (${links.changed.length}), review in the diff:`);
+            for (const slug of links.changed) console.log(`   - ${slug}`);
+        }
+    }
+    if (dryRun) console.log('\nDry run: nothing was written.');
 }
 
-main();
+main().catch((err) => {
+    console.error('❌ Update failed:', err?.message ?? err);
+    process.exit(1);
+});

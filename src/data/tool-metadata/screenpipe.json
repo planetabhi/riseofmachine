@@ -15,5 +15,10 @@
     "onetwo-resume",
     "converge-ai",
     "remio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/screenpipe",
+    "x": "https://x.com/screenpipe",
+    "youtube": "https://www.youtube.com/@screen_pipe"
+  }
 }

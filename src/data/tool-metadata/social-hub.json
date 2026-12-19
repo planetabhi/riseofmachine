@@ -15,5 +15,10 @@
     "tweenery",
     "wavegrain",
     "ogimage"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/socialhubai",
+    "pricing": "https://socialhub.ai/pricing",
+    "youtube": "https://www.youtube.com/@socialhubai"
+  }
 }

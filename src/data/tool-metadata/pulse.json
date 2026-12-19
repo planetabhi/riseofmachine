@@ -15,5 +15,10 @@
     "capgo-ai",
     "questionpunk",
     "research"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/pulsecorpco",
+    "pricing": "https://pulsecorp.co/pricing",
+    "x": "https://x.com/pulsecorpco"
+  }
 }

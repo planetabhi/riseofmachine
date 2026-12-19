@@ -15,5 +15,8 @@
     "haiper-ai-video-generator",
     "neural-frames",
     "morph-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://sodavideo.ai/pricing"
+  }
 }

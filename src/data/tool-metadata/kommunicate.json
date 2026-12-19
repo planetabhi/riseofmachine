@@ -15,5 +15,11 @@
     "my-askai",
     "convozen",
     "social-intents"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/kommunicate",
+    "pricing": "https://www.kommunicate.io/pricing",
+    "x": "https://x.com/kommunicateio",
+    "youtube": "https://www.youtube.com/c/KommunicateAIChatbotsandSupport"
+  }
 }

@@ -15,5 +15,8 @@
     "kdpbookio",
     "ryter-pro",
     "proofwrite-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://voicepen.ai/pricing"
+  }
 }

@@ -15,5 +15,8 @@
     "sqlmate",
     "markitdown",
     "not-human-search"
-  ]
+  ],
+  "links": {
+    "pricing": "https://inola.ai/pricing"
+  }
 }

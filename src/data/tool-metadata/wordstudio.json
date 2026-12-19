@@ -15,5 +15,9 @@
     "bexiai",
     "detector-writer",
     "humanize"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/wordstudioai",
+    "x": "https://x.com/wordstudio_ai"
+  }
 }

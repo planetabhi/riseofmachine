@@ -15,5 +15,10 @@
     "kling-ai",
     "rizzle",
     "elaiio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://freebeat.ai/pricing",
+    "x": "https://x.com/freebeat10",
+    "youtube": "https://www.youtube.com/@freebeat_ai"
+  }
 }

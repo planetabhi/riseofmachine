@@ -15,5 +15,8 @@
     "qudemo",
     "funy-video-image",
     "lyric-video-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.shortshort.io/pricing"
+  }
 }

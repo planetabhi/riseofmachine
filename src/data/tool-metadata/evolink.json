@@ -15,5 +15,9 @@
     "tensorblock-forge",
     "lobe-chat",
     "helix"
-  ]
+  ],
+  "links": {
+    "pricing": "https://evolink.ai/pricing",
+    "x": "https://x.com/EvoLinkAi"
+  }
 }

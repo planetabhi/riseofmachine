@@ -15,5 +15,10 @@
     "pictcraft",
     "hama",
     "add-person-to-photo"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/topaz-labs",
+    "pricing": "https://www.topazlabs.com/pricing",
+    "x": "https://x.com/topazlabs"
+  }
 }

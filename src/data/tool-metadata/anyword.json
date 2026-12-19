@@ -15,5 +15,10 @@
     "digital-love-letter",
     "seosortedai",
     "carejobs-career-tools"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/getanyword",
+    "pricing": "https://www.anyword.com/pricing",
+    "x": "https://x.com/getanyword"
+  }
 }

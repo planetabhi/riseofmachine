@@ -15,5 +15,10 @@
     "make-song-ai",
     "musikso",
     "song-lyrics-review"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/akkio",
+    "x": "https://x.com/AkkioHQ",
+    "youtube": "https://www.youtube.com/@akkiohq"
+  }
 }

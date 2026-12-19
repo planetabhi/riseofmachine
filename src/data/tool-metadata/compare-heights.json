@@ -15,5 +15,10 @@
     "astrocarto",
     "jpg-to-excel-converter",
     "stamp-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://compareheights.org/pricing",
+    "x": "https://x.com/compareheights",
+    "youtube": "https://www.youtube.com/@compareheights"
+  }
 }

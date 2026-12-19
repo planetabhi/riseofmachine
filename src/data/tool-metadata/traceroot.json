@@ -15,5 +15,10 @@
     "snap-ai-studio",
     "codetrendy",
     "mediapronet"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/traceroot-ai",
+    "pricing": "https://traceroot.ai/pricing",
+    "x": "https://x.com/TracerootAI"
+  }
 }

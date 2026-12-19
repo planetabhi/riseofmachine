@@ -15,5 +15,9 @@
     "scribvoice",
     "transcribe-video-to-the-text",
     "remove-audio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/openai",
+    "x": "https://x.com/OpenAI"
+  }
 }

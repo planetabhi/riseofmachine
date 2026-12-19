@@ -15,5 +15,9 @@
     "router",
     "cooper-email",
     "sitepatent"
-  ]
+  ],
+  "links": {
+    "pricing": "https://synexa.ai/pricing",
+    "x": "https://x.com/synexaai"
+  }
 }

@@ -15,5 +15,9 @@
     "writesonic",
     "pptdetector",
     "yahini"
-  ]
+  ],
+  "links": {
+    "pricing": "https://lek.ai/pricing",
+    "x": "https://x.com/lekaiApp"
+  }
 }

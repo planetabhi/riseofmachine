@@ -15,5 +15,8 @@
     "wondera",
     "tomusic",
     "imagetomusic"
-  ]
+  ],
+  "links": {
+    "pricing": "https://songgenerator.io/pricing"
+  }
 }

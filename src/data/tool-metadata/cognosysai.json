@@ -15,5 +15,10 @@
     "remio",
     "tivrin",
     "novastart"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/cognosysai-inc",
+    "pricing": "https://www.cognosys.ai/pricing",
+    "x": "https://x.com/cognosysai"
+  }
 }

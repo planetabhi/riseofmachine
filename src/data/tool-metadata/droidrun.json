@@ -15,5 +15,9 @@
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels",
     "scalekit"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/droidrun",
+    "x": "https://x.com/droid_run"
+  }
 }

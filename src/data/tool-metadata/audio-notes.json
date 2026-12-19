@@ -15,5 +15,10 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.audionotes.app/pricing",
+    "x": "https://x.com/audionotes_app",
+    "youtube": "https://www.youtube.com/@audionotes"
+  }
 }

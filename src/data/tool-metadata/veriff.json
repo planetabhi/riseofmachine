@@ -15,5 +15,11 @@
     "conduit",
     "salestarget",
     "receiptor"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/veriff",
+    "pricing": "https://www.veriff.com/pricing",
+    "x": "https://x.com/Veriff",
+    "youtube": "https://www.youtube.com/@veriff"
+  }
 }

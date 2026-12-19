@@ -15,5 +15,10 @@
     "ltx2",
     "step-video-t2v",
     "hoox"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/pictory",
+    "pricing": "https://pictory.ai/pricing",
+    "x": "https://x.com/pictoryai"
+  }
 }

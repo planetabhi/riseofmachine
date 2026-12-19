@@ -15,5 +15,8 @@
     "sprite-maker",
     "rolechar",
     "game-generator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://scanchess.com/pricing"
+  }
 }

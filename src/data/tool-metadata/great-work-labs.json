@@ -15,5 +15,8 @@
     "beiluo-api",
     "inola",
     "elva"
-  ]
+  ],
+  "links": {
+    "pricing": "https://labs.greatwork.company/pricing"
+  }
 }

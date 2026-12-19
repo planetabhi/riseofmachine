@@ -15,5 +15,11 @@
     "chatgpt",
     "deepseek",
     "potpie-aipotpie"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/modal-labs",
+    "pricing": "https://modal.com/pricing",
+    "x": "https://x.com/modal",
+    "youtube": "https://www.youtube.com/@ModalLabs"
+  }
 }

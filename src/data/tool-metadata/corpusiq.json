@@ -15,5 +15,10 @@
     "credal-ai",
     "dropshiphunt",
     "lead-scorer"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/corpusiq",
+    "pricing": "https://www.corpusiq.io/pricing",
+    "x": "https://x.com/corpusiq"
+  }
 }

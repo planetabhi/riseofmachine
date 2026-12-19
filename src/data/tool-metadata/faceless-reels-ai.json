@@ -15,5 +15,8 @@
     "grok-video-maker",
     "seedance-2-ai-video-generator",
     "dadan"
-  ]
+  ],
+  "links": {
+    "pricing": "https://facelessreels-ai.com/pricing"
+  }
 }

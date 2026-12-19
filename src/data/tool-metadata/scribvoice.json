@@ -15,5 +15,8 @@
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://scribvoice.com/pricing"
+  }
 }

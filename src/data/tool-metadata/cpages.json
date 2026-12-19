@@ -15,5 +15,8 @@
     "imgstyler",
     "image-to-prompt",
     "image2ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://cpages.ai/pricing"
+  }
 }

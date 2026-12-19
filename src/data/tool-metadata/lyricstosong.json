@@ -15,5 +15,10 @@
     "trint",
     "unreal-speech",
     "wellsaid-labs"
-  ]
+  ],
+  "links": {
+    "pricing": "https://lyricstosongai.com/pricing",
+    "x": "https://x.com/lyricstosongai",
+    "youtube": "https://www.youtube.com/@lyricstosongai"
+  }
 }

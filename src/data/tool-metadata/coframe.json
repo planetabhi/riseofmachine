@@ -15,5 +15,9 @@
     "dr-checker",
     "nimtai",
     "keywordsearch"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/coframe-ai",
+    "x": "https://x.com/coframe"
+  }
 }

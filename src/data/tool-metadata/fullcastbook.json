@@ -15,5 +15,8 @@
     "scribvoice",
     "transcribe-video-to-the-text",
     "remove-audio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://fullcastbook.com/pricing"
+  }
 }

@@ -15,5 +15,11 @@
     "flux2ai",
     "to3dmodel",
     "imagebranch"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/napkin-ai",
+    "pricing": "https://www.napkin.ai/pricing",
+    "x": "https://x.com/napkin_ai",
+    "youtube": "https://www.youtube.com/@napkin_ai"
+  }
 }

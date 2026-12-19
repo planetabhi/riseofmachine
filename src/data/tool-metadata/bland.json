@@ -15,5 +15,8 @@
     "corpusiq",
     "deedspring",
     "naoma-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.bland.ai/pricing"
+  }
 }

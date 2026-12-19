@@ -15,5 +15,8 @@
     "lora-pro",
     "fiddlart",
     "prisma"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imgfx.dev/pricing"
+  }
 }

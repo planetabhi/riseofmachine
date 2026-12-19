@@ -15,5 +15,8 @@
     "image-to-image-maker",
     "comicsai",
     "wanai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://ghibliart.ai/pricing"
+  }
 }

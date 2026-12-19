@@ -15,5 +15,9 @@
     "mediapronet",
     "palmscanner-ai",
     "mee-manga-translator"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.hammerai.com/pricing",
+    "x": "https://x.com/HammerAIDotCom"
+  }
 }

@@ -15,5 +15,8 @@
     "manga-ai-translator",
     "transmonkey",
     "justdone-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://kdpbook.io/pricing"
+  }
 }

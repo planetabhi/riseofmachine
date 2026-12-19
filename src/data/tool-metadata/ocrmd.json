@@ -15,5 +15,10 @@
     "screenpipe",
     "orkas",
     "onetwo-resume"
-  ]
+  ],
+  "links": {
+    "pricing": "https://ocrmd.com/pricing",
+    "x": "https://x.com/ocrmddotcom",
+    "youtube": "https://www.youtube.com/@ocrmddotcom"
+  }
 }

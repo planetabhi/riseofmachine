@@ -15,5 +15,10 @@
     "markitdown",
     "nat-checker",
     "tensorblock-forge"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/cosine-ai",
+    "pricing": "https://cosine.sh/pricing",
+    "x": "https://x.com/CosineAI"
+  }
 }

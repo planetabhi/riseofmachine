@@ -15,5 +15,10 @@
     "flowla",
     "salestarget",
     "toffu"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/naoma-ai",
+    "pricing": "https://naoma.ai/pricing",
+    "x": "https://x.com/Naoma_AI"
+  }
 }

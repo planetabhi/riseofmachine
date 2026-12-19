@@ -15,5 +15,11 @@
     "lek",
     "pptdetector",
     "yahini"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/heyjasperai",
+    "pricing": "https://www.jasper.ai/pricing",
+    "x": "https://x.com/heyjasperai",
+    "youtube": "https://www.youtube.com/@JasperAI"
+  }
 }

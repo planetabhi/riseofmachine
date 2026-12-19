@@ -15,5 +15,10 @@
     "pptdetector",
     "quillbot",
     "yahini"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/remagineai",
+    "pricing": "https://remagineai.com/pricing",
+    "x": "https://x.com/remagineai"
+  }
 }

@@ -15,5 +15,8 @@
     "morphlogo",
     "designstripe",
     "wix-logo-maker"
-  ]
+  ],
+  "links": {
+    "pricing": "https://robloxguimaker.dev/pricing"
+  }
 }

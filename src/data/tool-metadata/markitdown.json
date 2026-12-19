@@ -15,5 +15,8 @@
     "nat-checker",
     "tensorblock-forge",
     "create-apidev"
-  ]
+  ],
+  "links": {
+    "pricing": "https://markitdown.tech/pricing"
+  }
 }

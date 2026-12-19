@@ -15,5 +15,10 @@
     "viralrot",
     "image-to-video",
     "vivago"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/fliki",
+    "pricing": "https://fliki.ai/pricing",
+    "x": "https://x.com/fliki_ai"
+  }
 }

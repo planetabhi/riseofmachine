@@ -15,5 +15,8 @@
     "pawmambo",
     "kungfu",
     "magiclight-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://video2prompt.io/pricing"
+  }
 }

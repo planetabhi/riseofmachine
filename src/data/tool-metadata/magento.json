@@ -15,5 +15,9 @@
     "proofwrite-ai",
     "manga-ai-translator",
     "transmonkey"
-  ]
+  ],
+  "links": {
+    "pricing": "https://writetext.ai/pricing",
+    "youtube": "https://www.youtube.com/@writetext-ai"
+  }
 }

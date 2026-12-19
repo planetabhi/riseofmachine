@@ -15,5 +15,8 @@
     "smythos",
     "zen-agents",
     "stringcom"
-  ]
+  ],
+  "links": {
+    "pricing": "https://cactal.ai/pricing"
+  }
 }

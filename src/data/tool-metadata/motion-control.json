@@ -15,5 +15,8 @@
     "canvasseed",
     "kleo",
     "cleanbleep"
-  ]
+  ],
+  "links": {
+    "pricing": "https://motioncontrol.app/pricing"
+  }
 }

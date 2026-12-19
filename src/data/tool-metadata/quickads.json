@@ -15,5 +15,9 @@
     "bulkpublish",
     "maeve-social",
     "ogimage"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/quickads-ai",
+    "pricing": "https://www.quickads.ai/pricing"
+  }
 }

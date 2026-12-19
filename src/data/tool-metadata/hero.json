@@ -15,5 +15,8 @@
     "dev-jobs",
     "google-translate",
     "runner-h-ai"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/hero_assistant"
+  }
 }

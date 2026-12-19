@@ -24,11 +24,6 @@
     "title": "The #1 AI Coloring Page Generator - BestColoringPages AI",
     "description": "Turn any photo or idea into printable coloring pages in seconds with our powerful AI. Free trial available, unlimited styles, instant download."
   },
-  "blimey": {
-    "slug": "blimey",
-    "title": "Blimey",
-    "description": "Blimey is an ai image generator where you can go from idea to reality in a minute. With full control over composition, colors and style."
-  },
   "brickcenter": {
     "slug": "brickcenter",
     "title": "AI Brick Generator – Create, Animate, and Explore Custom Brick Sets and Minifigures | BrickCenter",
@@ -38,12 +33,6 @@
     "slug": "bylo-ai",
     "title": "Free Online AI Image Generator & Photo Editor | Bylo AI",
     "description": "Bylo AI brings all the best AI models together. Generate and edit images with GPT-4o, Gemini Nano Banana, Flux AI, and more — all in one platform. Try free photo editing, AI filters, effects, and creative styles online."
-  },
-  "coloring-page": {
-    "slug": "coloring-page",
-    "title": "AI Coloring Page - Printable Coloring Pages Generator",
-    "description": "Create amazing coloring pages and turn text prompts and photos into printable AI coloring pages. The best AI coloring book generator for adults and kids.",
-    "ogImage": "https://aicolor.page/logo.png"
   },
   "colorpageai": {
     "slug": "colorpageai",
@@ -134,11 +123,6 @@
     "slug": "furryai",
     "title": "Furry AI Art Generator - Create Custom Furry Art Online | FurryAI",
     "description": "Discover FurryAI, the ultimate furry AI art generator. Create custom furry art effortlessly with our advanced AI technology. Perfect for all your furry artwork needs. Try it now and bring your furry characters to life!"
-  },
-  "gempix2": {
-    "slug": "gempix2",
-    "title": "Gempix2 - Free AI Image Generator | Create Images | AI Image Generator Powered by Nano Banana 2",
-    "description": "Transform your ideas into stunning pixel-perfect images with Gempix2's advanced AI technology. Create professional-quality images in seconds. Start free today."
   },
   "gencolorai": {
     "slug": "gencolorai",
@@ -1271,11 +1255,6 @@
     "title": "Flux 2 AI Image Generator - Text to Image, Multi Image Workflows | Flux.2",
     "description": "Flux ai image generator powered by Flux.2 delivers text to image, image editing, and multi image workflows. Flux 2 understands prompts, merges references, and produces consistent visuals with Flux.2 AI technology. Create faster with Flux 2 - supports batch reference and versatile styles."
   },
-  "graffiti": {
-    "slug": "graffiti",
-    "title": "AI Graffiti — AI graffiti generator for walls, merch & XR",
-    "description": "AI Graffiti turns prompts into mural-ready tags, throw-ups, motion loops and print packs for crews, agencies and festivals."
-  },
   "graffiti-generator": {
     "slug": "graffiti-generator",
     "title": "Free Graffiti Generator - Create Custom Graffiti Art Online",
@@ -2009,11 +1988,6 @@
     "title": "Viseal - Learn Languages Through Your Lens",
     "description": "Bring your unique journey into interactive conversations. Practice what truly matters to you."
   },
-  "websparks": {
-    "slug": "websparks",
-    "title": "Websparks AI - AI Software Engineer | Build Full Stack Apps with Natural Language",
-    "description": "Websparks is an advanced AI Software Engineer that builds full stack applications using natural language. Create web apps, mobile apps, and more with AI-powered development."
-  },
   "wiro-ai": {
     "slug": "wiro-ai",
     "title": "AI APIs for Developers: Image, Video, Audio, LLM - Wiro AI",
@@ -2517,10 +2491,6 @@
     "title": "Self-Serve Plans with Flexibility & Scalability - Veriff",
     "description": "Explore our Self-Serve plans for unmatched flexibility and scalability, perfect for growing your business at your own pace. Learn more with Veriff!"
   },
-  "aisthetic": {
-    "slug": "aisthetic",
-    "title": "r.ismakov"
-  },
   "bangs-hair": {
     "slug": "bangs-hair",
     "title": "AI Hairstyle Changer & Bangs Filter | Bangs Hair",
@@ -2606,11 +2576,6 @@
     "slug": "meshy",
     "title": "Meshy AI - The #1 AI 3D Model Generator",
     "description": "Create production-ready 3D models from text and images in seconds with our free AI 3D model generator. Perfect for 3D artists, game developers, and creators!"
-  },
-  "pinpoint-answer": {
-    "slug": "pinpoint-answer",
-    "title": "LinkedIn Pinpoint Daily Answers Today - Office Attendance & Inventory Solutions",
-    "description": "LinkedIn Pinpoint answer instantly! Get today's answer with detailed explanations. Perfect for office attendance tracking, inventory management, and daily puzzle solutions. Never break your streak again!"
   },
   "qmai": {
     "slug": "qmai",
@@ -2768,12 +2733,6 @@
     "title": "Delphi | Scale Your Insight. Stay Focused on What Matters.",
     "description": "Delphi turns your expertise into an always-on presence, so you can grow your reach, serve your audience, and lead with clarity, without burning out."
   },
-  "ferryapi": {
-    "slug": "ferryapi",
-    "title": "FerryAPI - Low-Cost OpenAI-Compatible AI API Gateway",
-    "description": "Low-cost OpenAI-compatible AI API gateway for global businesses. Use DeepSeek, Qwen, Kimi and MiMo for support, translation, summaries and automation.",
-    "ogImage": "https://www.ferryapi.io/logo.png"
-  },
   "flowpoint": {
     "slug": "flowpoint",
     "title": "Agentic Process Builder for Website Intelligence - Flowpoint",
@@ -2879,11 +2838,6 @@
     "slug": "resolveai",
     "title": "AI Chatbot with your data - ResolveAI - AI Chatbot for your business by ResolveAI",
     "description": "Easily connect your website pages, documents and other data resources to train a 24/7 custom AI ChatGPT for your business. No coding required."
-  },
-  "run-llm": {
-    "slug": "run-llm",
-    "title": "AI SRE | Accelerate Incident Resolution | RunLLM",
-    "description": "The AI SRE for mission-critical systems that delivers transparent investigations, evidence-backed root cause analysis, and continuous runbook improvement."
   },
   "sarvam": {
     "slug": "sarvam",
@@ -3840,12 +3794,6 @@
     "title": "Autotab",
     "description": "General AI agent that learns and works like a human."
   },
-  "bank-statement-converter": {
-    "slug": "bank-statement-converter",
-    "title": "Bank Statement Converter – PDF to Excel & CSV",
-    "description": "Convert one or up to 100 bank statement PDFs and images to Excel, CSV, or JSON. Download individual files, a ZIP, or merged exports.",
-    "ogImage": "https://bank-statement-converter.online/og.png"
-  },
   "bankingnewsai": {
     "slug": "bankingnewsai",
     "title": "BankingNewsAI — Daily AI Brief for Banking Executives",
@@ -4031,11 +3979,6 @@
     "title": "IntelliBar - AI assistant for Mac.",
     "description": "IntelliBar is a beautiful ChatGPT client designed to get things done."
   },
-  "jigso": {
-    "slug": "jigso",
-    "title": "An Augmented System of Record for Enterprise",
-    "description": "An augmented system of record for all your work apps that allows teams to research, find, report on or monitor anything. Create custom agents for any task."
-  },
   "jobbuddy": {
     "slug": "jobbuddy",
     "title": "Jobright: Your AI Job Search Copilot",
@@ -4155,11 +4098,6 @@
     "slug": "notion",
     "title": "The AI workspace that works for you. | Notion",
     "description": "Build custom agents, search across all your apps, and automate busywork. The AI workspace where teams get more done, faster."
-  },
-  "noty": {
-    "slug": "noty",
-    "title": "Noty.ai - Meeting AI Assistant getting work done",
-    "description": "Noty.ai is a Meeting AI assistant that creates, tracks and pushes work-related to-dos. Unlock 2 extra hours daily and make communication 100% actionable. Start for free!"
   },
   "novastart": {
     "slug": "novastart",
@@ -4343,10 +4281,6 @@
     "slug": "thinkfill",
     "title": "Thinkfill AI - Find Your Perfect AI Vendor",
     "description": "Cut through the AI chaos. We find, vet, and compare the best AI vendors for your exact needs. Get your Top 3 vetted recommendations in 10 days."
-  },
-  "timeos": {
-    "slug": "timeos",
-    "title": "timeOS"
   },
   "tivrin": {
     "slug": "tivrin",
@@ -4548,11 +4482,6 @@
     "title": "Consensus: AI for Research",
     "description": "Consensus is an AI academic search engine for peer-reviewed literature—your research OS for finding, organizing, and analyzing science 10x faster.",
     "ogImage": "https://consensus.app/images/og-default.png"
-  },
-  "datviz": {
-    "slug": "datviz",
-    "title": "DatViz AI – Advanced Data Visualization & Analytics",
-    "description": "DatViz AI transforms raw data into compelling visual stories with advanced analytics and interactive visualizations."
   },
   "dc-hub": {
     "slug": "dc-hub",
@@ -5294,12 +5223,6 @@
     "slug": "libretto",
     "title": "Libretto | Podcast recording & editing in your browser."
   },
-  "lip-sync": {
-    "slug": "lip-sync",
-    "title": "LipSync AI | Free AI Lip Sync Video Generator",
-    "description": "LipSync AI lets you turn a portrait image, source video, or multi-speaker scene into natural talking video with realistic AI lip sync, prompt control.",
-    "ogImage": "https://lip-sync.pro/logo.png"
-  },
   "liveswapai": {
     "slug": "liveswapai",
     "title": "Live Face Swap for OBS, Discord & Zoom (No GPU) | LiveSwapAI",
@@ -5481,12 +5404,6 @@
     "title": "Seedance 2 AI Video Generator By ByteDance",
     "description": "Seedance 2 is a multimodal AI video generator. Combine text, image, video, and audio references in one workflow for controllable generation, smooth shot continuation, and faster editing iterations.",
     "ogImage": "https://tryseedance2.com/preview.png"
-  },
-  "seedance-now": {
-    "slug": "seedance-now",
-    "title": "Seedance Now — Seedance AI Video & Image Generator",
-    "description": "Create videos and images with Seedance, Kling and GPT Image 2. Explore examples, confirm credit quotes and manage generated media in your private workspace.",
-    "ogImage": "https://seedancenow.com/og/9d8a0ccd39450562.png"
   },
   "seedance-ai-video-generator": {
     "slug": "seedance-ai-video-generator",

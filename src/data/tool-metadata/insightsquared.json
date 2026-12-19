@@ -15,5 +15,9 @@
     "conduit",
     "salestarget",
     "receiptor"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/insightsquared",
+    "x": "https://x.com/insightsquared"
+  }
 }

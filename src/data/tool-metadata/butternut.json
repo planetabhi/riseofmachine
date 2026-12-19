@@ -15,5 +15,10 @@
     "make-song-ai",
     "musikso",
     "song-lyrics-review"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/butternut-ai",
+    "pricing": "https://www.butternut.ai/pricing",
+    "x": "https://x.com/ButternutAI"
+  }
 }

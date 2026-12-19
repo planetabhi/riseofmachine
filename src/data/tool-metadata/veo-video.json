@@ -15,5 +15,8 @@
     "haiper-ai-video-generator",
     "openseedance",
     "wan-22-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://veo-video.org/pricing"
+  }
 }

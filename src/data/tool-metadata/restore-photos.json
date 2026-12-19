@@ -15,5 +15,8 @@
     "add-person-to-photo",
     "travel-photos",
     "befunky"
-  ]
+  ],
+  "links": {
+    "x": "https://x.com/nutlope"
+  }
 }

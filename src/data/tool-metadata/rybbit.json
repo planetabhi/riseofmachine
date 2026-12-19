@@ -15,5 +15,9 @@
     "ollama-desktop-app",
     "axflow",
     "rysana"
-  ]
+  ],
+  "links": {
+    "pricing": "https://rybbit.com/pricing",
+    "x": "https://x.com/yang_frog"
+  }
 }

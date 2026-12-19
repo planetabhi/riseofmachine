@@ -15,5 +15,8 @@
     "image-to-prompt",
     "fastimage",
     "banana-ai-1"
-  ]
+  ],
+  "links": {
+    "pricing": "https://anyimg.ai/pricing"
+  }
 }

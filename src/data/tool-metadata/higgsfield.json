@@ -15,5 +15,11 @@
     "saree-generator",
     "looksky",
     "uwear"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/higgsfield",
+    "pricing": "https://higgsfield.ai/pricing",
+    "x": "https://x.com/higgsfield",
+    "youtube": "https://www.youtube.com/@HiggsfieldAI"
+  }
 }

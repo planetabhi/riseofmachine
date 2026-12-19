@@ -15,5 +15,11 @@
     "bulkpublish",
     "social-hub",
     "authorscale"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/maevesocial",
+    "pricing": "https://maevesocial.com/pricing",
+    "x": "https://x.com/maeve_social",
+    "youtube": "https://www.youtube.com/@Maevesocial"
+  }
 }

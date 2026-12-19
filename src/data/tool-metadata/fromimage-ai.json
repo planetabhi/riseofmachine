@@ -15,5 +15,8 @@
     "beardstyles",
     "ai-magic-eraser",
     "sellerpic"
-  ]
+  ],
+  "links": {
+    "pricing": "https://fromimage.ai/pricing"
+  }
 }

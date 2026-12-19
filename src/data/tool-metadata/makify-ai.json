@@ -15,5 +15,10 @@
     "banana-ai-1",
     "picrafts",
     "ptool"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/makify-ai",
+    "pricing": "https://makifyai.com/pricing",
+    "youtube": "https://www.youtube.com/@MakifyAI_com"
+  }
 }

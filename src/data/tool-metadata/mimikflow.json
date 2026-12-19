@@ -15,5 +15,8 @@
     "salestarget",
     "electe",
     "lead-scorer"
-  ]
+  ],
+  "links": {
+    "pricing": "https://mimikflow.com/pricing"
+  }
 }

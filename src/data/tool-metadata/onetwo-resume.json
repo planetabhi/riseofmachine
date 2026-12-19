@@ -15,5 +15,9 @@
     "novastart",
     "neverapply",
     "screenpipe"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/onetworesume",
+    "pricing": "https://www.onetworesume.com/pricing"
+  }
 }

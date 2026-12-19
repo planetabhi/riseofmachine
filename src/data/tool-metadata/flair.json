@@ -15,5 +15,11 @@
     "shape-of-ai",
     "uizard",
     "lovspark-ai"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/tryflairai",
+    "pricing": "https://flair.ai/pricing",
+    "x": "https://x.com/flairAI_",
+    "youtube": "https://www.youtube.com/@flairAI_"
+  }
 }

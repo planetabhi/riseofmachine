@@ -15,5 +15,8 @@
     "audio-transcriber-ai",
     "voqusa",
     "kyutai-tts"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.sonicker.com/pricing"
+  }
 }

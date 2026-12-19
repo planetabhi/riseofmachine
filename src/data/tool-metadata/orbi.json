@@ -15,5 +15,8 @@
     "builderio",
     "cody-by-sourcegraph",
     "developer-pal"
-  ]
+  ],
+  "links": {
+    "youtube": "https://www.youtube.com/@orbibuild"
+  }
 }

@@ -15,5 +15,10 @@
     "carejobs-career-tools",
     "imagineyourbook",
     "kdpbookio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/daydrm-ai",
+    "pricing": "https://www.daydrm.ai/pricing",
+    "youtube": "https://www.youtube.com/@daydrmai"
+  }
 }

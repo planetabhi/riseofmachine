@@ -15,5 +15,8 @@
     "docsfold",
     "postli",
     "surudo-search"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.ocoya.com/pricing"
+  }
 }

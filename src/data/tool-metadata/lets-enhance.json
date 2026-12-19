@@ -15,5 +15,11 @@
     "removebackgroundme",
     "saypix",
     "age-filter"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/letsenhance",
+    "pricing": "https://letsenhance.io/pricing",
+    "x": "https://x.com/letsenhance_io",
+    "youtube": "https://www.youtube.com/@lets.enhance"
+  }
 }

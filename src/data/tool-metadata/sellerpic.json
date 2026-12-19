@@ -15,5 +15,11 @@
     "add-person-to-photo",
     "befunky",
     "magic-eraser"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/sellerpic",
+    "pricing": "https://www.sellerpic.ai/pricing",
+    "x": "https://x.com/sellerpicai",
+    "youtube": "https://www.youtube.com/@Sellerpic"
+  }
 }

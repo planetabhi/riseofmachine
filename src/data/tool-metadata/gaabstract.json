@@ -15,5 +15,8 @@
     "capgo-ai",
     "consensus",
     "wokelo"
-  ]
+  ],
+  "links": {
+    "pricing": "https://gaabstract.com/pricing"
+  }
 }

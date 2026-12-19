@@ -15,5 +15,8 @@
     "stockimg",
     "imgnai",
     "imgdesk"
-  ]
+  ],
+  "links": {
+    "pricing": "https://image2ai.cloud/pricing"
+  }
 }

@@ -15,5 +15,10 @@
     "mediapronet",
     "palmscanner-ai",
     "mee-manga-translator"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/speedvitals",
+    "pricing": "https://speedvitals.com/pricing",
+    "x": "https://x.com/speedvitals"
+  }
 }

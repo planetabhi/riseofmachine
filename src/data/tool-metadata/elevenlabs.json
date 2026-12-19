@@ -15,5 +15,9 @@
     "voicemod",
     "openwispr",
     "unreal-speech"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/elevenlabsio",
+    "pricing": "https://elevenlabs.io/pricing"
+  }
 }

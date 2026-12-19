@@ -15,5 +15,11 @@
     "screenpipe",
     "orkas",
     "onetwo-resume"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/reclaim-ai",
+    "pricing": "https://reclaim.ai/pricing",
+    "x": "https://x.com/reclaimai",
+    "youtube": "https://www.youtube.com/@reclaimai"
+  }
 }

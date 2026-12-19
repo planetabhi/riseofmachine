@@ -15,5 +15,9 @@
     "lead-scorer",
     "mimikflow",
     "genaya"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/socialintents",
+    "x": "https://x.com/socialintents"
+  }
 }

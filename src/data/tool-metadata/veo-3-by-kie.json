@@ -15,5 +15,8 @@
     "grok-video-generator",
     "voe-ai",
     "wan-22-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://kie.ai/pricing"
+  }
 }

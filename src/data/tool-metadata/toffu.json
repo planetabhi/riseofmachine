@@ -15,5 +15,8 @@
     "ellie",
     "superai",
     "conduit"
-  ]
+  ],
+  "links": {
+    "pricing": "https://toffu.ai/pricing"
+  }
 }
