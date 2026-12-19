@@ -8,12 +8,12 @@
   "slug": "wondercraft",
   "related": [
     "goose-pod",
+    "anyscript",
+    "texttranscript",
+    "fullcastbook",
     "scribvoice",
     "transcribe-video-to-the-text",
     "remove-audio",
-    "audjust-ai",
-    "cleanaudio-ai",
-    "mp3-to-text",
-    "monologue"
+    "audjust-ai"
   ]
 }

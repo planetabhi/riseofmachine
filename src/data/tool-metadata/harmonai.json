@@ -12,8 +12,8 @@
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio",
+    "sound-tools",
     "scribvoice",
-    "blogaudio",
-    "remove-audio"
+    "blogaudio"
   ]
 }

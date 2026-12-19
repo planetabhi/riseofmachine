@@ -136,6 +136,14 @@
     "slug": "dust"
   },
   {
+    "title": "ELECTE",
+    "body": "AI financial forecasting for growing companies.",
+    "tag": "Not available",
+    "url": "https://www.electe.net/?ref=riseofmachine.com",
+    "date-added": "2026-12-18",
+    "slug": "electe"
+  },
+  {
     "title": "Ellie",
     "body": "Your AI email assistant.",
     "url": "https://ellie.ai/?ref=riseofmachine.com",
@@ -248,6 +256,14 @@
     "slug": "kommunicate"
   },
   {
+    "title": "Lead Scorer",
+    "body": "B2B acquisition from your AI agent.",
+    "tag": "Freemium",
+    "url": "https://lead-scorer.com/mcp-server?ref=riseofmachine.com",
+    "date-added": "2026-12-13",
+    "slug": "lead-scorer"
+  },
+  {
     "title": "Lindy",
     "body": "AI employee.",
     "tag": "Beta",
@@ -280,20 +296,20 @@
     "slug": "mendable"
   },
   {
+    "title": "MimikFlow",
+    "body": "AI SDR that books sales meetings.",
+    "tag": "From €97/mo",
+    "url": "https://mimikflow.com?ref=riseofmachine.com",
+    "date-added": "2026-12-04",
+    "slug": "mimikflow"
+  },
+  {
     "title": "Multimodal",
     "body": "AI agents to automate workflows.",
     "tag": "Freemium",
     "url": "https://www.multimodal.dev/?ref=riseofmachine.com",
     "date-added": "2024-03-23",
     "slug": "multimodal"
-  },
-  {
-    "title": "Mutual",
-    "body": "Customer service with AI.",
-    "tag": "Freemium",
-    "url": "https://mutual.info/?ref=riseofmachine.com",
-    "date-added": "2023-12-30",
-    "slug": "mutual"
   },
   {
     "title": "My AskAI",

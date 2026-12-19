@@ -13,7 +13,7 @@
     "cleanaudio-ai",
     "audio-muse",
     "mix-audio",
-    "transcribe-video-to-the-text",
-    "remove-audio"
+    "anyscript",
+    "transcribe-video-to-the-text"
   ]
 }

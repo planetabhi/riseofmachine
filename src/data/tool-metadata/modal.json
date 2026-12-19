@@ -8,12 +8,12 @@
   "slug": "modal",
   "related": [
     "replicate",
-    "run-llm",
     "artificialwatch",
     "sarvam",
     "gptgeminigrokai",
     "coderplan",
-    "ferryapi",
-    "chatgpt"
+    "chatgpt",
+    "deepseek",
+    "potpie-aipotpie"
   ]
 }

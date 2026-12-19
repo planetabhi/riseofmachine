@@ -10,10 +10,10 @@
     "nanonets",
     "scale-ai",
     "nuclia",
+    "electe",
+    "lead-scorer",
+    "mimikflow",
     "genaya",
-    "corpusiq",
-    "deedspring",
-    "naoma-ai",
-    "raykolabs"
+    "corpusiq"
   ]
 }

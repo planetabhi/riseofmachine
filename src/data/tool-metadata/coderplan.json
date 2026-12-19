@@ -11,9 +11,9 @@
     "uberllm",
     "artificialwatch",
     "gptgeminigrokai",
-    "ferryapi",
     "chatgpt",
     "deepseek",
-    "potpie-aipotpie"
+    "potpie-aipotpie",
+    "agents-by-athena"
   ]
 }

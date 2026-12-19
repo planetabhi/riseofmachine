@@ -1,5 +1,13 @@
 [
   {
+    "title": "AeoNut",
+    "body": "Tracks brand visibility across AI answers.",
+    "tag": "Freemium",
+    "url": "https://aeonut.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "aeonut"
+  },
+  {
     "title": "AltoRank",
     "body": "Open-source SEO content software that drafts sourced articles.",
     "tag": "Freemium",
@@ -150,6 +158,14 @@
     "tag": "Contact for pricing",
     "date-added": "2025-07-31",
     "slug": "snoika"
+  },
+  {
+    "title": "Sprites",
+    "body": "AI marketing agent for ads, SEO.",
+    "tag": "Paid",
+    "url": "https://www.sprites.ai?ref=riseofmachine.com",
+    "date-added": "2026-12-04",
+    "slug": "sprites"
   },
   {
     "title": "TDK",

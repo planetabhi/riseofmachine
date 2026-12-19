@@ -7,10 +7,10 @@
   "date-added": "2026-04-17",
   "slug": "not-human-search",
   "related": [
-    "agent-qa",
     "cosine",
     "teachable-machine",
     "artigram",
+    "inola",
     "fork",
     "sqlmate",
     "markitdown",

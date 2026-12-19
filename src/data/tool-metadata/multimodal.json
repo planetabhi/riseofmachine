@@ -11,9 +11,9 @@
     "chat-agents",
     "normal",
     "salestarget",
+    "lead-scorer",
     "corpusiq",
     "naoma-ai",
-    "ellie",
-    "superai"
+    "ellie"
   ]
 }

@@ -12,8 +12,8 @@
     "giga-ml",
     "sid",
     "langchain",
-    "run-llm",
     "helicone",
-    "ferryapi"
+    "imagera-llm-api",
+    "kunavo"
   ]
 }

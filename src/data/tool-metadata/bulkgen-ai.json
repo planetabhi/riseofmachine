@@ -7,13 +7,13 @@
   "date-added": "2026-01-22",
   "slug": "bulkgen-ai",
   "related": [
+    "flux-3",
     "image-to-image",
     "graficai",
+    "pictcraft",
     "magnific",
     "removebackgroundme",
     "imagine2",
-    "ai-image-combiner",
-    "blur-background",
-    "image-describer"
+    "ai-image-combiner"
   ]
 }

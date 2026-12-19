@@ -10,10 +10,10 @@
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
-    "ferryapi",
     "chatgpt",
     "deepseek",
     "potpie-aipotpie",
-    "agents-by-athena"
+    "agents-by-athena",
+    "character"
   ]
 }

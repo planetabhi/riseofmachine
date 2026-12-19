@@ -8,12 +8,12 @@
   "slug": "helicone",
   "related": [
     "giga-ml",
-    "run-llm",
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
-    "ferryapi",
     "chatgpt",
-    "deepseek"
+    "deepseek",
+    "potpie-aipotpie",
+    "agents-by-athena"
   ]
 }

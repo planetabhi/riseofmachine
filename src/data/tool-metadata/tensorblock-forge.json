@@ -7,13 +7,13 @@
   "date-added": "2025-07-07",
   "slug": "tensorblock-forge",
   "related": [
+    "inola",
     "teachable-machine",
     "create-apidev",
     "x-note-writer-api",
     "poe-api",
     "fork",
     "artigram",
-    "agent-qa",
     "sqlmate"
   ]
 }

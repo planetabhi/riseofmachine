@@ -8,12 +8,12 @@
   "slug": "image-generator-nsfw",
   "related": [
     "image-to-3d-ai",
-    "gempix2",
     "image-to-image-maker",
     "designer",
     "picture-generator",
     "ghibli-art-ai",
     "ptool",
-    "comicsai"
+    "comicsai",
+    "wanai"
   ]
 }

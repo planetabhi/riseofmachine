@@ -8,6 +8,14 @@
     "slug": "altered"
   },
   {
+    "title": "AnyScript",
+    "body": "Video transcripts, translation, and analysis.",
+    "tag": "Freemium",
+    "url": "https://anyscript.app/?ref=riseofmachine.com",
+    "date-added": "2026-12-12",
+    "slug": "anyscript"
+  },
+  {
     "title": "Audio Muse",
     "body": "Online audio tools with AI music generation.",
     "tag": "Freemium",
@@ -110,6 +118,14 @@
     "url": "https://www.f5tts.net/?ref=riseofmachine.com",
     "date-added": "2024-12-13",
     "slug": "f5-tts"
+  },
+  {
+    "title": "FullCastBook",
+    "body": "Full-cast audiobook generation with distinct voices.",
+    "tag": "Freemium",
+    "url": "https://fullcastbook.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-02",
+    "slug": "fullcastbook"
   },
   {
     "title": "Goose Pod",
@@ -288,6 +304,14 @@
     "slug": "sonicker"
   },
   {
+    "title": "Sound Tools",
+    "body": "Browser-based audio editing and conversion tools.",
+    "tag": "Free",
+    "url": "https://soundtools.app/?ref=riseofmachine.com",
+    "date-added": "2026-12-02",
+    "slug": "sound-tools"
+  },
+  {
     "title": "SpeechLab",
     "body": "AI dubbing.",
     "tag": "Freemium",
@@ -302,6 +326,14 @@
     "url": "https://synclabs.so/?ref=riseofmachine.com",
     "date-added": "2023-12-29",
     "slug": "sync"
+  },
+  {
+    "title": "TextTranscript",
+    "body": "Instagram Reels and videos to transcripts.",
+    "tag": "Freemium",
+    "url": "https://texttranscript.com/?utm_source=riseofmachine_com&utm_medium=directory&utm_campaign=backlinks_202612&ref=riseofmachine.com",
+    "date-added": "2026-12-05",
+    "slug": "texttranscript"
   },
   {
     "title": "Transcribe Video: To The Text",

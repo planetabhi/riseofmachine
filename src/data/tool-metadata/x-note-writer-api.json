@@ -9,9 +9,9 @@
   "related": [
     "tensorblock-forge",
     "create-apidev",
+    "inola",
     "fork",
     "artigram",
-    "agent-qa",
     "sqlmate",
     "markitdown",
     "not-human-search"

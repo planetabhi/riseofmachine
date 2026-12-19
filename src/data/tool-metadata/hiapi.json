@@ -7,13 +7,13 @@
   "date-added": "2026-10-20",
   "slug": "hiapi",
   "related": [
+    "beiluo-api",
     "callmemcp",
     "capmonster-cloud",
     "blaze-sql",
     "router",
     "wiro-ai",
     "aigocode",
-    "poe-api",
-    "rysana"
+    "poe-api"
   ]
 }

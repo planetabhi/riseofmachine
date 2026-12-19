@@ -56,6 +56,14 @@
     "slug": "jen"
   },
   {
+    "title": "LocalSong AI",
+    "body": "Turns lyrics or humming into songs.",
+    "tag": "Free",
+    "url": "https://localsongai.com?ref=riseofmachine.com",
+    "date-added": "2026-12-18",
+    "slug": "localsong-ai"
+  },
+  {
     "title": "LRC Generator",
     "body": "Creates editable synchronized lyrics from audio.",
     "tag": "Freemium",
@@ -176,6 +184,14 @@
     "slug": "songburst"
   },
   {
+    "title": "Songella",
+    "body": "Custom songs with lyrics from descriptions.",
+    "tag": "Paid",
+    "url": "https://songella.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-15",
+    "slug": "songella"
+  },
+  {
     "title": "Soundraw",
     "body": "AI-generated, customizable royalty-free music.",
     "tag": "Freemium",
@@ -222,6 +238,14 @@
     "url": "https://terastudio.co/?ref=riseofmachine.com",
     "date-added": "2026-10-30",
     "slug": "tera-studio"
+  },
+  {
+    "title": "TinyMusic",
+    "body": "AI music generator with AI vocals.",
+    "tag": "Freemium",
+    "url": "https://tinymusic.ai/?ref=riseofmachine.com",
+    "date-added": "2026-12-15",
+    "slug": "tinymusic"
   },
   {
     "title": "ToMusic",

@@ -8,12 +8,12 @@
   "slug": "chub",
   "related": [
     "rolechar",
+    "framesprite",
     "ai-game-makers",
     "sprite-sheet-tool",
     "scanchess",
     "sprite-maker",
     "game-generator",
-    "meshy",
-    "pinpoint-answer"
+    "meshy"
   ]
 }

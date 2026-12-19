@@ -12,8 +12,8 @@
     "image-to-video",
     "vivago",
     "decohere",
+    "ombak",
     "video-to-video-ai",
-    "grok-video-maker",
-    "happyhorse"
+    "grok-video-maker"
   ]
 }

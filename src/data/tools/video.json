@@ -1,5 +1,13 @@
 [
   {
+    "title": "aiMakeVideo",
+    "body": "Photo templates and AI video generator.",
+    "tag": "From $9.90",
+    "url": "https://aimakevideo.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-01",
+    "slug": "aimakevideo"
+  },
+  {
     "title": "Anam",
     "body": "Real-time AI avatars that talk",
     "tag": "Freemium",
@@ -22,6 +30,14 @@
     "url": "https://animate-image.ai/?ref=riseofmachine.com",
     "date-added": "2026-03-19",
     "slug": "animate-image-ai"
+  },
+  {
+    "title": "Aura Flex AI Video Generator",
+    "body": "Portrait photo to trend video clips.",
+    "tag": "Not available",
+    "url": "https://auraflexvideo.org/?ref=riseofmachine.com",
+    "date-added": "2026-12-03",
+    "slug": "aura-flex-ai-video-generator"
   },
   {
     "title": "Autopilot Shorts",
@@ -56,12 +72,28 @@
     "slug": "burncaps"
   },
   {
+    "title": "CanvasSeed",
+    "body": "Browser-based Veo 3 video generator.",
+    "tag": "Freemium",
+    "url": "https://canvasseed.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-12",
+    "slug": "canvasseed"
+  },
+  {
     "title": "CapCut",
     "body": "Advanced video editing with AI features & effects.",
     "tag": "Freemium",
     "url": "https://www.capcut.com/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "capcut"
+  },
+  {
+    "title": "CleanBleep",
+    "body": "Censors profanity in video and audio.",
+    "tag": "Freemium",
+    "url": "https://www.cleanbleep.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-01",
+    "slug": "cleanbleep"
   },
   {
     "title": "ClipMake AI",
@@ -232,6 +264,14 @@
     "slug": "gemini-omni-ai"
   },
   {
+    "title": "Genjutsu AI",
+    "body": "Browser-based AI video character swap editor.",
+    "tag": "Freemium",
+    "url": "https://genjutsuai.dev/?ref=riseofmachine.com",
+    "date-added": "2026-12-15",
+    "slug": "genjutsu-ai"
+  },
+  {
     "title": "Genjutsu AI Video Editor",
     "body": "Replace video characters using reference images.",
     "tag": "From $14.50/mo",
@@ -262,6 +302,14 @@
     "tag": "Freemium",
     "date-added": "2025-10-22",
     "slug": "google-veo"
+  },
+  {
+    "title": "Green Screen Remover",
+    "body": "Remove green screen backgrounds from videos.",
+    "tag": "Not available",
+    "url": "https://zapmatte.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-07",
+    "slug": "green-screen-remover"
   },
   {
     "title": "Grok Video Generator",
@@ -310,6 +358,14 @@
     "url": "https://www.heygen.com/?ref=riseofmachine.com",
     "date-added": "2023-12-24",
     "slug": "heygen"
+  },
+  {
+    "title": "Higgsfield Genjutsu",
+    "body": "Recast videos using AI motion transfer.",
+    "tag": "From $19/mo",
+    "url": "https://higgsfieldgenjutsu.lol/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "higgsfield-genjutsu"
   },
   {
     "title": "Hoox",
@@ -392,6 +448,14 @@
     "slug": "kite"
   },
   {
+    "title": "Kleo",
+    "body": "Chat-based AI video and image studio.",
+    "tag": "Freemium",
+    "url": "https://kleooai.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-08",
+    "slug": "kleo"
+  },
+  {
     "title": "Kling 3.0",
     "body": "AI director-level cinematic video generator.",
     "tag": "Freemium",
@@ -432,12 +496,20 @@
     "slug": "libretto"
   },
   {
-    "title": "Lip Sync",
-    "body": "Turn portraits into talking videos",
+    "title": "LiveSwapAI",
+    "body": "Real-time face swap for webcam streams.",
     "tag": "Freemium",
-    "url": "https://lip-sync.pro?ref=riseofmachine.com",
-    "date-added": "2026-05-18",
-    "slug": "lip-sync"
+    "url": "https://liveswapai.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-18",
+    "slug": "liveswapai"
+  },
+  {
+    "title": "LobbyClip",
+    "body": "Creates hotel lobby videos from photos.",
+    "tag": "Paid",
+    "url": "https://www.lobbyclip.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-17",
+    "slug": "lobbyclip"
   },
   {
     "title": "LTX2",
@@ -480,6 +552,14 @@
     "slug": "magiclight-ai"
   },
   {
+    "title": "MICT",
+    "body": "Generates videos from prompts or images.",
+    "tag": "From $15/mo",
+    "url": "https://mict.io/?ref=riseofmachine.com",
+    "date-added": "2026-12-09",
+    "slug": "mict"
+  },
+  {
     "title": "Moonvalley",
     "body": "Text-to-video generative AI model.",
     "tag": "Beta",
@@ -518,6 +598,14 @@
     "url": "https://www.neuralframes.com/?ref=riseofmachine.com",
     "date-added": "2023-12-31",
     "slug": "neural-frames"
+  },
+  {
+    "title": "Ombak",
+    "body": "AI video and image generator.",
+    "tag": "Not available",
+    "url": "https://ombak.ai/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "ombak"
   },
   {
     "title": "Omni Flash Video",
@@ -704,14 +792,6 @@
     "slug": "seedance-2-ai-video-generator"
   },
   {
-    "title": "Seedance Now",
-    "body": "Multi-model text and image to video.",
-    "tag": "Freemium",
-    "url": "https://seedancenow.com?ref=riseofmachine.com",
-    "date-added": "2026-11-03",
-    "slug": "seedance-now"
-  },
-  {
     "title": "Seedance Video",
     "body": "Free-to-try browser AI video generator.",
     "tag": "Freemium",
@@ -744,6 +824,14 @@
     "slug": "shortshort"
   },
   {
+    "title": "SnapGen AI",
+    "body": "Prompt-driven AI video generation tool.",
+    "tag": "From $10/mo",
+    "url": "https://snapgenai.lol/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "snapgen-ai"
+  },
+  {
     "title": "Soda Video ai",
     "body": "Text to video generator.",
     "tag": "Free",
@@ -760,6 +848,14 @@
     "slug": "sora-2"
   },
   {
+    "title": "SpokesX",
+    "body": "AI spokesperson video and marketing workspace.",
+    "tag": "From $49/mo",
+    "url": "https://www.spokesx.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-16",
+    "slug": "spokesx"
+  },
+  {
     "title": "Step Video T2V",
     "body": "Transforms text into high-quality videos.",
     "tag": "Freemium",
@@ -774,6 +870,14 @@
     "url": "https://stivio.ai?ref=riseofmachine.com",
     "date-added": "2026-09-17",
     "slug": "stivio"
+  },
+  {
+    "title": "STUDIOS by DeepBrain AI",
+    "body": "AI avatar video generator with dubbing.",
+    "tag": "Freemium",
+    "url": "https://www.aistudios.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-16",
+    "slug": "studios-by-deepbrain-ai"
   },
   {
     "title": "Summarize",
@@ -950,6 +1054,14 @@
     "url": "https://vidmix.ai?ref=riseofmachine.com",
     "date-added": "2025-12-28",
     "slug": "vidmix"
+  },
+  {
+    "title": "Vidmoat",
+    "body": "Hosted AI video editor, chat-driven.",
+    "tag": "Freemium",
+    "url": "https://www.vidmoat.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-14",
+    "slug": "vidmoat"
   },
   {
     "title": "Vidney",

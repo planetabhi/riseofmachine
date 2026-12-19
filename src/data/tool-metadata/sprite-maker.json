@@ -8,12 +8,12 @@
   "slug": "sprite-maker",
   "related": [
     "ai-game-makers",
+    "framesprite",
     "sprite-sheet-tool",
     "scanchess",
     "rolechar",
     "game-generator",
     "chub",
-    "meshy",
-    "pinpoint-answer"
+    "meshy"
   ]
 }

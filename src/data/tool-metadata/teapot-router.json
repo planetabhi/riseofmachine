@@ -7,13 +7,13 @@
   "date-added": "2026-11-07",
   "slug": "teapot-router",
   "related": [
+    "kunavo",
     "gpt4o",
-    "ferryapi",
     "chat100",
+    "atlara",
+    "whizi",
     "imagera-llm-api",
     "uberllm",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "coderplan"
+    "artificialwatch"
   ]
 }

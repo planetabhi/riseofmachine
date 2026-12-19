@@ -13,7 +13,7 @@
     "zen-agents",
     "buildship",
     "amazon-sagemaker",
-    "scalekit",
-    "router"
+    "keenable",
+    "super-agent"
   ]
 }

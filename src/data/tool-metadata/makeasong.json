@@ -8,12 +8,12 @@
   "slug": "makeasong",
   "related": [
     "words-into-music",
+    "tinymusic",
     "lyrics-to-song",
     "audiostrip",
     "no-stairs-please",
     "tera-studio",
     "lrc-generator",
-    "image-to-music-ai",
-    "musegen"
+    "image-to-music-ai"
   ]
 }

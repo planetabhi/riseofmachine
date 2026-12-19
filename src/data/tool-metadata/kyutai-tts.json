@@ -9,11 +9,11 @@
   "related": [
     "f5-tts",
     "audio-transcriber-ai",
+    "sound-tools",
     "voqusa",
     "sonicker",
     "nicevoice",
     "eleven-ai",
-    "dubbing-ai",
-    "voicetype"
+    "dubbing-ai"
   ]
 }

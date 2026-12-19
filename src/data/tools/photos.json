@@ -272,6 +272,14 @@
     "slug": "fast-image-ai-1"
   },
   {
+    "title": "Flux 3",
+    "body": "AI image and video generator.",
+    "tag": "Freemium",
+    "url": "https://flux3-ai.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-17",
+    "slug": "flux-3"
+  },
+  {
     "title": "Flux AI",
     "body": "Create & edit images with AI that gets context.",
     "tag": "Freemium",
@@ -310,6 +318,14 @@
     "url": "https://freemaker.net?ref=riseofmachine.com",
     "date-added": "2026-09-28",
     "slug": "freemaker-ai"
+  },
+  {
+    "title": "FreeUpscaler",
+    "body": "Upscale images and videos locally.",
+    "tag": "Free",
+    "url": "https://freeupscaler.app/?ref=riseofmachine.com",
+    "date-added": "2026-12-03",
+    "slug": "freeupscaler"
   },
   {
     "title": "FromImage AI",
@@ -382,6 +398,14 @@
     "url": "https://www.headshotphoto.io/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "headshot-photo"
+  },
+  {
+    "title": "Holiday Portraits",
+    "body": "Christmas family photos from separate snapshots.",
+    "tag": "From $9 one-time",
+    "url": "https://aiholidayportraits.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-01",
+    "slug": "holiday-portraits"
   },
   {
     "title": "iLook",
@@ -638,6 +662,14 @@
     "url": "https://picsart.com/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "picsart"
+  },
+  {
+    "title": "PictCraft",
+    "body": "Free image-to-image AI photo editor.",
+    "tag": "Freemium",
+    "url": "https://pictcraft.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-01",
+    "slug": "pictcraft"
   },
   {
     "title": "Pixelfox Objects Remover",

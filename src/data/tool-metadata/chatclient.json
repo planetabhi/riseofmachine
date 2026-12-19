@@ -8,12 +8,12 @@
   "slug": "chatclient",
   "related": [
     "chat-whisperer",
+    "lead-scorer",
     "corpusiq",
     "naoma-ai",
     "ellie",
     "superai",
     "conduit",
-    "salestarget",
-    "receiptor"
+    "salestarget"
   ]
 }

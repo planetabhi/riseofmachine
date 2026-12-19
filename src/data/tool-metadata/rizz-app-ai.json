@@ -9,11 +9,11 @@
   "related": [
     "rizz-lines",
     "rizz-line-generator",
+    "datex",
     "tweenery",
     "wavegrain",
     "bulkpublish",
     "ogimage",
-    "authorscale",
-    "uplodio"
+    "authorscale"
   ]
 }

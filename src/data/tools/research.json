@@ -1,5 +1,13 @@
 [
   {
+    "title": "Adspy",
+    "body": "Ad research inside your AI assistant.",
+    "tag": "Paid",
+    "url": "https://www.adspy.sh/?ref=riseofmachine.com",
+    "date-added": "2026-12-11",
+    "slug": "adspy"
+  },
+  {
     "title": "Alphaxiv",
     "body": "An open academic discussion community.",
     "tag": "Free",
@@ -46,14 +54,6 @@
     "url": "https://consensus.app/?ref=riseofmachine.com",
     "date-added": "2023-12-15",
     "slug": "consensus"
-  },
-  {
-    "title": "Datviz",
-    "body": "Data visualization tool using OpenAI.",
-    "tag": "Freemium",
-    "url": "https://datvizai.online/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "datviz"
   },
   {
     "title": "DC Hub",
@@ -142,14 +142,6 @@
     "url": "https://isaaceditor.com/?ref=riseofmachine.com",
     "date-added": "2023-12-26",
     "slug": "isaac"
-  },
-  {
-    "title": "Jev Social",
-    "body": "Browser-grounded social research with Jev.",
-    "tag": "Open-source",
-    "url": "https://socai-io.github.io/jev-social/?ref=riseofmachine.com",
-    "date-added": "2026-09-24",
-    "slug": "jev-social"
   },
   {
     "title": "Julius AI",

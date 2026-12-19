@@ -8,12 +8,12 @@
   "slug": "n8n-workflow-builder",
   "related": [
     "yylo",
-    "orcareplay",
     "new-ui",
     "rybbit",
     "ai-sdk-5-by-vercel",
     "ollama-desktop-app",
     "axflow",
-    "rysana"
+    "rysana",
+    "tinygrad"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "title": "AI Curse Word Censor for Video & Audio | CleanBleep",
+  "description": "CleanBleep is an AI curse word censor for English video and audio. Jump to flagged words in the transcript, then bleep or mute only the ones you choose.",
+  "category": "video",
+  "url": "https://www.cleanbleep.com/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-01",
+  "slug": "cleanbleep",
+  "related": [
+    "grok-video-generator",
+    "libretto",
+    "fliki",
+    "veo-3-by-kie",
+    "viralrot",
+    "image-to-video",
+    "vivago",
+    "decohere"
+  ]
+}

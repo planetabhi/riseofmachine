@@ -8,12 +8,12 @@
   "slug": "wiro-ai",
   "related": [
     "router",
+    "beiluo-api",
     "aigocode",
     "poe-api",
     "hiapi",
     "tensorblock-forge",
     "great-work-labs",
-    "elva",
-    "specstream"
+    "elva"
   ]
 }

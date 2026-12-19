@@ -12,8 +12,8 @@
     "chat-agents",
     "chatclient",
     "corpusiq",
+    "lead-scorer",
     "naoma-ai",
-    "ellie",
-    "superai"
+    "ellie"
   ]
 }

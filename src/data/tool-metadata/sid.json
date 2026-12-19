@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "sid",
   "related": [
-    "ferryapi",
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
     "chatgpt",
     "deepseek",
     "potpie-aipotpie",
-    "agents-by-athena"
+    "agents-by-athena",
+    "character"
   ]
 }

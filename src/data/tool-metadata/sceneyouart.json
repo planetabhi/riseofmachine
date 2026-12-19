@@ -8,12 +8,12 @@
   "slug": "sceneyouart",
   "related": [
     "imggen-ai",
+    "flux-3",
     "image-to-image",
     "graficai",
     "bulk-image-generator",
     "image-optimizer",
-    "ezmaker-ai",
-    "ez-img-editor",
-    "bulkgen-ai"
+    "pictcraft",
+    "ezmaker-ai"
   ]
 }

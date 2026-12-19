@@ -11,9 +11,9 @@
     "artificialwatch",
     "gptgeminigrokai",
     "coderplan",
-    "ferryapi",
     "deepseek",
     "potpie-aipotpie",
-    "character"
+    "character",
+    "flowpoint"
   ]
 }

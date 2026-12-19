@@ -9,11 +9,11 @@
   "related": [
     "gptbotsai",
     "social-intents",
+    "electe",
+    "lead-scorer",
+    "mimikflow",
     "genaya",
     "corpusiq",
-    "deedspring",
-    "naoma-ai",
-    "raykolabs",
-    "ellie"
+    "deedspring"
   ]
 }

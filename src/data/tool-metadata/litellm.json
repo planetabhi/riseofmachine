@@ -12,8 +12,8 @@
     "chatgpt",
     "giga-ml",
     "langchain",
-    "run-llm",
     "helicone",
-    "ferryapi"
+    "atlara",
+    "imagera-llm-api"
   ]
 }

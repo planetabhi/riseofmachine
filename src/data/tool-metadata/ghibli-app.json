@@ -13,7 +13,7 @@
     "image-to-image-maker",
     "picture-generator",
     "wanai",
-    "gempix2",
-    "comfy"
+    "comfy",
+    "image-generator-nsfw"
   ]
 }
