@@ -14,7 +14,7 @@ const allTools = data.tools.flatMap((category: any) =>
   category.content.map((tool: any) => ({ ...tool, category: category.category }))
 );
 
-// Newest first for the "Latest" strip; a stable sample for "Featured".
+// Newest first for the "Latest" strip.
 const latestTools = allTools
   .toSorted(
     (a: any, b: any) =>
@@ -22,12 +22,13 @@ const latestTools = allTools
   )
   .slice(0, 12);
 
-// Editorial + rotated Featured picks, resolved from precomputed slugs.
+// Featured picks are hand-edited in src/data/featured.json.
 const bySlug = new Map(allTools.map((t: any) => [t.slug, t]));
 const featuredTools: any[] = [];
 for (const s of featured.slugs as string[]) {
   const tool = bySlug.get(s);
   if (tool) featuredTools.push(tool);
+  else console.warn(`featured.json: unknown slug "${s}" skipped`);
 }
 ---
 
