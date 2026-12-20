@@ -3143,6 +3143,9 @@
   "motion-control": [
     "video"
   ],
+  "museray": [
+    "video"
+  ],
   "neural-frames": [
     "video"
   ],
