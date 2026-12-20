@@ -15,5 +15,9 @@
     "astrocarto",
     "largemi",
     "jpg-to-excel-converter"
-  ]
+  ],
+  "links": {
+    "privacy": "https://thatsmy.ai/privacy-policy",
+    "terms": "https://thatsmy.ai/terms-and-conditions"
+  }
 }

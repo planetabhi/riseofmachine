@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://altorank.co/docs",
     "github": "https://github.com/AltoRank/altorank",
-    "pricing": "https://altorank.co/pricing"
+    "pricing": "https://altorank.co/pricing",
+    "privacy": "https://altorank.co/privacy",
+    "terms": "https://altorank.co/terms"
   },
   "status": "ok"
 }

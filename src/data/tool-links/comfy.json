@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://comfy.org/changelog",
     "discord": "https://discord.com/invite/comfyorg",
@@ -7,7 +7,9 @@
     "github": "https://github.com/Comfy-Org/ComfyUI",
     "linkedin": "https://www.linkedin.com/company/comfyui",
     "pricing": "https://comfy.org/pricing",
+    "privacy": "https://comfy.org/privacy-policy",
     "status": "https://status.comfy.org/",
+    "terms": "https://comfy.org/terms-of-service",
     "x": "https://x.com/ComfyUI",
     "youtube": "https://www.youtube.com/@ComfyOrg"
   },

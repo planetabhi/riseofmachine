@@ -15,5 +15,8 @@
     "voqusa",
     "sonicker",
     "nicevoice"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.f5tts.net/privacy"
+  }
 }

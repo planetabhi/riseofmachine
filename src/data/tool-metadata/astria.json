@@ -15,5 +15,9 @@
     "imgdesk",
     "meigen-ai",
     "nanobanana-pro"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.astria.ai/privacy",
+    "terms": "https://www.astria.ai/terms"
+  }
 }

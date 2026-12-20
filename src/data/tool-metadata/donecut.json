@@ -7,16 +7,18 @@
   "date-added": "2026-10-10",
   "slug": "donecut",
   "related": [
+    "clipreap",
     "shorts-generator",
     "dance-ai-generator",
     "video-to-prompt",
     "rewinai",
     "pawmambo",
     "airapvideo",
-    "shortshort",
-    "kungfu"
+    "shortshort"
   ],
   "links": {
-    "pricing": "https://donecut.com/pricing"
+    "pricing": "https://donecut.com/pricing",
+    "privacy": "https://donecut.com/privacy",
+    "terms": "https://donecut.com/terms"
   }
 }

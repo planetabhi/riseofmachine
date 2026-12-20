@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://sdxlturbo.ai/pricing"
+    "pricing": "https://sdxlturbo.ai/pricing",
+    "privacy": "https://sdxlturbo.ai/privacy-policy",
+    "terms": "https://sdxlturbo.ai/terms-of-use"
   },
   "status": "ok"
 }

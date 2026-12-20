@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://www.grigora.co/changelog",
     "pricing": "https://www.grigora.co/pricing",
+    "privacy": "https://www.grigora.co/privacy",
     "status": "https://status.grigora.co/",
+    "terms": "https://www.grigora.co/terms",
     "x": "https://x.com/thegrigora"
   },
   "status": "ok"

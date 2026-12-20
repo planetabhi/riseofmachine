@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://www.cleanbleep.com/pricing"
+    "pricing": "https://www.cleanbleep.com/pricing",
+    "privacy": "https://www.cleanbleep.com/privacy",
+    "terms": "https://www.cleanbleep.com/terms"
   },
   "status": "ok"
 }

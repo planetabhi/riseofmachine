@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "github": "https://github.com/radres/call-me"
+    "github": "https://github.com/radres/call-me",
+    "privacy": "https://callmemcp.com/privacy",
+    "terms": "https://callmemcp.com/terms"
   },
   "status": "ok"
 }

@@ -15,5 +15,9 @@
     "decohere",
     "video-to-video-ai",
     "grok-video-maker"
-  ]
+  ],
+  "links": {
+    "privacy": "https://stivio.ai/privacy",
+    "terms": "https://stivio.ai/terms"
+  }
 }

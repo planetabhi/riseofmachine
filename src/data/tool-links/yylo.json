@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://www.yylo.dev/changelog",
     "docs": "https://www.yylo.dev/docs",
-    "github": "https://github.com/yylo-dev"
+    "github": "https://github.com/yylo-dev",
+    "privacy": "https://www.yylo.dev/privacy",
+    "terms": "https://www.yylo.dev/terms"
   },
   "status": "ok"
 }

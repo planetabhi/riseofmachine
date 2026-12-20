@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/your-app-name",
     "github": "https://github.com/your-app-name",
-    "pricing": "https://imagetexteditor.org/pricing"
+    "pricing": "https://imagetexteditor.org/pricing",
+    "privacy": "https://imagetexteditor.org/privacy-policy",
+    "terms": "https://imagetexteditor.org/terms-of-service"
   },
   "status": "ok"
 }

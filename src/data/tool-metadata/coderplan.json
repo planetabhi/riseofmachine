@@ -17,6 +17,8 @@
     "agents-by-athena"
   ],
   "links": {
-    "pricing": "https://coderplan.ai/pricing"
+    "pricing": "https://coderplan.ai/pricing",
+    "privacy": "https://coderplan.ai/privacy",
+    "terms": "https://coderplan.ai/terms"
   }
 }

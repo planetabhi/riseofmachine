@@ -17,6 +17,8 @@
     "ogimage"
   ],
   "links": {
-    "linkedin": "https://www.linkedin.com/company/surudo"
+    "linkedin": "https://www.linkedin.com/company/surudo",
+    "privacy": "https://home.surudo.ai/privacy-policy",
+    "terms": "https://home.surudo.ai/tos"
   }
 }

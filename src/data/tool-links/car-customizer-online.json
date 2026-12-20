@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://car-customizer.online/pricing"
+    "pricing": "https://car-customizer.online/pricing",
+    "privacy": "https://car-customizer.online/privacy",
+    "terms": "https://car-customizer.online/terms"
   },
   "status": "ok"
 }

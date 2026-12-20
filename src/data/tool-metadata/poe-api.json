@@ -17,6 +17,8 @@
     "tensorblock-forge"
   ],
   "links": {
+    "privacy": "https://poe.com/privacy",
+    "terms": "https://poe.com/tos",
     "x": "https://x.com/poe_platform"
   }
 }

@@ -15,5 +15,8 @@
     "eleven-ai",
     "f5-tts",
     "dubbing-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://soundtools.app/privacy"
+  }
 }

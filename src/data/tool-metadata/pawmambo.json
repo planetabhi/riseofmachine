@@ -13,10 +13,12 @@
     "imagetovideoio",
     "video-to-prompt",
     "baby-dance",
-    "magiclight-ai",
-    "dance-ai-generator"
+    "clipreap",
+    "magiclight-ai"
   ],
   "links": {
-    "pricing": "https://pawmambo.com/pricing"
+    "pricing": "https://pawmambo.com/pricing",
+    "privacy": "https://pawmambo.com/privacy",
+    "terms": "https://pawmambo.com/terms"
   }
 }

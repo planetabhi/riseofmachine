@@ -15,5 +15,9 @@
     "chatgpt",
     "deepseek",
     "potpie-aipotpie"
-  ]
+  ],
+  "links": {
+    "privacy": "https://artificialwatch.com/privacy",
+    "terms": "https://artificialwatch.com/terms"
+  }
 }

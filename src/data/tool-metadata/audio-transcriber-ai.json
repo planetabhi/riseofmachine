@@ -18,6 +18,8 @@
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/audio-transcriber-ai",
+    "privacy": "https://audiotranscriber.io/privacy-policy",
+    "terms": "https://audiotranscriber.io/terms-of-service",
     "x": "https://x.com/AudiotoTextAI"
   }
 }

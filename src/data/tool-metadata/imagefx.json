@@ -17,6 +17,8 @@
     "prisma"
   ],
   "links": {
-    "pricing": "https://imgfx.dev/pricing"
+    "pricing": "https://imgfx.dev/pricing",
+    "privacy": "https://imgfx.dev/privacy",
+    "terms": "https://imgfx.dev/terms"
   }
 }

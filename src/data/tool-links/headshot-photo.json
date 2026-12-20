@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://www.headshotphoto.io/docs",
     "pricing": "https://www.headshotphoto.io/pricing",
+    "privacy": "https://www.headshotphoto.io/legal/privacy-policy",
+    "terms": "https://www.headshotphoto.io/legal/terms-and-conditions",
     "x": "https://x.com/headshotphoto_"
   },
   "status": "ok"

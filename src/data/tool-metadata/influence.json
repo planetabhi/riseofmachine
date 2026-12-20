@@ -15,5 +15,9 @@
     "selljam-ai",
     "social-hub",
     "maeve-social"
-  ]
+  ],
+  "links": {
+    "privacy": "https://influence.so/privacy",
+    "terms": "https://influence.so/terms"
+  }
 }

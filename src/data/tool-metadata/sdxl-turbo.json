@@ -17,6 +17,8 @@
     "makeimg"
   ],
   "links": {
-    "pricing": "https://sdxlturbo.ai/pricing"
+    "pricing": "https://sdxlturbo.ai/pricing",
+    "privacy": "https://sdxlturbo.ai/privacy-policy",
+    "terms": "https://sdxlturbo.ai/terms-of-use"
   }
 }

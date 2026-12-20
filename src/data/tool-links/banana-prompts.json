@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "github": "https://github.com/Banana-Prompts",
     "linkedin": "https://www.linkedin.com/company/banana-prompts",
-    "pricing": "https://bananaprompts.fun/pricing"
+    "pricing": "https://bananaprompts.fun/pricing",
+    "privacy": "https://bananaprompts.fun/privacy-policy",
+    "terms": "https://bananaprompts.fun/terms-of-service"
   },
   "status": "ok"
 }

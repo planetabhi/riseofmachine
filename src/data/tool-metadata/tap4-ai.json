@@ -15,5 +15,9 @@
     "vedic-astrology-chart",
     "astrocartography",
     "vacnavi"
-  ]
+  ],
+  "links": {
+    "privacy": "https://tap4ai.org/privacy-policy",
+    "terms": "https://tap4ai.org/terms-of-service"
+  }
 }

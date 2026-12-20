@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://ai-rap-video.me/pricing"
+    "pricing": "https://ai-rap-video.me/pricing",
+    "privacy": "https://ai-rap-video.me/privacy-policy",
+    "terms": "https://ai-rap-video.me/terms-of-service"
   },
   "status": "ok"
 }

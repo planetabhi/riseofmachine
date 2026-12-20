@@ -17,6 +17,8 @@
     "cleanaudio-ai"
   ],
   "links": {
-    "pricing": "https://texttranscript.com/pricing"
+    "pricing": "https://texttranscript.com/pricing",
+    "privacy": "https://texttranscript.com/privacy-policy",
+    "terms": "https://texttranscript.com/terms-of-service"
   }
 }

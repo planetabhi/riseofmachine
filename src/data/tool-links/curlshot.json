@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://curlshot.com/docs",
-    "pricing": "https://curlshot.com/pricing"
+    "pricing": "https://curlshot.com/pricing",
+    "privacy": "https://curlshot.com/privacy",
+    "terms": "https://curlshot.com/terms"
   },
   "status": "ok"
 }

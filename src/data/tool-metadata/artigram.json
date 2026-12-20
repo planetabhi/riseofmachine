@@ -15,5 +15,9 @@
     "nat-checker",
     "tensorblock-forge",
     "create-apidev"
-  ]
+  ],
+  "links": {
+    "privacy": "https://artigram.cafeboon.com/privacy",
+    "terms": "https://artigram.cafeboon.com/terms"
+  }
 }

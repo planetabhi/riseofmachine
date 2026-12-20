@@ -15,5 +15,9 @@
     "decohere",
     "ombak",
     "video-to-video-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.cqtai.com/legal/privacy",
+    "terms": "https://www.cqtai.com/legal/terms"
+  }
 }

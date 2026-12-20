@@ -15,5 +15,9 @@
     "meigen-ai",
     "cpages",
     "mycoloringai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://hotpot.ai/privacy",
+    "terms": "https://hotpot.ai/terms"
+  }
 }

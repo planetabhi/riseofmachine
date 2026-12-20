@@ -18,6 +18,8 @@
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/rebillion-ai",
-    "pricing": "https://rebillion.ai/pricing"
+    "pricing": "https://rebillion.ai/pricing",
+    "privacy": "https://rebillion.ai/legal/privacy-policy",
+    "terms": "https://rebillion.ai/legal/terms-of-service"
   }
 }

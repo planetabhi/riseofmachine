@@ -15,5 +15,9 @@
     "image-to-image",
     "photify",
     "pictcraft"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.psnanobanana.site/privacy-policy",
+    "terms": "https://www.psnanobanana.site/terms-of-service"
+  }
 }

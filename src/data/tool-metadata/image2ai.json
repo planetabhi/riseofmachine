@@ -17,6 +17,8 @@
     "imgdesk"
   ],
   "links": {
-    "pricing": "https://image2ai.cloud/pricing"
+    "pricing": "https://image2ai.cloud/pricing",
+    "privacy": "https://image2ai.cloud/privacy",
+    "terms": "https://image2ai.cloud/terms"
   }
 }

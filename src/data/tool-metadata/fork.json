@@ -15,5 +15,9 @@
     "nat-checker",
     "tensorblock-forge",
     "create-apidev"
-  ]
+  ],
+  "links": {
+    "privacy": "https://fork.zone/privacy",
+    "terms": "https://fork.zone/terms"
+  }
 }

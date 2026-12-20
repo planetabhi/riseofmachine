@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://tinymusic.ai/changelog",
     "pricing": "https://tinymusic.ai/pricing",
+    "privacy": "https://tinymusic.ai/privacy-policy",
+    "terms": "https://tinymusic.ai/terms-of-service",
     "x": "https://x.com/ChristianW60178"
   },
   "status": "ok"

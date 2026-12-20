@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.quickads.ai/developers",
     "linkedin": "https://www.linkedin.com/company/quickads-ai",
-    "pricing": "https://www.quickads.ai/pricing"
+    "pricing": "https://www.quickads.ai/pricing",
+    "privacy": "https://www.quickads.ai/privacy-policy",
+    "terms": "https://www.quickads.ai/terms-of-use"
   },
   "status": "ok"
 }

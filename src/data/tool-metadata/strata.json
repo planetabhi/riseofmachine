@@ -15,5 +15,8 @@
     "poe-api",
     "scalekit",
     "cooper-email"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.strata.com/privacy-policy"
+  }
 }

@@ -15,5 +15,9 @@
     "picrafts",
     "ptool",
     "imgstyler"
-  ]
+  ],
+  "links": {
+    "privacy": "https://editaimg.com/privacy",
+    "terms": "https://editaimg.com/terms"
+  }
 }

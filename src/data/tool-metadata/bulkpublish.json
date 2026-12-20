@@ -17,6 +17,8 @@
     "ogimage"
   ],
   "links": {
-    "pricing": "https://www.bulkpublish.com/pricing"
+    "pricing": "https://www.bulkpublish.com/pricing",
+    "privacy": "https://www.bulkpublish.com/privacy",
+    "terms": "https://www.bulkpublish.com/terms"
   }
 }

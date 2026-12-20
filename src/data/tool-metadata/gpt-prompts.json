@@ -15,5 +15,9 @@
     "smartgpt",
     "prompt-generator",
     "promptvibe"
-  ]
+  ],
+  "links": {
+    "privacy": "https://gptprompts.ai/privacy",
+    "terms": "https://gptprompts.ai/terms"
+  }
 }

@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://oc-maker.org/pricing"
+    "pricing": "https://oc-maker.org/pricing",
+    "privacy": "https://oc-maker.org/privacy",
+    "terms": "https://oc-maker.org/terms"
   },
   "status": "ok"
 }

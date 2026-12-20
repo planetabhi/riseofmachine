@@ -17,6 +17,8 @@
     "altered"
   ],
   "links": {
-    "pricing": "https://yapapp.cc/pricing"
+    "pricing": "https://yapapp.cc/pricing",
+    "privacy": "https://yapapp.cc/legal/privacy",
+    "terms": "https://yapapp.cc/legal/terms"
   }
 }

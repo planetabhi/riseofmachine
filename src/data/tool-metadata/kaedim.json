@@ -15,5 +15,8 @@
     "recraft-v3-svg",
     "trellis-2",
     "mint"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.kaedim3d.com/privacy"
+  }
 }

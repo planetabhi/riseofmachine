@@ -15,5 +15,9 @@
     "meigen-ai",
     "cpages",
     "mycoloringai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://sref-midjourney.com/privacy",
+    "terms": "https://sref-midjourney.com/terms"
+  }
 }

@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/invideo-ai",
     "linkedin": "https://www.linkedin.com/company/invideoio",
     "pricing": "https://invideo.io/pricing",
+    "privacy": "https://invideo.io/privacy-policy",
+    "terms": "https://invideo.io/terms-of-service",
     "youtube": "https://www.youtube.com/channel/UCgxMiiBKk-xYskc2KNLiBTg"
   },
   "status": "ok"

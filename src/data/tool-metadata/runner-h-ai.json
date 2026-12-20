@@ -15,5 +15,9 @@
     "hero",
     "meet-ting",
     "google-translate"
-  ]
+  ],
+  "links": {
+    "privacy": "https://runnerhai.com/privacy-policy",
+    "terms": "https://runnerhai.com/terms-of-service"
+  }
 }

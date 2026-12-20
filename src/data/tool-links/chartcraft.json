@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://www.chartcraft.dev/pricing"
+    "pricing": "https://www.chartcraft.dev/pricing",
+    "privacy": "https://www.chartcraft.dev/privacy",
+    "terms": "https://www.chartcraft.dev/terms"
   },
   "status": "ok"
 }

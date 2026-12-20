@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://linedrawingconverter.com/pricing"
+    "pricing": "https://linedrawingconverter.com/pricing",
+    "privacy": "https://linedrawingconverter.com/privacy",
+    "terms": "https://linedrawingconverter.com/terms"
   },
   "status": "ok"
 }

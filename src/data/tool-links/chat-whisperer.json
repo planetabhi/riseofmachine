@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://chatwhisperer.ai/pricing"
+    "pricing": "https://chatwhisperer.ai/pricing",
+    "privacy": "https://chatwhisperer.ai/privacy",
+    "terms": "https://chatwhisperer.ai/terms"
   },
   "status": "ok"
 }

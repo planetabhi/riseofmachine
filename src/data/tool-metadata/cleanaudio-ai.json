@@ -15,5 +15,9 @@
     "trint",
     "sync",
     "wellsaid-labs"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.cleanaudio.io/privacy",
+    "terms": "https://www.cleanaudio.io/terms"
+  }
 }

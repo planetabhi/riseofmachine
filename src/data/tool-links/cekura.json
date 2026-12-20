@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://www.cekura.ai/changelog",
     "docs": "https://docs.cekura.ai/",
     "linkedin": "https://www.linkedin.com/company/cekuraai",
     "pricing": "https://www.cekura.ai/pricing",
+    "privacy": "https://www.cekura.ai/privacy-policy",
     "status": "https://status.cekura.ai/",
+    "terms": "https://www.cekura.ai/terms-of-service",
     "x": "https://x.com/cekuraAi"
   },
   "status": "ok"

@@ -19,6 +19,8 @@
   "links": {
     "linkedin": "https://www.linkedin.com/company/cosine-ai",
     "pricing": "https://cosine.sh/pricing",
+    "privacy": "https://cosine.sh/legal/privacy",
+    "terms": "https://cosine.sh/legal/terms",
     "x": "https://x.com/CosineAI"
   }
 }

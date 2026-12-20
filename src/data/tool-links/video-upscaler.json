@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://videoupscaler.video/docs",
-    "pricing": "https://videoupscaler.video/pricing"
+    "pricing": "https://videoupscaler.video/pricing",
+    "privacy": "https://videoupscaler.video/privacy-policy",
+    "terms": "https://videoupscaler.video/terms-of-service"
   },
   "status": "ok"
 }

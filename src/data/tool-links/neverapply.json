@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://neverapply.co/developers",
     "pricing": "https://neverapply.co/pricing",
+    "privacy": "https://neverapply.co/privacy",
+    "terms": "https://neverapply.co/terms",
     "x": "https://x.com/neverapplyco"
   },
   "status": "ok"

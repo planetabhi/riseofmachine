@@ -54,16 +54,23 @@ import DetailVisitButton from './DetailVisitButton.tsx';
                 <p class="detail-label">Pricing</p>
                 <div class="detail-pricing-row">
                     <p class="detail-value" id="detail-tag"></p>
-                    <span class="detail-value detail-pricing-extra" id="detail-pricing-extra" hidden>(<a class="detail-link" id="detail-pricing-link" target="_blank" rel="noopener noreferrer nofollow">See plans</a>)</span>
+                    <a class="detail-value detail-link" id="detail-pricing-link" target="_blank" rel="noopener noreferrer nofollow" hidden></a>
                 </div>
             </article>
             <article class="detail-fact">
                 <p class="detail-label">Official site</p>
-                <a class="detail-value detail-link" id="detail-site" target="_blank" rel="noopener noreferrer nofollow"></a>
+                <div class="detail-pricing-row">
+                    <a class="detail-value detail-link" id="detail-site" target="_blank" rel="noopener noreferrer nofollow"></a>
+                    <span class="detail-value detail-domain" id="detail-domain" hidden></span>
+                </div>
             </article>
             <article class="detail-fact" id="detail-community" hidden>
                 <p class="detail-label">Community</p>
                 <div class="detail-value detail-community-list" id="detail-community-list"></div>
+            </article>
+            <article class="detail-fact" id="detail-legal" hidden>
+                <p class="detail-label">Legal</p>
+                <div class="detail-value detail-community-list" id="detail-legal-list"></div>
             </article>
         </div>
 
@@ -254,10 +261,6 @@ import DetailVisitButton from './DetailVisitButton.tsx';
         color: var(--content-secondary-alt);
     }
 
-    .detail-pricing-extra[hidden] {
-        display: none;
-    }
-
     /* Community links are created in JS, so they miss Astro's scope attribute. */
     :global(.detail-community-list a) {
         color: var(--accent);
@@ -269,7 +272,8 @@ import DetailVisitButton from './DetailVisitButton.tsx';
     }
 
     .detail-fact[hidden],
-    .detail-link[hidden] {
+    .detail-link[hidden],
+    .detail-domain[hidden] {
         display: none;
     }
 
@@ -418,21 +422,27 @@ import DetailVisitButton from './DetailVisitButton.tsx';
 
     // Per-tool links from /tool-links/{slug}.json (~200 bytes), fetched on open and cached.
     // The file is already gate-checked at build; this re-checks before anything reaches an href.
-    type Links = { pricing?: string; x?: string; linkedin?: string; youtube?: string };
+    type LinkKey = 'pricing' | 'privacy' | 'terms' | 'x' | 'linkedin' | 'youtube';
+    type Links = Partial<Record<LinkKey, string>> & { year?: number };
     const SLUG_RE = /^[a-z0-9-]+$/;
-    const LINK_HOSTS: Record<keyof Links, string[] | null> = {
+    // null = the tool's own domain (already enforced by the build gate).
+    const LINK_HOSTS: Record<LinkKey, string[] | null> = {
         pricing: null,
+        privacy: null,
+        terms: null,
         x: ['x.com'],
         linkedin: ['www.linkedin.com'],
         youtube: ['www.youtube.com'],
     };
-    const COMMUNITY: [keyof Links, string][] = [['x', 'X (Twitter)'], ['linkedin', 'LinkedIn'], ['youtube', 'YouTube']];
+    const COMMUNITY: [LinkKey, string][] = [['x', 'X (Twitter)'], ['linkedin', 'LinkedIn'], ['youtube', 'YouTube']];
+    const LEGAL: [LinkKey, string, string][] = [['privacy', 'Privacy', 'privacy policy'], ['terms', 'Terms', 'terms of service']];
+    const MIN_YEAR = 1985;
     const linksCache = new Map<string, Promise<Links>>();
 
     function cleanLinks(raw: unknown): Links {
         const out: Links = {};
         if (!raw || typeof raw !== 'object') return out;
-        for (const key of Object.keys(LINK_HOSTS) as (keyof Links)[]) {
+        for (const key of Object.keys(LINK_HOSTS) as LinkKey[]) {
             const value = (raw as Record<string, unknown>)[key];
             if (typeof value !== 'string' || value.length > 300) continue;
             try {
@@ -442,6 +452,10 @@ import DetailVisitButton from './DetailVisitButton.tsx';
                     out[key] = u.href;
                 }
             } catch { /* invalid URL */ }
+        }
+        const year = (raw as Record<string, unknown>).registeredYear;
+        if (Number.isInteger(year) && (year as number) >= MIN_YEAR && (year as number) <= new Date().getFullYear()) {
+            out.year = year as number;
         }
         return out;
     }
@@ -459,30 +473,18 @@ import DetailVisitButton from './DetailVisitButton.tsx';
         return p;
     }
 
-    function renderLinks(links: Links, title: string) {
-        const pricing = document.getElementById('detail-pricing-link') as HTMLAnchorElement | null;
-        const pricingExtra = document.getElementById('detail-pricing-extra');
-        if (pricingExtra) pricingExtra.hidden = !links.pricing;
-        if (pricing) {
-            if (links.pricing) {
-                pricing.setAttribute('href', links.pricing);
-                pricing.setAttribute('aria-label', `See ${title} pricing plans (opens in new tab)`);
-            } else {
-                pricing.removeAttribute('href');
-            }
-        }
-        const section = document.getElementById('detail-community');
-        const list = document.getElementById('detail-community-list');
+    // Fills a middot-separated list of external links; hides the row when empty.
+    function fillLinkRow(sectionId: string, listId: string, items: { href: string; label: string; aria: string }[]) {
+        const section = document.getElementById(sectionId);
+        const list = document.getElementById(listId);
         if (!section || !list) return;
         list.replaceChildren();
-        for (const [key, label] of COMMUNITY) {
-            const href = links[key];
-            if (!href) continue;
+        for (const { href, label, aria } of items) {
             const a = document.createElement('a');
             a.setAttribute('href', href);
             a.setAttribute('target', '_blank');
             a.setAttribute('rel', 'noopener noreferrer nofollow');
-            a.setAttribute('aria-label', `${title} on ${label} (opens in new tab)`);
+            a.setAttribute('aria-label', aria);
             a.textContent = label;
             if (list.childElementCount) {
                 const sep = document.createElement('span');
@@ -494,6 +496,32 @@ import DetailVisitButton from './DetailVisitButton.tsx';
             list.appendChild(a);
         }
         section.hidden = !list.childElementCount;
+    }
+
+    function renderLinks(links: Links, title: string, tag: string) {
+        const pricing = document.getElementById('detail-pricing-link') as HTMLAnchorElement | null;
+        const tagText = document.getElementById('detail-tag');
+        if (tagText) tagText.hidden = !!links.pricing;
+        if (pricing) {
+            pricing.hidden = !links.pricing;
+            if (links.pricing) {
+                pricing.textContent = tag || 'See plans';
+                pricing.setAttribute('href', links.pricing);
+                pricing.setAttribute('aria-label', `${tag ? `${tag}, see` : 'See'} ${title} pricing plans (opens in new tab)`);
+            } else {
+                pricing.textContent = '';
+                pricing.removeAttribute('href');
+            }
+        }
+        const domain = document.getElementById('detail-domain');
+        if (domain) {
+            domain.textContent = links.year ? `(Registered in ${links.year})` : '';
+            domain.hidden = !links.year;
+        }
+        fillLinkRow('detail-community', 'detail-community-list', COMMUNITY.flatMap(([key, label]) =>
+            links[key] ? [{ href: links[key]!, label, aria: `${title} on ${label} (opens in new tab)` }] : []));
+        fillLinkRow('detail-legal', 'detail-legal-list', LEGAL.flatMap(([key, label, noun]) =>
+            links[key] ? [{ href: links[key]!, label, aria: `${title} ${noun} (opens in new tab)` }] : []));
     }
 
     const dateFmt = new Intl.DateTimeFormat('en-US', {
@@ -647,12 +675,13 @@ import DetailVisitButton from './DetailVisitButton.tsx';
 
         // Swap in the fuller fetched description when available (instant if cached).
         currentSlug = d.slug ?? '';
-        renderLinks({}, d.title ?? '');
+        renderLinks({}, d.title ?? '', d.tag ?? '');
         if (d.slug) {
             const slug = d.slug;
             const title = d.title ?? '';
+            const tag = d.tag ?? '';
             void loadLinks(slug).then((links) => {
-                if (currentSlug === slug) renderLinks(links, title);
+                if (currentSlug === slug) renderLinks(links, title, tag);
             });
             if (descMap?.[slug]?.d) {
                 setText('detail-body', descMap[slug]!.d!);

@@ -15,5 +15,9 @@
     "songburst",
     "songella",
     "words-into-music"
-  ]
+  ],
+  "links": {
+    "privacy": "https://localsongai.com/privacy",
+    "terms": "https://localsongai.com/terms"
+  }
 }

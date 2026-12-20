@@ -15,5 +15,9 @@
     "graffiti-generator",
     "paper-design",
     "kitchen-interior-design-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://hangamasterpiece.com/privacy",
+    "terms": "https://hangamasterpiece.com/terms-of-service"
+  }
 }

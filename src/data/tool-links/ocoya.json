@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://docs.ocoya.com/",
     "pricing": "https://www.ocoya.com/pricing",
-    "status": "https://status.ocoya.com/"
+    "privacy": "https://www.ocoya.com/legal/privacy",
+    "status": "https://status.ocoya.com/",
+    "terms": "https://www.ocoya.com/legal/terms"
   },
   "status": "ok"
 }

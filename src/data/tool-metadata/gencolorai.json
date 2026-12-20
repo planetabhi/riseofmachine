@@ -17,6 +17,8 @@
     "image2ai"
   ],
   "links": {
-    "pricing": "https://gencolor.ai/pricing"
+    "pricing": "https://gencolor.ai/pricing",
+    "privacy": "https://gencolor.ai/privacy",
+    "terms": "https://gencolor.ai/terms"
   }
 }

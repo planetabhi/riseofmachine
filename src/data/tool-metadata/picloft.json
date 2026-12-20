@@ -17,6 +17,8 @@
     "wan-22"
   ],
   "links": {
-    "pricing": "https://picloft.com/pricing"
+    "pricing": "https://picloft.com/pricing",
+    "privacy": "https://picloft.com/privacy-policy",
+    "terms": "https://picloft.com/terms-of-service"
   }
 }

@@ -17,6 +17,8 @@
     "orkas"
   ],
   "links": {
-    "pricing": "https://humanizeaitext.ai/pricing"
+    "pricing": "https://humanizeaitext.ai/pricing",
+    "privacy": "https://humanizeaitext.ai/privacy-policy",
+    "terms": "https://humanizeaitext.ai/terms-and-conditions"
   }
 }

@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://developers.speedvitals.com/",
     "docs": "https://docs.speedvitals.com/",
     "linkedin": "https://www.linkedin.com/company/speedvitals",
     "pricing": "https://speedvitals.com/pricing",
+    "privacy": "https://speedvitals.com/privacy-policy",
     "status": "https://status.speedvitals.com/",
+    "terms": "https://speedvitals.com/terms-of-use",
     "x": "https://x.com/speedvitals"
   },
   "status": "ok"

@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/lazy-app",
+    "privacy": "https://lazy.so/privacy-policy",
+    "terms": "https://lazy.so/terms-and-conditions",
     "x": "https://x.com/lazyapphq"
   },
   "status": "ok"

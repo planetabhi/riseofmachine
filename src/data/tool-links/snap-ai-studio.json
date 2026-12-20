@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://snapaistudio.com/changelog",
     "docs": "https://snapaistudio.com/docs",
     "pricing": "https://snapaistudio.com/pricing",
+    "privacy": "https://snapaistudio.com/privacy",
+    "terms": "https://snapaistudio.com/terms",
     "youtube": "https://www.youtube.com/@snapaistudioapp"
   },
   "status": "ok"

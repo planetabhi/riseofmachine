@@ -17,6 +17,8 @@
     "the-tech-info"
   ],
   "links": {
-    "pricing": "https://astrocarto.net/pricing"
+    "pricing": "https://astrocarto.net/pricing",
+    "privacy": "https://astrocarto.net/privacy-policy",
+    "terms": "https://astrocarto.net/terms-of-service"
   }
 }

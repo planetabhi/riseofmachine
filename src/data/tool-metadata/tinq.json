@@ -15,5 +15,9 @@
     "keenable",
     "desearch",
     "wiro-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.tinq.ai/privacy",
+    "terms": "https://www.tinq.ai/terms"
+  }
 }

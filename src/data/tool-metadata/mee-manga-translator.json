@@ -15,5 +15,9 @@
     "mediapronet",
     "palmscanner-ai",
     "destiny-matrix"
-  ]
+  ],
+  "links": {
+    "privacy": "https://mangatranslator.me/privacy-policy",
+    "terms": "https://mangatranslator.me/terms-of-service"
+  }
 }

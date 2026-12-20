@@ -9,16 +9,18 @@
   "related": [
     "video-to-prompt",
     "rewinai",
+    "clipreap",
     "pawmambo",
     "airapvideo",
     "kungfu",
     "hoox",
-    "supermaker",
-    "genmo"
+    "supermaker"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/magiclight-ai",
     "pricing": "https://magiclight.ai/pricing",
+    "privacy": "https://magiclight.ai/privacy",
+    "terms": "https://magiclight.ai/terms",
     "x": "https://x.com/Magiclight0926",
     "youtube": "https://www.youtube.com/@Magiclight-Ai"
   }

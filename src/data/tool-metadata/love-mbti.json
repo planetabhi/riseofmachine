@@ -15,5 +15,9 @@
     "palmscanner-ai",
     "mee-manga-translator",
     "manga-translator"
-  ]
+  ],
+  "links": {
+    "privacy": "https://love-mbti.com/privacy-policy",
+    "terms": "https://love-mbti.com/terms-of-service"
+  }
 }

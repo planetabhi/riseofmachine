@@ -15,5 +15,9 @@
     "stack",
     "akkio",
     "butternut"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.brancher.ai/privacy-policy",
+    "terms": "https://www.brancher.ai/terms"
+  }
 }

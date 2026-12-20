@@ -17,6 +17,8 @@
     "hero"
   ],
   "links": {
+    "privacy": "https://lock-in.ai/privacy-policy",
+    "terms": "https://lock-in.ai/terms-of-service",
     "x": "https://x.com/lockin_focus",
     "youtube": "https://www.youtube.com/@lock-in-focus-app"
   }

@@ -17,6 +17,8 @@
     "forge"
   ],
   "links": {
-    "pricing": "https://codesnippets.ai/pricing"
+    "pricing": "https://codesnippets.ai/pricing",
+    "privacy": "https://codesnippets.ai/privacy",
+    "terms": "https://codesnippets.ai/terms"
   }
 }

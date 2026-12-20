@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://scite.ai/api",
     "docs": "https://docs.scite.ai/",
@@ -7,6 +7,7 @@
     "linkedin": "https://www.linkedin.com/company/sciteai",
     "pricing": "https://scite.ai/pricing",
     "status": "https://status.scite.ai/",
+    "terms": "https://scite.ai/terms",
     "x": "https://x.com/scite",
     "youtube": "https://www.youtube.com/channel/UCso9-KdHZ6vfbYgM59zp9EA"
   },

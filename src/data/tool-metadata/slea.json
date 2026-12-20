@@ -15,5 +15,9 @@
     "yard-landscape-design",
     "morphlogo",
     "designsai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://slea.ai/privacy-policy",
+    "terms": "https://slea.ai/terms-of-use"
+  }
 }

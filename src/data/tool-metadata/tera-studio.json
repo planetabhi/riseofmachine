@@ -17,6 +17,8 @@
     "words-into-music"
   ],
   "links": {
-    "pricing": "https://terastudio.co/pricing"
+    "pricing": "https://terastudio.co/pricing",
+    "privacy": "https://terastudio.co/privacy",
+    "terms": "https://terastudio.co/terms"
   }
 }

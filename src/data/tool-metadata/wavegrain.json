@@ -17,6 +17,8 @@
     "schedpilot"
   ],
   "links": {
-    "pricing": "https://wavegrain.com/pricing"
+    "pricing": "https://wavegrain.com/pricing",
+    "privacy": "https://wavegrain.com/privacy",
+    "terms": "https://wavegrain.com/terms"
   }
 }

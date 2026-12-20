@@ -15,5 +15,9 @@
     "gptbotsai",
     "corpusiq",
     "chat-whisperer"
-  ]
+  ],
+  "links": {
+    "privacy": "https://namelix.com/privacy",
+    "terms": "https://namelix.com/terms"
+  }
 }

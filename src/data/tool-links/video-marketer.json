@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://docs.memories.ai/",
-    "github": "https://github.com/Memories-ai-labs"
+    "github": "https://github.com/Memories-ai-labs",
+    "privacy": "https://memories.ai/legal/privacy",
+    "terms": "https://memories.ai/legal/terms-of-service"
   },
   "status": "ok"
 }

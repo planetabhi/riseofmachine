@@ -15,5 +15,9 @@
     "chatgpt",
     "deepseek",
     "character"
-  ]
+  ],
+  "links": {
+    "privacy": "https://flowpoint.ai/legal/privacy",
+    "terms": "https://flowpoint.ai/legal/terms"
+  }
 }

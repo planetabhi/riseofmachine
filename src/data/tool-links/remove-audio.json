@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://remove-audio.com/pricing"
+    "pricing": "https://remove-audio.com/pricing",
+    "privacy": "https://remove-audio.com/privacy-policy",
+    "terms": "https://remove-audio.com/terms-and-conditions"
   },
   "status": "ok"
 }

@@ -16,6 +16,8 @@
     "mealbymeal"
   ],
   "links": {
-    "pricing": "https://youravocado.app/pricing"
+    "pricing": "https://youravocado.app/pricing",
+    "privacy": "https://youravocado.app/privacy-policy",
+    "terms": "https://youravocado.app/terms-of-use"
   }
 }

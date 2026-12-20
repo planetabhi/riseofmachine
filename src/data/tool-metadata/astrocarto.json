@@ -15,5 +15,9 @@
     "stamp-generator",
     "make-for-india",
     "the-tech-info"
-  ]
+  ],
+  "links": {
+    "privacy": "https://astrocarto.org/privacy-policy",
+    "terms": "https://astrocarto.org/terms-of-service"
+  }
 }

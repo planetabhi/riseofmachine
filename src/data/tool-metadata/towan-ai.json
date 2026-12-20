@@ -17,6 +17,8 @@
     "animate-image-ai"
   ],
   "links": {
-    "pricing": "https://towan.net/pricing"
+    "pricing": "https://towan.net/pricing",
+    "privacy": "https://towan.net/privacy-policy",
+    "terms": "https://towan.net/terms-of-service"
   }
 }

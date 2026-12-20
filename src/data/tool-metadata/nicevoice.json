@@ -17,6 +17,8 @@
     "kyutai-tts"
   ],
   "links": {
-    "pricing": "https://nicevoice.org/pricing"
+    "pricing": "https://nicevoice.org/pricing",
+    "privacy": "https://nicevoice.org/privacy",
+    "terms": "https://nicevoice.org/terms"
   }
 }

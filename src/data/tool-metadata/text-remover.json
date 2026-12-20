@@ -15,5 +15,9 @@
     "scalekit",
     "router",
     "cooper-email"
-  ]
+  ],
+  "links": {
+    "privacy": "https://text-remover.org/privacy",
+    "terms": "https://text-remover.org/terms"
+  }
 }

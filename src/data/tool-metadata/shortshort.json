@@ -7,16 +7,18 @@
   "date-added": "2026-09-23",
   "slug": "shortshort",
   "related": [
+    "clipreap",
     "shorts-generator",
     "hoox",
     "supermaker",
     "genmo",
     "vidmix",
     "qudemo",
-    "funy-video-image",
-    "lyric-video-studio"
+    "funy-video-image"
   ],
   "links": {
-    "pricing": "https://www.shortshort.io/pricing"
+    "pricing": "https://www.shortshort.io/pricing",
+    "privacy": "https://www.shortshort.io/privacy",
+    "terms": "https://www.shortshort.io/terms"
   }
 }

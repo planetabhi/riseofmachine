@@ -17,6 +17,8 @@
     "comicsai"
   ],
   "links": {
-    "pricing": "https://aipicturegenerator.ai/pricing"
+    "pricing": "https://aipicturegenerator.ai/pricing",
+    "privacy": "https://aipicturegenerator.ai/legal/privacy",
+    "terms": "https://aipicturegenerator.ai/legal/terms"
   }
 }

@@ -15,5 +15,9 @@
     "remove-background-by-picsart",
     "hama",
     "photoroom"
-  ]
+  ],
+  "links": {
+    "privacy": "https://bgeraser.com/privacy-policy",
+    "terms": "https://bgeraser.com/terms"
+  }
 }

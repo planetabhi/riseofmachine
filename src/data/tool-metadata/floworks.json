@@ -17,6 +17,8 @@
     "tivrin"
   ],
   "links": {
-    "pricing": "https://www.floworks.ai/pricing"
+    "pricing": "https://www.floworks.ai/pricing",
+    "privacy": "https://www.floworks.ai/privacy-policy",
+    "terms": "https://www.floworks.ai/terms-and-conditions"
   }
 }

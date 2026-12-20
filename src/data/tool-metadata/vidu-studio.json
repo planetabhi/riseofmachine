@@ -15,5 +15,9 @@
     "pixwit",
     "animate-image-ai",
     "createnew"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.vidu-studio.net/privacy",
+    "terms": "https://www.vidu-studio.net/terms"
+  }
 }

@@ -17,6 +17,8 @@
     "photify"
   ],
   "links": {
-    "pricing": "https://pictcraft.com/pricing"
+    "pricing": "https://pictcraft.com/pricing",
+    "privacy": "https://pictcraft.com/privacy",
+    "terms": "https://pictcraft.com/terms"
   }
 }

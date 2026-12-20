@@ -15,5 +15,9 @@
     "graficai",
     "pictcraft",
     "bulkgen-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aiimagechanger.app/privacy-policy",
+    "terms": "https://aiimagechanger.app/terms-of-service"
+  }
 }

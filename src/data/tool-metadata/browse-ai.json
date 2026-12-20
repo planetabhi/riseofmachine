@@ -19,6 +19,8 @@
   "links": {
     "linkedin": "https://www.linkedin.com/company/browseai",
     "pricing": "https://www.browse.ai/pricing",
+    "privacy": "https://www.browse.ai/legal/privacy",
+    "terms": "https://www.browse.ai/legal/terms",
     "x": "https://x.com/browseai"
   }
 }

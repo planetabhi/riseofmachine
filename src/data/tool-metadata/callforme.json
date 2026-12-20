@@ -15,5 +15,9 @@
     "zyler-ai",
     "vocalscribe",
     "fireflies"
-  ]
+  ],
+  "links": {
+    "privacy": "https://callforme.tel/privacy",
+    "terms": "https://callforme.tel/terms"
+  }
 }

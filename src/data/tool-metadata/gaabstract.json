@@ -17,6 +17,8 @@
     "wokelo"
   ],
   "links": {
-    "pricing": "https://gaabstract.com/pricing"
+    "pricing": "https://gaabstract.com/pricing",
+    "privacy": "https://gaabstract.com/privacy",
+    "terms": "https://gaabstract.com/terms"
   }
 }

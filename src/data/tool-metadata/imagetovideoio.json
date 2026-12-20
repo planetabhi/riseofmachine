@@ -17,6 +17,8 @@
     "supermaker"
   ],
   "links": {
-    "pricing": "https://imagetovideo.io/pricing"
+    "pricing": "https://imagetovideo.io/pricing",
+    "privacy": "https://imagetovideo.io/privacy-policy",
+    "terms": "https://imagetovideo.io/tos"
   }
 }

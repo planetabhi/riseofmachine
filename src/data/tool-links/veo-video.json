@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://veo-video.org/pricing"
+    "pricing": "https://veo-video.org/pricing",
+    "privacy": "https://veo-video.org/legal/privacy",
+    "terms": "https://veo-video.org/legal/terms"
   },
   "status": "ok"
 }

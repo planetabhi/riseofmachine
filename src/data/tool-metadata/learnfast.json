@@ -15,5 +15,9 @@
     "essaybot",
     "miss-formula",
     "teachany"
-  ]
+  ],
+  "links": {
+    "privacy": "https://learnfast.ai/privacy-policy",
+    "terms": "https://learnfast.ai/terms-of-use"
+  }
 }

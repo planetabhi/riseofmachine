@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.nameideabox.com/api",
+    "privacy": "https://www.nameideabox.com/privacy",
+    "terms": "https://www.nameideabox.com/terms",
     "youtube": "https://www.youtube.com/@useful-web-tools"
   },
   "status": "ok"

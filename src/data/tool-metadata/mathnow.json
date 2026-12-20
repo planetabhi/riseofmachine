@@ -17,6 +17,8 @@
     "summarizai"
   ],
   "links": {
-    "pricing": "https://math.now/pricing"
+    "pricing": "https://math.now/pricing",
+    "privacy": "https://math.now/privacy-policy",
+    "terms": "https://math.now/terms-of-use"
   }
 }

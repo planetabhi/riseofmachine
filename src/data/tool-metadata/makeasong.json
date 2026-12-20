@@ -17,6 +17,8 @@
     "image-to-music-ai"
   ],
   "links": {
-    "pricing": "https://makeasong.io/pricing"
+    "pricing": "https://makeasong.io/pricing",
+    "privacy": "https://makeasong.io/legal/privacy",
+    "terms": "https://makeasong.io/legal/terms"
   }
 }

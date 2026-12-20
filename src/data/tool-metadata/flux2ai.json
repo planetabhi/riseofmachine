@@ -17,6 +17,8 @@
     "napkin-ai"
   ],
   "links": {
-    "pricing": "https://flux2ai.org/pricing"
+    "pricing": "https://flux2ai.org/pricing",
+    "privacy": "https://flux2ai.org/privacy",
+    "terms": "https://flux2ai.org/terms"
   }
 }

@@ -17,6 +17,8 @@
     "router"
   ],
   "links": {
-    "pricing": "https://screenshottocode.net/pricing"
+    "pricing": "https://screenshottocode.net/pricing",
+    "privacy": "https://screenshottocode.net/privacy-policy",
+    "terms": "https://screenshottocode.net/terms-of-service"
   }
 }

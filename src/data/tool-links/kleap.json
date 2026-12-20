@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://kleap.co/changelog",
     "docs": "https://docs.kleap.co/",
-    "pricing": "https://kleap.co/pricing"
+    "pricing": "https://kleap.co/pricing",
+    "privacy": "https://kleap.co/privacy-policy",
+    "terms": "https://kleap.co/tos"
   },
   "status": "ok"
 }

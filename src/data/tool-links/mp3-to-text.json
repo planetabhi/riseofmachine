@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://mp3totext.net/pricing"
+    "pricing": "https://mp3totext.net/pricing",
+    "privacy": "https://mp3totext.net/privacy-policy",
+    "terms": "https://mp3totext.net/terms-of-service"
   },
   "status": "ok"
 }

@@ -15,5 +15,9 @@
     "meet-ting",
     "google-translate",
     "runner-h-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.bankingnewsai.com/privacy",
+    "terms": "https://www.bankingnewsai.com/terms"
+  }
 }

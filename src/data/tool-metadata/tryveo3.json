@@ -17,6 +17,8 @@
     "picloft"
   ],
   "links": {
-    "pricing": "https://tryveo3.ai/pricing"
+    "pricing": "https://tryveo3.ai/pricing",
+    "privacy": "https://tryveo3.ai/privacy-policy",
+    "terms": "https://tryveo3.ai/terms-of-use"
   }
 }

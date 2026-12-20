@@ -15,5 +15,9 @@
     "axflow",
     "rysana",
     "tinygrad"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.yylo.dev/privacy",
+    "terms": "https://www.yylo.dev/terms"
+  }
 }

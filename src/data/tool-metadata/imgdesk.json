@@ -15,5 +15,9 @@
     "genxi",
     "skybox-ai",
     "craiyon"
-  ]
+  ],
+  "links": {
+    "privacy": "https://imgdesk.org/privacy-policy",
+    "terms": "https://imgdesk.org/terms-of-service"
+  }
 }

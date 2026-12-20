@@ -17,6 +17,8 @@
     "song-lyrics-review"
   ],
   "links": {
-    "pricing": "https://kleap.co/pricing"
+    "pricing": "https://kleap.co/pricing",
+    "privacy": "https://kleap.co/privacy-policy",
+    "terms": "https://kleap.co/tos"
   }
 }

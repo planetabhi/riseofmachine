@@ -15,5 +15,9 @@
     "grok-video-generator",
     "vidmix",
     "qudemo"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aisora2.com/privacy",
+    "terms": "https://aisora2.com/terms"
+  }
 }

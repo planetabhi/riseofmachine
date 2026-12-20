@@ -15,5 +15,9 @@
     "graficai",
     "pictcraft",
     "bulkgen-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://geminiflashimage.art/privacy-policy",
+    "terms": "https://geminiflashimage.art/terms-of-service"
+  }
 }

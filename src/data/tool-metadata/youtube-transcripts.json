@@ -17,6 +17,8 @@
     "neverapply"
   ],
   "links": {
-    "pricing": "https://youtubetranscripts.org/pricing"
+    "pricing": "https://youtubetranscripts.org/pricing",
+    "privacy": "https://youtubetranscripts.org/privacy",
+    "terms": "https://youtubetranscripts.org/terms"
   }
 }

@@ -17,6 +17,8 @@
     "game-generator"
   ],
   "links": {
-    "pricing": "https://scanchess.com/pricing"
+    "pricing": "https://scanchess.com/pricing",
+    "privacy": "https://scanchess.com/privacy",
+    "terms": "https://scanchess.com/terms"
   }
 }

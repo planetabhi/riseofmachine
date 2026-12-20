@@ -15,5 +15,9 @@
     "detector-writer",
     "humanize",
     "wordstudio"
-  ]
+  ],
+  "links": {
+    "privacy": "https://sickleaveemail.help/privacy",
+    "terms": "https://sickleaveemail.help/terms"
+  }
 }

@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://jpg2excel.app/developers",
-    "pricing": "https://jpg2excel.app/pricing"
+    "pricing": "https://jpg2excel.app/pricing",
+    "privacy": "https://jpg2excel.app/privacy",
+    "terms": "https://jpg2excel.app/terms"
   },
   "status": "ok"
 }

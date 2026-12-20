@@ -57,6 +57,7 @@
     "update-metadata": "bun run scripts/update-metadata.ts",
     "update-links": "bun run scripts/update-metadata.ts --only links",
     "refresh-links": "bun run scripts/update-metadata.ts --only links --refresh-older-than 0",
+    "update-domains": "bun run scripts/update-metadata.ts --only domain",
     "validate-openapi": "bun run scripts/validate-openapi.ts",
     "prepublishOnly": "bun run prepare-data"
   },

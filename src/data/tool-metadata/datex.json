@@ -17,6 +17,8 @@
     "schedpilot"
   ],
   "links": {
-    "pricing": "https://datex.website/pricing"
+    "pricing": "https://datex.website/pricing",
+    "privacy": "https://datex.website/privacy",
+    "terms": "https://datex.website/terms"
   }
 }

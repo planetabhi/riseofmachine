@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://nanobananapromax.com/pricing"
+    "pricing": "https://nanobananapromax.com/pricing",
+    "privacy": "https://nanobananapromax.com/privacy-policy",
+    "terms": "https://nanobananapromax.com/terms-of-service"
   },
   "status": "ok"
 }

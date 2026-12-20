@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://api.together.ai/",
     "discord": "https://discord.com/invite/9Rk6sSeWEG",
     "docs": "https://docs.together.ai/",
     "linkedin": "https://www.linkedin.com/company/togethercomputer",
     "pricing": "https://www.together.ai/pricing",
+    "privacy": "https://www.together.ai/privacy",
+    "terms": "https://www.together.ai/terms-of-service",
     "x": "https://x.com/togethercompute"
   },
   "status": "ok"

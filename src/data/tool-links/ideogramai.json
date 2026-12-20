@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/ideogram",
     "github": "https://github.com/ideogram-oss/ideogram-4",
     "linkedin": "https://www.linkedin.com/company/ideogram-ai",
     "pricing": "https://ideogram.ai/pricing",
+    "privacy": "https://ideogram.ai/legal/privacy",
     "status": "https://status.ideogram.ai/",
+    "terms": "https://ideogram.ai/legal/tos",
     "x": "https://x.com/ideogram_ai",
     "youtube": "https://www.youtube.com/@ideogram_ai"
   },

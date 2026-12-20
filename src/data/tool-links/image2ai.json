@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://image2ai.cloud/pricing"
+    "pricing": "https://image2ai.cloud/pricing",
+    "privacy": "https://image2ai.cloud/privacy",
+    "terms": "https://image2ai.cloud/terms"
   },
   "status": "ok"
 }

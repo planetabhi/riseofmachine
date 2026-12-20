@@ -1,5 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
-  "links": {},
-  "status": "failed"
+  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "links": {
+    "docs": "https://docs.blogseo.ai/",
+    "pricing": "https://www.blogseo.ai/pricing",
+    "privacy": "https://www.blogseo.ai/privacy-policy",
+    "x": "https://x.com/BlogSEOAI"
+  },
+  "status": "ok"
 }

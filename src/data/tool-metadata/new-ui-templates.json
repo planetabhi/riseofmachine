@@ -15,5 +15,9 @@
     "objektoio",
     "svg-animation",
     "ai3dgen"
-  ]
+  ],
+  "links": {
+    "privacy": "https://new-ui.com/privacy",
+    "terms": "https://new-ui.com/terms"
+  }
 }

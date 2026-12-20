@@ -17,6 +17,8 @@
     "lead-scorer"
   ],
   "links": {
-    "pricing": "https://mimikflow.com/pricing"
+    "pricing": "https://mimikflow.com/pricing",
+    "privacy": "https://mimikflow.com/privacy",
+    "terms": "https://mimikflow.com/terms"
   }
 }

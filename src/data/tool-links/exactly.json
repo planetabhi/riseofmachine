@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/exactly-ai",
-    "pricing": "https://exactly.ai/pricing"
+    "pricing": "https://exactly.ai/pricing",
+    "privacy": "https://exactly.ai/privacy-policy",
+    "terms": "https://exactly.ai/terms"
   },
   "status": "ok"
 }

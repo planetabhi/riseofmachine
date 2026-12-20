@@ -18,6 +18,8 @@
   ],
   "links": {
     "pricing": "https://aitdk.com/pricing",
+    "privacy": "https://aitdk.com/privacy-policy",
+    "terms": "https://aitdk.com/terms-of-service",
     "x": "https://x.com/blankwebdev"
   }
 }

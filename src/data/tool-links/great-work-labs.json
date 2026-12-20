@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://labs.greatwork.company/docs",
-    "pricing": "https://labs.greatwork.company/pricing"
+    "pricing": "https://labs.greatwork.company/pricing",
+    "privacy": "https://labs.greatwork.company/privacy",
+    "terms": "https://labs.greatwork.company/terms"
   },
   "status": "ok"
 }

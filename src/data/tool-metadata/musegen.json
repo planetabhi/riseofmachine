@@ -17,6 +17,8 @@
     "imagetomusic"
   ],
   "links": {
-    "pricing": "https://musegen.org/pricing"
+    "pricing": "https://musegen.org/pricing",
+    "privacy": "https://musegen.org/privacy",
+    "terms": "https://musegen.org/terms"
   }
 }

@@ -17,6 +17,8 @@
     "unreal-speech"
   ],
   "links": {
-    "pricing": "https://lami.ai/pricing"
+    "pricing": "https://lami.ai/pricing",
+    "privacy": "https://lami.ai/privacy-policy",
+    "terms": "https://lami.ai/terms-of-use"
   }
 }

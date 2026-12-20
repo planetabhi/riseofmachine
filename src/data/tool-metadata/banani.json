@@ -15,5 +15,9 @@
     "uizard",
     "lovspark-ai",
     "wonder"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.banani.co/legal/privacy-policy",
+    "terms": "https://www.banani.co/legal/terms-of-service"
+  }
 }

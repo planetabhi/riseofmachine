@@ -18,6 +18,8 @@
   ],
   "links": {
     "pricing": "https://replicate.com/pricing",
+    "privacy": "https://replicate.com/privacy",
+    "terms": "https://replicate.com/terms",
     "x": "https://x.com/replicate"
   }
 }

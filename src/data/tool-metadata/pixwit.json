@@ -17,6 +17,8 @@
     "image-to-video"
   ],
   "links": {
-    "pricing": "https://pixwit.ai/pricing"
+    "pricing": "https://pixwit.ai/pricing",
+    "privacy": "https://pixwit.ai/privacy-policy",
+    "terms": "https://pixwit.ai/terms-of-service"
   }
 }

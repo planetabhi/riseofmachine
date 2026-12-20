@@ -15,5 +15,9 @@
     "rankyak",
     "altorank",
     "aeonut"
-  ]
+  ],
+  "links": {
+    "privacy": "https://blawgy.com/privacy",
+    "terms": "https://blawgy.com/terms"
+  }
 }

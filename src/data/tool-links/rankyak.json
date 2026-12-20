@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://rankyak.com/changelog",
     "docs": "https://docs.rankyak.com/",
     "linkedin": "https://www.linkedin.com/company/rankyak",
     "pricing": "https://rankyak.com/pricing",
+    "privacy": "https://rankyak.com/legal/privacy-policy",
+    "terms": "https://rankyak.com/legal/terms-of-service",
     "x": "https://x.com/rankyak_com"
   },
   "status": "ok"

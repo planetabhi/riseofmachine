@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://docs.orbi.build/",
     "github": "https://github.com/orbi-build/orbi",
+    "privacy": "https://orbi.build/privacy",
     "status": "https://status.orbi.build/",
+    "terms": "https://orbi.build/terms",
     "youtube": "https://www.youtube.com/@orbibuild"
   },
   "status": "ok"

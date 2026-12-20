@@ -15,5 +15,9 @@
     "sprite-sheet-tool",
     "scanchess",
     "sprite-maker"
-  ]
+  ],
+  "links": {
+    "privacy": "https://soga.gg/privacy",
+    "terms": "https://soga.gg/terms"
+  }
 }

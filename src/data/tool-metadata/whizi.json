@@ -17,6 +17,7 @@
     "teapot-router"
   ],
   "links": {
-    "pricing": "https://whizi.io/pricing"
+    "pricing": "https://whizi.io/pricing",
+    "privacy": "https://whizi.io/privacypolicy"
   }
 }

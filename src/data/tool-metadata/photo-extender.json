@@ -15,5 +15,9 @@
     "pictcraft",
     "hama",
     "fromimage-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://photo-extender.com/privacy",
+    "terms": "https://photo-extender.com/terms"
+  }
 }

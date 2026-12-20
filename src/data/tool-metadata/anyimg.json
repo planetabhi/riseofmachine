@@ -17,6 +17,8 @@
     "banana-ai-1"
   ],
   "links": {
-    "pricing": "https://anyimg.ai/pricing"
+    "pricing": "https://anyimg.ai/pricing",
+    "privacy": "https://anyimg.ai/privacy-policy",
+    "terms": "https://anyimg.ai/terms-of-service"
   }
 }

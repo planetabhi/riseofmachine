@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.lalal.ai/api",
     "changelog": "https://www.lalal.ai/changelog",
     "github": "https://github.com/OmniSaleGmbH/lalalai",
     "linkedin": "https://www.linkedin.com/company/lalal-ai",
     "pricing": "https://www.lalal.ai/pricing",
+    "privacy": "https://www.lalal.ai/privacy-policy",
+    "terms": "https://www.lalal.ai/terms-of-service",
     "x": "https://x.com/ai_lalal",
     "youtube": "https://www.youtube.com/channel/UCawy7BDDJ62QwQeeRjYmEtQ"
   },

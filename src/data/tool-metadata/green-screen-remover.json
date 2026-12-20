@@ -17,6 +17,8 @@
     "qudemo"
   ],
   "links": {
-    "pricing": "https://zapmatte.com/pricing"
+    "pricing": "https://zapmatte.com/pricing",
+    "privacy": "https://zapmatte.com/privacy",
+    "terms": "https://zapmatte.com/terms"
   }
 }

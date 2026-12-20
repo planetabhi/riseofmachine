@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://bylo.ai/pricing"
+    "pricing": "https://bylo.ai/pricing",
+    "privacy": "https://bylo.ai/privacy-policy",
+    "terms": "https://bylo.ai/terms-of-use"
   },
   "status": "ok"
 }

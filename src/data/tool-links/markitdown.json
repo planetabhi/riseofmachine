@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://markitdown.tech/pricing"
+    "pricing": "https://markitdown.tech/pricing",
+    "privacy": "https://markitdown.tech/privacy-policy",
+    "terms": "https://markitdown.tech/terms-of-service"
   },
   "status": "ok"
 }

@@ -17,6 +17,8 @@
     "artificialwatch"
   ],
   "links": {
-    "pricing": "https://kunavo.com/pricing"
+    "pricing": "https://kunavo.com/pricing",
+    "privacy": "https://kunavo.com/legal/privacy",
+    "terms": "https://kunavo.com/legal/terms"
   }
 }

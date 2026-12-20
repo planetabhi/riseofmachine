@@ -17,6 +17,8 @@
     "helicone"
   ],
   "links": {
-    "pricing": "https://imagera.ai/pricing"
+    "pricing": "https://imagera.ai/pricing",
+    "privacy": "https://imagera.ai/privacy",
+    "terms": "https://imagera.ai/terms"
   }
 }

@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/zhWYTJNpaz",
     "docs": "https://docs.buildai.space/",
     "linkedin": "https://www.linkedin.com/company/buildaispace",
     "pricing": "https://www.buildai.space/pricing",
+    "privacy": "https://www.buildai.space/privacy-policy",
+    "terms": "https://www.buildai.space/terms-of-service",
     "x": "https://x.com/buildaispace"
   },
   "status": "ok"

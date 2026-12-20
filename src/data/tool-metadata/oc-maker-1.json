@@ -17,6 +17,8 @@
     "makify-ai"
   ],
   "links": {
-    "pricing": "https://oc-maker.org/pricing"
+    "pricing": "https://oc-maker.org/pricing",
+    "privacy": "https://oc-maker.org/privacy",
+    "terms": "https://oc-maker.org/terms"
   }
 }

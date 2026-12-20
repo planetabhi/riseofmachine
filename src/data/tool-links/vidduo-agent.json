@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/4ScJ6EBs",
-    "pricing": "https://www.vidduo.com/pricing"
+    "pricing": "https://www.vidduo.com/pricing",
+    "privacy": "https://www.vidduo.com/privacy-policy",
+    "terms": "https://www.vidduo.com/terms-of-service"
   },
   "status": "ok"
 }

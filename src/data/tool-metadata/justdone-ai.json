@@ -17,6 +17,8 @@
     "capitol"
   ],
   "links": {
-    "pricing": "https://justdone.com/pricing"
+    "pricing": "https://justdone.com/pricing",
+    "privacy": "https://justdone.com/legal/privacy-policy",
+    "terms": "https://justdone.com/legal/terms-of-use"
   }
 }

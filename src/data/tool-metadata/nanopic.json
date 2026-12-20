@@ -17,6 +17,8 @@
     "flux-3"
   ],
   "links": {
-    "pricing": "https://nanopic.ai/pricing"
+    "pricing": "https://nanopic.ai/pricing",
+    "privacy": "https://nanopic.ai/privacy-policy",
+    "terms": "https://nanopic.ai/terms-of-service"
   }
 }

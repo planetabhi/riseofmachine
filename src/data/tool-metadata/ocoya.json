@@ -17,6 +17,8 @@
     "surudo-search"
   ],
   "links": {
-    "pricing": "https://www.ocoya.com/pricing"
+    "pricing": "https://www.ocoya.com/pricing",
+    "privacy": "https://www.ocoya.com/legal/privacy",
+    "terms": "https://www.ocoya.com/legal/terms"
   }
 }

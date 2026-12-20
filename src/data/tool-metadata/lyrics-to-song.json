@@ -15,5 +15,9 @@
     "snon-lyric",
     "tera-studio",
     "localsong-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://lyricstosong.io/privacy-policy",
+    "terms": "https://lyricstosong.io/terms-of-service"
+  }
 }

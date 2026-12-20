@@ -17,6 +17,8 @@
     "seedance"
   ],
   "links": {
-    "pricing": "https://seedclip.net/pricing"
+    "pricing": "https://seedclip.net/pricing",
+    "privacy": "https://seedclip.net/privacy-policy",
+    "terms": "https://seedclip.net/terms-of-service"
   }
 }

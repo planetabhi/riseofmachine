@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/chatagents-io",
-    "pricing": "https://www.chatagents.io/pricing"
+    "pricing": "https://www.chatagents.io/pricing",
+    "privacy": "https://www.chatagents.io/privacy",
+    "terms": "https://www.chatagents.io/terms-of-service"
   },
   "status": "ok"
 }

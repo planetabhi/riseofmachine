@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://getyoutubetranscript.com/changelog",
     "docs": "https://getyoutubetranscript.com/docs",
     "linkedin": "https://www.linkedin.com/company/gyt-getyoutubetranscript",
     "pricing": "https://getyoutubetranscript.com/pricing",
+    "privacy": "https://getyoutubetranscript.com/privacy-policy",
+    "terms": "https://getyoutubetranscript.com/terms-and-conditions",
     "youtube": "https://www.youtube.com/@getyoutubetranscript"
   },
   "status": "ok"

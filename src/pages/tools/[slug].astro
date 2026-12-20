@@ -63,6 +63,8 @@ const LINK_LABELS: [string, string][] = [
   ["x", "X (Twitter)"],
   ["linkedin", "LinkedIn"],
   ["youtube", "YouTube"],
+  ["privacy", "Privacy policy"],
+  ["terms", "Terms"],
 ];
 const toolLinks = LINK_LABELS
   .map(([key, label]) => ({ label, href: meta.links?.[key] }))

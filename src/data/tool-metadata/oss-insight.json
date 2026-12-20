@@ -15,5 +15,8 @@
     "not-human-search",
     "nat-checker",
     "tensorblock-forge"
-  ]
+  ],
+  "links": {
+    "privacy": "https://ossinsight.io/privacy"
+  }
 }
