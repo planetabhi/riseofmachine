@@ -1,0 +1,155 @@
+/* Chart cards and internals. Mirrors the site's card language (.link-card); global because
+   marks are created in JS. */
+
+.ins {
+    display: grid;
+    gap: var(--spacing-05);
+}
+
+.ins-card {
+    min-width: 0;
+    margin: 0;
+    padding: var(--spacing-06);
+    border: 0.5px solid var(--border-muted);
+    border-radius: var(--spacing-05);
+    background-color: var(--background-high-contrast);
+}
+
+.ins-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--spacing-03) var(--spacing-06);
+    margin-bottom: var(--spacing-06);
+}
+
+/* Same type treatment as the site's monospace captions (.last-updated). */
+.ins-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-02) var(--spacing-05);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--content-secondary-alt);
+    font-family: var(--monospace);
+    font-size: var(--desktop-caption);
+    line-height: var(--lh-desktop-caption);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.ins-legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-02);
+}
+
+.ins-plot {
+    position: relative;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.ins-svg {
+    display: block;
+    font-size: 12px;
+}
+
+.ins-row-label {
+    fill: var(--content-secondary);
+}
+
+.ins-axis text,
+.ins-row-count {
+    fill: var(--content-secondary-alt);
+    font-family: var(--monospace);
+    font-size: 11px;
+}
+
+.ins-axis line {
+    stroke: var(--border-muted);
+    stroke-dasharray: 2 3;
+}
+
+.ins-seg {
+    cursor: pointer;
+    outline: none;
+    transition: opacity var(--duration-fast) var(--ease-smooth-out);
+}
+
+/* Hover or focus one segment to fade the rest. */
+.ins-svg:has(.ins-seg:hover, .ins-seg:focus-visible) .ins-seg:not(:hover, :focus-visible) {
+    opacity: 0.35;
+}
+
+.ins-seg:focus-visible {
+    stroke: var(--content-primary);
+    stroke-width: 1.5;
+}
+
+.ins-seg-text {
+    fill: var(--background-high-contrast);
+    font-family: var(--monospace);
+    font-size: 11px;
+    pointer-events: none;
+}
+
+.ins-p-free { fill: var(--support-success); }
+.ins-p-freemium { fill: var(--accent); }
+.ins-p-open-source { fill: var(--content-primary); }
+.ins-p-paid { fill: var(--support-warning); }
+.ins-p-other { fill: var(--content-secondary-alt); }
+
+.ins-d-ai { fill: var(--accent); }
+.ins-d-com { fill: var(--content-primary); }
+.ins-d-app { fill: var(--support-warning); }
+.ins-d-org { fill: var(--support-success); }
+.ins-d-other { fill: var(--content-secondary-alt); }
+
+.ins-tooltip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-width: 16rem;
+    padding: var(--spacing-02) var(--spacing-03);
+    border: 0.5px solid var(--border-muted);
+    pointer-events: none;
+}
+
+.ins-tooltip[hidden] {
+    display: none;
+}
+
+.ins-drawer {
+    width: min(32rem, 100vw - 2rem);
+    border: 0.5px solid var(--border-muted);
+}
+
+.ins-drawer::backdrop {
+    background: rgb(0 0 0 / 0.4);
+}
+
+.ins-drawer ul {
+    list-style: none;
+}
+
+.ins-drawer li + li {
+    border-top: 0.5px solid var(--border-muted);
+}
+
+@media (max-width: 48rem) {
+    .ins-card {
+        padding: var(--spacing-05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ins-seg {
+        transition: none;
+    }
+}

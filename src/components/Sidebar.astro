@@ -105,6 +105,15 @@ const showLatest = listingPaths.has(current);
             </a>
             {!isMcp && !isSkills && (
                 <a
+                    href="/insights"
+                    data-astro-prefetch
+                    class:list={['sidebar-item', { 'is-active': current === '/insights' }]}
+                >
+                    <span class="sidebar-item-label">Insights</span>
+                </a>
+            )}
+            {!isMcp && !isSkills && (
+                <a
                     href="https://github.com/planetabhi/riseofmachine/issues"
                     target="_blank"
                     rel="noopener noreferrer"

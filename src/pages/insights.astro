@@ -1,0 +1,96 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import Layout from "../layouts/Layout.astro";
+import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import "../components/insights/insights.css";
+import { ENDING_LABELS, ENDINGS, parseData, PRICING, PRICING_SLUG } from "../components/insights/aggregate.ts";
+import { fmtInt } from "../components/insights/shared.ts";
+
+const data = parseData(
+  JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/insights.json"), "utf-8")),
+);
+if (!data) throw new Error("public/insights.json is missing or invalid. Run: bun run update-insights");
+
+const total = data.tools.length;
+const categoryCount = Object.keys(data.categories).length;
+const updated = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" }).format(
+  new Date(`${data.snapshot}T00:00:00Z`),
+);
+
+const breadcrumbs = [
+  { name: "Home", url: "https://riseofmachine.com" },
+  { name: "Insights" },
+];
+
+const charts = [
+  {
+    id: "pricing",
+    title: "Pricing models by category",
+    legendLabel: "Pricing models",
+    legend: PRICING.map((p) => ({ label: p, cls: `ins-p-${PRICING_SLUG[p]}` })),
+  },
+  {
+    id: "endings",
+    title: "Domain endings among new tools",
+    legendLabel: "Domain endings",
+    legend: ENDINGS.map((e) => ({ label: ENDING_LABELS[e], cls: `ins-d-${e}` })),
+  },
+];
+---
+
+<Layout
+  site="Rise of Machine - Insights"
+  title="The state of AI tools"
+  tagline={`${fmtInt(total)} tools across ${categoryCount} categories`}
+  pageTitle="Insights"
+  pageDescription={`Pricing models and domain endings across ${fmtInt(total)} AI tools in ${categoryCount} categories.`}
+  showLatestFilter={false}
+  showHero={true}
+>
+  <BreadcrumbSchema items={breadcrumbs} />
+  <main id="main-content">
+    <div id="insights" class="ins">
+      {charts.map((c) => (
+        <figure class="ins-card" aria-labelledby={`ins-${c.id}-title`}>
+          <figcaption class="ins-card-head">
+            <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id={`ins-${c.id}-title`}>{c.title}</h2>
+            <ul class="ins-legend" aria-label={c.legendLabel}>
+              {c.legend.map((l) => (
+                <li>
+                  <svg width="8" height="8" aria-hidden="true"><rect width="8" height="8" rx="2" class={l.cls}></rect></svg>
+                  {l.label}
+                </li>
+              ))}
+            </ul>
+          </figcaption>
+          <div class="ins-plot" data-chart={c.id}></div>
+        </figure>
+      ))}
+
+      <p id="ins-error" class="nu-u-text--secondary" role="alert" hidden>The interactive charts couldn't load.</p>
+    </div>
+
+    <footer class="footer">
+      <p>Last updated on {updated}</p>
+    </footer>
+
+    <dialog
+      id="ins-drawer"
+      class="ins-drawer nu-u-bg-high-contrast nu-u-text--primary nu-u-shadow-dialog nu-u-radius-lg nu-u-p-l"
+      aria-labelledby="ins-drawer-title"
+    >
+      <div class="favorites-header">
+        <h2 id="ins-drawer-title" class="nu-c-h6 nu-u-text--primary nu-u-mb-zero"></h2>
+        <button type="button" id="ins-drawer-close" class="submit-btn">Close</button>
+      </div>
+      <p id="ins-drawer-count" class="nu-c-fs-small nu-u-text--secondary"></p>
+      <ul id="ins-drawer-list" class="nu-u-p-zero nu-u-m-zero"></ul>
+    </dialog>
+  </main>
+</Layout>
+
+<script>
+  import { initInsights } from "../components/insights/main.ts";
+  document.addEventListener("astro:page-load", initInsights);
+</script>
