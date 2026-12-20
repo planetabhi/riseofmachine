@@ -12,12 +12,14 @@
     "vidmix",
     "imagetovideoio",
     "video-to-prompt",
+    "clipreap",
     "magiclight-ai",
-    "hoox",
-    "supermaker"
+    "hoox"
   ],
   "links": {
     "pricing": "https://aikungfu.net/pricing",
+    "privacy": "https://aikungfu.net/privacy-policy",
+    "terms": "https://aikungfu.net/terms-of-service",
     "x": "https://x.com/ai_kungfu_net"
   }
 }

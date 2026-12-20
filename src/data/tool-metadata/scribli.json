@@ -15,5 +15,9 @@
     "seojuice",
     "blogseo",
     "sprites"
-  ]
+  ],
+  "links": {
+    "privacy": "https://scrib.li/privacy",
+    "terms": "https://scrib.li/terms"
+  }
 }

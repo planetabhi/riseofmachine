@@ -17,6 +17,8 @@
     "freebeat"
   ],
   "links": {
-    "pricing": "https://viralrot.com/pricing"
+    "pricing": "https://viralrot.com/pricing",
+    "privacy": "https://viralrot.com/privacy-policy",
+    "terms": "https://viralrot.com/terms-of-service"
   }
 }

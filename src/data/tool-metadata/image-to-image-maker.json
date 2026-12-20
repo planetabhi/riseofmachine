@@ -15,5 +15,9 @@
     "wanai",
     "comfy",
     "ghibli-app"
-  ]
+  ],
+  "links": {
+    "privacy": "https://imagetoimagemaker.com/privacy-policy",
+    "terms": "https://imagetoimagemaker.com/terms-of-service"
+  }
 }

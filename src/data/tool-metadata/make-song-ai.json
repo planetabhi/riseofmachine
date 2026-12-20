@@ -15,5 +15,9 @@
     "easysite",
     "akkio",
     "browse-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://makesong.now/privacy-policy",
+    "terms": "https://makesong.now/terms-of-service"
+  }
 }

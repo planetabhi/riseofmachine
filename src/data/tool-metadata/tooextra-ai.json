@@ -15,5 +15,9 @@
     "restore-photos",
     "freemaker-ai",
     "fromimage-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://tooextra.app/privacy",
+    "terms": "https://tooextra.app/terms"
+  }
 }

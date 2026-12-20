@@ -15,5 +15,9 @@
     "photoshootsi",
     "beardstyles",
     "photo-extender"
-  ]
+  ],
+  "links": {
+    "privacy": "https://facerate.ai/privacy-policy",
+    "terms": "https://facerate.ai/terms-of-use"
+  }
 }

@@ -15,5 +15,9 @@
     "photoshootsi",
     "beardstyles",
     "photo-extender"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aihairstyle.net/privacy-policy",
+    "terms": "https://aihairstyle.net/terms-of-service"
+  }
 }

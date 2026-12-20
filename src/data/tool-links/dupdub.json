@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.dupdub.com/api",
     "changelog": "https://www.dupdub.com/changelog",
     "discord": "https://discord.com/invite/Pa5Q8wP3ku",
     "pricing": "https://www.dupdub.com/pricing",
+    "privacy": "https://www.dupdub.com/privacy-policy",
+    "terms": "https://www.dupdub.com/terms-of-service",
     "x": "https://x.com/Dupdub_Mobvoi"
   },
   "status": "ok"

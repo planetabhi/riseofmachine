@@ -15,5 +15,9 @@
     "ai-sdk-5-by-vercel",
     "ollama-desktop-app",
     "rysana"
-  ]
+  ],
+  "links": {
+    "privacy": "https://new-ui.com/privacy",
+    "terms": "https://new-ui.com/terms"
+  }
 }

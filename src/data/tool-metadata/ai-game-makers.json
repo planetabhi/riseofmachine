@@ -17,6 +17,8 @@
     "scanchess"
   ],
   "links": {
-    "pricing": "https://aigamemakers.com/pricing"
+    "pricing": "https://aigamemakers.com/pricing",
+    "privacy": "https://aigamemakers.com/privacy-policy",
+    "terms": "https://aigamemakers.com/terms-of-service"
   }
 }

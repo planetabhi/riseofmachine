@@ -15,5 +15,9 @@
     "interior-design-planner",
     "realistic-image-generator",
     "ezmaker-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://whatbreedismycat.app/privacy-policy",
+    "terms": "https://whatbreedismycat.app/terms-of-service"
+  }
 }

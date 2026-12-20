@@ -15,5 +15,9 @@
     "copyai",
     "easy-peasy",
     "lek"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aiundetect.com/privacy",
+    "terms": "https://aiundetect.com/terms"
+  }
 }

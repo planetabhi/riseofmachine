@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://cactal.ai/docs",
-    "pricing": "https://cactal.ai/pricing"
+    "pricing": "https://cactal.ai/pricing",
+    "privacy": "https://cactal.ai/legal/privacy",
+    "terms": "https://cactal.ai/legal/terms"
   },
   "status": "ok"
 }

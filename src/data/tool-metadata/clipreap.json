@@ -1,0 +1,24 @@
+{
+  "title": "ClipReap",
+  "description": "Turns long videos into captioned shorts.",
+  "category": "video",
+  "url": "https://freeaiclipper.com?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-20",
+  "slug": "clipreap",
+  "related": [
+    "shortshort",
+    "video-to-prompt",
+    "pawmambo",
+    "airapvideo",
+    "kungfu",
+    "magiclight-ai",
+    "shorts-generator",
+    "hoox"
+  ],
+  "links": {
+    "pricing": "https://freeaiclipper.com/pricing",
+    "privacy": "https://freeaiclipper.com/privacy-policy",
+    "terms": "https://freeaiclipper.com/terms-of-service"
+  }
+}

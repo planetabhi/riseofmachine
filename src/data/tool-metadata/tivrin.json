@@ -17,6 +17,8 @@
     "novastart"
   ],
   "links": {
-    "pricing": "https://tivrin.com/pricing"
+    "pricing": "https://tivrin.com/pricing",
+    "privacy": "https://tivrin.com/privacy",
+    "terms": "https://tivrin.com/terms"
   }
 }

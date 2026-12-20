@@ -12,11 +12,13 @@
     "funy-video-image",
     "lyric-video-studio",
     "lehar-ai-video-generator",
+    "clipreap",
     "pawmambo",
-    "kungfu",
-    "magiclight-ai"
+    "kungfu"
   ],
   "links": {
-    "pricing": "https://video2prompt.io/pricing"
+    "pricing": "https://video2prompt.io/pricing",
+    "privacy": "https://video2prompt.io/privacy-policy",
+    "terms": "https://video2prompt.io/terms-of-service"
   }
 }

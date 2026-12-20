@@ -15,5 +15,9 @@
     "meet-ting",
     "google-translate",
     "runner-h-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://notebooklmremover.org/privacy",
+    "terms": "https://notebooklmremover.org/terms"
+  }
 }

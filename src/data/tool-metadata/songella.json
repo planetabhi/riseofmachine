@@ -15,5 +15,9 @@
     "makeasong",
     "lyricsgift",
     "lrc-generator"
-  ]
+  ],
+  "links": {
+    "privacy": "https://songella.com/privacy",
+    "terms": "https://songella.com/terms"
+  }
 }

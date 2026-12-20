@@ -15,5 +15,9 @@
     "wan-26",
     "veo-3-by-kie",
     "viralrot"
-  ]
+  ],
+  "links": {
+    "privacy": "https://wan22.ai/privacy-policy",
+    "terms": "https://wan22.ai/tos"
+  }
 }

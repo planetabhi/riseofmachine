@@ -15,5 +15,9 @@
     "kite-new",
     "kitchen-interior-design-ai",
     "objektoio"
-  ]
+  ],
+  "links": {
+    "privacy": "https://nanobanana.pro/privacy-policy",
+    "terms": "https://nanobanana.pro/terms-of-service"
+  }
 }

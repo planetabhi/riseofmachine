@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://image2video.ai/pricing"
+    "pricing": "https://image2video.ai/pricing",
+    "privacy": "https://image2video.ai/privacy-policy",
+    "terms": "https://image2video.ai/terms-of-service"
   },
   "status": "ok"
 }

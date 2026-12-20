@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.photoroom.com/api",
     "docs": "https://docs.photoroom.com/",
     "linkedin": "https://www.linkedin.com/company/photoroom",
     "pricing": "https://www.photoroom.com/pricing",
+    "privacy": "https://www.photoroom.com/legal/privacy",
+    "terms": "https://www.photoroom.com/legal/terms-and-conditions",
     "x": "https://x.com/photoroom_ML",
     "youtube": "https://www.youtube.com/c/PhotoRoom"
   },

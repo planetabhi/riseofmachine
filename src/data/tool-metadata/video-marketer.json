@@ -15,5 +15,9 @@
     "grok-video-maker",
     "seedance-2-ai-video-generator",
     "dadan"
-  ]
+  ],
+  "links": {
+    "privacy": "https://memories.ai/legal/privacy",
+    "terms": "https://memories.ai/legal/terms-of-service"
+  }
 }

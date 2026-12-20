@@ -15,5 +15,9 @@
     "easysite",
     "akkio",
     "browse-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://song-lyrics-review.com/privacy",
+    "terms": "https://song-lyrics-review.com/terms"
+  }
 }

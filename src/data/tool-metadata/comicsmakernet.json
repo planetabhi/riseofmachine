@@ -17,6 +17,8 @@
     "cpages"
   ],
   "links": {
-    "pricing": "https://comicsmaker.net/pricing"
+    "pricing": "https://comicsmaker.net/pricing",
+    "privacy": "https://comicsmaker.net/privacy",
+    "terms": "https://comicsmaker.net/terms"
   }
 }

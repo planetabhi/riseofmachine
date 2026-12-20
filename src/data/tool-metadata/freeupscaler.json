@@ -15,5 +15,9 @@
     "freemaker-ai",
     "interior-design-planner",
     "ezmaker-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://freeupscaler.app/privacy",
+    "terms": "https://freeupscaler.app/terms"
+  }
 }

@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/cUpRmau42V",
     "docs": "https://docs.runpod.io/",
     "github": "https://github.com/runpod",
     "linkedin": "https://www.linkedin.com/company/runpod-io",
     "pricing": "https://www.runpod.io/pricing",
+    "privacy": "https://www.runpod.io/legal/privacy-policy",
+    "terms": "https://www.runpod.io/legal/terms-of-service",
     "x": "https://x.com/runpod"
   },
   "status": "ok"

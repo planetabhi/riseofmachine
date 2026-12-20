@@ -17,6 +17,8 @@
     "graficai"
   ],
   "links": {
-    "pricing": "https://imagetexteditor.org/pricing"
+    "pricing": "https://imagetexteditor.org/pricing",
+    "privacy": "https://imagetexteditor.org/privacy-policy",
+    "terms": "https://imagetexteditor.org/terms-of-service"
   }
 }

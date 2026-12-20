@@ -17,6 +17,8 @@
     "ptool"
   ],
   "links": {
-    "pricing": "https://igly.ai/pricing"
+    "pricing": "https://igly.ai/pricing",
+    "privacy": "https://igly.ai/legal/privacy",
+    "terms": "https://igly.ai/legal/terms"
   }
 }

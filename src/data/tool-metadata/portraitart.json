@@ -15,5 +15,10 @@
     "restore-photos",
     "fromimage-ai",
     "ai-image-combiner"
-  ]
+  ],
+  "links": {
+    "pricing": "https://portraitart.app/pricing",
+    "privacy": "https://portraitart.app/privacy-policy",
+    "terms": "https://portraitart.app/terms-of-service"
+  }
 }

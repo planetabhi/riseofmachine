@@ -15,5 +15,9 @@
     "not-human-search",
     "tensorblock-forge",
     "create-apidev"
-  ]
+  ],
+  "links": {
+    "privacy": "https://natchecker.com/privacy",
+    "terms": "https://natchecker.com/terms"
+  }
 }

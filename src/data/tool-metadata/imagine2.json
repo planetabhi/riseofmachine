@@ -17,6 +17,8 @@
     "magnific"
   ],
   "links": {
-    "pricing": "https://imagine2.net/pricing"
+    "pricing": "https://imagine2.net/pricing",
+    "privacy": "https://imagine2.net/privacy",
+    "terms": "https://imagine2.net/terms"
   }
 }

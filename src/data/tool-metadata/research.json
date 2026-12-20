@@ -15,5 +15,9 @@
     "capgo-ai",
     "consensus",
     "wokelo"
-  ]
+  ],
+  "links": {
+    "privacy": "https://un.ms/legal/privacy",
+    "terms": "https://un.ms/legal/terms"
+  }
 }

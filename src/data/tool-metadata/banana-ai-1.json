@@ -17,6 +17,8 @@
     "imgstyler"
   ],
   "links": {
-    "pricing": "https://banana-ai.art/pricing"
+    "pricing": "https://banana-ai.art/pricing",
+    "privacy": "https://banana-ai.art/privacy-policy",
+    "terms": "https://banana-ai.art/terms-of-service"
   }
 }

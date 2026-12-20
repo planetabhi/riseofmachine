@@ -15,5 +15,8 @@
     "wavegrain",
     "bulkpublish",
     "ogimage"
-  ]
+  ],
+  "links": {
+    "privacy": "https://timetotok.com/privacy-policy"
+  }
 }

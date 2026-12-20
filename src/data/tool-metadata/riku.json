@@ -17,6 +17,8 @@
     "pageree"
   ],
   "links": {
-    "pricing": "https://riku.ai/pricing"
+    "pricing": "https://riku.ai/pricing",
+    "privacy": "https://riku.ai/privacy",
+    "terms": "https://riku.ai/terms"
   }
 }

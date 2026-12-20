@@ -15,5 +15,9 @@
     "novastart",
     "neverapply",
     "screenpipe"
-  ]
+  ],
+  "links": {
+    "privacy": "https://noiz.io/privacy",
+    "terms": "https://noiz.io/terms-of-use"
+  }
 }

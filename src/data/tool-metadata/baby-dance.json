@@ -13,11 +13,13 @@
     "vidmix",
     "airapvideo",
     "kungfu",
-    "liveswapai",
-    "studios-by-deepbrain-ai"
+    "clipreap",
+    "liveswapai"
   ],
   "links": {
     "pricing": "https://aibabydance.com/pricing",
+    "privacy": "https://aibabydance.com/privacy",
+    "terms": "https://aibabydance.com/terms",
     "x": "https://x.com/helloAItech"
   }
 }

@@ -1,7 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://removebackground.me/pricing"
+    "pricing": "https://removebackground.me/pricing",
+    "privacy": "https://removebackground.me/privacy",
+    "terms": "https://removebackground.me/terms",
+    "youtube": "https://www.youtube.com/@removebackground_me"
   },
   "status": "ok"
 }

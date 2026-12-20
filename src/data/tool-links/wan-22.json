@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://wan22.studio/pricing"
+    "pricing": "https://wan22.studio/pricing",
+    "privacy": "https://wan22.studio/privacy-policy",
+    "terms": "https://wan22.studio/terms-of-service"
   },
   "status": "ok"
 }

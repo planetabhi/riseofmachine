@@ -17,6 +17,8 @@
     "manga-translator"
   ],
   "links": {
-    "pricing": "https://imagebyqwen.com/pricing"
+    "pricing": "https://imagebyqwen.com/pricing",
+    "privacy": "https://imagebyqwen.com/privacy-policy",
+    "terms": "https://imagebyqwen.com/terms-of-service"
   }
 }

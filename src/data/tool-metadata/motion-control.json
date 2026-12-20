@@ -8,15 +8,17 @@
   "slug": "motion-control",
   "related": [
     "voe-ai",
+    "clipreap",
     "liveswapai",
     "studios-by-deepbrain-ai",
     "genjutsu-ai",
     "vidmoat",
     "canvasseed",
-    "kleo",
-    "cleanbleep"
+    "kleo"
   ],
   "links": {
-    "pricing": "https://motioncontrol.app/pricing"
+    "pricing": "https://motioncontrol.app/pricing",
+    "privacy": "https://motioncontrol.app/privacy",
+    "terms": "https://motioncontrol.app/terms"
   }
 }

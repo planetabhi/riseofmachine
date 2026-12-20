@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://www.helicone.ai/changelog",
     "discord": "https://discord.com/invite/2TkeWdXNPQ",
@@ -7,6 +7,8 @@
     "github": "https://github.com/helicone/helicone",
     "linkedin": "https://www.linkedin.com/company/helicone",
     "pricing": "https://www.helicone.ai/pricing",
+    "privacy": "https://www.helicone.ai/privacy",
+    "terms": "https://www.helicone.ai/terms",
     "x": "https://x.com/helicone_ai"
   },
   "status": "ok"

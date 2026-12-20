@@ -17,6 +17,8 @@
     "akkio"
   ],
   "links": {
-    "pricing": "https://pageree.com/pricing"
+    "pricing": "https://pageree.com/pricing",
+    "privacy": "https://pageree.com/privacy",
+    "terms": "https://pageree.com/terms"
   }
 }

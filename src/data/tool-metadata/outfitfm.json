@@ -17,6 +17,8 @@
     "looksky"
   ],
   "links": {
-    "pricing": "https://outfit.fm/pricing"
+    "pricing": "https://outfit.fm/pricing",
+    "privacy": "https://outfit.fm/privacy",
+    "terms": "https://outfit.fm/terms"
   }
 }

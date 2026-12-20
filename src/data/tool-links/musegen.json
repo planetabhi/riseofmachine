@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/HQNnrzjZQS",
-    "pricing": "https://musegen.org/pricing"
+    "pricing": "https://musegen.org/pricing",
+    "privacy": "https://musegen.org/privacy",
+    "terms": "https://musegen.org/terms"
   },
   "status": "ok"
 }

@@ -17,6 +17,8 @@
     "create-apidev"
   ],
   "links": {
-    "pricing": "https://markitdown.tech/pricing"
+    "pricing": "https://markitdown.tech/pricing",
+    "privacy": "https://markitdown.tech/privacy-policy",
+    "terms": "https://markitdown.tech/terms-of-service"
   }
 }

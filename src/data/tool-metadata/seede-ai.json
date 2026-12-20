@@ -17,6 +17,8 @@
     "imgstyler"
   ],
   "links": {
-    "pricing": "https://seede.ai/pricing"
+    "pricing": "https://seede.ai/pricing",
+    "privacy": "https://seede.ai/privacy",
+    "terms": "https://seede.ai/terms"
   }
 }

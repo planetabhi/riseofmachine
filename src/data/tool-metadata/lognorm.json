@@ -17,6 +17,8 @@
     "tool-disk"
   ],
   "links": {
-    "pricing": "https://lognorm.com/pricing"
+    "pricing": "https://lognorm.com/pricing",
+    "privacy": "https://lognorm.com/privacy",
+    "terms": "https://lognorm.com/terms"
   }
 }

@@ -29,7 +29,7 @@ export interface MetadataEntry {
 
 export type MetadataMap = Record<string, MetadataEntry>;
 
-export type ResourceLinkType = 'docs' | 'api' | 'pricing' | 'changelog' | 'status';
+export type ResourceLinkType = 'docs' | 'api' | 'pricing' | 'changelog' | 'status' | 'privacy' | 'terms';
 export type CommunityLinkType = 'github' | 'x' | 'discord' | 'linkedin' | 'youtube';
 export type LinkType = ResourceLinkType | CommunityLinkType;
 export type ToolLinks = Partial<Record<LinkType, string>>;

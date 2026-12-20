@@ -34,6 +34,28 @@ describe('extractLinks: resources', () => {
         expect(links(['https://docs.acme.ai/guides/start']).links.docs).toBe('https://docs.acme.ai/');
     });
 
+    it('finds privacy and terms pages, including under /legal', () => {
+        expect(links(['/privacy-policy', '/terms-of-service']).links).toEqual({
+            privacy: 'https://www.acme.ai/privacy-policy',
+            terms: 'https://www.acme.ai/terms-of-service',
+        });
+        expect(links(['/legal/privacy', '/legal/terms']).links).toEqual({
+            privacy: 'https://www.acme.ai/legal/privacy',
+            terms: 'https://www.acme.ai/legal/terms',
+        });
+        expect(links(['/tos']).links.terms).toBe('https://www.acme.ai/tos');
+    });
+
+    it('rejects deep or foreign policy pages', () => {
+        expect(links([
+            '/blog/privacy',
+            '/legal/privacy/cookies',
+            '/legal/pricing',
+            'https://app.termly.io/document/privacy-policy/abc',
+            'https://www.iubenda.com/privacy-policy/123',
+        ]).links).toEqual({});
+    });
+
     it('ignores resource paths on other domains', () => {
         expect(links(['https://other.com/docs', 'https://acme.ai.evil.io/pricing']).links).toEqual({});
     });

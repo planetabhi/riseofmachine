@@ -15,5 +15,9 @@
     "interior-design-planner",
     "realistic-image-generator",
     "ezmaker-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.aihairstyle.design/privacy-policy",
+    "terms": "https://www.aihairstyle.design/terms-of-service"
+  }
 }

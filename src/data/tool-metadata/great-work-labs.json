@@ -17,6 +17,8 @@
     "elva"
   ],
   "links": {
-    "pricing": "https://labs.greatwork.company/pricing"
+    "pricing": "https://labs.greatwork.company/pricing",
+    "privacy": "https://labs.greatwork.company/privacy",
+    "terms": "https://labs.greatwork.company/terms"
   }
 }

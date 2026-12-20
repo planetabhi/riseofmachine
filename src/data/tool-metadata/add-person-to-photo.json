@@ -15,5 +15,9 @@
     "pebblely",
     "hama",
     "fromimage-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://add-person-to-photo.com/privacy",
+    "terms": "https://add-person-to-photo.com/terms"
+  }
 }

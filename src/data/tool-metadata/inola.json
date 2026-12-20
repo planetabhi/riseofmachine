@@ -17,6 +17,8 @@
     "not-human-search"
   ],
   "links": {
-    "pricing": "https://inola.ai/pricing"
+    "pricing": "https://inola.ai/pricing",
+    "privacy": "https://inola.ai/privacy",
+    "terms": "https://inola.ai/terms"
   }
 }

@@ -17,6 +17,8 @@
     "summarizai"
   ],
   "links": {
-    "pricing": "https://physicsai.chat/pricing"
+    "pricing": "https://physicsai.chat/pricing",
+    "privacy": "https://physicsai.chat/privacy",
+    "terms": "https://physicsai.chat/terms"
   }
 }

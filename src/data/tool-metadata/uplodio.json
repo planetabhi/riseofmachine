@@ -17,6 +17,8 @@
     "schedpilot"
   ],
   "links": {
-    "linkedin": "https://www.linkedin.com/company/uplodio"
+    "linkedin": "https://www.linkedin.com/company/uplodio",
+    "privacy": "https://www.uplodio.com/privacy-policy",
+    "terms": "https://www.uplodio.com/terms-of-use"
   }
 }

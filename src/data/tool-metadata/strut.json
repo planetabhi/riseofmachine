@@ -17,6 +17,8 @@
     "transmonkey"
   ],
   "links": {
-    "pricing": "https://strut.so/pricing"
+    "pricing": "https://strut.so/pricing",
+    "privacy": "https://strut.so/privacy",
+    "terms": "https://strut.so/terms"
   }
 }

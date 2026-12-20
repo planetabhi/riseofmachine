@@ -17,6 +17,8 @@
     "orkas"
   ],
   "links": {
-    "pricing": "https://vocalscribe.xyz/pricing"
+    "pricing": "https://vocalscribe.xyz/pricing",
+    "privacy": "https://vocalscribe.xyz/legal/privacy-policy",
+    "terms": "https://vocalscribe.xyz/legal/terms-of-service"
   }
 }

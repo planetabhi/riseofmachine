@@ -15,5 +15,9 @@
     "befunky",
     "magic-eraser",
     "beardstyles"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aifaceswap.app/privacy-policy",
+    "terms": "https://aifaceswap.app/terms-of-service"
+  }
 }

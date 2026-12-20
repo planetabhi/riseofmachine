@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://yix.ai/pricing"
+    "pricing": "https://yix.ai/pricing",
+    "privacy": "https://yix.ai/privacy-policy",
+    "terms": "https://yix.ai/terms-of-service"
   },
   "status": "ok"
 }

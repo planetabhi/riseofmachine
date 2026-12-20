@@ -15,5 +15,8 @@
     "arcmira",
     "equibles",
     "ipulse-ai"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.heronai.com/privacy-policy"
+  }
 }

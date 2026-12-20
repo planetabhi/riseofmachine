@@ -3,6 +3,7 @@ import toolsJson from '../../data/tools.json';
 import metadataJson from '../../data/metadata.json';
 import slugMapJson from '../../data/slug-map.json';
 import categoryIndexJson from '../../data/category-index.json';
+import featuredJson from '../../data/featured.json';
 
 export const SITE = 'https://riseofmachine.com';
 export const PER_PAGE = 24;
@@ -33,6 +34,7 @@ const toolsData = toolsJson as ToolsConfig;
 const metadata = metadataJson as MetadataMap;
 const slugMap = slugMapJson as SlugMap;
 const categoryIndex = categoryIndexJson as Record<string, { title: string; count: number }>;
+const featuredSlugs = new Set<string>(featuredJson.slugs);
 
 // `related[]` is baked into each tool-metadata file (derived via scripts/lib/related.ts).
 // Loaded by slug; the published set still comes from tools.json, so orphan files are never emitted.
@@ -64,7 +66,7 @@ for (const category of toolsData.tools as Category[]) {
             dateAdded: tool['date-added'] ?? '',
             ogImage: meta.ogImage ?? null,
             githubUrl: meta.githubUrl ?? null,
-            featured: meta.featured ?? false,
+            featured: featuredSlugs.has(slug),
             category: slugMap[slug] ?? [],
             related: [],
         });

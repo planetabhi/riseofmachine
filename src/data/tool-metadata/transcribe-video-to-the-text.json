@@ -15,5 +15,9 @@
     "anyscript",
     "lyricstosong",
     "unreal-speech"
-  ]
+  ],
+  "links": {
+    "privacy": "https://video2text.ttt.so/privacy",
+    "terms": "https://video2text.ttt.so/terms"
+  }
 }

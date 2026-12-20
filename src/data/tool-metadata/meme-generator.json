@@ -15,5 +15,9 @@
     "wavegrain",
     "bulkpublish",
     "maeve-social"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aimemegenerator.io/privacy-policy",
+    "terms": "https://aimemegenerator.io/terms-of-service"
+  }
 }

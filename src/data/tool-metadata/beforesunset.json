@@ -15,5 +15,9 @@
     "novastart",
     "neverapply",
     "screenpipe"
-  ]
+  ],
+  "links": {
+    "privacy": "https://beforesunset.ai/legal/privacy",
+    "terms": "https://beforesunset.ai/legal/terms"
+  }
 }

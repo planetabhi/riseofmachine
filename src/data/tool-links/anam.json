@@ -1,12 +1,14 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://anam.ai/api",
     "changelog": "https://anam.ai/changelog",
     "github": "https://github.com/anam-org/anam-examples",
     "linkedin": "https://www.linkedin.com/company/anam-ai",
     "pricing": "https://anam.ai/pricing",
+    "privacy": "https://anam.ai/privacy-policy",
     "status": "https://status.anam.ai/",
+    "terms": "https://anam.ai/terms-of-service",
     "x": "https://x.com/Anam__ai",
     "youtube": "https://www.youtube.com/@Anam_AI_Video"
   },

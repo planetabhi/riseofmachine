@@ -17,6 +17,8 @@
     "tomusic"
   ],
   "links": {
-    "pricing": "https://imagetomusicai.com/pricing"
+    "pricing": "https://imagetomusicai.com/pricing",
+    "privacy": "https://imagetomusicai.com/privacy-policy",
+    "terms": "https://imagetomusicai.com/terms-of-service"
   }
 }

@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://pawmambo.com/pricing"
+    "pricing": "https://pawmambo.com/pricing",
+    "privacy": "https://pawmambo.com/privacy",
+    "terms": "https://pawmambo.com/terms"
   },
   "status": "ok"
 }

@@ -15,5 +15,9 @@
     "freemaker-ai",
     "anime-generator",
     "interior-design-planner"
-  ]
+  ],
+  "links": {
+    "privacy": "https://piximagen.com/privacy-policy",
+    "terms": "https://piximagen.com/terms-of-service"
+  }
 }

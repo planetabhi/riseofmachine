@@ -17,6 +17,8 @@
     "hoox"
   ],
   "links": {
-    "pricing": "https://vidmix.ai/pricing"
+    "pricing": "https://vidmix.ai/pricing",
+    "privacy": "https://vidmix.ai/privacy-policy",
+    "terms": "https://vidmix.ai/tos"
   }
 }

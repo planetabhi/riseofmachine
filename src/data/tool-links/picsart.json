@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/picsart",
     "pricing": "https://picsart.com/pricing",
+    "privacy": "https://picsart.com/privacy-policy",
+    "terms": "https://picsart.com/terms-of-use",
     "x": "https://x.com/picsart"
   },
   "status": "ok"

@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "docs": "https://flowpoint.ai/docs"
+    "docs": "https://flowpoint.ai/docs",
+    "privacy": "https://flowpoint.ai/legal/privacy",
+    "terms": "https://flowpoint.ai/legal/terms"
   },
   "status": "ok"
 }

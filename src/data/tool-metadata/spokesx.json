@@ -17,6 +17,8 @@
     "grok-video-maker"
   ],
   "links": {
-    "pricing": "https://www.spokesx.com/pricing"
+    "pricing": "https://www.spokesx.com/pricing",
+    "privacy": "https://www.spokesx.com/privacy-policy",
+    "terms": "https://www.spokesx.com/terms-of-service"
   }
 }

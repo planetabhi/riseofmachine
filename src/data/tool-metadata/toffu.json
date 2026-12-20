@@ -17,6 +17,8 @@
     "conduit"
   ],
   "links": {
-    "pricing": "https://toffu.ai/pricing"
+    "pricing": "https://toffu.ai/pricing",
+    "privacy": "https://toffu.ai/privacy",
+    "terms": "https://toffu.ai/terms"
   }
 }

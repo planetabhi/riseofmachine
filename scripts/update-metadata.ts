@@ -1,5 +1,6 @@
-// Refreshes favicons, metadata.json, and per-tool links. Each homepage is fetched once per run.
-// Usage: bun run update-metadata [--only metadata|links] [--dry-run] [--limit <n>] [--refresh-older-than <days>]
+// Refreshes favicons, metadata.json, per-tool links, and domain registration years.
+// Each homepage is fetched once per run; domain years come from public RDAP records.
+// Usage: bun run update-metadata [--only metadata|links|domain] [--dry-run] [--limit <n>] [--refresh-older-than <days>]
 
 import fs from 'fs';
 import path from 'path';
@@ -8,6 +9,7 @@ import type { ToolsConfig, Tool, MetadataMap } from '../src/types/index.ts';
 import { CONCURRENCY, crawl, pool, USER_AGENT, type CrawlTool, type Extractor } from './lib/homepage-crawl.ts';
 import { createMetadataExtractor } from './extractors/metadata.ts';
 import { createLinksExtractor, LINKS_SOURCE_DIR, pruneDir } from './lib/tool-links.ts';
+import { DOMAIN_SOURCE_DIR, runDomainAges } from './lib/tool-domain.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -31,12 +33,15 @@ function positiveInt(name: string): number | undefined {
 }
 
 const only = flag('only');
-if (only !== undefined && only !== 'metadata' && only !== 'links') throw new Error('--only must be "metadata" or "links"');
+if (only !== undefined && !['metadata', 'links', 'domain'].includes(only)) {
+    throw new Error('--only must be "metadata", "links", or "domain"');
+}
 const dryRun = process.argv.includes('--dry-run');
 const limit = positiveInt('limit');
 const refreshOlderThanDays = positiveInt('refresh-older-than');
-const runMetadata = only !== 'links';
-const runLinks = only !== 'metadata';
+const runMetadata = !only || only === 'metadata';
+const runLinks = !only || only === 'links';
+const runDomain = !only || only === 'domain';
 
 // Ensure favicons directory exists
 if (runMetadata && !dryRun && !fs.existsSync(faviconsDir)) {
@@ -148,6 +153,14 @@ async function main() {
             console.log(`   Changed links (${links.changed.length}), review in the diff:`);
             for (const slug of links.changed) console.log(`   - ${slug}`);
         }
+    }
+
+    if (runDomain) {
+        const domain = await runDomainAges(crawlTools, { dryRun, limit });
+        const pruned = pruneDir(DOMAIN_SOURCE_DIR, new Set(crawlTools.map((t) => t.slug)), dryRun);
+        const s = domain.stats;
+        console.log(`🗓️  Domain years: checked ${domain.checked}; ok ${s.ok}, unknown ${s.unknown}, failed ${s.failed}; pruned ${pruned}`);
+        if (domain.stoppedOnRateLimit) console.log('   Stopped early: RDAP rate limit. Run again later to continue.');
     }
     if (dryRun) console.log('\nDry run: nothing was written.');
 }

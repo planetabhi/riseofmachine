@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://www.unifygtm.com/changelog",
     "docs": "https://docs.unifygtm.com/",
     "linkedin": "https://www.linkedin.com/company/unifygtm",
     "pricing": "https://www.unifygtm.com/pricing",
+    "privacy": "https://www.unifygtm.com/legal/privacy-policy",
+    "terms": "https://www.unifygtm.com/legal/terms-and-conditions",
     "x": "https://x.com/unifygtm"
   },
   "status": "ok"

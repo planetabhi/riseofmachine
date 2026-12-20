@@ -1,12 +1,14 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "discord": "https://discord.com/invite/be3QybVZ2P",
     "docs": "https://docs.keenable.ai/",
     "github": "https://github.com/keenableai",
     "linkedin": "https://www.linkedin.com/company/keenableai",
     "pricing": "https://keenable.ai/pricing",
+    "privacy": "https://keenable.ai/privacy",
     "status": "https://status.keenable.ai/",
+    "terms": "https://keenable.ai/terms",
     "x": "https://x.com/KeenableAI"
   },
   "status": "ok"

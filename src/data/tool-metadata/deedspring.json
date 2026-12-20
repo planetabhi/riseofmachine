@@ -17,6 +17,8 @@
     "naoma-ai"
   ],
   "links": {
-    "pricing": "https://deedspring.com/pricing"
+    "pricing": "https://deedspring.com/pricing",
+    "privacy": "https://deedspring.com/legal/privacy",
+    "terms": "https://deedspring.com/legal/terms"
   }
 }

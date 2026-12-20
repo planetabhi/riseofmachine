@@ -15,5 +15,9 @@
     "srefhunter",
     "gpt-prompts",
     "img2prompt"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aipromptgenerator.ai/privacy-policy",
+    "terms": "https://aipromptgenerator.ai/terms-of-service"
+  }
 }

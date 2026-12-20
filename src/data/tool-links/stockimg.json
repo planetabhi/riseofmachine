@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://stockimg.ai/api",
     "linkedin": "https://www.linkedin.com/company/stockimg-ai",
     "pricing": "https://stockimg.ai/pricing",
+    "privacy": "https://stockimg.ai/privacy",
+    "terms": "https://stockimg.ai/terms",
     "x": "https://x.com/stockimgAI"
   },
   "status": "ok"

@@ -15,5 +15,9 @@
     "superai",
     "conduit",
     "salestarget"
-  ]
+  ],
+  "links": {
+    "privacy": "https://retune.so/privacy",
+    "terms": "https://retune.so/terms-of-service"
+  }
 }

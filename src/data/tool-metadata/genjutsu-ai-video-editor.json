@@ -17,6 +17,8 @@
     "vidmoat"
   ],
   "links": {
-    "pricing": "https://aigenjutsu.org/pricing"
+    "pricing": "https://aigenjutsu.org/pricing",
+    "privacy": "https://aigenjutsu.org/privacy-policy",
+    "terms": "https://aigenjutsu.org/terms-of-service"
   }
 }

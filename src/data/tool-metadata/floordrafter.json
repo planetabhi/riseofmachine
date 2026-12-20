@@ -17,6 +17,8 @@
     "svg-animation"
   ],
   "links": {
-    "pricing": "https://floordrafter.com/pricing"
+    "pricing": "https://floordrafter.com/pricing",
+    "privacy": "https://floordrafter.com/privacy",
+    "terms": "https://floordrafter.com/terms"
   }
 }

@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.descript.com/api",
     "changelog": "https://feedback.descript.com/changelog",
     "linkedin": "https://www.linkedin.com/company/descript",
     "pricing": "https://www.descript.com/pricing",
+    "privacy": "https://www.descript.com/privacy",
     "status": "https://status.descript.com/",
+    "terms": "https://www.descript.com/terms",
     "x": "https://x.com/descript",
     "youtube": "https://www.youtube.com/@Descript"
   },

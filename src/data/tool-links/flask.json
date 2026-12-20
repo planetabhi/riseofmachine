@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://flask.do/pricing"
+    "pricing": "https://flask.do/pricing",
+    "privacy": "https://flask.do/privacy-policy",
+    "terms": "https://flask.do/terms-of-service"
   },
   "status": "ok"
 }

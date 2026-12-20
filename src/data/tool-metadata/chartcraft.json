@@ -17,6 +17,8 @@
     "sitepatent"
   ],
   "links": {
-    "pricing": "https://www.chartcraft.dev/pricing"
+    "pricing": "https://www.chartcraft.dev/pricing",
+    "privacy": "https://www.chartcraft.dev/privacy",
+    "terms": "https://www.chartcraft.dev/terms"
   }
 }

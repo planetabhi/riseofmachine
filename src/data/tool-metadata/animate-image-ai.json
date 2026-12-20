@@ -15,5 +15,9 @@
     "funy-video-image",
     "kleo",
     "vidu-studio"
-  ]
+  ],
+  "links": {
+    "privacy": "https://animate-image.ai/privacy-policy",
+    "terms": "https://animate-image.ai/terms-of-service"
+  }
 }

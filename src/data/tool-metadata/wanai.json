@@ -17,6 +17,8 @@
     "image-generator-nsfw"
   ],
   "links": {
-    "pricing": "https://wanai.dev/pricing"
+    "pricing": "https://wanai.dev/pricing",
+    "privacy": "https://wanai.dev/privacy-policy",
+    "terms": "https://wanai.dev/terms-of-service"
   }
 }

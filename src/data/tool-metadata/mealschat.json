@@ -16,6 +16,8 @@
     "mealbymeal"
   ],
   "links": {
-    "pricing": "https://meals.chat/pricing"
+    "pricing": "https://meals.chat/pricing",
+    "privacy": "https://meals.chat/privacy",
+    "terms": "https://meals.chat/terms"
   }
 }

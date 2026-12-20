@@ -17,6 +17,8 @@
     "browse-ai"
   ],
   "links": {
-    "pricing": "https://musik.so/pricing"
+    "pricing": "https://musik.so/pricing",
+    "privacy": "https://musik.so/privacy-policy",
+    "terms": "https://musik.so/terms-of-service"
   }
 }

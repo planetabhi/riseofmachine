@@ -15,5 +15,9 @@
     "goodprompts",
     "prompthero",
     "webprompts-dev"
-  ]
+  ],
+  "links": {
+    "privacy": "https://srefhunter.top/privacy",
+    "terms": "https://srefhunter.top/terms"
+  }
 }

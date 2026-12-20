@@ -15,5 +15,9 @@
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels",
     "router"
-  ]
+  ],
+  "links": {
+    "privacy": "https://super-agent.team/privacy-policy",
+    "terms": "https://super-agent.team/terms-of-service"
+  }
 }

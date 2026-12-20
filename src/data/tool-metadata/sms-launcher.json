@@ -15,5 +15,8 @@
     "mediapronet",
     "palmscanner-ai",
     "mee-manga-translator"
-  ]
+  ],
+  "links": {
+    "terms": "https://smslauncher.com/terms"
+  }
 }

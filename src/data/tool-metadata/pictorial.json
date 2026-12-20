@@ -15,5 +15,9 @@
     "makify-ai",
     "meigen-ai",
     "cpages"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.pictorial.ai/privacy-policy",
+    "terms": "https://www.pictorial.ai/terms"
+  }
 }

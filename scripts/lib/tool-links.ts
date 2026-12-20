@@ -21,7 +21,7 @@ export const LINKS_SOURCE_DIR = path.join(__dirname, '../../src/data/tool-links'
 export const LINKS_PUBLIC_DIR = path.join(__dirname, '../../public/tool-links');
 
 // Types with at least 20% coverage in the dry run (see plans/next-phase.md).
-export const PUBLISHED_TYPES: readonly LinkType[] = ['pricing', 'x', 'linkedin', 'youtube'];
+export const PUBLISHED_TYPES: readonly LinkType[] = ['pricing', 'privacy', 'terms', 'x', 'linkedin', 'youtube'];
 
 export const SLUG_RE = /^[a-z0-9-]+$/;
 const RETRY_AFTER_DAYS = 7;

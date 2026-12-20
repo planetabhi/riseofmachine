@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://draw3d.online/pricing"
+    "pricing": "https://draw3d.online/pricing",
+    "privacy": "https://draw3d.online/privacy-policy",
+    "terms": "https://draw3d.online/terms-and-conditions"
   },
   "status": "ok"
 }

@@ -15,5 +15,9 @@
     "openseedance",
     "omni-flash-video",
     "grok-video-generator"
-  ]
+  ],
+  "links": {
+    "privacy": "https://geminiomni.co/privacy-policy",
+    "terms": "https://geminiomni.co/terms-of-service"
+  }
 }

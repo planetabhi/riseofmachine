@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "docs": "https://artigram.cafeboon.com/docs"
+    "docs": "https://artigram.cafeboon.com/docs",
+    "privacy": "https://artigram.cafeboon.com/privacy",
+    "terms": "https://artigram.cafeboon.com/terms"
   },
   "status": "ok"
 }

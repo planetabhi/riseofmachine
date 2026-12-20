@@ -15,5 +15,9 @@
     "ai-agents-live",
     "ai-agents-list",
     "gpt4o"
-  ]
+  ],
+  "links": {
+    "privacy": "https://chat100.ai/privacy-policy",
+    "terms": "https://chat100.ai/terms-of-use"
+  }
 }

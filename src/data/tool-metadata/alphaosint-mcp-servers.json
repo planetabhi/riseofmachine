@@ -15,5 +15,8 @@
     "aident-loadout",
     "curlshot",
     "keenable"
-  ]
+  ],
+  "links": {
+    "terms": "https://alphaosint.com/terms"
+  }
 }

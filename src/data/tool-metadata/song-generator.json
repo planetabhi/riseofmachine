@@ -17,6 +17,8 @@
     "imagetomusic"
   ],
   "links": {
-    "pricing": "https://songgenerator.io/pricing"
+    "pricing": "https://songgenerator.io/pricing",
+    "privacy": "https://songgenerator.io/privacy-policy",
+    "terms": "https://songgenerator.io/terms-of-use"
   }
 }

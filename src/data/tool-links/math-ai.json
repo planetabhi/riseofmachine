@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://mathai.chat/changelog",
-    "pricing": "https://mathai.chat/pricing"
+    "pricing": "https://mathai.chat/pricing",
+    "privacy": "https://mathai.chat/privacy",
+    "terms": "https://mathai.chat/terms"
   },
   "status": "ok"
 }

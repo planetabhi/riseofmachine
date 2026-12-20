@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://createnew.ai/pricing"
+    "pricing": "https://createnew.ai/pricing",
+    "privacy": "https://createnew.ai/privacy-policy",
+    "terms": "https://createnew.ai/terms-of-service"
   },
   "status": "ok"
 }

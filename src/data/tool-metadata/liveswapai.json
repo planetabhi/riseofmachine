@@ -9,14 +9,16 @@
   "related": [
     "anam",
     "genjutsu-ai",
+    "clipreap",
     "studios-by-deepbrain-ai",
     "vidmoat",
     "canvasseed",
     "kleo",
-    "cleanbleep",
-    "seedance-ai-video-generator"
+    "cleanbleep"
   ],
   "links": {
-    "pricing": "https://liveswapai.com/pricing"
+    "pricing": "https://liveswapai.com/pricing",
+    "privacy": "https://liveswapai.com/privacy-policy",
+    "terms": "https://liveswapai.com/terms-of-service"
   }
 }

@@ -17,6 +17,8 @@
     "meshy"
   ],
   "links": {
-    "pricing": "https://spritemaker.app/pricing"
+    "pricing": "https://spritemaker.app/pricing",
+    "privacy": "https://spritemaker.app/privacy",
+    "terms": "https://spritemaker.app/terms"
   }
 }

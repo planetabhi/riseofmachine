@@ -15,5 +15,10 @@
     "meet-ting",
     "google-translate",
     "runner-h-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://aidevboard.com/pricing",
+    "privacy": "https://aidevboard.com/privacy",
+    "terms": "https://aidevboard.com/terms"
+  }
 }

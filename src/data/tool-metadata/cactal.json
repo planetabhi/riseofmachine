@@ -17,6 +17,8 @@
     "stringcom"
   ],
   "links": {
-    "pricing": "https://cactal.ai/pricing"
+    "pricing": "https://cactal.ai/pricing",
+    "privacy": "https://cactal.ai/legal/privacy",
+    "terms": "https://cactal.ai/legal/terms"
   }
 }

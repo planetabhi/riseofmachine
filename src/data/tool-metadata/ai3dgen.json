@@ -17,6 +17,8 @@
     "imagebranch"
   ],
   "links": {
-    "pricing": "https://www.ai3dgen.com/pricing"
+    "pricing": "https://www.ai3dgen.com/pricing",
+    "privacy": "https://www.ai3dgen.com/legal/privacy",
+    "terms": "https://www.ai3dgen.com/legal/tos"
   }
 }

@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://callforme.tel/docs",
-    "github": "https://github.com/callforme-tel/callforme"
+    "github": "https://github.com/callforme-tel/callforme",
+    "privacy": "https://callforme.tel/privacy",
+    "terms": "https://callforme.tel/terms"
   },
   "status": "ok"
 }

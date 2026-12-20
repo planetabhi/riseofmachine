@@ -1,9 +1,11 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://imagera.ai/developers",
     "changelog": "https://imagera.ai/changelog",
-    "pricing": "https://imagera.ai/pricing"
+    "pricing": "https://imagera.ai/pricing",
+    "privacy": "https://imagera.ai/privacy",
+    "terms": "https://imagera.ai/terms"
   },
   "status": "ok"
 }

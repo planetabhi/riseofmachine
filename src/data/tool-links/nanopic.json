@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://nanopic.ai/pricing"
+    "pricing": "https://nanopic.ai/pricing",
+    "privacy": "https://nanopic.ai/privacy-policy",
+    "terms": "https://nanopic.ai/terms-of-service"
   },
   "status": "ok"
 }

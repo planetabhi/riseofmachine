@@ -17,6 +17,8 @@
     "strata"
   ],
   "links": {
-    "pricing": "https://cooperemail.com/pricing"
+    "pricing": "https://cooperemail.com/pricing",
+    "privacy": "https://cooperemail.com/privacy",
+    "terms": "https://cooperemail.com/terms"
   }
 }

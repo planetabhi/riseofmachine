@@ -7,16 +7,18 @@
   "date-added": "2026-11-08",
   "slug": "burncaps",
   "related": [
+    "clipreap",
     "liveswapai",
     "studios-by-deepbrain-ai",
     "genjutsu-ai",
     "vidmoat",
     "canvasseed",
     "kleo",
-    "cleanbleep",
-    "seedance-ai-video-generator"
+    "cleanbleep"
   ],
   "links": {
+    "privacy": "https://burncaps.app/privacy",
+    "terms": "https://burncaps.app/terms",
     "youtube": "https://www.youtube.com/@burncaps"
   }
 }

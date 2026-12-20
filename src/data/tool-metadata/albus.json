@@ -15,5 +15,8 @@
     "genaya",
     "corpusiq",
     "deedspring"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.springworks.in/privacy-policy"
+  }
 }

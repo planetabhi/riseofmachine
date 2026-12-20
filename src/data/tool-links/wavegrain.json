@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://wavegrain.com/developers",
-    "pricing": "https://wavegrain.com/pricing"
+    "pricing": "https://wavegrain.com/pricing",
+    "privacy": "https://wavegrain.com/privacy",
+    "terms": "https://wavegrain.com/terms"
   },
   "status": "ok"
 }

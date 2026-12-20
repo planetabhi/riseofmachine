@@ -1,7 +1,8 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://invoicemama.com/pricing"
+    "pricing": "https://invoicemama.com/pricing",
+    "terms": "https://invoicemama.com/terms"
   },
   "status": "ok"
 }

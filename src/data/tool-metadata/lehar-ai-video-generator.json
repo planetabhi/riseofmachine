@@ -15,5 +15,8 @@
     "img2video",
     "airapvideo",
     "seedance"
-  ]
+  ],
+  "links": {
+    "privacy": "https://policies.google.com/privacy"
+  }
 }

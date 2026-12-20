@@ -17,6 +17,8 @@
     "teachany"
   ],
   "links": {
-    "pricing": "https://mathai.chat/pricing"
+    "pricing": "https://mathai.chat/pricing",
+    "privacy": "https://mathai.chat/privacy",
+    "terms": "https://mathai.chat/terms"
   }
 }

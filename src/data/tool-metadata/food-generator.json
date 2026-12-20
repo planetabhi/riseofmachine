@@ -17,6 +17,8 @@
     "ezmaker-ai"
   ],
   "links": {
-    "pricing": "https://aifoodgenerator.net/pricing"
+    "pricing": "https://aifoodgenerator.net/pricing",
+    "privacy": "https://aifoodgenerator.net/privacy-policy",
+    "terms": "https://aifoodgenerator.net/terms-of-service"
   }
 }

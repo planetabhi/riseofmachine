@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.conduit.ai/developers",
     "changelog": "https://www.conduit.ai/changelog",
     "docs": "https://docs.conduit.ai/",
     "linkedin": "https://www.linkedin.com/company/useconduitai",
     "pricing": "https://www.conduit.ai/pricing",
+    "privacy": "https://www.conduit.ai/privacy",
+    "terms": "https://www.conduit.ai/terms-and-conditions",
     "youtube": "https://www.youtube.com/@conduitai"
   },
   "status": "ok"

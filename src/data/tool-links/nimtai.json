@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
-    "pricing": "https://www.nimt.ai/pricing"
+    "pricing": "https://www.nimt.ai/pricing",
+    "privacy": "https://www.nimt.ai/legal/privacy",
+    "terms": "https://www.nimt.ai/legal/terms"
   },
   "status": "ok"
 }

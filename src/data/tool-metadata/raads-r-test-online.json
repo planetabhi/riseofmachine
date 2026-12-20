@@ -16,6 +16,8 @@
     "mealbymeal"
   ],
   "links": {
-    "pricing": "https://raads-rtest.online/pricing"
+    "pricing": "https://raads-rtest.online/pricing",
+    "privacy": "https://raads-rtest.online/privacy",
+    "terms": "https://raads-rtest.online/terms"
   }
 }

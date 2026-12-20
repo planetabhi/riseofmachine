@@ -15,5 +15,9 @@
     "pfpmaker",
     "aichristmas",
     "headshot-photo"
-  ]
+  ],
+  "links": {
+    "privacy": "https://www.profilepicture.ai/privacy",
+    "terms": "https://www.profilepicture.ai/terms"
+  }
 }

@@ -15,5 +15,9 @@
     "realistic-image-generator",
     "freeupscaler",
     "pictcraft"
-  ]
+  ],
+  "links": {
+    "privacy": "https://ezimgeditor.io/privacy-policy",
+    "terms": "https://ezimgeditor.io/terms-and-conditions"
+  }
 }

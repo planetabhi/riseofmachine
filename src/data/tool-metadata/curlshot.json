@@ -17,6 +17,8 @@
     "director"
   ],
   "links": {
-    "pricing": "https://curlshot.com/pricing"
+    "pricing": "https://curlshot.com/pricing",
+    "privacy": "https://curlshot.com/privacy",
+    "terms": "https://curlshot.com/terms"
   }
 }

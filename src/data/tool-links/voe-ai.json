@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "changelog": "https://voe31.com/changelog",
-    "pricing": "https://voe31.com/pricing"
+    "pricing": "https://voe31.com/pricing",
+    "privacy": "https://voe31.com/privacy",
+    "terms": "https://voe31.com/terms"
   },
   "status": "ok"
 }

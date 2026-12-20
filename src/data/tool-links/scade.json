@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/scade-pro",
-    "pricing": "https://www.scade.pro/pricing"
+    "pricing": "https://www.scade.pro/pricing",
+    "privacy": "https://www.scade.pro/privacy",
+    "terms": "https://www.scade.pro/terms"
   },
   "status": "ok"
 }

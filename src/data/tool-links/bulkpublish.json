@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.bulkpublish.com/developers",
     "docs": "https://app.bulkpublish.com/docs",
     "github": "https://github.com/azeemkafridi/bulkpublish-api",
-    "pricing": "https://www.bulkpublish.com/pricing"
+    "pricing": "https://www.bulkpublish.com/pricing",
+    "privacy": "https://www.bulkpublish.com/privacy",
+    "terms": "https://www.bulkpublish.com/terms"
   },
   "status": "ok"
 }

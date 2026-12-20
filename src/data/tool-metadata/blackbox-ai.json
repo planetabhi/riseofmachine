@@ -17,6 +17,8 @@
     "cursor"
   ],
   "links": {
+    "privacy": "https://www.blackbox.ai/privacy-policy",
+    "terms": "https://www.blackbox.ai/terms-of-service",
     "x": "https://x.com/blackboxai"
   }
 }

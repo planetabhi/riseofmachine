@@ -15,5 +15,9 @@
     "dr-checker",
     "keywordsearch",
     "meroid"
-  ]
+  ],
+  "links": {
+    "privacy": "https://aeonut.com/legal/privacy-policy",
+    "terms": "https://aeonut.com/legal/terms-of-service"
+  }
 }

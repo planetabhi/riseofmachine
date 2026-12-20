@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "docs": "https://www.spokesx.com/docs",
-    "pricing": "https://www.spokesx.com/pricing"
+    "pricing": "https://www.spokesx.com/pricing",
+    "privacy": "https://www.spokesx.com/privacy-policy",
+    "terms": "https://www.spokesx.com/terms-of-service"
   },
   "status": "ok"
 }

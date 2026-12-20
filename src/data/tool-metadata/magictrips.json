@@ -15,5 +15,9 @@
     "hero",
     "meet-ting",
     "google-translate"
-  ]
+  ],
+  "links": {
+    "privacy": "https://magictrips.ai/legal/privacy",
+    "terms": "https://magictrips.ai/legal/terms"
+  }
 }

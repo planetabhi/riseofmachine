@@ -15,5 +15,9 @@
     "disconfirmai",
     "dc-hub",
     "pulse"
-  ]
+  ],
+  "links": {
+    "privacy": "https://flowfeed.cc/privacy",
+    "terms": "https://flowfeed.cc/terms"
+  }
 }

@@ -15,5 +15,9 @@
     "image2ai",
     "image-to-anime",
     "makeimg"
-  ]
+  ],
+  "links": {
+    "privacy": "https://colorpage.ai/privacy-policy",
+    "terms": "https://colorpage.ai/terms"
+  }
 }

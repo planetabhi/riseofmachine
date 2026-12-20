@@ -15,5 +15,9 @@
     "dual-shades",
     "giffaceswap",
     "freeupscaler"
-  ]
+  ],
+  "links": {
+    "privacy": "https://freemaker.net/privacy",
+    "terms": "https://freemaker.net/terms"
+  }
 }

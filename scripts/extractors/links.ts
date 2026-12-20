@@ -5,7 +5,7 @@ import { parse } from 'node-html-parser';
 import { getDomain } from 'tldts';
 import type { CommunityLinkType, LinkType, ResourceLinkType, ToolLinks } from '../../src/types/index.ts';
 
-export const RESOURCE_TYPES: readonly ResourceLinkType[] = ['docs', 'api', 'pricing', 'changelog', 'status'];
+export const RESOURCE_TYPES: readonly ResourceLinkType[] = ['docs', 'api', 'pricing', 'changelog', 'status', 'privacy', 'terms'];
 export const COMMUNITY_TYPES: readonly CommunityLinkType[] = ['github', 'x', 'discord', 'linkedin', 'youtube'];
 export const LINK_TYPES: readonly LinkType[] = [...RESOURCE_TYPES, ...COMMUNITY_TYPES];
 
@@ -69,8 +69,18 @@ export function normalizeHref(href: string, base: URL): URL | null {
     return url;
 }
 
+const PRIVACY_SEGMENTS = new Set(['privacy', 'privacy-policy', 'privacypolicy']);
+const TERMS_SEGMENTS = new Set(['terms', 'tos', 'terms-of-service', 'terms-of-use', 'terms-and-conditions']);
+
+function legalType(segment: string): ResourceLinkType | null {
+    if (PRIVACY_SEGMENTS.has(segment)) return 'privacy';
+    if (TERMS_SEGMENTS.has(segment)) return 'terms';
+    return null;
+}
+
 // Returns the type and the URL to store: the subdomain root, or a one-segment path.
 // Deeper paths are rejected because they often point at unrelated pages (e.g. /docs/privacy).
+// Exception: /legal/{privacy|terms}, a common layout for policy pages.
 export function matchResource(url: URL, toolDomain: string): [ResourceLinkType, string] | null {
     const host = bareHost(url.hostname);
     if (registrableDomain(host) !== toolDomain) return null;
@@ -84,6 +94,10 @@ export function matchResource(url: URL, toolDomain: string): [ResourceLinkType, 
         : null;
     if (subType) return [subType, url.origin + '/'];
 
+    if (segs.length === 2 && segs[0]!.toLowerCase() === 'legal') {
+        const type = legalType(segs[1]!.toLowerCase());
+        return type ? [type, url.href] : null;
+    }
     if (segs.length !== 1) return null;
     const first = segs[0]!.toLowerCase();
     const pathType: ResourceLinkType | null =
@@ -91,7 +105,7 @@ export function matchResource(url: URL, toolDomain: string): [ResourceLinkType, 
         : first === 'api' || first === 'developers' ? 'api'
         : first === 'pricing' ? 'pricing'
         : first === 'changelog' || first === 'releases' ? 'changelog'
-        : null;
+        : legalType(first);
     return pathType ? [pathType, url.href] : null;
 }
 

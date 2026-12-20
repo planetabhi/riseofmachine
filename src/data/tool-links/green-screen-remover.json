@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://zapmatte.com/developers",
-    "pricing": "https://zapmatte.com/pricing"
+    "pricing": "https://zapmatte.com/pricing",
+    "privacy": "https://zapmatte.com/privacy",
+    "terms": "https://zapmatte.com/terms"
   },
   "status": "ok"
 }

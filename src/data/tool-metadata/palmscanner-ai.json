@@ -17,6 +17,8 @@
     "mee-manga-translator"
   ],
   "links": {
-    "pricing": "https://palmscannerai.com/pricing"
+    "pricing": "https://palmscannerai.com/pricing",
+    "privacy": "https://palmscannerai.com/privacy-policy",
+    "terms": "https://palmscannerai.com/terms-of-service"
   }
 }

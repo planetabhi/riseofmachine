@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "api": "https://www.coupler.io/api",
     "docs": "https://docs.coupler.io/",
     "github": "https://github.com/coupler-io",
     "linkedin": "https://www.linkedin.com/company/coupler-io",
     "pricing": "https://www.coupler.io/pricing",
+    "privacy": "https://www.coupler.io/privacy-policy",
+    "terms": "https://www.coupler.io/terms-of-use",
     "x": "https://x.com/coupler__io",
     "youtube": "https://www.youtube.com/@coupleracademy"
   },

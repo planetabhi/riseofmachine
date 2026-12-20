@@ -17,6 +17,8 @@
     "tivrin"
   ],
   "links": {
-    "pricing": "https://www.chatize.com/pricing"
+    "pricing": "https://www.chatize.com/pricing",
+    "privacy": "https://about.chatize.com/legal/privacy-policy",
+    "terms": "https://about.chatize.com/legal/tos"
   }
 }

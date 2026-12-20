@@ -15,5 +15,9 @@
     "decohere",
     "video-to-video-ai",
     "grok-video-maker"
-  ]
+  ],
+  "links": {
+    "privacy": "https://wan2-6.org/privacy",
+    "terms": "https://wan2-6.org/terms"
+  }
 }

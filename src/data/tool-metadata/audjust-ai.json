@@ -17,6 +17,8 @@
     "wellsaid-labs"
   ],
   "links": {
-    "pricing": "https://audjust.ai/pricing"
+    "pricing": "https://audjust.ai/pricing",
+    "privacy": "https://audjust.ai/privacy-policy",
+    "terms": "https://audjust.ai/terms-of-service"
   }
 }

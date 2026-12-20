@@ -17,6 +17,8 @@
     "image-to-video"
   ],
   "links": {
-    "pricing": "https://videomaker.me/pricing"
+    "pricing": "https://videomaker.me/pricing",
+    "privacy": "https://videomaker.me/privacy-policy",
+    "terms": "https://videomaker.me/terms-of-use"
   }
 }

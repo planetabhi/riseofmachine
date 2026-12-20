@@ -18,6 +18,8 @@
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/elevenlabsio",
-    "pricing": "https://elevenlabs.io/pricing"
+    "pricing": "https://elevenlabs.io/pricing",
+    "privacy": "https://elevenlabs.io/privacy-policy",
+    "terms": "https://elevenlabs.io/terms-of-use"
   }
 }

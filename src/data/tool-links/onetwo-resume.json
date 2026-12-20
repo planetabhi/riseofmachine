@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-19T21:28:52.425Z",
+  "checkedAt": "2026-12-20T10:31:11.658Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/onetworesume",
-    "pricing": "https://www.onetworesume.com/pricing"
+    "pricing": "https://www.onetworesume.com/pricing",
+    "privacy": "https://www.onetworesume.com/privacy",
+    "terms": "https://www.onetworesume.com/terms"
   },
   "status": "ok"
 }
