@@ -11,10 +11,10 @@
     "chat-agents",
     "normal",
     "salestarget",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
-    "naoma-ai",
-    "ellie"
+    "naoma-ai"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/multimodalai",

@@ -1421,6 +1421,9 @@
   "namelix": [
     "enterprise"
   ],
+  "nametrust": [
+    "enterprise"
+  ],
   "nanonets": [
     "enterprise"
   ],
@@ -2355,9 +2358,6 @@
     "productivity"
   ],
   "groupthink": [
-    "productivity"
-  ],
-  "gtlds-si": [
     "productivity"
   ],
   "hero": [
@@ -3324,6 +3324,9 @@
     "video"
   ],
   "videoswapface": [
+    "video"
+  ],
+  "videotranslatororg": [
     "video"
   ],
   "vidmix": [

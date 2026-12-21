@@ -15,5 +15,9 @@
     "ptool",
     "makify-ai",
     "imgstyler"
-  ]
+  ],
+  "links": {
+    "privacy": "https://gptimage2.asia/privacy-policy",
+    "terms": "https://gptimage2.asia/terms-of-service"
+  }
 }

@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "privacy": "https://acidtools.com/privacy",
     "terms": "https://acidtools.com/terms",
     "x": "https://x.com/submitmatic"
   },
-  "status": "ok"
+  "status": "failed"
 }

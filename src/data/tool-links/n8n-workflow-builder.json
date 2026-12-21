@@ -1,13 +1,14 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "discord": "https://discord.com/invite/n8n",
     "docs": "https://docs.n8n.io/",
     "github": "https://github.com/n8n-io/n8n",
     "linkedin": "https://www.linkedin.com/company/n8n",
     "pricing": "https://n8n.io/pricing",
+    "privacy": "https://n8n.io/legal/privacy",
     "x": "https://x.com/n8n_io",
     "youtube": "https://www.youtube.com/c/n8n-io"
   },
-  "status": "failed"
+  "status": "ok"
 }

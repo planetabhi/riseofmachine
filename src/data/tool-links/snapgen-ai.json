@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "github": "https://github.com/gateszhangc/snapgenai-lol",
     "pricing": "https://snapgenai.lol/pricing",
     "privacy": "https://snapgenai.lol/privacy-policy",
     "terms": "https://snapgenai.lol/terms-of-service"
   },
-  "status": "ok"
+  "status": "failed"
 }

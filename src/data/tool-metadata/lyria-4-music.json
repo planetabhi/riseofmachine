@@ -1,6 +1,6 @@
 {
-  "title": "Lyria 4 Music",
-  "description": "48 kHz multi-turn AI music studio.",
+  "title": "Lyria 4 Music Generator: AI Songs & Multi-Turn Editing",
+  "description": "Generate 48 kHz songs up to 5 minutes with Google's official Lyria 4 API and edit any section, stem, or lyric turn by turn. Free demo & instant downloads.",
   "category": "music",
   "url": "https://lyria4music.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "wondera",
     "tomusic",
     "imagetomusic"
-  ]
+  ],
+  "links": {
+    "pricing": "https://lyria4music.com/pricing",
+    "privacy": "https://lyria4music.com/privacy",
+    "terms": "https://lyria4music.com/terms"
+  }
 }

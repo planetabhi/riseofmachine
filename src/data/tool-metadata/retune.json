@@ -8,13 +8,13 @@
   "slug": "retune",
   "related": [
     "mendable",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
     "naoma-ai",
     "ellie",
     "superai",
-    "conduit",
-    "salestarget"
+    "conduit"
   ],
   "links": {
     "privacy": "https://retune.so/privacy",

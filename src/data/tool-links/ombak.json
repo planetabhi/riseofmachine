@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "docs": "https://ombak.ai/docs",
     "pricing": "https://ombak.ai/pricing",
     "privacy": "https://ombak.ai/legal/privacy",
     "terms": "https://ombak.ai/legal/terms"
   },
-  "status": "ok"
+  "status": "failed"
 }

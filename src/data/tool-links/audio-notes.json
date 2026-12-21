@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "pricing": "https://www.audionotes.app/pricing",
     "privacy": "https://www.audionotes.app/privacypolicy",
@@ -7,5 +7,5 @@
     "x": "https://x.com/audionotes_app",
     "youtube": "https://www.youtube.com/@audionotes"
   },
-  "status": "ok"
+  "status": "failed"
 }

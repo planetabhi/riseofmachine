@@ -1,8 +1,10 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "discord": "https://discord.com/invite/HQNnrzjZQS",
-    "docs": "https://gptimage2.asia/docs"
+    "docs": "https://gptimage2.asia/docs",
+    "privacy": "https://gptimage2.asia/privacy-policy",
+    "terms": "https://gptimage2.asia/terms-of-service"
   },
-  "status": "failed"
+  "status": "ok"
 }

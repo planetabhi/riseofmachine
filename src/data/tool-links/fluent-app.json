@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "changelog": "https://fluentmac.app/changelog",
     "discord": "https://discord.com/invite/EYrWACBn3Y",
@@ -8,5 +8,5 @@
     "x": "https://x.com/FluentMac",
     "youtube": "https://www.youtube.com/@fluent-mac"
   },
-  "status": "ok"
+  "status": "failed"
 }

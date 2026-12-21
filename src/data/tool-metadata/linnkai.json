@@ -17,6 +17,8 @@
     "converge-ai"
   ],
   "links": {
-    "pricing": "https://linnk.ai/pricing"
+    "pricing": "https://linnk.ai/pricing",
+    "privacy": "https://linnk.ai/privacy-policy",
+    "terms": "https://linnk.ai/terms-of-service"
   }
 }

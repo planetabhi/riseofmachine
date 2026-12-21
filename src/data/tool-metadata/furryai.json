@@ -15,5 +15,9 @@
     "fiddlart",
     "prisma",
     "anyimg"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.furryaiart.com/pricing",
+    "x": "https://x.com/furryaiart_com"
+  }
 }

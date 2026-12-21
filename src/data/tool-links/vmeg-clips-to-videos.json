@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "discord": "https://discord.com/invite/m6ZczUN5zY",
     "docs": "https://docs.vmeg.ai/",
@@ -10,5 +10,5 @@
     "x": "https://x.com/vmeg_ai",
     "youtube": "https://www.youtube.com/channel/UCNbKdHS5vDjfHuKpt-kkMNA"
   },
-  "status": "ok"
+  "status": "failed"
 }

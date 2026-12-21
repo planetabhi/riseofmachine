@@ -3963,12 +3963,6 @@
     "title": "Humata: AI meets your knowledge base",
     "description": "Humata is an AI agent that turns your documents into a fast, intelligent knowledge base for instant analysis, insights, and answers."
   },
-  "gtlds-si": {
-    "slug": "gtlds-si",
-    "title": "gtlds.si - Domain name information lookup",
-    "description": "Free RDAP lookup for any domain: registrar, status, nameservers, DNSSEC, contacts, and key dates in one clean view.",
-    "ogImage": "https://gtlds.si/og-cover.png"
-  },
   "hyperfeed": {
     "slug": "hyperfeed",
     "title": "hyperfeed.ai",
@@ -6018,5 +6012,53 @@
     "slug": "vibeflow",
     "title": "ViBeFlOw Studios | Music Production & Video Content Creation Services",
     "description": "ViBeFlOw Studios offers professional music production and video content creation services in Fullerton, CA. Specializing in live events, DJ sets, and high-quality audio-visual content."
+  },
+  "graphify": {
+    "slug": "graphify",
+    "title": "Graphify: Knowledge Graphs for AI Coding Assistants | Graphify",
+    "description": "Graphify turns code, docs, PDFs, diagrams, screenshots, and transcripts into a queryable knowledge graph for AI coding assistants.",
+    "ogImage": "https://graphify.homes/graphify-opengraph.png"
+  },
+  "depop-description-generator": {
+    "slug": "depop-description-generator",
+    "title": "Depop Description Generator 2026: Photo & Tag AI Writer",
+    "description": "Free Depop description generator from 1–3 garment & tag photos. Writes SEO hooks, 1,000-char copy, 5 safe hashtags & Era/Style dropdowns. Try 2 free.",
+    "ogImage": "https://aiclotheschange.net/imgs/depop/garment-y2k-track.webp"
+  },
+  "nametrust": {
+    "slug": "nametrust",
+    "title": "Nametrust - The Domain Security Platform",
+    "description": "The domain registrar for business. Register, secure and govern your entire domain portfolio from one control plane.",
+    "ogImage": "https://nametrust.com/en/opengraph-image?9d671de559308287"
+  },
+  "lyria-4-music": {
+    "slug": "lyria-4-music",
+    "title": "Lyria 4 Music Generator: AI Songs & Multi-Turn Editing",
+    "description": "Generate 48 kHz songs up to 5 minutes with Google's official Lyria 4 API and edit any section, stem, or lyric turn by turn. Free demo & instant downloads.",
+    "ogImage": "https://img.lyria4music.com/s_4x3g5t5z5l106g/lyria4-splice-desk.3d5c34261c.webp"
+  },
+  "clipreap": {
+    "slug": "clipreap",
+    "title": "Free AI Clipping Tool & Clipper: Video to Shorts | ClipReap",
+    "description": "Free AI clipper and clipping tool: paste a YouTube or Twitch link, get vertical clips with captions for TikTok, Shorts and Reels. Guest trial where available.",
+    "ogImage": "https://img.freeaiclipper.com/s_4900015s5v1r4w/share.003389baa7.png"
+  },
+  "museray": {
+    "slug": "museray",
+    "title": "MuseRay — All-in-One Multi-Model AI Creative Studio",
+    "description": "Create 4K images, cinematic videos, and original music in one AI studio. Powered by Kling 4.0, Veo 3.1, Seedance 2.5, GPT Image 2.6, FLUX 3, and Suno v6.",
+    "ogImage": "https://museray.ai/og.png"
+  },
+  "video-translator": {
+    "slug": "video-translator",
+    "title": "AI Video Translator — Translate Video into 20+ Languages",
+    "description": "Translate any video into 20+ languages — context-aware AI translation, natural voice dubbing, accurate subtitles and transcription. Free trial.",
+    "ogImage": "https://ai-video-translator.com/opengraph-image"
+  },
+  "videotranslatororg": {
+    "slug": "videotranslatororg",
+    "title": "AI Video Translator — Pay-As-You-Go from $2, Up to 2h Videos",
+    "description": "Translate videos up to 2 hours into bilingual SRT subtitles, burned-in MP4s, or AI dubbing across 31 languages. Pay-as-you-go from $2 (20 min) — no subscription.",
+    "ogImage": "https://videotranslator.org/og-image.png"
   }
 }

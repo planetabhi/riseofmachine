@@ -1,7 +1,9 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
-    "pricing": "https://linnk.ai/pricing"
+    "pricing": "https://linnk.ai/pricing",
+    "privacy": "https://linnk.ai/privacy-policy",
+    "terms": "https://linnk.ai/terms-of-service"
   },
-  "status": "failed"
+  "status": "ok"
 }

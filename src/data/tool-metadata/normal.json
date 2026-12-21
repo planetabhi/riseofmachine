@@ -10,10 +10,10 @@
     "gradient",
     "multimodal",
     "conduit",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
     "naoma-ai",
-    "ellie",
-    "superai"
+    "ellie"
   ]
 }

@@ -15,5 +15,13 @@
     "builderio",
     "qodo",
     "cursor"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/bitodev",
+    "pricing": "https://bito.ai/pricing",
+    "privacy": "https://bito.ai/privacy-policy",
+    "terms": "https://bito.ai/terms-of-use",
+    "x": "https://x.com/BitoHQ",
+    "youtube": "https://www.youtube.com/@bitoai"
+  }
 }

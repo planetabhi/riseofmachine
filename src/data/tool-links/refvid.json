@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "github": "https://github.com/refvid/awesome-reference-to-video-prompts",
     "pricing": "https://refvid.com/pricing",
@@ -8,5 +8,5 @@
     "x": "https://x.com/ref_vid",
     "youtube": "https://www.youtube.com/channel/UC1T3DO38om1NO5Jp8RItpLQ"
   },
-  "status": "ok"
+  "status": "failed"
 }
