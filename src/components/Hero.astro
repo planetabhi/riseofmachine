@@ -25,9 +25,9 @@ const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFra
 const asOf = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
     .format(new Date(`${siteMetrics.asOf}-01T00:00:00Z`));
 const metrics = [
-    { value: `${compact.format(siteMetrics.monthlyVisitors)}+`, label: 'Monthly visitors', note: `As of ${asOf}` },
-    { value: `${compact.format(siteMetrics.monthlyImpressions)}+`, label: 'Monthly search impressions', note: `Google Search, as of ${asOf}` },
-    { value: `${new Intl.NumberFormat('en-US').format(contributors.length)}+`, label: 'Contributors' },
+    { value: `${compact.format(siteMetrics.monthlyVisitors)}+`, label: 'Monthly visitors', short: 'Visitors / mo', note: `As of ${asOf}` },
+    { value: `${compact.format(siteMetrics.monthlyImpressions)}+`, label: 'Monthly search impressions', short: 'Impressions / mo', note: `Google Search, as of ${asOf}` },
+    { value: `${new Intl.NumberFormat('en-US').format(contributors.length)}+`, label: 'Contributors', short: 'Contributors' },
 ];
 ---
 
@@ -45,7 +45,10 @@ const metrics = [
             <dl class="hero-metrics">
                 {metrics.map((m) => (
                     <div class="hero-metric" title={m.note}>
-                        <dt class="hero-metric-label">{m.label}</dt>
+                        <dt class="hero-metric-label">
+                            <span class="hero-metric-full">{m.label}</span>
+                            <span class="hero-metric-short" aria-hidden="true">{m.short}</span>
+                        </dt>
                         <dd class="hero-metric-value nu-c-h6 nu-u-text--primary">{m.value}</dd>
                     </div>
                 ))}
@@ -67,12 +70,13 @@ const metrics = [
     }
 
     .hero {
+        --hero-pad: var(--spacing-06);
         position: relative;
         z-index: 1;
         text-align: left;
         max-width: 32rem;
         margin: var(--spacing-12) var(--spacing-09);
-        padding-inline: var(--spacing-06);
+        padding-inline: var(--hero-pad);
     }
 
     .hero-title {
@@ -87,7 +91,7 @@ const metrics = [
         display: flex;
         justify-content: flex-start;
         /* Reclaim the hero's horizontal padding so the search can reach 24rem. */
-        margin-inline: calc(-1 * var(--spacing-06));
+        margin-inline: calc(-1 * var(--hero-pad));
     }
 
     .hero-search :global(.search-container) {
@@ -133,5 +137,29 @@ const metrics = [
         font-size: var(--desktop-caption);
         line-height: var(--lh-desktop-caption);
         white-space: nowrap;
+    }
+
+    .hero-metric-short {
+        display: none;
+    }
+
+    /* Narrow screens show short labels; the full label stays for screen readers. */
+    @media (max-width: 30rem) {
+        .hero {
+            --hero-pad: var(--spacing-03);
+        }
+
+        .hero-metric-short {
+            display: inline;
+        }
+
+        .hero-metric-full {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+        }
     }
 </style>
