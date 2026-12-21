@@ -8,13 +8,13 @@
   "slug": "invoice-mama",
   "related": [
     "flowla",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
     "naoma-ai",
     "ellie",
     "superai",
-    "conduit",
-    "salestarget"
+    "conduit"
   ],
   "links": {
     "pricing": "https://invoicemama.com/pricing",

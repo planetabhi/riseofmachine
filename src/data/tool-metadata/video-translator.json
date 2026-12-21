@@ -1,19 +1,25 @@
 {
-  "title": "Video Translator",
-  "description": "Translates videos into 20+ languages.",
+  "title": "AI Video Translator — Translate Video into 20+ Languages",
+  "description": "Translate any video into 20+ languages — context-aware AI translation, natural voice dubbing, accurate subtitles and transcription. Free trial.",
   "category": "video",
   "url": "https://ai-video-translator.com/?ref=riseofmachine.com",
   "tag": "Freemium",
   "date-added": "2026-12-21",
   "slug": "video-translator",
   "related": [
+    "videotranslatororg",
     "funy-video-image",
     "lyric-video-studio",
     "lehar-ai-video-generator",
     "video-to-prompt",
     "airapvideo",
     "seedance",
-    "vidduo-agent",
-    "viralrot"
-  ]
+    "vidduo-agent"
+  ],
+  "links": {
+    "pricing": "https://ai-video-translator.com/pricing",
+    "privacy": "https://ai-video-translator.com/privacy",
+    "terms": "https://ai-video-translator.com/terms",
+    "x": "https://x.com/PeterAndersonE"
+  }
 }

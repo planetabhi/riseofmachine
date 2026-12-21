@@ -1,10 +1,11 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/nero-ai",
     "pricing": "https://ai.nero.com/pricing",
+    "terms": "https://ai.nero.com/terms",
     "x": "https://x.com/NeroAI_",
     "youtube": "https://www.youtube.com/@NeroAIReal"
   },
-  "status": "failed"
+  "status": "ok"
 }

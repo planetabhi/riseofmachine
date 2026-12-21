@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "changelog": "https://aide.app/changelog",
     "docs": "https://aide.app/docs",
@@ -9,5 +9,5 @@
     "terms": "https://aide.app/terms",
     "x": "https://x.com/aidesupport"
   },
-  "status": "ok"
+  "status": "failed"
 }

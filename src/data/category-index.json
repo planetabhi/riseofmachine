@@ -29,7 +29,7 @@
   },
   "enterprise": {
     "title": "Enterprise",
-    "count": 69
+    "count": 70
   },
   "fashion": {
     "title": "Fashion",
@@ -65,7 +65,7 @@
   },
   "productivity": {
     "title": "Productivity",
-    "count": 114
+    "count": 113
   },
   "prompts": {
     "title": "Prompts",
@@ -85,7 +85,7 @@
   },
   "video": {
     "title": "Video",
-    "count": 149
+    "count": 150
   },
   "xtras": {
     "title": "Xtras",

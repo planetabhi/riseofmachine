@@ -8,13 +8,13 @@
   "slug": "mendable",
   "related": [
     "retune",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
     "naoma-ai",
     "ellie",
     "superai",
-    "conduit",
-    "salestarget"
+    "conduit"
   ],
   "links": {
     "pricing": "https://www.mendable.ai/pricing",

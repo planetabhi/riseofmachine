@@ -12,9 +12,9 @@
     "chat-agents",
     "chatclient",
     "corpusiq",
+    "nametrust",
     "lead-scorer",
-    "naoma-ai",
-    "ellie"
+    "naoma-ai"
   ],
   "links": {
     "pricing": "https://chatwhisperer.ai/pricing",

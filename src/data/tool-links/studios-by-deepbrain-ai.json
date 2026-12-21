@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "linkedin": "https://www.linkedin.com/company/deepbrain-global",
     "pricing": "https://www.aistudios.com/pricing",
@@ -8,5 +8,5 @@
     "x": "https://x.com/DeepBrain_ai",
     "youtube": "https://www.youtube.com/channel/UCgK6WBvIGtWqf5wA-meT8nQ"
   },
-  "status": "ok"
+  "status": "failed"
 }

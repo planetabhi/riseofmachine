@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "pricing": "https://www.shortshort.io/pricing",
     "privacy": "https://www.shortshort.io/privacy",
     "terms": "https://www.shortshort.io/terms"
   },
-  "status": "ok"
+  "status": "failed"
 }

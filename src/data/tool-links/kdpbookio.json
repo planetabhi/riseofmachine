@@ -1,10 +1,12 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "changelog": "https://kdpbook.io/changelog",
     "pricing": "https://kdpbook.io/pricing",
     "privacy": "https://kdpbook.io/privacy",
-    "terms": "https://kdpbook.io/terms"
+    "terms": "https://kdpbook.io/terms",
+    "x": "https://x.com/kdpbookio",
+    "youtube": "https://www.youtube.com/@kdpbookio"
   },
   "status": "ok"
 }

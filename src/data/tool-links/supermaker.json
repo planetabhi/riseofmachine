@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "pricing": "https://supermaker.ai/pricing",
     "privacy": "https://supermaker.ai/privacy-policy",
@@ -7,5 +7,5 @@
     "x": "https://x.com/supermakerai",
     "youtube": "https://www.youtube.com/@SuperMaker.AI-Video"
   },
-  "status": "ok"
+  "status": "failed"
 }

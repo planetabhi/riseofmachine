@@ -13,12 +13,14 @@
     "dust",
     "sniff-job",
     "convozen",
-    "lead-scorer",
-    "corpusiq"
+    "nametrust",
+    "lead-scorer"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/myaskai",
     "pricing": "https://myaskai.com/pricing",
+    "privacy": "https://myaskai.com/privacy",
+    "terms": "https://myaskai.com/terms",
     "x": "https://x.com/usemyaskai",
     "youtube": "https://www.youtube.com/@usemyaskai"
   }

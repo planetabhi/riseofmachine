@@ -1,0 +1,24 @@
+{
+  "title": "Nametrust - The Domain Security Platform",
+  "description": "The domain registrar for business. Register, secure and govern your entire domain portfolio from one control plane.",
+  "category": "enterprise",
+  "url": "https://nametrust.com/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-21",
+  "slug": "nametrust",
+  "related": [
+    "lead-scorer",
+    "corpusiq",
+    "naoma-ai",
+    "ellie",
+    "superai",
+    "conduit",
+    "salestarget",
+    "receiptor"
+  ],
+  "links": {
+    "pricing": "https://nametrust.com/pricing",
+    "privacy": "https://nametrust.com/legal/privacy",
+    "terms": "https://nametrust.com/legal/terms"
+  }
+}

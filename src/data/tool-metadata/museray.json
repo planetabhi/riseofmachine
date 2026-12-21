@@ -1,6 +1,6 @@
 {
-  "title": "MuseRay",
-  "description": "One AI studio for video, image, audio, 60 models.",
+  "title": "MuseRay — All-in-One Multi-Model AI Creative Studio",
+  "description": "Create 4K images, cinematic videos, and original music in one AI studio. Powered by Kling 4.0, Veo 3.1, Seedance 2.5, GPT Image 2.6, FLUX 3, and Suno v6.",
   "category": "video",
   "url": "https://museray.ai/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,12 @@
     "pixwit",
     "haiper-ai-video-generator",
     "animate-image-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://museray.ai/pricing",
+    "privacy": "https://museray.ai/privacy",
+    "terms": "https://museray.ai/terms",
+    "x": "https://x.com/MuseRayAI",
+    "youtube": "https://www.youtube.com/@MuseRayAI"
+  }
 }

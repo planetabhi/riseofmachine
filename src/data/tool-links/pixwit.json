@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
+  "checkedAt": "2026-12-21T13:49:45.647Z",
   "links": {
     "pricing": "https://pixwit.ai/pricing",
     "privacy": "https://pixwit.ai/privacy-policy",
     "terms": "https://pixwit.ai/terms-of-service"
   },
-  "status": "ok"
+  "status": "failed"
 }

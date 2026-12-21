@@ -1,5 +1,15 @@
 {
-  "checkedAt": "2026-12-20T10:31:11.658Z",
-  "links": {},
-  "status": "empty"
+  "checkedAt": "2026-12-21T13:49:45.647Z",
+  "links": {
+    "docs": "https://docs.bito.ai/",
+    "github": "https://github.com/gitbito",
+    "linkedin": "https://www.linkedin.com/company/bitodev",
+    "pricing": "https://bito.ai/pricing",
+    "privacy": "https://bito.ai/privacy-policy",
+    "status": "https://status.bito.ai/",
+    "terms": "https://bito.ai/terms-of-use",
+    "x": "https://x.com/BitoHQ",
+    "youtube": "https://www.youtube.com/@bitoai"
+  },
+  "status": "ok"
 }

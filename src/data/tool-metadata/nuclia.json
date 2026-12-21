@@ -12,8 +12,8 @@
     "glean",
     "corpusiq",
     "security-questionnaire",
+    "nametrust",
     "electe",
-    "lead-scorer",
-    "mimikflow"
+    "lead-scorer"
   ]
 }

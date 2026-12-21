@@ -3839,6 +3839,14 @@
           "slug": "namelix"
         },
         {
+          "title": "Nametrust",
+          "body": "Register, secure and govern your entire domain portfolio.",
+          "tag": "Freemium",
+          "url": "https://nametrust.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-21",
+          "slug": "nametrust"
+        },
+        {
           "title": "Nanonets",
           "body": "Capture data from documents.",
           "tag": "Pay-as-you-go",
@@ -6388,14 +6396,6 @@
           "url": "https://groupthink.com/?ref=riseofmachine.com",
           "date-added": "2023-12-26",
           "slug": "groupthink"
-        },
-        {
-          "title": "gtlds.si",
-          "body": "Domain name information lookup.",
-          "tag": "Free",
-          "url": "https://gtlds.si/?ref=riseofmachine.com",
-          "date-added": "2026-11-04",
-          "slug": "gtlds-si"
         },
         {
           "title": "Hero",

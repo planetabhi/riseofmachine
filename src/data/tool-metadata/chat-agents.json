@@ -10,11 +10,11 @@
     "multimodal",
     "chat-whisperer",
     "conduit",
+    "nametrust",
     "lead-scorer",
     "corpusiq",
     "naoma-ai",
-    "ellie",
-    "superai"
+    "ellie"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/chatagents-io",
