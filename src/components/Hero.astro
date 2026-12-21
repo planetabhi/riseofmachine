@@ -1,12 +1,15 @@
 ---
 import SearchInput from './SearchInput.astro';
 import HeroAsciiBackground from './HeroAsciiBackground.astro';
+import siteMetrics from '../data/site-metrics.json';
+import contributors from '../data/contributors.json';
 
 interface Props {
     title: string;
     tagline: string;
     showSearch?: boolean;
     searchPlaceholder?: string;
+    showMetrics?: boolean;
 }
 
 const {
@@ -14,7 +17,18 @@ const {
     tagline,
     showSearch = false,
     searchPlaceholder = 'Search by name, category, or feature...',
+    showMetrics = false,
 } = Astro.props;
+
+// Visitors and impressions are hand-updated from analytics; contributors are counted at build.
+const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
+const asOf = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+    .format(new Date(`${siteMetrics.asOf}-01T00:00:00Z`));
+const metrics = [
+    { value: `${compact.format(siteMetrics.monthlyVisitors)}+`, label: 'Monthly visitors', short: 'Visitors / mo', note: `As of ${asOf}` },
+    { value: `${compact.format(siteMetrics.monthlyImpressions)}+`, label: 'Monthly search impressions', short: 'Impressions / mo', note: `Google Search, as of ${asOf}` },
+    { value: `${new Intl.NumberFormat('en-US').format(contributors.length)}+`, label: 'Contributors', short: 'Contributors' },
+];
 ---
 
 <div class="hero-shell">
@@ -26,6 +40,19 @@ const {
             <div class="hero-search">
                 <SearchInput placeholder={searchPlaceholder} />
             </div>
+        )}
+        {showMetrics && (
+            <dl class="hero-metrics">
+                {metrics.map((m) => (
+                    <div class="hero-metric" title={m.note}>
+                        <dt class="hero-metric-label">
+                            <span class="hero-metric-full">{m.label}</span>
+                            <span class="hero-metric-short" aria-hidden="true">{m.short}</span>
+                        </dt>
+                        <dd class="hero-metric-value nu-c-h6 nu-u-text--primary">{m.value}</dd>
+                    </div>
+                ))}
+            </dl>
         )}
     </div>
 </div>
@@ -43,12 +70,13 @@ const {
     }
 
     .hero {
+        --hero-pad: var(--spacing-06);
         position: relative;
         z-index: 1;
         text-align: left;
-        max-width: 24rem;
+        max-width: 32rem;
         margin: var(--spacing-12) var(--spacing-09);
-        padding-inline: var(--spacing-06);
+        padding-inline: var(--hero-pad);
     }
 
     .hero-title {
@@ -63,7 +91,7 @@ const {
         display: flex;
         justify-content: flex-start;
         /* Reclaim the hero's horizontal padding so the search can reach 24rem. */
-        margin-inline: calc(-1 * var(--spacing-06));
+        margin-inline: calc(-1 * var(--hero-pad));
     }
 
     .hero-search :global(.search-container) {
@@ -73,5 +101,65 @@ const {
 
     .hero-search :global(.search-input-wrapper) {
         margin-inline: 0;
+    }
+
+    .hero-metrics {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: var(--spacing-04);
+        margin: var(--spacing-07) 0 0;
+        padding: 0;
+    }
+
+    /* Value sits above its label visually; dt stays first for screen readers. */
+    .hero-metric {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+        gap: var(--spacing-01);
+        padding-inline: var(--spacing-05);
+        border-left: 0.5px solid var(--border-muted);
+    }
+
+    .hero-metric:first-child {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .hero-metric-value {
+        margin: 0;
+        font-family: var(--monospace);
+        font-variant-numeric: tabular-nums;
+    }
+
+    .hero-metric-label {
+        color: var(--content-secondary-alt);
+        font-size: var(--desktop-caption);
+        line-height: var(--lh-desktop-caption);
+        white-space: nowrap;
+    }
+
+    .hero-metric-short {
+        display: none;
+    }
+
+    /* Narrow screens show short labels; the full label stays for screen readers. */
+    @media (max-width: 30rem) {
+        .hero {
+            --hero-pad: var(--spacing-03);
+        }
+
+        .hero-metric-short {
+            display: inline;
+        }
+
+        .hero-metric-full {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+        }
     }
 </style>

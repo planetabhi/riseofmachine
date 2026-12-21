@@ -5,9 +5,10 @@ import type { Tool } from '../types';
 
 interface Props {
     tools: (Tool & { category?: string })[];
+    featured?: boolean;
 }
 
-const { tools } = Astro.props;
+const { tools, featured = false } = Astro.props;
 ---
 
 <ul role="list" class="link-card-grid">
@@ -20,6 +21,7 @@ const { tools } = Astro.props;
             slug={tool.slug}
             url={tool.url}
             category={tool.category}
+            featured={featured}
         />
     ))}
 </ul>

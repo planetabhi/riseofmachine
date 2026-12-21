@@ -10,11 +10,11 @@
     "stivio",
     "funy-video-image",
     "lyric-video-studio",
+    "video-translator",
     "video-to-prompt",
     "veo-video",
     "img2video",
-    "airapvideo",
-    "seedance"
+    "airapvideo"
   ],
   "links": {
     "privacy": "https://policies.google.com/privacy"

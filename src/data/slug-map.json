@@ -545,6 +545,9 @@
   "deep-l-write": [
     "copywriting"
   ],
+  "depop-description-generator": [
+    "copywriting"
+  ],
   "detector-writer": [
     "copywriting"
   ],
@@ -1770,6 +1773,9 @@
     "music"
   ],
   "lrc-generator": [
+    "music"
+  ],
+  "lyria-4-music": [
     "music"
   ],
   "lyrics-to-song": [
@@ -3306,6 +3312,9 @@
     "video"
   ],
   "video-to-video-ai": [
+    "video"
+  ],
+  "video-translator": [
     "video"
   ],
   "video-upscaler": [

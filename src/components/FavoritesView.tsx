@@ -142,7 +142,7 @@ export default function FavoritesView() {
                                 <p className="distribution">
                                     {isNew && (
                                         <span className="tag nu-u-me-2 tag-new t-badge" data-open="true" title="Recently added" aria-label="New item">
-                                            <span className="t-badge-dot">🔥</span>
+                                            <span className="t-badge-dot">✨</span>
                                         </span>
                                     )}
                                     {tag && <span className="tag">{tag}</span>}
