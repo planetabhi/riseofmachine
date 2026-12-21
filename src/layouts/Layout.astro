@@ -33,6 +33,7 @@ export interface Props {
     showLatestFilter?: boolean;
     showParticles?: boolean;
     showHero?: boolean;
+    showMetrics?: boolean;
     searchPlaceholder?: string;
     // Sidebar vertical config (forwarded to <Sidebar>); undefined = tools defaults.
     sidebarCategoryIndex?: Record<string, { title: string; count: number }>;
@@ -65,6 +66,7 @@ const {
     showSearch = false,
     showLatestFilter = true,
     showHero = false,
+    showMetrics = false,
     searchPlaceholder = "Search by name, category, or feature...",
     sidebarCategoryIndex,
     sidebarBasePath,
@@ -185,6 +187,7 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
                         tagline={tagline}
                         showSearch={showSearch}
                         searchPlaceholder={searchPlaceholder}
+                        showMetrics={showMetrics}
                     />
                 )}
                 <slot />
@@ -367,6 +370,7 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
 
     main {
         margin: var(--spacing-09);
+        margin-block-start: 0;
     }
     .container {
         margin: var(--spacing-06);

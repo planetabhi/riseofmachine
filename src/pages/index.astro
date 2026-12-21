@@ -44,13 +44,14 @@ for (const s of featured.slugs as string[]) {
   ogSiteName="Rise of Machine"
   showSearch={true}
   showHero={true}
+  showMetrics={true}
 >
   <OrganizationSchema />
   <ItemListSchema items={latestTools} listName="AI Tools Directory - Latest" />
   <main id="main-content">
     <section class="home-section" id="section-featured">
       <h2 class="home-section-title">Featured</h2>
-      <CardList tools={featuredTools} />
+      <CardList tools={featuredTools} featured />
     </section>
 
     <section class="home-section" id="section-latest">

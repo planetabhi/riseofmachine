@@ -15,6 +15,7 @@
     flex-direction: column;
     gap: var(--spacing-05);
     padding: var(--spacing-05);
+    padding-inline-end: var(--spacing-04);
     overflow-y: auto;
     scrollbar-width: none;
 }

@@ -28,6 +28,7 @@ interface Props {
     panelAttr?: string;
     // Optional extra data-* for the detail panel (MCP: install command, badges…).
     extraData?: Record<string, string | undefined>;
+    featured?: boolean; // Featured picks show 🔥 in place of the ✨ new badge
 }
 
 const {
@@ -45,6 +46,7 @@ const {
     panelLink = true,
     panelAttr = 'data-tool-link',
     extraData = {},
+    featured = false,
 } = Astro.props;
 
 const linkUrl = slug ? `${hrefBase}/${slug}` : url;
@@ -70,9 +72,13 @@ const panelData = panelLink ? { [panelAttr]: '' } : {};
         <strong class="nu-c-fs-normal nu-u-mt-1 nu-u-mb-1">{title}</strong>
         <p class="nu-c-helper-text nu-u-mt-1 nu-u-mb-1">{body}</p>
         <p class="distribution">
-            {isNew && (
-                <span class="tag nu-u-me-2 tag-new t-badge" data-open="true" title="Recently added" aria-label="New item">
+            {featured ? (
+                <span class="tag nu-u-me-2 tag-new t-badge" data-open="true" title="Featured" aria-label="Featured">
                     <span class="t-badge-dot">🔥</span>
+                </span>
+            ) : isNew && (
+                <span class="tag nu-u-me-2 tag-new t-badge" data-open="true" title="Recently added" aria-label="New item">
+                    <span class="t-badge-dot">✨</span>
                 </span>
             )}
             {tag && <span class="tag">{tag}</span>}
