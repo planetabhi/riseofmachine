@@ -1,11 +1,13 @@
 // Thin NVIDIA NIM wrapper. OpenAI-compatible, so only base URL + key change to swap providers.
 // The model must support function/tool calling (we force a single tool call and read its JSON
-// arguments). Override with NVIDIA_MODEL if the default is retired.
+// arguments). NVIDIA_MODEL, if set, is tried first; each retry moves to the next model so one
+// stalled endpoint can't sink the run.
 
 const BASE_URL = process.env.NVIDIA_BASE_URL || 'https://integrate.api.nvidia.com/v1';
-const MODEL = process.env.NVIDIA_MODEL || 'minimaxai/minimax-m3.1-flash';
-// NIM cold starts and reasoning-style models can take a while before emitting the forced tool call.
-const REQUEST_TIMEOUT_MS = 90_000;
+const DEFAULT_MODELS = ['qwen/qwen4-35b-a3b', 'nvidia/nemotron-3.5-lightning-30b-a3b', 'minimaxai/minimax-m3.1-flash'];
+const MODELS = [...new Set([process.env.NVIDIA_MODEL?.trim(), ...DEFAULT_MODELS].filter((m): m is string => !!m))];
+// Healthy models answered in ~2 s; a minute still covers cold starts.
+const REQUEST_TIMEOUT_MS = 60_000;
 // The tool arguments are small JSON; this caps any runaway generation.
 const MAX_TOKENS = 1024;
 
@@ -36,6 +38,7 @@ export async function generateObject<T>(opts: GenerateOptions): Promise<T> {
 
     let lastErr: Error | null = null;
     for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        const model = MODELS[attempt % MODELS.length]!;
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
         try {
@@ -48,7 +51,7 @@ export async function generateObject<T>(opts: GenerateOptions): Promise<T> {
                 },
                 signal: controller.signal,
                 body: JSON.stringify({
-                    model: MODEL,
+                    model,
                     temperature,
                     max_tokens: MAX_TOKENS,
                     messages: [
@@ -71,7 +74,9 @@ export async function generateObject<T>(opts: GenerateOptions): Promise<T> {
             if (!argsStr) throw new Error('Model did not return a tool call.');
             return JSON.parse(argsStr) as T;
         } catch (err: any) {
-            lastErr = err instanceof Error ? err : new Error(String(err));
+            const reason = err?.name === 'AbortError' ? `timed out after ${REQUEST_TIMEOUT_MS / 1000} s` : err?.message ?? String(err);
+            lastErr = new Error(`${model}: ${reason}`);
+            console.warn(`LLM attempt ${attempt + 1} failed (${lastErr.message})`);
         } finally {
             clearTimeout(timeoutId);
         }
