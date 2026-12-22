@@ -4559,6 +4559,14 @@
           "slug": "helicone"
         },
         {
+          "title": "Hopscotch",
+          "body": "OpenAI-compatible router for 500+ LLMs.",
+          "tag": "Paid",
+          "url": "https://hopscotchlabs.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-22",
+          "slug": "hopscotch"
+        },
+        {
           "title": "Imagera LLM API",
           "body": "One API for 320+ models from 48 labs.",
           "tag": "Paid",
