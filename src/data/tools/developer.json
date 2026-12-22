@@ -224,6 +224,14 @@
     "slug": "evolink"
   },
   {
+    "title": "Firecrawl",
+    "body": "Web search, scraping, and agent data.",
+    "tag": "Freemium",
+    "url": "https://alexandria.firecrawl.dev/categories/developer?ref=riseofmachine.com",
+    "date-added": "2026-12-22",
+    "slug": "firecrawl"
+  },
+  {
     "title": "Fitten Code",
     "body": "AI programming assistant.",
     "tag": "Free",

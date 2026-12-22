@@ -8,13 +8,13 @@
   "slug": "text-remover",
   "related": [
     "helix",
+    "firecrawl",
     "keenable",
     "super-agent",
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels",
     "scalekit",
-    "router",
-    "cooper-email"
+    "router"
   ],
   "links": {
     "privacy": "https://text-remover.org/privacy",

@@ -6108,5 +6108,11 @@
     "title": "Viral AI Video Effects & Templates – Star in the Trend | videosi",
     "description": "Viral AI video effects and templates: pick the trend people are posting on TikTok, Reels and Shorts, upload a photo and star in it. No prompt to write.",
     "ogImage": "https://videosi.io/brand/og.png"
+  },
+  "firecrawl": {
+    "slug": "firecrawl",
+    "title": "Developer Data MCP Server and API for AI Agents | Firecrawl",
+    "description": "Developer data MCP server and developer data API for AI agents, with GitHub, OSV.dev and NVD. Use it in Claude, ChatGPT or Cursor.",
+    "ogImage": "https://www.firecrawl.dev/images/alexandria/alexandria-og.webp"
   }
 }
