@@ -47,16 +47,10 @@ const sections = [
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
         <div id="agents" class="ag">
-            <nav class="ag-jump" aria-label="Agentic tooling sections">
-                {sections.map((s) => (
-                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
-                ))}
-            </nav>
-
-            <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
+            <div class="ag-sections">
+                <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
                 <div class="ag-card-head">
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-mcp-title">MCP server</h2>
-                    <p class="ag-kicker">ai-tool-radar-mcp · stdio · no api key</p>
                 </div>
                 <p class="ag-lead">
                     Local Model Context Protocol server that turns the directory API into MCP tools so clients answer from the live catalog instead of model memory. Requires{" "}
@@ -141,7 +135,6 @@ const sections = [
             <section id="agent-skills" class="ag-card" aria-labelledby="ag-skills-title">
                 <div class="ag-card-head">
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-skills-title">Agent skills</h2>
-                    <p class="ag-kicker">agentskills.io · v0.2.0</p>
                 </div>
                 <p class="ag-lead">
                     Published skills that teach agents how to browse the catalog and use the site's machine-readable endpoints, indexed at{" "}
@@ -204,7 +197,6 @@ const sections = [
             <section id="claude-plugin" class="ag-card" aria-labelledby="ag-plugin-title">
                 <div class="ag-card-head">
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-plugin-title">Claude Code plugin</h2>
-                    <p class="ag-kicker">ai-tool-radar@riseofmachine</p>
                 </div>
                 <p class="ag-lead">
                     Queries the live directory API directly inside Claude Code for newly added and matching AI tools.
@@ -263,7 +255,6 @@ const sections = [
             <section id="api" class="ag-card" aria-labelledby="ag-api-title">
                 <div class="ag-card-head">
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-api-title">Read-only JSON API</h2>
-                    <p class="ag-kicker">static · cors · no key</p>
                 </div>
                 <p class="ag-lead">
                     Public, read-only JSON endpoints serving the AI tools directory with no API key or sign-up.
@@ -307,16 +298,11 @@ const sections = [
                         </tbody>
                     </table>
                 </div>
-
-                <p class="ag-note">
-                    List endpoints return a consistent <code>data</code>, <code>meta</code>, and <code>links</code> envelope (24 items per page). The <code>tag</code> field holds pricing only; infer open source from a non-null <code>githubUrl</code>.
-                </p>
             </section>
 
             <section id="discovery" class="ag-card" aria-labelledby="ag-discovery-title">
                 <div class="ag-card-head">
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-discovery-title">Discovery, feeds &amp; policy</h2>
-                    <p class="ag-kicker">rfc 9727 · sep-1649 · content signals</p>
                 </div>
                 <p class="ag-lead">
                     Machine-readable entry points advertised via RFC 8288 <code>Link</code> response headers on the homepage.
@@ -344,13 +330,14 @@ const sections = [
                         </tbody>
                     </table>
                 </div>
-
-                <p class="ag-note">
-                    Looking for third-party servers or coding skills instead? Browse the{" "}
-                    <a class="ag-link" href="/mcp">MCP Servers</a> or{" "}
-                    <a class="ag-link" href="/skills">Agent Skills</a> directories.
-                </p>
             </section>
+            </div>
+
+            <nav class="ag-jump" aria-label="On this page">
+                {sections.map((s) => (
+                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
+                ))}
+            </nav>
 
             <p id="ag-status" class="ag-sr-only" role="status" aria-live="polite"></p>
         </div>

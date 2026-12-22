@@ -175,6 +175,14 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
         <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
         <div class="app-shell">
             <div class="app-content">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Change theme"
+                >
+                    <span class="theme-emoji" aria-hidden="true"></span>
+                </button>
                 <ContentTopbar
                     title={title}
                     showSearch={showSearch}
@@ -482,11 +490,14 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
     }
 
     .theme-toggle {
-        z-index: 999;
+        position: absolute;
+        top: var(--spacing-05);
+        right: var(--spacing-05);
+        z-index: 10;
         width: 1.75rem;
         height: 1.75rem;
-        background: none;
-        border: none;
+        border: .5px solid var(--border-muted);
+        background: var(--background-high-contrast);
         padding: var(--spacing-00);
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
@@ -494,7 +505,6 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
         justify-content: center;
         align-items: center;
         border-radius: var(--spacing-03);
-        position: relative;
     }
 
     .theme-toggle:hover {

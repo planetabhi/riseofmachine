@@ -56,13 +56,6 @@ const showLatest = listingPaths.has(current);
                 <img src="/rise-of-machine.svg" width="28" height="28" alt="Rise of Machine" />
                 <span class="sidebar-brand">Rise of Machine</span>
             </a>
-            <button
-                class="theme-toggle"
-                id="theme-toggle"
-                aria-label="Change theme"
-            >
-                <span class="theme-emoji" aria-hidden="true"></span>
-            </button>
         </div>
 
         <nav class="sidebar-nav" aria-label="Categories">
@@ -93,16 +86,15 @@ const showLatest = listingPaths.has(current);
             >
                 <span class="sidebar-item-label">Latest</span>
             </button>
-            <a
-                href="/saved"
-                id="favoritesLink"
-                data-astro-prefetch
-                class:list={['sidebar-item', { 'is-active': current === '/saved' }]}
-                style={showFavorites ? undefined : 'display: none;'}
-            >
-                <span class="sidebar-item-label">Saved tools</span>
-                <span class="sidebar-count" id="favoritesCount"></span>
-            </a>
+            {!isMcp && !isSkills && (
+                <a
+                    href="/agents"
+                    data-astro-prefetch
+                    class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
+                >
+                    <span class="sidebar-item-label">For agents</span>
+                </a>
+            )}
             {!isMcp && !isSkills && (
                 <a
                     href="/insights"
@@ -112,30 +104,34 @@ const showLatest = listingPaths.has(current);
                     <span class="sidebar-item-label">Insights</span>
                 </a>
             )}
+            <a
+                href="/saved"
+                id="favoritesLink"
+                data-astro-prefetch
+                class:list={['sidebar-item', { 'is-active': current === '/saved' }]}
+                style={showFavorites ? undefined : 'display: none;'}
+            >
+                <span class="sidebar-item-label">Bookmarks</span>
+                <span class="sidebar-count" id="favoritesCount"></span>
+            </a>
             {!isMcp && !isSkills && (
-                <a
-                    href="/agents"
-                    data-astro-prefetch
-                    class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
-                >
-                    <span class="sidebar-item-label">Agents</span>
-                </a>
-            )}
-            {!isMcp && !isSkills && (
-                <a
-                    href="https://github.com/planetabhi/riseofmachine/issues"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="sidebar-item t-learn"
-                >
-                    <span class="sidebar-item-label">Submit</span>
-                    <span class="t-learn-chevron" aria-hidden="true">
-                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                            <path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8" />
-                            <path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12" />
-                        </svg>
-                    </span>
-                </a>
+                <>
+                    <hr class="sidebar-divider" />
+                    <a
+                        href="https://github.com/planetabhi/riseofmachine/issues"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="sidebar-item t-learn"
+                    >
+                        <span class="sidebar-item-label">Suggest a tool</span>
+                        <span class="t-learn-chevron" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                                <path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8" />
+                                <path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12" />
+                            </svg>
+                        </span>
+                    </a>
+                </>
             )}
 
             <p class="sidebar-legal">
