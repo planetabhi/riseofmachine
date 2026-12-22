@@ -9,12 +9,16 @@
 }
 
 .ag-sections {
+    grid-column: 1;
+    grid-row: 1;
     display: grid;
     gap: var(--spacing-06);
     min-width: 0;
 }
 
 .ag-jump {
+    grid-column: 2;
+    grid-row: 1;
     position: sticky;
     top: var(--spacing-06);
     display: flex;
@@ -292,9 +296,14 @@
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .ag-sections,
+    .ag-jump {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
     .ag-jump {
         position: static;
-        order: -1;
     }
 }
 

@@ -47,6 +47,12 @@ const sections = [
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
         <div id="agents" class="ag">
+            <nav class="ag-jump" aria-label="On this page">
+                {sections.map((s) => (
+                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
+                ))}
+            </nav>
+
             <div class="ag-sections">
                 <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
                 <div class="ag-card-head">
@@ -332,12 +338,6 @@ const sections = [
                 </div>
             </section>
             </div>
-
-            <nav class="ag-jump" aria-label="On this page">
-                {sections.map((s) => (
-                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
-                ))}
-            </nav>
 
             <p id="ag-status" class="ag-sr-only" role="status" aria-live="polite"></p>
         </div>
