@@ -1,0 +1,27 @@
+{
+  "title": "Developer Data MCP Server and API for AI Agents | Firecrawl",
+  "description": "Developer data MCP server and developer data API for AI agents, with GitHub, OSV.dev and NVD. Use it in Claude, ChatGPT or Cursor.",
+  "category": "developer",
+  "url": "https://alexandria.firecrawl.dev/categories/developer?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-22",
+  "slug": "firecrawl",
+  "related": [
+    "keenable",
+    "teable",
+    "director",
+    "roboto",
+    "super-agent",
+    "scalekit",
+    "lightning",
+    "nora"
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/firecrawl",
+    "pricing": "https://www.firecrawl.dev/pricing",
+    "privacy": "https://www.firecrawl.dev/privacy-policy",
+    "terms": "https://www.firecrawl.dev/terms-of-service",
+    "x": "https://x.com/firecrawl",
+    "youtube": "https://www.youtube.com/@Firecrawl_dev"
+  }
+}

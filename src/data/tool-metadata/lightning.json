@@ -12,9 +12,9 @@
     "rork-app",
     "vellum",
     "keenable",
+    "firecrawl",
     "smythos",
-    "nora",
-    "pythagora-20"
+    "nora"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/pytorch-lightning",

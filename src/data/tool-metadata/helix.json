@@ -13,7 +13,7 @@
     "zen-agents",
     "buildship",
     "amazon-sagemaker",
-    "keenable",
-    "super-agent"
+    "firecrawl",
+    "keenable"
   ]
 }
