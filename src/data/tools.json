@@ -2285,6 +2285,14 @@
           "slug": "pencil"
         },
         {
+          "title": "PhotoToSTL",
+          "body": "Converts photos into printable STL models.",
+          "tag": "Freemium",
+          "url": "https://phototostl.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-22",
+          "slug": "phototostl"
+        },
+        {
           "title": "Pixelesq",
           "body": "AI-native website builder.",
           "tag": "Freemium",
