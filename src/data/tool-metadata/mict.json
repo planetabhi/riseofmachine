@@ -9,12 +9,12 @@
   "related": [
     "vidney",
     "towan-ai",
+    "kling-40-ai-video-generator",
     "lehar-ai-video-generator",
     "video-to-prompt",
     "img2video",
     "tryrapvideo",
-    "picloft",
-    "tryveo3"
+    "picloft"
   ],
   "links": {
     "privacy": "https://mict.io/privacy-policy",

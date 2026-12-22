@@ -34,6 +34,9 @@
         { "href": "https://riseofmachine.com/api/v1/openapi.json", "type": "application/json", "title": "OpenAPI 3.1 description (JSON)" },
         { "href": "https://riseofmachine.com/api/v1/openapi.yaml", "type": "application/yaml", "title": "OpenAPI 3.1 description (YAML)" }
       ],
+      "service-doc": [
+        { "href": "https://riseofmachine.com/agents", "type": "text/html", "title": "Agentic tooling reference (API, MCP server, plugin, skills)" }
+      ],
       "status": [
         { "href": "https://riseofmachine.com/api/v1/index.json", "title": "API root" }
       ]

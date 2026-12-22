@@ -20,6 +20,9 @@
   "bylo-ai": [
     "art"
   ],
+  "coloring-book-creator": [
+    "art"
+  ],
   "colorpageai": [
     "art"
   ],
@@ -845,6 +848,9 @@
   "pencil": [
     "design"
   ],
+  "phototostl": [
+    "design"
+  ],
   "pixelesq": [
     "design"
   ],
@@ -1220,6 +1226,9 @@
   "zeno": [
     "developer"
   ],
+  "adun": [
+    "education"
+  ],
   "bevinzey": [
     "education"
   ],
@@ -1533,6 +1542,9 @@
     "fashion"
   ],
   "uwear": [
+    "fashion"
+  ],
+  "voidwear": [
     "fashion"
   ],
   "chub": [
@@ -3101,6 +3113,9 @@
   "kling-30": [
     "video"
   ],
+  "kling-40-ai-video-generator": [
+    "video"
+  ],
   "kling-ai": [
     "video"
   ],
@@ -3321,6 +3336,9 @@
     "video"
   ],
   "videomaker": [
+    "video"
+  ],
+  "videosi": [
     "video"
   ],
   "videoswapface": [

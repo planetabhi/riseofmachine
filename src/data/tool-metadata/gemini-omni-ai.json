@@ -12,9 +12,9 @@
     "hoox",
     "supermaker",
     "genmo",
+    "kling-40-ai-video-generator",
     "openseedance",
-    "omni-flash-video",
-    "grok-video-generator"
+    "omni-flash-video"
   ],
   "links": {
     "privacy": "https://geminiomni.co/privacy-policy",
