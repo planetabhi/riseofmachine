@@ -1,6 +1,6 @@
 {
-  "title": "PhotoToSTL",
-  "description": "Converts photos into printable STL models.",
+  "title": "Image to STL Converter — AI 3D Model from Photo | PhotoToSTL",
+  "description": "Convert any image to STL online. Turn 1–4 photos (JPG, PNG, HEIC) or text into 360° 3D printable STL & GLB models with AI, or use free local STL tools.",
   "category": "design",
   "url": "https://phototostl.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "luma-ai",
     "kitchen-interior-design-ai",
     "imagebranch"
-  ]
+  ],
+  "links": {
+    "pricing": "https://phototostl.com/pricing",
+    "privacy": "https://phototostl.com/privacy-policy",
+    "terms": "https://phototostl.com/terms-of-service"
+  }
 }

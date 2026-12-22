@@ -107,6 +107,19 @@
         height var(--tabs-dur) var(--tabs-ease);
 }
 
+.sidebar-nav-pill::before,
+.sidebar-footer .sidebar-item.is-active::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--spacing-03) * -1);
+    top: var(--spacing-02);
+    bottom: var(--spacing-02);
+    width: 2px;
+    border-radius: var(--spacing-03);
+    background-color: var(--accent);
+    pointer-events: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .sidebar-nav-pill {
         transition: none;
@@ -120,6 +133,14 @@
     gap: var(--spacing-01);
     padding-top: var(--spacing-04);
     box-shadow: inset 0 0.5px 0 var(--background-secondary);
+}
+
+.sidebar-divider {
+    width: 100%;
+    height: 0.5px;
+    margin: var(--spacing-02) 0;
+    border: none;
+    background-color: var(--background-secondary);
 }
 
 .sidebar-item {
@@ -160,6 +181,10 @@
 /* Category items get their active background from the sliding pill instead. */
 .sidebar-nav .sidebar-item.is-active {
     background-color: transparent;
+}
+
+.sidebar-footer .sidebar-item {
+    position: relative;
 }
 
 .sidebar-footer .sidebar-item.is-active {
