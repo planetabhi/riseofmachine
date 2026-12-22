@@ -1,6 +1,6 @@
 {
-  "title": "Voidwear",
-  "description": "Ghost mannequin generator for clothing photos.",
+  "title": "Ghost Mannequin AI for Clothing Photos, Free | Voidwear",
+  "description": "Ghost mannequin AI for clothing photos: upload a mannequin, hanger, flat-lay or on-model shot, get a clean product image in about a minute. Free, no sign-up.",
   "category": "fashion",
   "url": "https://voidwear.app/?ref=riseofmachine.com",
   "tag": "Free",
@@ -15,5 +15,9 @@
     "hairstyle-changer",
     "saree-generator",
     "higgsfield"
-  ]
+  ],
+  "links": {
+    "privacy": "https://voidwear.app/privacy",
+    "terms": "https://voidwear.app/terms"
+  }
 }

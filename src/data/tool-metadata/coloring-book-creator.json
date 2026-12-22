@@ -1,6 +1,6 @@
 {
-  "title": "Coloring Book Creator",
-  "description": "AI coloring pages for KDP books.",
+  "title": "Free AI Coloring Book Generator for KDP | Sell-Ready PDF",
+  "description": "Free AI coloring book generator for KDP. Turn one idea into line-art pages, check KDP trim, bleed, and 300 DPI, and export a PDF you own and can sell.",
   "category": "art",
   "url": "https://bookcoverslab.com/coloring-book-creator-kdp?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "best-coloring-pages",
     "nightcafe-creator",
     "thumbnail-maker"
-  ]
+  ],
+  "links": {
+    "pricing": "https://bookcoverslab.com/pricing",
+    "privacy": "https://bookcoverslab.com/privacy",
+    "terms": "https://bookcoverslab.com/terms"
+  }
 }

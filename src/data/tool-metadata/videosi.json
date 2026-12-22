@@ -1,6 +1,6 @@
 {
-  "title": "videosi",
-  "description": "Viral video effects and templates.",
+  "title": "Viral AI Video Effects & Templates – Star in the Trend | videosi",
+  "description": "Viral AI video effects and templates: pick the trend people are posting on TikTok, Reels and Shorts, upload a photo and star in it. No prompt to write.",
   "category": "video",
   "url": "https://videosi.io/?ref=riseofmachine.com",
   "tag": "From $8.90",
@@ -15,5 +15,10 @@
     "vivago",
     "decohere",
     "ombak"
-  ]
+  ],
+  "links": {
+    "pricing": "https://videosi.io/pricing",
+    "privacy": "https://videosi.io/privacy",
+    "terms": "https://videosi.io/terms"
+  }
 }

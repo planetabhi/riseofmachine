@@ -1,6 +1,6 @@
 {
-  "title": "DeepSmith",
-  "description": "AI search visibility and content platform.",
+  "title": "AI Search Visibility and Content Production | DeepSmith",
+  "description": "Track how AI search sees your brand across every engine, then produce the on-brand content to win the answers you're losing. Insight and action, one platform.",
   "category": "seo",
   "url": "https://deepsmith.ai/?ref=riseofmachine.com",
   "tag": "Not available",
@@ -15,5 +15,11 @@
     "blogseo",
     "snoika",
     "aeonut"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/deepsmith",
+    "pricing": "https://deepsmith.ai/pricing",
+    "privacy": "https://deepsmith.ai/legal/privacy-policy",
+    "terms": "https://deepsmith.ai/legal/terms-of-service"
+  }
 }

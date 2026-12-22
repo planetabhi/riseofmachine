@@ -1,6 +1,6 @@
 {
-  "title": "Kling 4.0",
-  "description": "Generates videos up to 30 seconds.",
+  "title": "Kling 4.0 AI Video Generator — Create 30s Video Online",
+  "description": "Turn ideas and images into cinematic clips with Kling 4.0 AI . Make videos up to 30s with synced sound, guided by references or keyframes. Start creating for free.",
   "category": "video",
   "url": "https://kling-4.art/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,8 @@
     "kling-ai",
     "funy-video-image",
     "lyric-video-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://kling-4.art/pricing"
+  }
 }

@@ -6060,5 +6060,53 @@
     "title": "AI Video Translator — Pay-As-You-Go from $2, Up to 2h Videos",
     "description": "Translate videos up to 2 hours into bilingual SRT subtitles, burned-in MP4s, or AI dubbing across 31 languages. Pay-as-you-go from $2 (20 min) — no subscription.",
     "ogImage": "https://videotranslator.org/og-image.png"
+  },
+  "coloring-book-creator": {
+    "slug": "coloring-book-creator",
+    "title": "Free AI Coloring Book Generator for KDP | Sell-Ready PDF",
+    "description": "Free AI coloring book generator for KDP. Turn one idea into line-art pages, check KDP trim, bleed, and 300 DPI, and export a PDF you own and can sell.",
+    "ogImage": "https://bookcoverslab.com/og.png"
+  },
+  "phototostl": {
+    "slug": "phototostl",
+    "title": "Image to STL Converter — AI 3D Model from Photo | PhotoToSTL",
+    "description": "Convert any image to STL online. Turn 1–4 photos (JPG, PNG, HEIC) or text into 360° 3D printable STL & GLB models with AI, or use free local STL tools.",
+    "ogImage": "https://phototostl.com/og/image-to-stl.png"
+  },
+  "adun": {
+    "slug": "adun",
+    "title": "Personal AI Tutor for Self-Study and Skill Building | Adun",
+    "description": "Build a personalized learning path with Adun. Get feedback on how you solved a problem, then try a new one without hints.",
+    "ogImage": "https://adun.dev/assets/adun-share.jpg?v=69a86f907b71"
+  },
+  "voidwear": {
+    "slug": "voidwear",
+    "title": "Ghost Mannequin AI for Clothing Photos, Free | Voidwear",
+    "description": "Ghost mannequin AI for clothing photos: upload a mannequin, hanger, flat-lay or on-model shot, get a clean product image in about a minute. Free, no sign-up.",
+    "ogImage": "https://pub-b7e3c48b29df495fbea0202004fe2b91.r2.dev/user-uploads/ghost-mannequin/og-cover.jpg"
+  },
+  "deepsmith": {
+    "slug": "deepsmith",
+    "title": "AI Search Visibility and Content Production | DeepSmith",
+    "description": "Track how AI search sees your brand across every engine, then produce the on-brand content to win the answers you're losing. Insight and action, one platform.",
+    "ogImage": "https://deepsmith.ai/images/og/deepsmith-og.webp"
+  },
+  "seonix": {
+    "slug": "seonix",
+    "title": "Seonix — Automated SEO: Show up in ChatGPT, Gemini & Google",
+    "description": "Seonix studies your business, writes the content your customers search for, and publishes it on schedule. Traffic, leads, and AI mentions — no agency.",
+    "ogImage": "https://seonix.ai/images/og-cover.png"
+  },
+  "kling-40-ai-video-generator": {
+    "slug": "kling-40-ai-video-generator",
+    "title": "Kling 4.0 AI Video Generator — Create 30s Video Online",
+    "description": "Turn ideas and images into cinematic clips with Kling 4.0 AI . Make videos up to 30s with synced sound, guided by references or keyframes. Start creating for free.",
+    "ogImage": "https://kling-4.art/og-image.webp"
+  },
+  "videosi": {
+    "slug": "videosi",
+    "title": "Viral AI Video Effects & Templates – Star in the Trend | videosi",
+    "description": "Viral AI video effects and templates: pick the trend people are posting on TikTok, Reels and Shorts, upload a photo and star in it. No prompt to write.",
+    "ogImage": "https://videosi.io/brand/og.png"
   }
 }

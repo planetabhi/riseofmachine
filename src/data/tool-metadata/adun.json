@@ -1,6 +1,6 @@
 {
-  "title": "Adun",
-  "description": "Personal tutor for self-study practice.",
+  "title": "Personal AI Tutor for Self-Study and Skill Building | Adun",
+  "description": "Build a personalized learning path with Adun. Get feedback on how you solved a problem, then try a new one without hints.",
   "category": "education",
   "url": "https://adun.dev/?ref=riseofmachine.com",
   "tag": "From $9",
@@ -15,5 +15,10 @@
     "toeflhub",
     "physics-ai",
     "summarizai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://adun.dev/pricing",
+    "privacy": "https://adun.dev/privacy",
+    "terms": "https://adun.dev/terms"
+  }
 }
