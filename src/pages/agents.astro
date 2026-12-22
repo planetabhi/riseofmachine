@@ -1,0 +1,363 @@
+---
+import Layout from "../layouts/Layout.astro";
+import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import categoryIndex from "../data/category-index.json";
+import "../components/agents/agents.css";
+import {
+    API_BASE,
+    API_ENDPOINTS,
+    DISCOVERY_RESOURCES,
+    MCP_CONFIGS,
+    MCP_TOOLS,
+    PLUGIN_COMMANDS,
+    PLUGIN_INSTALL,
+    SKILLS_INSTALL,
+    loadAgentSkills,
+} from "../components/agents/data";
+
+const cats = Object.values(categoryIndex as Record<string, { title: string; count: number }>);
+const totalTools = cats.reduce((acc, c) => acc + c.count, 0);
+const categoryCount = cats.length;
+
+const skills = loadAgentSkills();
+
+const breadcrumbs = [
+    { name: "Home", url: "https://riseofmachine.com" },
+    { name: "Agents" },
+];
+
+const sections = [
+    { id: "mcp-server", label: "MCP server" },
+    { id: "agent-skills", label: "Agent skills" },
+    { id: "claude-plugin", label: "Claude Code plugin" },
+    { id: "api", label: "JSON API" },
+    { id: "discovery", label: "Discovery & policy" },
+];
+---
+
+<Layout
+    site="Rise of Machine - Agents"
+    title="For agents"
+    tagline={`Connect AI agents to ${totalTools.toLocaleString("en-US")} tools across ${categoryCount} categories`}
+    pageTitle="Agents"
+    pageDescription="MCP server, Claude Code plugin, agent skills, read-only JSON API, and machine-readable discovery endpoints for Rise of Machine."
+    showLatestFilter={false}
+    showHero={true}
+>
+    <BreadcrumbSchema items={breadcrumbs} />
+    <main id="main-content">
+        <div id="agents" class="ag">
+            <nav class="ag-jump" aria-label="Agentic tooling sections">
+                {sections.map((s) => (
+                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
+                ))}
+            </nav>
+
+            <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
+                <div class="ag-card-head">
+                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-mcp-title">MCP server</h2>
+                    <p class="ag-kicker">ai-tool-radar-mcp · stdio · no api key</p>
+                </div>
+                <p class="ag-lead">
+                    Local Model Context Protocol server that turns the directory API into MCP tools so clients answer from the live catalog instead of model memory. Requires{" "}
+                    <a class="ag-link" href="https://bun.sh/" target="_blank" rel="noopener noreferrer">Bun</a> ≥ 1.2 (launched with <code>bunx</code>).
+                </p>
+
+                <div class="ag-tabs" role="tablist" aria-label="MCP client configuration">
+                    {MCP_CONFIGS.map((cfg, idx) => (
+                        <button
+                            type="button"
+                            role="tab"
+                            class="ag-chip"
+                            id={`ag-tab-${cfg.id}`}
+                            aria-controls={`ag-panel-${cfg.id}`}
+                            aria-selected={idx === 0 ? "true" : "false"}
+                        >
+                            {cfg.label}
+                        </button>
+                    ))}
+                </div>
+
+                {MCP_CONFIGS.map((cfg) => (
+                    <div
+                        class="ag-panel"
+                        role="tabpanel"
+                        id={`ag-panel-${cfg.id}`}
+                        aria-labelledby={`ag-tab-${cfg.id}`}
+                    >
+                        <div class="ag-cmd-wrap">
+                            <pre class="ag-cmd"><code id={`ag-code-${cfg.id}`}>{cfg.code}</code></pre>
+                            <button
+                                type="button"
+                                class="ag-copy"
+                                data-copy-target={`ag-code-${cfg.id}`}
+                                aria-label={`Copy ${cfg.label} MCP config`}
+                            >
+                                <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                                    <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                </svg>
+                                <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="ag-note">{cfg.note}</p>
+                    </div>
+                ))}
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Tool</th>
+                                <th scope="col">Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {MCP_TOOLS.map((t) => (
+                                <tr>
+                                    <td class="ag-mono">{t.name}</td>
+                                    <td>{t.description}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="ag-note">
+                    Source:{" "}
+                    <a
+                        class="ag-link"
+                        href="https://github.com/planetabhi/riseofmachine/tree/main/MCP/ai-tool-radar-mcp"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        MCP/ai-tool-radar-mcp
+                    </a>
+                </p>
+            </section>
+
+            <section id="agent-skills" class="ag-card" aria-labelledby="ag-skills-title">
+                <div class="ag-card-head">
+                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-skills-title">Agent skills</h2>
+                    <p class="ag-kicker">agentskills.io · v0.2.0</p>
+                </div>
+                <p class="ag-lead">
+                    Published skills that teach agents how to browse the catalog and use the site's machine-readable endpoints, indexed at{" "}
+                    <a class="ag-link" href="/.well-known/agent-skills/index.json">/.well-known/agent-skills/index.json</a> with SHA-256 digests.
+                </p>
+
+                <div class="ag-cmd-wrap">
+                    <pre class="ag-cmd"><code id="ag-code-skills">{SKILLS_INSTALL}</code></pre>
+                    <button
+                        type="button"
+                        class="ag-copy"
+                        data-copy-target="ag-code-skills"
+                        aria-label="Copy agent skills install command"
+                    >
+                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Skill</th>
+                                <th scope="col">Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {skills.map((s) => (
+                                <tr>
+                                    <td class="ag-mono">
+                                        <a class="ag-link" href={s.url}>{s.name}</a>
+                                    </td>
+                                    <td>{s.description}</td>
+                                </tr>
+                            ))}
+                            <tr>
+                                <td class="ag-mono">
+                                    <a
+                                        class="ag-link"
+                                        href="https://github.com/planetabhi/riseofmachine/blob/main/plugins/ai-tool-radar/skills/tool-discovery/SKILL.md"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        tool-discovery
+                                    </a>
+                                </td>
+                                <td>Bundled with the Claude Code plugin; grounds AI tool recommendations in the live v1 JSON API.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="claude-plugin" class="ag-card" aria-labelledby="ag-plugin-title">
+                <div class="ag-card-head">
+                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-plugin-title">Claude Code plugin</h2>
+                    <p class="ag-kicker">ai-tool-radar@riseofmachine</p>
+                </div>
+                <p class="ag-lead">
+                    Queries the live directory API directly inside Claude Code for newly added and matching AI tools.
+                </p>
+
+                <div class="ag-cmd-wrap">
+                    <pre class="ag-cmd"><code id="ag-code-plugin">{PLUGIN_INSTALL}</code></pre>
+                    <button
+                        type="button"
+                        class="ag-copy"
+                        data-copy-target="ag-code-plugin"
+                        aria-label="Copy Claude Code plugin install commands"
+                    >
+                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Command / skill</th>
+                                <th scope="col">Behavior</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {PLUGIN_COMMANDS.map((c) => (
+                                <tr>
+                                    <td class="ag-mono">{c.name}</td>
+                                    <td>{c.description}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="ag-note">
+                    Source:{" "}
+                    <a
+                        class="ag-link"
+                        href="https://github.com/planetabhi/riseofmachine/tree/main/plugins/ai-tool-radar"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        plugins/ai-tool-radar
+                    </a>
+                </p>
+            </section>
+
+            <section id="api" class="ag-card" aria-labelledby="ag-api-title">
+                <div class="ag-card-head">
+                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-api-title">Read-only JSON API</h2>
+                    <p class="ag-kicker">static · cors · no key</p>
+                </div>
+                <p class="ag-lead">
+                    Public, read-only JSON endpoints serving the AI tools directory with no API key or sign-up.
+                </p>
+
+                <div class="ag-cmd-wrap">
+                    <pre class="ag-cmd"><code id="ag-code-api">{API_BASE}</code></pre>
+                    <button
+                        type="button"
+                        class="ag-copy"
+                        data-copy-target="ag-code-api"
+                        aria-label="Copy API base URL"
+                    >
+                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Endpoint</th>
+                                <th scope="col">Returns</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {API_ENDPOINTS.map((ep) => (
+                                <tr>
+                                    <td class="ag-mono">
+                                        {ep.href ? <a class="ag-link" href={ep.href}>{ep.path}</a> : ep.path}
+                                    </td>
+                                    <td>{ep.description}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="ag-note">
+                    List endpoints return a consistent <code>data</code>, <code>meta</code>, and <code>links</code> envelope (24 items per page). The <code>tag</code> field holds pricing only; infer open source from a non-null <code>githubUrl</code>.
+                </p>
+            </section>
+
+            <section id="discovery" class="ag-card" aria-labelledby="ag-discovery-title">
+                <div class="ag-card-head">
+                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-discovery-title">Discovery, feeds &amp; policy</h2>
+                    <p class="ag-kicker">rfc 9727 · sep-1649 · content signals</p>
+                </div>
+                <p class="ag-lead">
+                    Machine-readable entry points advertised via RFC 8288 <code>Link</code> response headers on the homepage.
+                </p>
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Path</th>
+                                <th scope="col">Standard</th>
+                                <th scope="col">Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {DISCOVERY_RESOURCES.map((r) => (
+                                <tr>
+                                    <td class="ag-mono">
+                                        <a class="ag-link" href={r.href}>{r.path}</a>
+                                    </td>
+                                    <td class="ag-meta">{r.standard}</td>
+                                    <td>{r.description}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="ag-note">
+                    Looking for third-party servers or coding skills instead? Browse the{" "}
+                    <a class="ag-link" href="/mcp">MCP Servers</a> or{" "}
+                    <a class="ag-link" href="/skills">Agent Skills</a> directories.
+                </p>
+            </section>
+
+            <p id="ag-status" class="ag-sr-only" role="status" aria-live="polite"></p>
+        </div>
+    </main>
+</Layout>
+
+<script>
+    import { initAgents } from "../components/agents/main.ts";
+    document.addEventListener("astro:page-load", initAgents);
+</script>

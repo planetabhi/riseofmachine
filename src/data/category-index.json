@@ -1,7 +1,7 @@
 {
   "art": {
     "title": "Art",
-    "count": 93
+    "count": 94
   },
   "audio": {
     "title": "Audio",
@@ -17,7 +17,7 @@
   },
   "design": {
     "title": "Design",
-    "count": 70
+    "count": 71
   },
   "developer": {
     "title": "Developer",
@@ -25,7 +25,7 @@
   },
   "education": {
     "title": "Education",
-    "count": 25
+    "count": 26
   },
   "enterprise": {
     "title": "Enterprise",
@@ -33,7 +33,7 @@
   },
   "fashion": {
     "title": "Fashion",
-    "count": 10
+    "count": 11
   },
   "gaming": {
     "title": "Gaming",
@@ -85,7 +85,7 @@
   },
   "video": {
     "title": "Video",
-    "count": 150
+    "count": 152
   },
   "xtras": {
     "title": "Xtras",

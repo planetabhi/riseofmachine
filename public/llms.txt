@@ -68,10 +68,11 @@ Agent skills for coding agents from skills.sh, grouped by topic.
 - [Testing](https://riseofmachine.com/skills/testing)
 - [Mobile](https://riseofmachine.com/skills/mobile)
 
-## API
+## API & Agentic Tooling
 
-Read-only JSON API for the AI tools directory (static, CORS-enabled).
+Read-only JSON API, MCP server, Claude Code plugin, and agent skills for Rise of Machine.
 
+- [Agentic tooling reference](https://riseofmachine.com/agents)
 - [API root](https://riseofmachine.com/api/v1/index.json)
 - [All tools (bulk)](https://riseofmachine.com/api/v1/tools-all.json)
 - [Tools (paginated)](https://riseofmachine.com/api/v1/tools.json)
