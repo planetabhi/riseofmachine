@@ -21,7 +21,7 @@
   },
   "developer": {
     "title": "Developer",
-    "count": 101
+    "count": 102
   },
   "education": {
     "title": "Education",
@@ -45,7 +45,7 @@
   },
   "llm": {
     "title": "LLMs",
-    "count": 42
+    "count": 43
   },
   "legal": {
     "title": "Legal",
@@ -53,11 +53,11 @@
   },
   "music": {
     "title": "Music",
-    "count": 38
+    "count": 39
   },
   "nocode": {
     "title": "No Code",
-    "count": 26
+    "count": 27
   },
   "photos": {
     "title": "Photos",
@@ -77,7 +77,7 @@
   },
   "seo": {
     "title": "SEO",
-    "count": 27
+    "count": 28
   },
   "social": {
     "title": "Social Media",

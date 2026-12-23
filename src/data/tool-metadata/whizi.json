@@ -11,10 +11,10 @@
     "archetype",
     "gemini",
     "chat100",
+    "hopscotch",
     "kunavo",
     "atlara",
-    "imagera-llm-api",
-    "teapot-router"
+    "imagera-llm-api"
   ],
   "links": {
     "pricing": "https://whizi.io/pricing",

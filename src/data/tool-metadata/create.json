@@ -8,13 +8,13 @@
   "slug": "create",
   "related": [
     "makeform",
+    "lodol",
     "pageree",
     "kleap",
     "make-song-ai",
     "musikso",
     "song-lyrics-review",
-    "unideck-beta",
-    "easysite"
+    "unideck-beta"
   ],
   "links": {
     "pricing": "https://www.create.xyz/pricing"

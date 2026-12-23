@@ -7,14 +7,14 @@
   "date-added": "2026-12-13",
   "slug": "atlara",
   "related": [
+    "hopscotch",
     "uberllm",
     "imagera-llm-api",
     "kunavo",
     "coderplan",
     "chatgpt",
     "openrouter",
-    "litellm",
-    "llamaindex"
+    "litellm"
   ],
   "links": {
     "pricing": "https://atlara.ai/pricing",

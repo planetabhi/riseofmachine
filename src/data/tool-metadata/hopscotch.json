@@ -1,0 +1,19 @@
+{
+  "title": "Hopscotch",
+  "description": "OpenAI-compatible router for 500+ LLMs.",
+  "category": "llm",
+  "url": "https://hopscotchlabs.ai/?ref=riseofmachine.com",
+  "tag": "Paid",
+  "date-added": "2026-12-22",
+  "slug": "hopscotch",
+  "related": [
+    "atlara",
+    "uberllm",
+    "kunavo",
+    "imagera-llm-api",
+    "chatgpt",
+    "openrouter",
+    "coderplan",
+    "teapot-router"
+  ]
+}

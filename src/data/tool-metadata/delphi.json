@@ -7,13 +7,13 @@
   "date-added": "2023-12-26",
   "slug": "delphi",
   "related": [
+    "hopscotch",
     "kunavo",
     "atlara",
     "whizi",
     "imagera-llm-api",
     "teapot-router",
     "uberllm",
-    "artificialwatch",
-    "gptgeminigrokai"
+    "artificialwatch"
   ]
 }

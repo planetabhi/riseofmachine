@@ -8,13 +8,13 @@
   "slug": "kunavo",
   "related": [
     "teapot-router",
+    "hopscotch",
     "atlara",
     "imagera-llm-api",
     "uberllm",
     "gpt4o",
     "chat100",
-    "whizi",
-    "artificialwatch"
+    "whizi"
   ],
   "links": {
     "pricing": "https://kunavo.com/pricing",

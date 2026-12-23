@@ -9,11 +9,11 @@
   "related": [
     "atlara",
     "imagera-llm-api",
+    "hopscotch",
     "coderplan",
     "kunavo",
     "openrouter",
     "llamaindex",
-    "whizi",
-    "teapot-router"
+    "whizi"
   ]
 }
