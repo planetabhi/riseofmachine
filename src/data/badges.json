@@ -3,7 +3,16 @@
     "name": "Twelve Tools",
     "href": "https://twelve.tools",
     "src": "https://twelve.tools/badge2-dark.svg",
+    "alt": "Featured on Twelve Tools",
     "width": 148,
+    "height": 40
+  },
+  {
+    "name": "Fazier",
+    "href": "https://fazier.com/launches/riseofmachine.com",
+    "src": "https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=dark",
+    "alt": "Launched on Fazier",
+    "width": 94,
     "height": 40
   }
 ]
