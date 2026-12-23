@@ -100,5 +100,13 @@
     "rel": "noopener noreferrer",
     "width": 127,
     "height": 40
+  },
+  {
+    "name": "EasyDoFollow",
+    "href": "https://easydofollow.dev/ai/rise-of-machine",
+    "src": "https://easydofollow.dev/badge/easydofollow-badge-dark.svg",
+    "alt": "Featured on EasyDoFollow",
+    "width": 134,
+    "height": 40
   }
 ]
