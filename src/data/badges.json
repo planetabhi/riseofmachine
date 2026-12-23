@@ -73,5 +73,14 @@
     "alt": "Featured on VibeCodingList",
     "width": 157,
     "height": 40
+  },
+  {
+    "name": "LaunchPact",
+    "href": "https://www.launchpact.io/startups?utm_source=badge&utm_medium=embed&utm_campaign=directory-badge",
+    "src": "https://www.launchpact.io/badge-listed.png",
+    "alt": "Listed on LaunchPact",
+    "rel": "noopener noreferrer",
+    "width": 120,
+    "height": 40
   }
 ]
