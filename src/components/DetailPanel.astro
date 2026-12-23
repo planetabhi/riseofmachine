@@ -1,6 +1,7 @@
 ---
 import './BookmarkButton.css';
 import DetailVisitButton from './DetailVisitButton.tsx';
+import { detailIcon } from './detail-icons';
 
 // Inline (non-modal) tool detail panel: slides in as a flex sibling, pushing the
 // content column left. Populated from the clicked card's data-* (zero fetch).
@@ -51,6 +52,7 @@ import DetailVisitButton from './DetailVisitButton.tsx';
 
         <div class="detail-snapshot">
             <article class="detail-fact">
+                <Fragment set:html={detailIcon('money')} />
                 <p class="detail-label">Pricing</p>
                 <div class="detail-pricing-row">
                     <p class="detail-value" id="detail-tag"></p>
@@ -58,6 +60,7 @@ import DetailVisitButton from './DetailVisitButton.tsx';
                 </div>
             </article>
             <article class="detail-fact">
+                <Fragment set:html={detailIcon('globe')} />
                 <p class="detail-label">Official site</p>
                 <div class="detail-pricing-row">
                     <a class="detail-value detail-link" id="detail-site" target="_blank" rel="noopener noreferrer nofollow"></a>
@@ -65,10 +68,12 @@ import DetailVisitButton from './DetailVisitButton.tsx';
                 </div>
             </article>
             <article class="detail-fact" id="detail-community" hidden>
+                <Fragment set:html={detailIcon('users')} />
                 <p class="detail-label">Community</p>
                 <div class="detail-value detail-community-list" id="detail-community-list"></div>
             </article>
             <article class="detail-fact" id="detail-legal" hidden>
+                <Fragment set:html={detailIcon('file-checked')} />
                 <p class="detail-label">Legal</p>
                 <div class="detail-value detail-community-list" id="detail-legal-list"></div>
             </article>
@@ -213,11 +218,31 @@ import DetailVisitButton from './DetailVisitButton.tsx';
     }
 
     .detail-fact {
-        display: flex;
-        flex-direction: column;
-        gap: var(--spacing-01);
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: center;
+        column-gap: var(--spacing-04);
+        row-gap: var(--spacing-01);
         padding-bottom: var(--spacing-04);
         box-shadow: inset 0 -0.5px 0 var(--background-secondary);
+    }
+
+    /* Tiles are injected via set:html, so they miss Astro's scope attribute. */
+    :global(.detail-fact-tile) {
+        grid-row: span 2;
+        display: grid;
+        place-items: center;
+        width: var(--spacing-09);
+        height: var(--spacing-09);
+        box-sizing: border-box;
+        border: 0.5px solid var(--border-muted);
+        border-radius: var(--spacing-03);
+        color: var(--content-secondary);
+    }
+
+    :global(.detail-fact-icon) {
+        width: var(--spacing-06);
+        height: var(--spacing-06);
     }
 
     .detail-value {
