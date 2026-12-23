@@ -108,5 +108,13 @@
     "alt": "Featured on EasyDoFollow",
     "width": 134,
     "height": 40
+  },
+  {
+    "name": "Good AI Tools",
+    "href": "https://goodaitools.com/ai/rise-of-machine",
+    "src": "https://goodaitools.com/assets/images/badge-dark.png",
+    "alt": "Listed on Good AI Tools",
+    "width": 153,
+    "height": 40
   }
 ]
