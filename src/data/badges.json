@@ -82,5 +82,14 @@
     "rel": "noopener noreferrer",
     "width": 120,
     "height": 40
+  },
+  {
+    "name": "Indie Clash",
+    "href": "https://www.indieclash.com/",
+    "src": "https://www.indieclash.com/featured-on-indie-clash.svg",
+    "alt": "Featured on Indie Clash",
+    "rel": "nofollow noopener noreferrer",
+    "width": 134,
+    "height": 40
   }
 ]
