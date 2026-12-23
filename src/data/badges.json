@@ -39,5 +39,14 @@
     "alt": "Featured on neeed.directory",
     "width": 126,
     "height": 40
+  },
+  {
+    "name": "TheSaaSDir",
+    "href": "https://thesaasdir.com/product/rise-of-machine?ref=badge",
+    "src": "https://thesaasdir.com/badge/rise-of-machine.svg",
+    "alt": "Featured on TheSaaSDir",
+    "rel": "dofollow",
+    "width": 145,
+    "height": 40
   }
 ]
