@@ -8,6 +8,7 @@ import OrganizationSchema from "../components/schema/OrganizationSchema.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import data from "../data/tools.json";
 import featured from "../data/featured.json";
+import badges from "../data/badges.json";
 
 // Flatten all tools, tagging each with its category.
 const allTools = data.tools.flatMap((category: any) =>
@@ -77,6 +78,22 @@ for (const s of featured.slugs as string[]) {
       </div>
     </section>
 
+    {badges.length > 0 && (
+      <section class="home-section" id="section-badges" aria-labelledby="section-badges-title">
+        <h2 class="home-section-title" id="section-badges-title">Featured on</h2>
+        <ul role="list" class="badge-list">
+          {badges.map((b) => (
+            <li>
+              {/* Kept as the directory's exact embed (href + img src) so their link checkers match. */}
+              <a class="badge-link" href={b.href} target="_blank" rel="noopener">
+                <img src={b.src} alt={`Featured on ${b.name}`} width={b.width} height={b.height} loading="lazy" decoding="async" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
     <HomeEnhancer />
   </main>
 </Layout>
@@ -127,5 +144,25 @@ for (const s of featured.slugs as string[]) {
     font-size: var(--desktop-body);
     line-height: var(--lh-desktop-body);
     color: var(--content-secondary);
+  }
+
+  .badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-04);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .badge-link {
+    display: inline-flex;
+    border-radius: var(--spacing-02);
+  }
+
+  .badge-link:focus-visible {
+    outline: 1px solid var(--button-primary);
+    outline-offset: 2px;
   }
 </style>
