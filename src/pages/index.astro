@@ -86,7 +86,7 @@ for (const s of featured.slugs as string[]) {
             <li>
               {/* Kept as the directory's exact embed (href + img src) so their link checkers match. */}
               <a class="badge-link" href={b.href} target="_blank" rel="noopener">
-                <img src={b.src} alt={`Featured on ${b.name}`} width={b.width} height={b.height} loading="lazy" decoding="async" />
+                <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
               </a>
             </li>
           ))}
@@ -159,6 +159,12 @@ for (const s of featured.slugs as string[]) {
   .badge-link {
     display: inline-flex;
     border-radius: var(--spacing-02);
+  }
+
+  /* One height for every badge; width follows each badge's aspect ratio. */
+  .badge-link img {
+    height: var(--spacing-10);
+    width: auto;
   }
 
   .badge-link:focus-visible {
