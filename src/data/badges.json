@@ -125,5 +125,21 @@
     "rel": "dofollow",
     "width": 148,
     "height": 40
+  },
+  {
+    "name": "Launch List",
+    "href": "https://launch-list.org/product/rise-of-machine",
+    "src": "https://launch-list.org/badges/svg/launch_list_badge_live.svg",
+    "alt": "Live on Launch List",
+    "width": 122,
+    "height": 40
+  },
+  {
+    "name": "Startup Fame",
+    "href": "https://startupfa.me/s/rise-of-machine?utm_source=riseofmachine.com",
+    "src": "https://startupfa.me/badge?t=classic&theme=dark",
+    "alt": "Rise of Machine - Featured on Startup Fame",
+    "width": 127,
+    "height": 40
   }
 ]
