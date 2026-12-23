@@ -31,5 +31,13 @@
     "alt": "Rise of Machine on Nick Launches",
     "width": 174,
     "height": 40
+  },
+  {
+    "name": "neeed.directory",
+    "href": "https://neeed.directory",
+    "src": "https://neeed.directory/badges/neeed-badge-dark.svg",
+    "alt": "Featured on neeed.directory",
+    "width": 126,
+    "height": 40
   }
 ]
