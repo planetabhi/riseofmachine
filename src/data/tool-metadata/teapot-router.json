@@ -10,10 +10,10 @@
     "kunavo",
     "gpt4o",
     "chat100",
+    "hopscotch",
     "atlara",
     "whizi",
     "imagera-llm-api",
-    "uberllm",
-    "artificialwatch"
+    "uberllm"
   ]
 }

@@ -111,7 +111,7 @@
 .sidebar-footer .sidebar-item.is-active::before {
     content: "";
     position: absolute;
-    left: calc(var(--spacing-03) * -1);
+    right: calc(var(--spacing-04) * -1);
     top: var(--spacing-02);
     bottom: var(--spacing-02);
     width: 2px;
@@ -147,9 +147,10 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--spacing-02);
+    gap: var(--spacing-04);
     width: 100%;
     box-sizing: border-box;
+    min-height: calc(var(--lh-desktop-body-sm) + 2 * var(--spacing-02));
     padding: var(--spacing-02) var(--spacing-03);
     border: none;
     border-radius: var(--spacing-03);
@@ -196,10 +197,20 @@
     outline-offset: -1px;
 }
 
+.sidebar-item-icon {
+    flex-shrink: 0;
+    width: 1.125em;
+    height: 1.125em;
+}
+
 .sidebar-item-label {
-    overflow: hidden;
+    flex: 1;
+    min-width: 0;
+    overflow-x: clip;
     text-overflow: ellipsis;
     white-space: nowrap;
+    /* Font metrics sit the glyphs off-center in the line box; trim to cap height so they align with the icon. */
+    text-box: trim-both cap alphabetic;
 }
 
 .sidebar-count {

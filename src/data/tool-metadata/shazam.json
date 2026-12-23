@@ -10,10 +10,10 @@
     "songburst",
     "raplyrics",
     "vocal-remover",
+    "personalized-song",
     "localsong-ai",
     "elevenlabssound-effects",
     "music-generator",
-    "song-generator",
-    "tinymusic"
+    "song-generator"
   ]
 }

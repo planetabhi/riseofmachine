@@ -7,13 +7,13 @@
   "date-added": "2026-12-19",
   "slug": "beiluo-api",
   "related": [
+    "fruit-ai-relay",
     "hiapi",
     "router",
     "wiro-ai",
     "callmemcp",
     "capmonster-cloud",
     "blaze-sql",
-    "aigocode",
-    "poe-api"
+    "aigocode"
   ]
 }

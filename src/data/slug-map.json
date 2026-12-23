@@ -1022,6 +1022,9 @@
   "frontend": [
     "developer"
   ],
+  "fruit-ai-relay": [
+    "developer"
+  ],
   "aigocode": [
     "developer"
   ],
@@ -1682,6 +1685,9 @@
   "helicone": [
     "llm"
   ],
+  "hopscotch": [
+    "llm"
+  ],
   "imagera-llm-api": [
     "llm"
   ],
@@ -1823,6 +1829,9 @@
   "no-stairs-please": [
     "music"
   ],
+  "personalized-song": [
+    "music"
+  ],
   "raplyrics": [
     "music"
   ],
@@ -1920,6 +1929,9 @@
     "nocode"
   ],
   "lindo": [
+    "nocode"
+  ],
+  "lodol": [
     "nocode"
   ],
   "make-song-ai": [
@@ -2820,6 +2832,9 @@
     "seo"
   ],
   "scribli": [
+    "seo"
+  ],
+  "seoaeogeo": [
     "seo"
   ],
   "seoagent": [

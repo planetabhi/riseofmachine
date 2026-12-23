@@ -1,6 +1,7 @@
 ---
 import './Sidebar.css';
 import defaultCategoryIndex from '../data/category-index.json';
+import { icon, categoryIcon } from './sidebar-icons';
 
 type CategoryIndex = Record<string, { title: string; count: number }>;
 
@@ -61,6 +62,7 @@ const showLatest = listingPaths.has(current);
         <nav class="sidebar-nav" aria-label="Categories">
             <span class="sidebar-nav-pill" aria-hidden="true"></span>
             <a href={homeHref} data-astro-prefetch class:list={['sidebar-item', { 'is-active': current === normalize(homeHref) }]}>
+                <Fragment set:html={icon('house')} />
                 <span class="sidebar-item-label">{homeLabel}</span>
                 <span class="sidebar-count" data-count={totalCount}>{totalCount}</span>
             </a>
@@ -70,6 +72,7 @@ const showLatest = listingPaths.has(current);
                     data-astro-prefetch
                     class:list={['sidebar-item', { 'is-active': current === `${basePath}/${category}` }]}
                 >
+                    <Fragment set:html={categoryIcon(category)} />
                     <span class="sidebar-item-label">{meta.title}</span>
                     <span class="sidebar-count" data-count={meta.count}>{meta.count}</span>
                 </a>
@@ -84,6 +87,7 @@ const showLatest = listingPaths.has(current);
                 aria-pressed="false"
                 style={showLatest && isTools ? undefined : 'display: none;'}
             >
+                <Fragment set:html={icon('flash')} />
                 <span class="sidebar-item-label">Latest</span>
             </button>
             {!isMcp && !isSkills && (
@@ -92,6 +96,7 @@ const showLatest = listingPaths.has(current);
                     data-astro-prefetch
                     class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
                 >
+                    <Fragment set:html={icon('chip')} />
                     <span class="sidebar-item-label">For agents</span>
                 </a>
             )}
@@ -101,6 +106,7 @@ const showLatest = listingPaths.has(current);
                     data-astro-prefetch
                     class:list={['sidebar-item', { 'is-active': current === '/insights' }]}
                 >
+                    <Fragment set:html={icon('pie-chart')} />
                     <span class="sidebar-item-label">Insights</span>
                 </a>
             )}
@@ -111,6 +117,7 @@ const showLatest = listingPaths.has(current);
                 class:list={['sidebar-item', { 'is-active': current === '/saved' }]}
                 style={showFavorites ? undefined : 'display: none;'}
             >
+                <Fragment set:html={icon('bookmark')} />
                 <span class="sidebar-item-label">Bookmarks</span>
                 <span class="sidebar-count" id="favoritesCount"></span>
             </a>
@@ -123,6 +130,7 @@ const showLatest = listingPaths.has(current);
                         rel="noopener noreferrer"
                         class="sidebar-item t-learn"
                     >
+                        <Fragment set:html={icon('compose')} />
                         <span class="sidebar-item-label">Suggest a tool</span>
                         <span class="t-learn-chevron" aria-hidden="true">
                             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">

@@ -9,12 +9,12 @@
   "related": [
     "uberllm",
     "atlara",
+    "hopscotch",
     "kunavo",
     "coderplan",
     "giga-ml",
     "langchain",
-    "modal",
-    "helicone"
+    "modal"
   ],
   "links": {
     "pricing": "https://imagera.ai/pricing",

@@ -7,14 +7,14 @@
   "date-added": "2025-06-17",
   "slug": "capmonster-cloud",
   "related": [
+    "fruit-ai-relay",
     "beiluo-api",
     "callmemcp",
     "hiapi",
     "blaze-sql",
     "stackgen",
     "droidrun",
-    "tinq",
-    "firecrawl"
+    "tinq"
   ],
   "links": {
     "youtube": "https://www.youtube.com/@CapMonsterCloud"
