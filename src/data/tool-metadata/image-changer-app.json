@@ -7,14 +7,14 @@
   "date-added": "2026-07-31",
   "slug": "image-changer-app",
   "related": [
+    "image-editor-ai",
     "flux-ai",
     "gemini-flash-image",
     "flux-ai-online",
     "flux-3",
     "image-to-image",
     "graficai",
-    "pictcraft",
-    "bulkgen-ai"
+    "pictcraft"
   ],
   "links": {
     "privacy": "https://aiimagechanger.app/privacy-policy",

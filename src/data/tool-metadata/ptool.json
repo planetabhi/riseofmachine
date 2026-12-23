@@ -8,12 +8,12 @@
   "slug": "ptool",
   "related": [
     "z-image",
-    "fastimage",
     "banana-ai-1",
     "picrafts",
     "makify-ai",
     "imgstyler",
     "gpt-image-2-1",
-    "zilivo-ai"
+    "zilivo-ai",
+    "gpt-image-2"
   ]
 }

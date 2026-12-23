@@ -12,9 +12,9 @@
     "gemini-flash-image",
     "preset-generator",
     "image-changer-app",
+    "image-editor-ai",
     "pictcraft",
-    "removebackgroundme",
-    "saypix"
+    "removebackgroundme"
   ],
   "links": {
     "privacy": "https://fluxaiweb.com/privacy-policy"

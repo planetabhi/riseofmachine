@@ -14,6 +14,7 @@ interface ValidationIssues {
     invalid_slug: string[];
     out_of_order: string[];
     invalid_structure: string[];
+    seo: string[];
 }
 
 const issues: ValidationIssues = {
@@ -23,7 +24,8 @@ const issues: ValidationIssues = {
     missing_slug: [],
     invalid_slug: [],
     out_of_order: [],
-    invalid_structure: []
+    invalid_structure: [],
+    seo: []
 };
 
 let totalTools = 0;
@@ -107,6 +109,27 @@ try {
         });
     }
 
+    // 3. Every category needs keyword-targeted SEO copy within search-snippet limits.
+    console.log("Checking category SEO copy...");
+    const seoPath = path.join(__dirname, '../src/data/category-seo.json');
+    const seo: Record<string, Record<string, string>> = JSON.parse(fs.readFileSync(seoPath, 'utf-8'));
+    data.tools.forEach((category: Category) => {
+        const entry = seo[category.category];
+        if (!entry) {
+            issues.seo.push(`${category.category}: missing entry in category-seo.json`);
+            return;
+        }
+        for (const field of ['title', 'h1', 'keyword', 'description', 'intro']) {
+            if (!entry[field]) issues.seo.push(`${category.category}: missing "${field}"`);
+        }
+        if (entry.title && entry.title.length > 42) {
+            issues.seo.push(`${category.category}: title is ${entry.title.length} chars (max 42 before the site suffix)`);
+        }
+        if (entry.description && (entry.description.length < 120 || entry.description.length > 160)) {
+            issues.seo.push(`${category.category}: description is ${entry.description.length} chars (120–160)`);
+        }
+    });
+
     // --- Reporting ---
     console.log(`\nReport Summary:`);
     console.log(`Total tools processed: ${totalTools} (+ ${totalSplitTools} split)`);
@@ -145,6 +168,11 @@ try {
     if (issues.invalid_structure.length > 0) {
         console.log("\n❌ Invalid JSON Structure (Split Files):");
         issues.invalid_structure.forEach(i => console.log(`   - ${i}`));
+    }
+
+    if (issues.seo.length > 0) {
+        console.log("\n❌ Category SEO copy (src/data/category-seo.json):");
+        issues.seo.forEach(i => console.log(`   - ${i}`));
     }
 
     const issueCount = Object.values(issues).flat().length;

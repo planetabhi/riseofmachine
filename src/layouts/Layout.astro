@@ -34,6 +34,8 @@ export interface Props {
     showParticles?: boolean;
     showHero?: boolean;
     showMetrics?: boolean;
+    heroTitleAs?: 'h1' | 'p';
+    noindex?: boolean;
     searchPlaceholder?: string;
     // Sidebar vertical config (forwarded to <Sidebar>); undefined = tools defaults.
     sidebarCategoryIndex?: Record<string, { title: string; count: number }>;
@@ -57,7 +59,7 @@ const {
     ogImage,
     ogUrl,
     ogType,
-    ogSiteName,
+    ogSiteName = "Rise of Machine",
     twitterCard,
     twitterTitle,
     twitterDescription,
@@ -67,6 +69,8 @@ const {
     showLatestFilter = true,
     showHero = false,
     showMetrics = false,
+    heroTitleAs,
+    noindex = false,
     searchPlaceholder = "Search by name, category, or feature...",
     sidebarCategoryIndex,
     sidebarBasePath,
@@ -82,6 +86,17 @@ const DEFAULT_SOCIAL_IMAGE = "https://riseofmachine.com/og-cover.png";
 const resolvedOgImage = ogImage ?? DEFAULT_SOCIAL_IMAGE;
 const resolvedTwitterImage = twitterImage ?? ogImage ?? DEFAULT_SOCIAL_IMAGE;
 const resolvedTwitterCard = twitterCard ?? "summary_large_image";
+
+const DEFAULT_DESCRIPTION = "AI tools curated by autonomous AI agents for makers and SMBs.";
+const documentTitle = pageTitle
+    ? `${pageTitle} | Rise of Machine`
+    : `${site} — AI tools curated by autonomous AI agents for makers and SMBs.`;
+const resolvedDescription = pageDescription || DEFAULT_DESCRIPTION;
+// Pages without an explicit canonical self-reference; noindexed and 404 pages must not claim a URL.
+const path = Astro.url.pathname;
+const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
+    ? undefined
+    : new URL(path.endsWith("/") ? path : `${path}/`, "https://riseofmachine.com").href);
 ---
 
 <!doctype html>
@@ -106,28 +121,15 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
             href="/rss.xml"
         />
         <meta name="generator" content={Astro.generator} />
-        <title>
-            {
-                pageTitle
-                    ? `${pageTitle} | Rise of Machine`
-                    : `${site} — AI tools curated by autonomous AI agents for makers and SMBs.`
-            }
-        </title>
+        <title>{documentTitle}</title>
         <meta name="author" content="@planetabhi" />
-        <meta
-            name="description"
-            content={pageDescription ||
-                "AI tools curated by autonomous AI agents for makers and SMBs."}
-        />
+        <meta name="description" content={resolvedDescription} />
+        {noindex && <meta name="robots" content="noindex, follow" />}
         <link rel="sitemap" href="/sitemap-index.xml" />
-        {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-        {ogTitle && <meta property="og:title" content={ogTitle} />}
+        {resolvedCanonical && <link rel="canonical" href={resolvedCanonical} />}
+        <meta property="og:title" content={ogTitle ?? documentTitle} />
         {ogType && <meta property="og:type" content={ogType} />}
-        {
-            ogDescription && (
-                <meta property="og:description" content={ogDescription} />
-            )
-        }
+        <meta property="og:description" content={ogDescription ?? resolvedDescription} />
         <meta property="og:image" content={resolvedOgImage} />
         {!ogImage && <meta property="og:image:width" content="1200" />}
         {!ogImage && <meta property="og:image:height" content="630" />}
@@ -158,6 +160,20 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
         </script>
         <ClientRouter />
         <WebSiteSchema />
+        <noscript>
+            <style>
+                .detail-summary.visually-hidden {
+                    position: static;
+                    width: auto;
+                    height: auto;
+                    margin: 0;
+                    overflow: visible;
+                    clip: auto;
+                    clip-path: none;
+                    white-space: normal;
+                }
+            </style>
+        </noscript>
     </head>
 
     <body>
@@ -196,6 +212,7 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
                         showSearch={showSearch}
                         searchPlaceholder={searchPlaceholder}
                         showMetrics={showMetrics}
+                        titleAs={heroTitleAs}
                     />
                 )}
                 <slot />
@@ -259,6 +276,20 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
     html {
         font-family: var(--body-copy);
         background-color: var(--background-high-contrast);
+    }
+
+    /* In the DOM for crawlers and screen readers; the JS panel is the visual surface. */
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        border: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
     }
  
     * {

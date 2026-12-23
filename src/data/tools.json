@@ -174,15 +174,7 @@
         },
         {
           "title": "Fast Image AI",
-          "body": "One-click image style conversion tool.",
-          "tag": "Freemium",
-          "url": "https://fastimage.ai/no-style-generator?ref=riseofmachine.com",
-          "date-added": "2026-01-07",
-          "slug": "fast-image-ai"
-        },
-        {
-          "title": "Fastimage",
-          "body": "Image generator - F.",
+          "body": "AI image generator for creators and brands.",
           "tag": "Freemium",
           "url": "https://fastimage.ai?ref=riseofmachine.com",
           "date-added": "2025-12-14",
@@ -857,14 +849,6 @@
           "url": "https://dubbingai.io/?ref=riseofmachine.com",
           "date-added": "2023-12-22",
           "slug": "dubbing-ai"
-        },
-        {
-          "title": "Eleven AI",
-          "body": "Voice-first AI assistant that takes action via MCP.",
-          "tag": "Free",
-          "url": "https://try.elevenlabs.io/v97l1k3mkplm?ref=riseofmachine.com",
-          "date-added": "2025-06-24",
-          "slug": "eleven-ai"
         },
         {
           "title": "ElevenLabs",
@@ -5796,7 +5780,8 @@
           "body": "Edit photos using plain text prompts.",
           "tag": "Freemium",
           "url": "https://imageeditor-ai.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-23"
+          "date-added": "2026-12-23",
+          "slug": "image-editor-ai"
         },
         {
           "title": "Image Enlarger",

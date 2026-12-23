@@ -8,13 +8,13 @@
   "slug": "draw3d",
   "related": [
     "z-image",
-    "fastimage",
     "banana-ai-1",
     "picrafts",
     "ptool",
     "makify-ai",
     "imgstyler",
-    "gpt-image-2-1"
+    "gpt-image-2-1",
+    "zilivo-ai"
   ],
   "links": {
     "pricing": "https://draw3d.online/pricing",
