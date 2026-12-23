@@ -65,5 +65,13 @@
     "rel": "dofollow",
     "width": 145,
     "height": 40
+  },
+  {
+    "name": "VibeCodingList",
+    "href": "https://vibecodinglist.com/projects/rise-of-machine?utm_source=vcl_badge&utm_medium=builder_site&utm_campaign=listed_badge&utm_content=rise-of-machine",
+    "src": "https://vibecodinglist.com/assets/embed-widget/featured-on-badge-dark.png",
+    "alt": "Featured on VibeCodingList",
+    "width": 157,
+    "height": 40
   }
 ]
