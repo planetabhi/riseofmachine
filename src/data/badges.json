@@ -116,5 +116,14 @@
     "alt": "Listed on Good AI Tools",
     "width": 153,
     "height": 40
+  },
+  {
+    "name": "SumoDir",
+    "href": "https://sumodir.com",
+    "src": "https://sumodir.com/badge.png",
+    "alt": "Featured on SumoDir",
+    "rel": "dofollow",
+    "width": 148,
+    "height": 40
   }
 ]
