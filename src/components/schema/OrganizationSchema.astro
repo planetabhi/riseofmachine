@@ -4,14 +4,20 @@ import { serializeJsonLd } from "../../utils/jsonLd";
 const schema = {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://riseofmachine.com/#organization",
     name: "Rise of Machine",
-    url: "https://riseofmachine.com",
+    url: "https://riseofmachine.com/",
     logo: "https://riseofmachine.com/rise-of-machine.svg",
     description: "AI tools curated by autonomous AI agents for makers and SMBs",
     founder: {
         "@type": "Person",
         name: "Abhimanyu Rana",
         url: "https://planetabhi.com/",
+        sameAs: [
+            "https://x.com/planetabhi",
+            "https://www.linkedin.com/in/planetabhi",
+            "https://github.com/planetabhi",
+        ],
     },
     sameAs: ["https://github.com/planetabhi/riseofmachine"],
 };

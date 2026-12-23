@@ -12,9 +12,9 @@
     "sonicker",
     "nicevoice",
     "kyutai-tts",
-    "eleven-ai",
     "f5-tts",
-    "dubbing-ai"
+    "dubbing-ai",
+    "audjust-ai"
   ],
   "links": {
     "privacy": "https://soundtools.app/privacy"

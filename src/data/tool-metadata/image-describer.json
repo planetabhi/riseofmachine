@@ -8,13 +8,13 @@
   "slug": "image-describer",
   "related": [
     "image-text-editor",
+    "image-editor-ai",
     "flux-3",
     "image-to-image",
     "graficai",
     "pictcraft",
     "bulkgen-ai",
-    "magnific",
-    "removebackgroundme"
+    "magnific"
   ],
   "links": {
     "pricing": "https://imagedescriber.dev/pricing",

@@ -9,6 +9,7 @@ import BreadcrumbSchema from '../../../components/schema/BreadcrumbSchema.astro'
 import mcpData from '../../../data/mcp-servers.json';
 import mcpIndex from '../../../data/mcp-category-index.json';
 import type { McpData, McpServer, McpCategoryIndex } from '../../../types/mcp';
+import { mcpDescription, mcpPageTitle, sharedNames } from '../../../utils/seo';
 
 export function getStaticPaths() {
     const data = mcpData as McpData;
@@ -29,6 +30,13 @@ const category = server.category;
 const categoryTitle = index[category]?.title ?? category;
 const canonicalUrl = `https://riseofmachine.com/mcp/servers/${server.slug}/`;
 
+const shared = sharedNames((mcpData as McpData).servers.map((s) => mcpPageTitle(s.title)));
+// Registry names look like "io.github.owner/repo"; the owner tells same-named servers apart.
+const owner = server.name.split('/')[0]?.split('.').pop();
+const baseTitle = mcpPageTitle(server.title);
+const seoTitle = shared.has(baseTitle.toLowerCase()) && owner ? mcpPageTitle(server.title, owner) : baseTitle;
+const seoDescription = mcpDescription(server.description, server.title.split(/\s+[—–|]\s+|:\s+/)[0]!.trim(), categoryTitle);
+
 const breadcrumbs = [
     { name: 'Home', url: 'https://riseofmachine.com' },
     { name: 'MCP Servers', url: 'https://riseofmachine.com/mcp' },
@@ -41,18 +49,19 @@ const breadcrumbs = [
     site={`Rise of Machine - ${server.title}`}
     title={`${categoryTitle} MCP Servers`}
     tagline=""
-    pageTitle={`${server.title} — MCP Server`}
-    pageDescription={server.description}
+    pageTitle={seoTitle}
+    pageDescription={seoDescription}
     canonicalUrl={canonicalUrl}
-    ogTitle={`${server.title} — MCP Server`}
-    ogDescription={server.description}
+    ogTitle={seoTitle}
+    ogDescription={seoDescription}
     ogUrl={canonicalUrl}
     ogType="website"
     ogSiteName="Rise of Machine"
-    twitterTitle={`${server.title} — MCP Server`}
-    twitterDescription={server.description}
+    twitterTitle={seoTitle}
+    twitterDescription={seoDescription}
     showSearch={true}
     showHero={true}
+    heroTitleAs="p"
     searchPlaceholder={`Search ${categoryTitle} servers...`}
     sidebarCategoryIndex={index}
     sidebarBasePath="/mcp"
@@ -70,21 +79,19 @@ const breadcrumbs = [
     />
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
-        <noscript>
-            <section class="mcp-fallback">
-                <h2>{server.title}</h2>
-                <p>{server.description}</p>
-                <ul>
-                    {server.websiteUrl && (
-                        <li><a href={server.websiteUrl} target="_blank" rel="noopener nofollow">Website ↗</a></li>
-                    )}
-                    {server.repository?.url && (
-                        <li><a href={server.repository.url} target="_blank" rel="noopener nofollow">Repository ↗</a></li>
-                    )}
-                    <li><a href={`/mcp/${category}`}>All {categoryTitle} servers</a></li>
-                </ul>
-            </section>
-        </noscript>
+        <section class="mcp-fallback detail-summary visually-hidden" aria-labelledby="mcp-summary-title">
+            <h1 id="mcp-summary-title">{server.title}</h1>
+            <p>{server.description}</p>
+            <ul>
+                {server.websiteUrl && (
+                    <li><a href={server.websiteUrl} target="_blank" rel="noopener nofollow">Website ↗</a></li>
+                )}
+                {server.repository?.url && (
+                    <li><a href={server.repository.url} target="_blank" rel="noopener nofollow">Repository ↗</a></li>
+                )}
+                <li><a href={`/mcp/${category}`}>All {categoryTitle} servers</a></li>
+            </ul>
+        </section>
         <McpControls />
         <McpGrid category={category} />
         <McpEnhancer />

@@ -18,5 +18,8 @@ export default defineConfig({
         forward: ["dataLayer.push"],
       },
     }
-  ), sitemap()]
+  ), sitemap({
+    // Per-visitor bookmarks: empty for crawlers and noindexed.
+    filter: (page) => !page.endsWith('/saved/'),
+  })]
 });

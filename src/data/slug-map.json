@@ -62,9 +62,6 @@
   "faceto3d": [
     "art"
   ],
-  "fast-image-ai": [
-    "art"
-  ],
   "fastimage": [
     "art"
   ],
@@ -315,9 +312,6 @@
     "audio"
   ],
   "dubbing-ai": [
-    "audio"
-  ],
-  "eleven-ai": [
     "audio"
   ],
   "elevenlabs": [
@@ -2133,6 +2127,9 @@
     "photos"
   ],
   "image-describer": [
+    "photos"
+  ],
+  "image-editor-ai": [
     "photos"
   ],
   "image-enlarger": [

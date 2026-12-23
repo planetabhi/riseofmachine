@@ -7,14 +7,14 @@
   "date-added": "2024-10-30",
   "slug": "facerate",
   "related": [
+    "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
     "saypix",
     "age-filter",
     "photoshootsi",
-    "beardstyles",
-    "photo-extender"
+    "beardstyles"
   ],
   "links": {
     "privacy": "https://facerate.ai/privacy-policy",

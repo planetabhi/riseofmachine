@@ -59,6 +59,7 @@ const breadcrumbs = [
     twitterDescription={metaDescription}
     showSearch={true}
     showHero={true}
+    heroTitleAs="p"
     searchPlaceholder={category ? `Search ${categoryTitle} skills...` : 'Search skills...'}
     sidebarCategoryIndex={index}
     sidebarBasePath="/skills"
@@ -76,17 +77,15 @@ const breadcrumbs = [
     />
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
-        <noscript>
-            <section class="skills-fallback">
-                <h2>{skill.slug}</h2>
-                <p>{skill.description}</p>
-                <pre class="skills-fallback-cmd">{skill.installCommand}</pre>
-                <ul>
-                    <li><a href={`https://github.com/${skill.source}`} target="_blank" rel="noopener nofollow">Source ↗</a></li>
-                    {category && <li><a href={`/skills/${category}`}>All {categoryTitle} skills</a></li>}
-                </ul>
-            </section>
-        </noscript>
+        <section class="skills-fallback detail-summary visually-hidden" aria-labelledby="skill-summary-title">
+            <h1 id="skill-summary-title">{skill.slug}</h1>
+            <p>{skill.description}</p>
+            <pre class="skills-fallback-cmd">{skill.installCommand}</pre>
+            <ul>
+                <li><a href={`https://github.com/${skill.source}`} target="_blank" rel="noopener nofollow">Source ↗</a></li>
+                {category && <li><a href={`/skills/${category}`}>All {categoryTitle} skills</a></li>}
+            </ul>
+        </section>
         <SkillsGrid category={category} />
         <SkillsEnhancer />
     </main>

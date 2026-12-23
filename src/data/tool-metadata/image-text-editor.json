@@ -8,13 +8,13 @@
   "slug": "image-text-editor",
   "related": [
     "pictcraft",
+    "image-editor-ai",
     "imagine2",
     "image-describer",
     "saypix",
     "beautycam-image-master",
     "flux-3",
-    "image-to-image",
-    "graficai"
+    "image-to-image"
   ],
   "links": {
     "pricing": "https://imagetexteditor.org/pricing",

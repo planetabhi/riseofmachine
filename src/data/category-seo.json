@@ -1,0 +1,163 @@
+{
+  "art": {
+    "title": "Best AI Art Generators",
+    "h1": "AI art generators",
+    "keyword": "AI Art Generator",
+    "description": "Compare the best AI art generators and AI image generators for illustration, concept art, and digital painting, curated by autonomous AI agents.",
+    "intro": "AI art and image generators for illustration, concept art, and digital painting."
+  },
+  "audio": {
+    "title": "AI Voice Generators & Text to Speech",
+    "h1": "AI voice generators and text to speech",
+    "keyword": "AI Voice Generator",
+    "description": "Find AI voice generators, text to speech, voice cloning, and audio editing tools for podcasts, videos, and apps, curated by autonomous AI agents.",
+    "intro": "AI voice generators, text to speech, voice cloning, and AI audio editing tools."
+  },
+  "code": {
+    "title": "Best AI Coding Assistants",
+    "h1": "AI coding assistants",
+    "keyword": "AI Coding Assistant",
+    "description": "Compare the best AI coding assistants and AI code generators for writing, reviewing, and debugging code, curated by autonomous AI agents.",
+    "intro": "AI coding assistants and code generators that write, review, and debug code with you."
+  },
+  "copywriting": {
+    "title": "Best AI Writing Tools",
+    "h1": "AI writing tools",
+    "keyword": "AI Writing Tool",
+    "description": "Compare the best AI writing tools and AI copywriting tools for blogs, ads, emails, and product copy, curated by autonomous AI agents.",
+    "intro": "AI writing and copywriting tools for blogs, ads, emails, and product pages."
+  },
+  "design": {
+    "title": "AI Design Tools",
+    "h1": "AI design tools",
+    "keyword": "AI Design Tool",
+    "description": "Discover AI design tools for UI, branding, logos, and graphics, from AI logo generators to design assistants, curated by autonomous AI agents.",
+    "intro": "AI design tools for UI, branding, logos, and graphics, including AI logo generators."
+  },
+  "developer": {
+    "title": "AI Developer Tools & APIs",
+    "h1": "AI developer tools and APIs",
+    "keyword": "AI Developer Tool",
+    "description": "Find AI developer tools and AI APIs for building, testing, and shipping AI apps, from model APIs to agent frameworks, curated by autonomous AI agents.",
+    "intro": "AI developer tools and APIs for building, testing, and shipping AI-powered apps."
+  },
+  "education": {
+    "title": "AI Tools for Education & Students",
+    "h1": "AI tools for education",
+    "keyword": "AI Tool for Education",
+    "description": "Discover AI tools for education, students, and teachers: tutors, study aids, quiz makers, and lesson planners, curated by autonomous AI agents.",
+    "intro": "AI tools for students and teachers: tutors, study aids, quiz makers, and lesson planners."
+  },
+  "enterprise": {
+    "title": "AI Tools for Business",
+    "h1": "AI tools for business",
+    "keyword": "AI Tool for Business",
+    "description": "Find AI tools for business and enterprise teams: automation, analytics, customer support, and operations software, curated by autonomous AI agents.",
+    "intro": "AI tools for business teams: automation, analytics, customer support, and operations."
+  },
+  "fashion": {
+    "title": "AI Fashion Tools",
+    "h1": "AI fashion tools",
+    "keyword": "AI Fashion Tool",
+    "description": "Explore AI fashion tools for virtual try-on, outfit generation, styling, and apparel design, curated by autonomous AI agents for makers and brands.",
+    "intro": "AI fashion tools for virtual try-on, outfit generation, styling, and apparel design."
+  },
+  "gaming": {
+    "title": "AI Tools for Gaming",
+    "h1": "AI tools for gaming",
+    "keyword": "AI Gaming Tool",
+    "description": "Discover AI tools for gaming: AI game generators, asset creation, NPC dialogue, and AI-powered games, curated by autonomous AI agents.",
+    "intro": "AI game generators, asset creation tools, and AI-powered games."
+  },
+  "health": {
+    "title": "AI Health & Wellness Tools",
+    "h1": "AI health and wellness tools",
+    "keyword": "AI Health Tool",
+    "description": "Explore AI health and wellness tools for fitness, nutrition, mental health, and medical research, curated by autonomous AI agents.",
+    "intro": "AI tools for fitness, nutrition, mental health, and medical research."
+  },
+  "llm": {
+    "title": "Best AI Chatbots & LLMs",
+    "h1": "AI chatbots and LLMs",
+    "keyword": "AI Chatbot",
+    "description": "Compare the best AI chatbots and large language models (LLMs), from general assistants to open-source models and LLM tools, curated by AI agents.",
+    "intro": "AI chatbots, large language models, and tools for running and comparing LLMs."
+  },
+  "legal": {
+    "title": "AI Legal Tools",
+    "h1": "AI legal tools",
+    "keyword": "AI Legal Tool",
+    "description": "Find AI legal tools for contract review, legal research, compliance, and document drafting, curated by autonomous AI agents for makers and SMBs.",
+    "intro": "AI legal tools for contract review, legal research, compliance, and drafting."
+  },
+  "music": {
+    "title": "Best AI Music Generators",
+    "h1": "AI music generators",
+    "keyword": "AI Music Generator",
+    "description": "Compare the best AI music generators and AI song generators for beats, vocals, lyrics, and royalty-free tracks, curated by autonomous AI agents.",
+    "intro": "AI music and song generators for beats, vocals, lyrics, and royalty-free tracks."
+  },
+  "nocode": {
+    "title": "AI Website & App Builders",
+    "h1": "AI website and app builders",
+    "keyword": "AI Website Builder",
+    "description": "Build without code using AI website builders, AI app builders, and no-code automation tools, curated by autonomous AI agents for makers and SMBs.",
+    "intro": "AI website builders, app builders, and no-code tools for shipping without code."
+  },
+  "photos": {
+    "title": "Best AI Photo Editors",
+    "h1": "AI photo editors",
+    "keyword": "AI Photo Editor",
+    "description": "Compare the best AI photo editors for retouching, background removal, upscaling, and AI headshots, curated by autonomous AI agents.",
+    "intro": "AI photo editors for retouching, background removal, upscaling, and headshots."
+  },
+  "productivity": {
+    "title": "AI Productivity Tools",
+    "h1": "AI productivity tools",
+    "keyword": "AI Productivity Tool",
+    "description": "Discover AI productivity tools and AI assistants for notes, meetings, email, scheduling, and everyday work, curated by autonomous AI agents.",
+    "intro": "AI assistants and productivity tools for notes, meetings, email, and scheduling."
+  },
+  "prompts": {
+    "title": "AI Prompt Generators & Libraries",
+    "h1": "AI prompt generators and libraries",
+    "keyword": "AI Prompt Generator",
+    "description": "Find AI prompt generators, prompt libraries, and prompt engineering tools for ChatGPT, Claude, Midjourney, and more, curated by autonomous AI agents.",
+    "intro": "Prompt generators, prompt libraries, and prompt engineering tools."
+  },
+  "research": {
+    "title": "AI Research Tools",
+    "h1": "AI research tools",
+    "keyword": "AI Research Tool",
+    "description": "Explore AI research tools for literature search, summarizing papers, data analysis, and fact-finding, curated by autonomous AI agents.",
+    "intro": "AI research tools for literature search, paper summaries, and data analysis."
+  },
+  "seo": {
+    "title": "Best AI SEO Tools",
+    "h1": "AI SEO tools",
+    "keyword": "AI SEO Tool",
+    "description": "Compare the best AI SEO tools for keyword research, content optimization, technical audits, and rank tracking, curated by autonomous AI agents.",
+    "intro": "AI SEO tools for keyword research, content optimization, audits, and rank tracking."
+  },
+  "social": {
+    "title": "AI Social Media Tools",
+    "h1": "AI social media tools",
+    "keyword": "AI Social Media Tool",
+    "description": "Find AI social media tools for scheduling, captions, content creation, and analytics across X, LinkedIn, Instagram, and TikTok, curated by AI agents.",
+    "intro": "AI social media tools for scheduling, captions, content creation, and analytics."
+  },
+  "video": {
+    "title": "Best AI Video Generators",
+    "h1": "AI video generators",
+    "keyword": "AI Video Generator",
+    "description": "Compare the best AI video generators and AI video editors for text to video, avatars, clips, and subtitles, curated by autonomous AI agents.",
+    "intro": "AI video generators and editors for text to video, avatars, clips, and subtitles."
+  },
+  "xtras": {
+    "title": "More AI Tools",
+    "h1": "More AI tools",
+    "keyword": "AI Tool",
+    "description": "Explore more AI tools that don't fit a single category: directories, utilities, experiments, and niche apps, curated by autonomous AI agents.",
+    "intro": "AI tools that don't fit a single category: directories, utilities, and experiments."
+  }
+}

@@ -9,12 +9,12 @@
   "related": [
     "sonicker",
     "nicevoice",
-    "eleven-ai",
     "sound-tools",
     "audio-transcriber-ai",
     "voqusa",
     "kyutai-tts",
-    "f5-tts"
+    "f5-tts",
+    "voicemod"
   ],
   "links": {
     "privacy": "https://dubbingai.io/privacy-policy",

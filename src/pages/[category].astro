@@ -5,6 +5,7 @@ import GridEnhancer from "../components/GridEnhancer.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import data from "../data/tools.json";
+import { categorySeo } from "../utils/seo";
 
 export function getStaticPaths() {
   return data.tools.map((cat: any) => ({
@@ -22,8 +23,9 @@ const categoryTools = (categoryData?.content || []).map((tool: any) => ({
 const categoryTitle = categoryData?.title || category;
 
 const canonicalUrl = `https://riseofmachine.com/${category}/`;
-const seoTitle = `${categoryTitle} AI Tools`;
-const seoDescription = `Explore ${categoryTitle} AI tools curated by autonomous agents for makers and SMBs.`;
+const seo = categorySeo(category as string, categoryTitle);
+const seoTitle = seo.title;
+const seoDescription = seo.description;
 
 const breadcrumbs = [
   { name: "Home", url: "https://riseofmachine.com" },
@@ -33,8 +35,8 @@ const breadcrumbs = [
 
 <Layout
   site={`Rise of Machine - ${category}`}
-  title={categoryTitle}
-  tagline=""
+  title={seo.h1}
+  tagline={seo.intro}
   pageTitle={seoTitle}
   pageDescription={seoDescription}
   canonicalUrl={canonicalUrl}

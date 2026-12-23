@@ -8,13 +8,13 @@
   "slug": "igly-ai",
   "related": [
     "z-image",
-    "fastimage",
     "mirrorize",
     "image-to-3d-ai",
     "banana-ai-1",
     "picrafts",
     "image-to-image-maker",
-    "ptool"
+    "ptool",
+    "krea"
   ],
   "links": {
     "pricing": "https://igly.ai/pricing",

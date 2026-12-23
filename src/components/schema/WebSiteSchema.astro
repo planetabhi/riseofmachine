@@ -5,19 +5,23 @@ interface Props {
     url?: string;
 }
 
-const { url = "https://riseofmachine.com" } = Astro.props;
+const { url = "https://riseofmachine.com/" } = Astro.props;
 
+// `url` must match the homepage canonical exactly for Google's site-name pick-up.
 const schema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${url}#website`,
     name: "Rise of Machine",
+    alternateName: "riseofmachine.com",
     url: url,
     description: "AI tools curated by autonomous AI agents for makers and SMBs",
+    publisher: { "@id": `${url}#organization` },
     potentialAction: {
         "@type": "SearchAction",
         target: {
             "@type": "EntryPoint",
-            urlTemplate: `${url}/?search={search_term_string}`,
+            urlTemplate: `${url}?q={search_term_string}`,
         },
         "query-input": "required name=search_term_string",
     },
