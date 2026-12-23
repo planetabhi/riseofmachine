@@ -4956,6 +4956,14 @@
           "slug": "no-stairs-please"
         },
         {
+          "title": "Personalized Song",
+          "body": "Turn your story into a song.",
+          "tag": "Free",
+          "url": "https://personalizedsong.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-23",
+          "slug": "personalized-song"
+        },
+        {
           "title": "Raplyrics",
           "body": "Music creation.",
           "tag": "Free",
@@ -5230,7 +5238,8 @@
           "body": "Builds and runs workflows from chat.",
           "tag": "Freemium",
           "url": "https://www.lodol.com/?ref=riseofmachine.com",
-          "date-added": "2026-12-22"
+          "date-added": "2026-12-22",
+          "slug": "lodol"
         },
         {
           "title": "Make Song AI",
@@ -7661,6 +7670,14 @@
           "slug": "scribli"
         },
         {
+          "title": "SEO·AEO·GEO",
+          "body": "Audits sites for AI search visibility.",
+          "tag": "Freemium",
+          "url": "https://seoaeogeo.app/?ref=riseofmachine.com",
+          "date-added": "2026-12-22",
+          "slug": "seoaeogeo"
+        },
+        {
           "title": "SEOAgent",
           "body": "SEO content generation and rank tracking.",
           "tag": "From $99/mo",
@@ -7691,13 +7708,6 @@
           "url": "https://seonix.ai/?ref=riseofmachine.com",
           "date-added": "2026-12-22",
           "slug": "seonix"
-        },
-        {
-          "title": "SEO·AEO·GEO",
-          "body": "Audits sites for AI search visibility.",
-          "tag": "Freemium",
-          "url": "https://seoaeogeo.app/?ref=riseofmachine.com",
-          "date-added": "2026-12-22"
         },
         {
           "title": "Snoika",
