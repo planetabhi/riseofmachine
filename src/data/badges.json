@@ -48,5 +48,13 @@
     "rel": "dofollow",
     "width": 145,
     "height": 40
+  },
+  {
+    "name": "VerifiedDR",
+    "href": "https://verifieddr.com/website/riseofmachine-com",
+    "src": "https://verifieddr.com/badge/riseofmachine-com-dark.svg?metric=truedr",
+    "alt": "riseofmachine.com · Website score",
+    "width": 129,
+    "height": 40
   }
 ]
