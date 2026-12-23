@@ -56,5 +56,14 @@
     "alt": "riseofmachine.com · Website score",
     "width": 129,
     "height": 40
+  },
+  {
+    "name": "SaaSLineup",
+    "href": "https://saaslineup.com/product/rise-of-machine?ref=badge",
+    "src": "https://saaslineup.com/badge/rise-of-machine.svg",
+    "alt": "Featured on SaaSLineup",
+    "rel": "dofollow",
+    "width": 145,
+    "height": 40
   }
 ]
