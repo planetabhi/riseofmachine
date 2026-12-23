@@ -85,7 +85,7 @@ for (const s of featured.slugs as string[]) {
           {badges.map((b) => (
             <li>
               {/* Kept as the directory's exact embed (href + img src) so their link checkers match. */}
-              <a class="badge-link" href={b.href} target="_blank" rel="noopener">
+              <a class="badge-link" href={b.href} target="_blank" rel={(b as { rel?: string }).rel ?? "noopener"}>
                 <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
               </a>
             </li>

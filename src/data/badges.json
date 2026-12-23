@@ -14,5 +14,14 @@
     "alt": "Launched on Fazier",
     "width": 94,
     "height": 40
+  },
+  {
+    "name": "Turbo0",
+    "href": "https://turbo0.com/item/rise-of-machine",
+    "src": "https://img.turbo0.com/badge-listed-dark.svg",
+    "alt": "Listed on Turbo0",
+    "rel": "noopener noreferrer",
+    "width": 120,
+    "height": 40
   }
 ]
