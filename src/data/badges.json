@@ -198,5 +198,13 @@
     "rel": "noopener noreferrer",
     "width": 136,
     "height": 40
+  },
+  {
+    "name": "LaunchStall",
+    "href": "https://launchstall.com",
+    "src": "https://launchstall.com/badge.svg",
+    "alt": "Featured on LaunchStall",
+    "width": 163,
+    "height": 40
   }
 ]
