@@ -157,5 +157,13 @@
     "alt": "Featured on MakeItLast",
     "width": 133,
     "height": 40
+  },
+  {
+    "name": "NewTool.site",
+    "href": "https://newtool.site/item/rise-of-machine?utm_source=riseofmachine.com",
+    "src": "https://newtool.site/badges/newtool-dark.svg",
+    "alt": "Featured on NewTool.site",
+    "width": 156,
+    "height": 40
   }
 ]
