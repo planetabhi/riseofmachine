@@ -189,5 +189,14 @@
     "alt": "Listed on ShipOrSleep",
     "width": 136,
     "height": 40
+  },
+  {
+    "name": "So Product",
+    "href": "https://soproduct.com",
+    "src": "https://soproduct.com/badages-awards.svg",
+    "alt": "Featured on So Product",
+    "rel": "noopener noreferrer",
+    "width": 136,
+    "height": 40
   }
 ]
