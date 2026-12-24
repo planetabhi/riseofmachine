@@ -141,5 +141,13 @@
     "alt": "Rise of Machine - Featured on Startup Fame",
     "width": 127,
     "height": 40
+  },
+  {
+    "name": "DeepLaunch.io",
+    "href": "https://deeplaunch.io",
+    "src": "https://deeplaunch.io/badge/badge_dark.svg",
+    "alt": "Featured on DeepLaunch.io",
+    "width": 148,
+    "height": 40
   }
 ]
