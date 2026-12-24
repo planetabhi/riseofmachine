@@ -165,5 +165,13 @@
     "alt": "Featured on NewTool.site",
     "width": 156,
     "height": 40
+  },
+  {
+    "name": "DailyPings",
+    "href": "https://dailypings.com/p/rise-of-machine",
+    "src": "https://dailypings.com/badge.svg",
+    "alt": "Featured on DailyPings",
+    "width": 224,
+    "height": 40
   }
 ]
