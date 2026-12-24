@@ -181,5 +181,13 @@
     "alt": "Listed on SaaS Cubes",
     "width": 130,
     "height": 40
+  },
+  {
+    "name": "ShipOrSleep",
+    "href": "https://shiporsleep.com/",
+    "src": "https://shiporsleep.com/badges/listed-on-shiporsleep-white.svg",
+    "alt": "Listed on ShipOrSleep",
+    "width": 136,
+    "height": 40
   }
 ]
