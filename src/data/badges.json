@@ -173,5 +173,13 @@
     "alt": "Featured on DailyPings",
     "width": 224,
     "height": 40
+  },
+  {
+    "name": "SaaS Cubes",
+    "href": "https://saascubes.com",
+    "src": "https://saascubes.com/images/badges/badge-dark.png",
+    "alt": "Listed on SaaS Cubes",
+    "width": 130,
+    "height": 40
   }
 ]
