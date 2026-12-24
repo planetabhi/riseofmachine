@@ -82,11 +82,13 @@ for (const s of featured.slugs as string[]) {
       <section class="home-section" id="section-badges" aria-labelledby="section-badges-title">
         <h2 class="home-section-title" id="section-badges-title">Featured on</h2>
         <ul role="list" class="badge-list">
-          {badges.map((b) => (
+          {(badges as { href: string; rel?: string; src?: string; alt?: string; width?: number; height?: number; text?: string }[]).map((b) => (
             <li>
-              {/* Kept as the directory's exact embed (href + img src) so their link checkers match. */}
-              <a class="badge-link" href={b.href} target="_blank" rel={(b as { rel?: string }).rel ?? "noopener"}>
-                <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
+              {/* Kept as the directory's exact embed (href + img src or link text) so their link checkers match. */}
+              <a class:list={['badge-link', { 'badge-link--text': !b.src }]} href={b.href} target="_blank" rel={b.rel ?? "noopener"}>
+                {b.src
+                  ? <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" />
+                  : b.text}
               </a>
             </li>
           ))}
@@ -165,6 +167,25 @@ for (const s of featured.slugs as string[]) {
   .badge-link img {
     height: var(--spacing-07);
     width: auto;
+  }
+
+  /* Text-only embeds get a pill the same height as the image badges. */
+  .badge-link--text {
+    align-items: center;
+    box-sizing: border-box;
+    height: var(--spacing-07);
+    padding-inline: var(--spacing-03);
+    border: 0.5px solid var(--border-muted);
+    color: var(--content-secondary);
+    font-size: var(--desktop-caption);
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .badge-link--text:hover {
+    color: var(--content-primary);
+    background-color: var(--background-hover);
   }
 
   .badge-link:focus-visible {

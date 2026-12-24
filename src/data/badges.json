@@ -206,5 +206,10 @@
     "alt": "Featured on LaunchStall",
     "width": 163,
     "height": 40
+  },
+  {
+    "name": "RealRank",
+    "href": "https://www.realrank.lol/listed/riseofmachine.com",
+    "text": "Listed on RealRank"
   }
 ]
