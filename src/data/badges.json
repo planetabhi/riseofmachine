@@ -149,5 +149,13 @@
     "alt": "Featured on DeepLaunch.io",
     "width": 148,
     "height": 40
+  },
+  {
+    "name": "MakeItLast",
+    "href": "https://www.makeitla.st/",
+    "src": "https://www.makeitla.st/badge/makeitlast-badge-dark.svg?v=3",
+    "alt": "Featured on MakeItLast",
+    "width": 133,
+    "height": 40
   }
 ]
