@@ -140,7 +140,7 @@
     height: 0.5px;
     margin: var(--spacing-02) 0;
     border: none;
-    background-color: var(--background-secondary);
+    background-color: var(--border-muted);
 }
 
 .sidebar-item {

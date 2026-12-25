@@ -1,7 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
-import categoryIndex from "../data/category-index.json";
 import "../components/agents/agents.css";
 import {
     API_BASE,
@@ -15,10 +14,6 @@ import {
     loadAgentSkills,
 } from "../components/agents/data";
 
-const cats = Object.values(categoryIndex as Record<string, { title: string; count: number }>);
-const totalTools = cats.reduce((acc, c) => acc + c.count, 0);
-const categoryCount = cats.length;
-
 const skills = loadAgentSkills();
 
 const breadcrumbs = [
@@ -30,15 +25,15 @@ const sections = [
     { id: "mcp-server", label: "MCP server" },
     { id: "agent-skills", label: "Agent skills" },
     { id: "claude-plugin", label: "Claude Code plugin" },
-    { id: "api", label: "JSON API" },
-    { id: "discovery", label: "Discovery & policy" },
+    { id: "api", label: "Read-only JSON API" },
+    { id: "discovery", label: "Discovery, feeds & policy" },
 ];
 ---
 
 <Layout
     site="Rise of Machine - Agents"
     title="For agents"
-    tagline={`Connect AI agents to ${totalTools.toLocaleString("en-US")} tools across ${categoryCount} categories`}
+    tagline="Connect to the Rise of Machine"
     pageTitle="Agents"
     pageDescription="MCP server, Claude Code plugin, agent skills, read-only JSON API, and machine-readable discovery endpoints for Rise of Machine."
     showLatestFilter={false}
@@ -59,8 +54,8 @@ const sections = [
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-mcp-title">MCP server</h2>
                 </div>
                 <p class="ag-lead">
-                    Local Model Context Protocol server that turns the directory API into MCP tools so clients answer from the live catalog instead of model memory. Requires{" "}
-                    <a class="ag-link" href="https://bun.sh/" target="_blank" rel="noopener noreferrer">Bun</a> ≥ 1.2 (launched with <code>bunx</code>).
+                    The MCP server is a local Model Context Protocol (MCP) server that turns the directory API into MCP tools. Clients answer from the live catalog instead of from model memory. The server requires{" "}
+                    <a class="ag-link" href="https://bun.sh/" target="_blank" rel="noopener noreferrer">Bun</a> 1.2 or newer and runs with <code>bunx</code>.
                 </p>
 
                 <div class="ag-tabs" role="tablist" aria-label="MCP client configuration">
@@ -124,18 +119,6 @@ const sections = [
                         </tbody>
                     </table>
                 </div>
-
-                <p class="ag-note">
-                    Source:{" "}
-                    <a
-                        class="ag-link"
-                        href="https://github.com/planetabhi/riseofmachine/tree/main/MCP/ai-tool-radar-mcp"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        MCP/ai-tool-radar-mcp
-                    </a>
-                </p>
             </section>
 
             <section id="agent-skills" class="ag-card" aria-labelledby="ag-skills-title">
@@ -143,8 +126,8 @@ const sections = [
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-skills-title">Agent skills</h2>
                 </div>
                 <p class="ag-lead">
-                    Published skills that teach agents how to browse the catalog and use the site's machine-readable endpoints, indexed at{" "}
-                    <a class="ag-link" href="/.well-known/agent-skills/index.json">/.well-known/agent-skills/index.json</a> with SHA-256 digests.
+                    Published skills teach agents how to browse the catalog and use the site's machine-readable endpoints. The{" "}
+                    <a class="ag-link" href="/.well-known/agent-skills/index.json"><code>/.well-known/agent-skills/index.json</code></a> file lists each skill with a SHA-256 digest.
                 </p>
 
                 <div class="ag-cmd-wrap">
@@ -193,7 +176,7 @@ const sections = [
                                         tool-discovery
                                     </a>
                                 </td>
-                                <td>Bundled with the Claude Code plugin; grounds AI tool recommendations in the live v1 JSON API.</td>
+                                <td>Ships with the Claude Code plugin and grounds AI tool recommendations in the live v1 JSON API.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -205,7 +188,7 @@ const sections = [
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-plugin-title">Claude Code plugin</h2>
                 </div>
                 <p class="ag-lead">
-                    Queries the live directory API directly inside Claude Code for newly added and matching AI tools.
+                    The Claude Code plugin queries the live directory API to find newly added and matching AI tools.
                 </p>
 
                 <div class="ag-cmd-wrap">
@@ -244,18 +227,6 @@ const sections = [
                         </tbody>
                     </table>
                 </div>
-
-                <p class="ag-note">
-                    Source:{" "}
-                    <a
-                        class="ag-link"
-                        href="https://github.com/planetabhi/riseofmachine/tree/main/plugins/ai-tool-radar"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        plugins/ai-tool-radar
-                    </a>
-                </p>
             </section>
 
             <section id="api" class="ag-card" aria-labelledby="ag-api-title">
@@ -263,7 +234,7 @@ const sections = [
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-api-title">Read-only JSON API</h2>
                 </div>
                 <p class="ag-lead">
-                    Public, read-only JSON endpoints serving the AI tools directory with no API key or sign-up.
+                    The public, read-only JSON API serves the AI tools directory. You do not need an API key or an account.
                 </p>
 
                 <div class="ag-cmd-wrap">
@@ -311,7 +282,7 @@ const sections = [
                     <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-discovery-title">Discovery, feeds &amp; policy</h2>
                 </div>
                 <p class="ag-lead">
-                    Machine-readable entry points advertised via RFC 8288 <code>Link</code> response headers on the homepage.
+                    The homepage lists the following machine-readable entry points in RFC 8288 <code>Link</code> response headers:
                 </p>
 
                 <div class="ag-table-wrap">
