@@ -265,7 +265,8 @@
           "body": "AI image generator and photo editor.",
           "tag": "Freemium",
           "url": "https://gpt-image2.net/?ref=riseofmachine.com",
-          "date-added": "2026-12-23"
+          "date-added": "2026-12-23",
+          "slug": "gpt-image-2-2"
         },
         {
           "title": "Hotpot",
@@ -1080,6 +1081,14 @@
           "url": "https://synclabs.so/?ref=riseofmachine.com",
           "date-added": "2023-12-29",
           "slug": "sync"
+        },
+        {
+          "title": "Take Dictation",
+          "body": "On-device speech to text for Mac.",
+          "tag": "Not available",
+          "url": "https://takedictation.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-25",
+          "slug": "take-dictation"
         },
         {
           "title": "TextTranscript",
