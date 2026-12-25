@@ -41,6 +41,8 @@ export interface Props {
     heroTitleAs?: 'h1' | 'p';
     noindex?: boolean;
     searchPlaceholder?: string;
+    // Copy-to-agent prompt for the hero search's icon button.
+    agentPrompt?: string;
     // Sidebar vertical config (forwarded to <Sidebar>); undefined = tools defaults.
     sidebarCategoryIndex?: Record<string, { title: string; count: number }>;
     sidebarBasePath?: string;
@@ -77,6 +79,7 @@ const {
     heroTitleAs,
     noindex = false,
     searchPlaceholder = "Search by name, category, or feature...",
+    agentPrompt,
     sidebarCategoryIndex,
     sidebarBasePath,
     sidebarHomeHref,
@@ -234,6 +237,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
                         tagline={tagline}
                         showSearch={showSearch}
                         searchPlaceholder={searchPlaceholder}
+                        agentPrompt={agentPrompt}
                         showMetrics={showMetrics}
                         titleAs={heroTitleAs}
                     />

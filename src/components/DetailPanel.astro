@@ -43,6 +43,9 @@ import { detailIcon } from './detail-icons';
 
         <div class="detail-actions">
             <DetailVisitButton client:load />
+            <button type="button" class="detail-action detail-action--agent" id="detail-agent">
+                <span id="detail-agent-label" aria-live="polite">Ask your agent</span>
+            </button>
         </div>
 
         <section class="detail-section">
@@ -339,6 +342,23 @@ import { detailIcon } from './detail-icons';
         outline-offset: 2px;
     }
 
+    /* Secondary to Visit site: same box, muted border. */
+    .detail-action--agent {
+        border-color: var(--border-muted);
+        background: none;
+        color: var(--content-secondary);
+        font-family: inherit;
+    }
+
+    .detail-action--agent:hover {
+        border-color: var(--border);
+        color: var(--content-primary);
+    }
+
+    .detail-action--agent[hidden] {
+        display: none;
+    }
+
     .detail-similar {
         margin-top: var(--spacing-02);
     }
@@ -369,7 +389,7 @@ import { detailIcon } from './detail-icons';
 
     :global(.detail-similar-item img) {
         flex-shrink: 0;
-        border-radius: var(--spacing-01);
+        border-radius: var(--spacing-16);
     }
 
     :global(.detail-similar-item span) {
@@ -409,6 +429,7 @@ import { detailIcon } from './detail-icons';
 
 <script>
     import { isBookmarked } from '../utils/bookmarks';
+    import { toolAgentPrompt } from '../utils/agentPrompt';
     import { navigate } from 'astro:transitions/client';
 
     type Rec = { s: string; t: string; g: string; c: string; b: string; u: string; d: string };
@@ -744,6 +765,12 @@ import { detailIcon } from './detail-icons';
         const visit = document.getElementById('detail-visit') as HTMLAnchorElement | null;
         if (visit) visit.href = safeHref(d.url) || link.href;
 
+        const agent = document.getElementById('detail-agent');
+        if (agent) {
+            agent.dataset.prompt = d.slug ? toolAgentPrompt(d.title ?? d.slug, d.slug) : '';
+            agent.hidden = !d.slug;
+        }
+
         // Bookmark (toggle handled by the grid's delegated listener).
         const bm = document.getElementById('detail-bookmark');
         if (bm && d.slug) {
@@ -832,6 +859,23 @@ import { detailIcon } from './detail-icons';
         }
     }
 
+    let agentTimer = 0;
+    async function copyAgentPrompt(btn: HTMLButtonElement) {
+        const prompt = btn.dataset.prompt;
+        const label = document.getElementById('detail-agent-label');
+        if (!prompt || !label) return;
+        try {
+            await navigator.clipboard.writeText(prompt);
+            label.textContent = 'Prompt copied';
+        } catch {
+            label.textContent = 'Copy failed';
+        }
+        window.clearTimeout(agentTimer);
+        agentTimer = window.setTimeout(() => {
+            label.textContent = 'Ask your agent';
+        }, 2000);
+    }
+
     if (!(window as any).__detailPanelBound) {
         (window as any).__detailPanelBound = true;
 
@@ -842,6 +886,11 @@ import { detailIcon } from './detail-icons';
                 if (target.closest('#detail-close')) {
                     e.preventDefault();
                     requestClose();
+                    return;
+                }
+                const agentBtn = target.closest<HTMLButtonElement>('#detail-agent');
+                if (agentBtn) {
+                    void copyAgentPrompt(agentBtn);
                     return;
                 }
                 // Let the grid's delegated bookmark handler process this click.

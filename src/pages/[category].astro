@@ -6,6 +6,7 @@ import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import data from "../data/tools.json";
 import { categorySeo, datedPageTitle } from "../utils/seo";
+import { categoryAgentPrompt } from "../utils/agentPrompt";
 
 export function getStaticPaths() {
   return data.tools.map((cat: any) => ({
@@ -48,6 +49,7 @@ const breadcrumbs = [
   showSearch={true}
   showHero={true}
   searchPlaceholder={`Search in ${categoryTitle}...`}
+  agentPrompt={categoryAgentPrompt(seo.h1, category as string)}
 >
   <ItemListSchema items={categoryTools} listName={`${categoryTitle} Tools`} />
   <BreadcrumbSchema items={breadcrumbs} />

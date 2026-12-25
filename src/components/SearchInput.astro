@@ -1,14 +1,24 @@
 ---
 import './SearchInput.css';
+import { loadIcons } from '../utils/svg-icons';
 
 interface Props {
     placeholder?: string;
+    // When set, an icon button beside the field copies this prompt for the user's agent.
+    agentPrompt?: string | undefined;
 }
 
-const { placeholder = 'Search by name, category, or feature...' } = Astro.props;
+const { placeholder = 'Search by name, category, or feature...', agentPrompt } = Astro.props;
+
+const wandIcon = agentPrompt
+    ? loadIcons(
+          import.meta.glob<string>('../assets/agent-icons/magic-wand.svg', { query: '?raw', import: 'default', eager: true }),
+          'search-agent-icon icon-wand',
+      )['magic-wand'] ?? ''
+    : '';
 ---
 
-<div class="search-container">
+<div class:list={['search-container', { 'search-row': agentPrompt }]}>
     <div class="search-input-wrapper t-clear">
         <svg
             class="search-icon"
@@ -47,6 +57,16 @@ const { placeholder = 'Search by name, category, or feature...' } = Astro.props;
         </button>
         <kbd class="search-shortcut">⌘K</kbd>
     </div>
+    {agentPrompt && (
+        <button type="button" class="ghost-btn search-agent" id="search-agent" aria-label="Ask your agent" data-prompt={agentPrompt}>
+            <Fragment set:html={wandIcon} />
+            <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="ghost-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" id="search-agent-tip" aria-hidden="true">Ask your agent</span>
+        </button>
+        <span class="visually-hidden" id="search-agent-status" role="status" aria-live="polite"></span>
+    )}
 </div>
 
 <script>
@@ -209,6 +229,28 @@ const { placeholder = 'Search by name, category, or feature...' } = Astro.props;
         });
 
         window.addEventListener('popstate', bind);
+
+        let agentTimer: ReturnType<typeof setTimeout> | undefined;
+        document.addEventListener('click', async (e) => {
+            const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('#search-agent');
+            const prompt = btn?.dataset.prompt;
+            if (!btn || !prompt) return;
+            const tip = document.getElementById('search-agent-tip');
+            const status = document.getElementById('search-agent-status');
+            try {
+                await navigator.clipboard.writeText(prompt);
+                btn.classList.add('is-copied');
+                if (tip) tip.textContent = 'Prompt copied';
+                if (status) status.textContent = 'Prompt copied. Paste it into your agent.';
+            } catch {
+                if (status) status.textContent = 'Copy failed.';
+            }
+            clearTimeout(agentTimer);
+            agentTimer = setTimeout(() => {
+                btn.classList.remove('is-copied');
+                if (tip) tip.textContent = 'Ask your agent';
+            }, 2000);
+        });
 
         // Registered once (module runs once); fires on initial load + every
         // view transition. `bind()` immediately covers a missed initial event.
