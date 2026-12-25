@@ -1,6 +1,6 @@
 {
-  "title": "Fruit AI Relay",
-  "description": "Pay-as-you-go API relay for multiple models.",
+  "title": "Fruit AI 中转站 · 模型价格与费用对比",
+  "description": "对比 Claude、GPT、Gemini 和 DeepSeek 的参考价与Fruit API 价格，按自己的用量估算节省金额。新注册不赠送额度。",
   "category": "developer",
   "url": "https://www.cscxigua.com/?ref=riseofmachine.com",
   "tag": "Paid",
@@ -15,5 +15,8 @@
     "aigocode",
     "router",
     "poe-api"
-  ]
+  ],
+  "links": {
+    "pricing": "https://www.cscxigua.com/pricing"
+  }
 }

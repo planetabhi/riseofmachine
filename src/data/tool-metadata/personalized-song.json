@@ -1,6 +1,6 @@
 {
-  "title": "Personalized Song",
-  "description": "Turn your story into a song.",
+  "title": "Personalized Song They'll Never Forget, Created in Minutes",
+  "description": "Turn your story into a personalized song for someone you love. Read the lyrics first, hear a free preview, and pay only for a song you want to keep.",
   "category": "music",
   "url": "https://personalizedsong.ai/?ref=riseofmachine.com",
   "tag": "Free",
@@ -15,5 +15,10 @@
     "songburst",
     "lyricsgift",
     "birthday-song-ai"
-  ]
+  ],
+  "links": {
+    "pricing": "https://personalizedsong.ai/pricing",
+    "privacy": "https://personalizedsong.ai/privacy",
+    "terms": "https://personalizedsong.ai/terms"
+  }
 }

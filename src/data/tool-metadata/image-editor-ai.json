@@ -1,6 +1,6 @@
 {
-  "title": "Image Editor AI",
-  "description": "Edit photos using plain text prompts.",
+  "title": "Free AI Image Editor – Edit Images with a Text Prompt",
+  "description": "Upload an image to the AI image editor and describe your changes in plain language. Remove unwanted objects, replace backgrounds, or adjust colors.",
   "category": "photos",
   "url": "https://imageeditor-ai.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "ai-image-combiner",
     "image-describer",
     "befunky"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imageeditor-ai.com/pricing",
+    "privacy": "https://imageeditor-ai.com/privacy-policy",
+    "terms": "https://imageeditor-ai.com/terms"
+  }
 }

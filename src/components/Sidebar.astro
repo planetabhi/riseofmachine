@@ -36,12 +36,6 @@ const current = normalize(Astro.url.pathname);
 // Which vertical is active — drives the Tools/MCPs/Skills segmented control.
 const isMcp = basePath === '/mcp' || current === '/mcp' || current.startsWith('/mcp/');
 const isSkills = basePath === '/skills' || current === '/skills' || current.startsWith('/skills/');
-const isTools = !isMcp && !isSkills;
-
-// Latest applies to category listing routes; the homepage has its own Latest
-// section, so exclude '/'. A script keeps this in sync after nav (sidebar persists).
-const listingPaths = new Set(cats.map(([c]) => `${basePath}/${c}`));
-const showLatest = listingPaths.has(current);
 
 // rom-icons "Chevron - Right", split into two arms for the t-learn hover spread.
 const chevron = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path class="t-learn-arm t-learn-arm-top" d="M16 8L32 24" /><path class="t-learn-arm t-learn-arm-bot" d="M32 24L16 40" /></svg></span>`;
@@ -81,7 +75,6 @@ const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg cla
                 <a
                     href={`${basePath}/${category}`}
                     data-astro-prefetch
-                    data-category
                     class:list={['sidebar-item', { 'is-active': current === `${basePath}/${category}` }]}
                 >
                     <Fragment set:html={categoryIcon(category)} />
@@ -92,16 +85,6 @@ const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg cla
         </nav>
 
         <div class="sidebar-footer">
-            <button
-                class="sidebar-item sidebar-toggle-item"
-                id="new-filter-toggle"
-                aria-label="Filter recently added tools"
-                aria-pressed="false"
-                style={showLatest && isTools ? undefined : 'display: none;'}
-            >
-                <Fragment set:html={icon('flash')} />
-                <span class="sidebar-item-label">Latest</span>
-            </button>
             {!isMcp && !isSkills && (
                 <a
                     href="/insights"
@@ -281,8 +264,7 @@ const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg cla
         });
     }
 
-    // The sidebar is persisted across view transitions, so sync the active item
-    // and the (route-dependent) Latest toggle on every navigation.
+    // The sidebar is persisted across view transitions, so sync the active item on every navigation.
     function syncActive() {
         const nav = document.getElementById('app-sidebar');
         if (!nav) return;
@@ -293,13 +275,6 @@ const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg cla
                 normalize(new URL(a.href).pathname) === path;
             a.classList.toggle('is-active', same);
         });
-        const navHrefs = new Set(
-            [...nav.querySelectorAll<HTMLAnchorElement>('.sidebar-nav a[data-category]')].map((a) =>
-                normalize(new URL(a.href).pathname),
-            ),
-        );
-        const latest = document.getElementById('new-filter-toggle');
-        if (latest) latest.style.display = navHrefs.has(path) && path !== '/' && !path.startsWith('/mcp') && !path.startsWith('/skills') ? '' : 'none';
         moveNavPill();
     }
 

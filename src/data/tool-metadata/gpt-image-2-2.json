@@ -1,6 +1,6 @@
 {
-  "title": "GPT Image 2",
-  "description": "AI image generator and photo editor.",
+  "title": "GPT Image 2: Free AI Image Generator & Photo Editor Online",
+  "description": "Create, edit & enhance images with GPT Image 2. Text-to-image in 4K, accurate text rendering & cinematic quality. No skills needed. Try free today.",
   "category": "art",
   "url": "https://gpt-image2.net/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "imgkits",
     "makeimg",
     "banana-ai-1"
-  ]
+  ],
+  "links": {
+    "pricing": "https://gpt-image2.net/pricing",
+    "privacy": "https://gpt-image2.net/privacy-policy",
+    "terms": "https://gpt-image2.net/terms"
+  }
 }

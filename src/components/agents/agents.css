@@ -168,6 +168,11 @@
     white-space: pre;
 }
 
+/* UA styles give <code> its own monospace family and size; take the pre's instead. */
+.ag-cmd code {
+    font: inherit;
+}
+
 .ag-copy {
     position: absolute;
     top: var(--spacing-02);
@@ -270,15 +275,6 @@
     width: 1%;
 }
 
-.ag-meta {
-    font-family: var(--monospace);
-    font-size: var(--desktop-caption);
-    line-height: var(--lh-desktop-caption);
-    color: var(--content-secondary-alt);
-    white-space: nowrap;
-    width: 1%;
-}
-
 .ag-sr-only {
     position: absolute;
     width: 1px;
@@ -313,7 +309,6 @@
     }
 
     .ag-chip {
-        min-height: 44px;
         padding: var(--spacing-02) var(--spacing-03);
     }
 
