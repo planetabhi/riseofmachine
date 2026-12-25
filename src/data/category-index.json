@@ -1,7 +1,7 @@
 {
   "art": {
     "title": "Art",
-    "count": 93
+    "count": 94
   },
   "audio": {
     "title": "Audio",
@@ -41,7 +41,7 @@
   },
   "health": {
     "title": "Health",
-    "count": 8
+    "count": 9
   },
   "llm": {
     "title": "LLMs",
@@ -65,7 +65,7 @@
   },
   "productivity": {
     "title": "Productivity",
-    "count": 113
+    "count": 114
   },
   "prompts": {
     "title": "Prompts",

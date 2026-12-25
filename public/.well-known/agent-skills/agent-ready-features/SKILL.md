@@ -32,9 +32,9 @@ The site declares content usage preferences per the Content Signals spec
 (https://contentsignals.org/):
 
 ```
-Content-Signal: ai-train=no, search=yes, ai-input=yes
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 ```
 
 - `search=yes` — allow indexing for search results
 - `ai-input=yes` — allow RAG / grounding use
-- `ai-train=no` — do not use content to train or fine-tune AI models
+- `ai-train=yes` — allow use of content to train or fine-tune AI models

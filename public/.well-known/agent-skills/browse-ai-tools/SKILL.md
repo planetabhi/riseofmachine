@@ -67,5 +67,5 @@ The site organisation is described by an Organization schema.
 
 - Prefer `llms.txt` over crawling HTML pages — it is compact and structured.
 - The `api-catalog` linkset enumerates every category anchor with rel links.
-- Respect the `Content-Signal: ai-train=no, search=yes, ai-input=yes` policy
+- Respect the `Content-Signal: ai-train=yes, search=yes, ai-input=yes` policy
   declared in `https://riseofmachine.com/robots.txt`.
