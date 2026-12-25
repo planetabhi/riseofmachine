@@ -60,7 +60,7 @@ const seo = categorySeo(category, categoryTitle);
 const shared = sharedNames(allTools.tools.flatMap((c: any) => c.content.map((t: any) => t.title)));
 const host = (() => { try { return new URL(tool.url).hostname.replace(/^www\./, ""); } catch { return categoryTitle; } })();
 const titleName = shared.has(tool.title.trim().toLowerCase()) ? `${tool.title} (${host})` : tool.title;
-const seoTitle = toolPageTitle(titleName, seo.keyword);
+const seoTitle = toolPageTitle(titleName, tool.body);
 // Vendor meta descriptions can be a few words; prefer the longer source and pad thin ones.
 const rawDescription = [meta.description, tool.body]
   .filter((d): d is string => typeof d === "string" && d.trim().length > 0)
@@ -114,6 +114,7 @@ const breadcrumbs = [
   title={seo.h1}
   tagline=""
   pageTitle={seoTitle}
+  pageTitleSuffix={false}
   pageDescription={seoDescription}
   canonicalUrl={canonicalUrl}
   ogTitle={seoTitle}

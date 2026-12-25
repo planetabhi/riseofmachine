@@ -2,6 +2,8 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import type { ToolsConfig, Category, Tool } from '../src/types/index.ts';
+import { toolPageTitle } from '../src/utils/seo.ts';
+import { isValidBody } from './agent/taxonomy.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -26,6 +28,12 @@ const issues: ValidationIssues = {
     out_of_order: [],
     invalid_structure: [],
     seo: []
+};
+
+// Non-blocking: older bodies predate the 5-6 word rule and are tidied up gradually.
+const warnings = {
+    title_falls_back: [] as string[],
+    body_format: [] as string[],
 };
 
 let totalTools = 0;
@@ -64,6 +72,15 @@ function validateTool(tool: Tool, source: string) {
     }
 }
 
+function warnBody(tool: Tool) {
+    if (tool.body && toolPageTitle(tool.title, tool.body) === tool.title) {
+        warnings.title_falls_back.push(`${tool.title}: ${tool.body}`);
+    }
+    if (!isValidBody(tool.body)) {
+        warnings.body_format.push(`${tool.title}: ${tool.body}`);
+    }
+}
+
 try {
     // 1. Check monolithic tools.json
     console.log("Checking tools.json...");
@@ -73,6 +90,7 @@ try {
         category.content.forEach((tool: Tool) => {
             totalTools++;
             validateTool(tool, "tools.json");
+            warnBody(tool);
 
             if (lastTool && tool.title.localeCompare(lastTool.title) < 0) {
                 issues.out_of_order.push(`${tool.title} (should be before ${lastTool.title}) in category ${category.category}`);
@@ -174,6 +192,15 @@ try {
         console.log("\n❌ Category SEO copy (src/data/category-seo.json):");
         issues.seo.forEach(i => console.log(`   - ${i}`));
     }
+
+    const printWarnings = (heading: string, list: string[]) => {
+        if (!list.length) return;
+        console.log(`\n⚠️  ${heading} (${list.length}):`);
+        list.slice(0, 10).forEach(i => console.log(`   - ${i}`));
+        if (list.length > 10) console.log(`   …and ${list.length - 10} more`);
+    };
+    printWarnings("Body too long for the page title, so the title is just the name", warnings.title_falls_back);
+    printWarnings("Body is not 5-6 words ending with a period", warnings.body_format);
 
     const issueCount = Object.values(issues).flat().length;
     if (issueCount === 0) {
