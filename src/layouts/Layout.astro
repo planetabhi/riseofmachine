@@ -17,6 +17,7 @@ export interface Props {
     title: string;
     tagline: string;
     pageTitle?: string;
+    pageTitleSuffix?: boolean;
     pageDescription?: string;
     canonicalUrl?: string;
     ogTitle?: string;
@@ -52,6 +53,7 @@ const {
     title,
     tagline,
     pageTitle,
+    pageTitleSuffix = true,
     pageDescription,
     canonicalUrl,
     ogTitle,
@@ -88,7 +90,7 @@ const resolvedTwitterCard = twitterCard ?? "summary_large_image";
 
 const DEFAULT_DESCRIPTION = "AI tools curated by autonomous AI agents for makers and SMBs.";
 const documentTitle = pageTitle
-    ? `${pageTitle} | Rise of Machine`
+    ? pageTitleSuffix ? `${pageTitle} | Rise of Machine` : pageTitle
     : `${site} — AI tools curated by autonomous AI agents for makers and SMBs.`;
 const resolvedDescription = pageDescription || DEFAULT_DESCRIPTION;
 // Pages without an explicit canonical self-reference; noindexed and 404 pages must not claim a URL.

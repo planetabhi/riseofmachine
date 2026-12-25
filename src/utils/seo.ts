@@ -24,14 +24,14 @@ export function categorySeo(slug: string, categoryTitle: string): CategorySeo {
     );
 }
 
-// Longest variant that fits; targets "[tool] pricing" and "[tool] alternatives" searches.
-export function toolPageTitle(name: string, keyword: string): string {
-    const candidates = [
-        `${name}: ${keyword}, Pricing & Alternatives`,
-        `${name}: Pricing & Alternatives`,
-        `${name} Alternatives`,
-    ];
-    return candidates.find((t) => t.length <= MAX_PAGE_TITLE) ?? name;
+// Tool pages drop the site suffix, so the whole title gets the ~60 chars search results show.
+export const MAX_TOOL_PAGE_TITLE = 60;
+
+// "{Name}: {body}" when it fits, else just the name.
+export function toolPageTitle(name: string, body?: string): string {
+    const summary = (body ?? '').replace(/[.\s]+$/, '').trim();
+    const full = summary ? `${name}: ${summary}` : name;
+    return full.length <= MAX_TOOL_PAGE_TITLE ? full : name;
 }
 
 export function truncateDescription(text: string, max = 160): string {
