@@ -36,7 +36,6 @@ const schemaItems = data.skills.slice(0, 100).map((s) => ({
     sidebarHomeLabel="Skills"
     sidebarShowFavorites={false}
     sidebarPersistKey="skills-sidebar"
-    sidebarTotalCount={data.skills.length}
 >
     <ItemListSchema items={schemaItems} listName="Agent Skills" urlBase="/skills" />
     <main id="main-content">

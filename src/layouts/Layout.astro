@@ -44,7 +44,6 @@ export interface Props {
     sidebarHomeLabel?: string;
     sidebarShowFavorites?: boolean;
     sidebarPersistKey?: string;
-    sidebarTotalCount?: number;
 }
 
 const {
@@ -78,7 +77,6 @@ const {
     sidebarHomeLabel,
     sidebarShowFavorites,
     sidebarPersistKey,
-    sidebarTotalCount,
 } = Astro.props;
 
 // Site-wide social card fallback; pages may override via ogImage/twitterImage.
@@ -186,7 +184,6 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
             homeLabel={sidebarHomeLabel}
             showFavorites={sidebarShowFavorites}
             persistKey={sidebarPersistKey}
-            totalCount={sidebarTotalCount}
         />
         <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
         <div class="app-shell">
@@ -198,6 +195,7 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
                     aria-label="Change theme"
                 >
                     <span class="theme-emoji" aria-hidden="true"></span>
+                    <span class="theme-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" aria-hidden="true">Change theme</span>
                 </button>
                 <ContentTopbar
                     title={title}
@@ -579,6 +577,42 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
         outline-offset: 2px;
     }
 
+    /* Mirrors .ins-tooltip from the Insights charts. */
+    .theme-tip {
+        position: absolute;
+        top: calc(100% + var(--spacing-02));
+        right: 0;
+        width: max-content;
+        padding: var(--spacing-02) var(--spacing-03);
+        border: 0.5px solid var(--border-muted);
+        text-align: left;
+        pointer-events: none;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity var(--duration-fast) var(--ease-in-out), visibility var(--duration-fast);
+    }
+
+    @media (hover: hover) {
+        .theme-toggle:hover .theme-tip {
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    .theme-toggle:focus-visible .theme-tip {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .theme-toggle.tip-dismissed .theme-tip {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .theme-tip { transition: none; }
+    }
+
     .favorites-link {
         display: inline-flex;
         align-items: center;
@@ -876,6 +910,19 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
                         emoji.classList.add('is-swapping');
                     }
                 });
+                // Escape dismisses the tooltip (WCAG 1.4.13) until pointer or focus leaves.
+                if (!document._hasThemeTipListener) {
+                    document.addEventListener('keydown', (e) => {
+                        const btn = document.getElementById('theme-toggle');
+                        if (e.key === 'Escape' && btn && (btn.matches(':hover') || btn === document.activeElement)) {
+                            btn.classList.add('tip-dismissed');
+                        }
+                    });
+                    document._hasThemeTipListener = true;
+                }
+                const resetTip = () => themeToggle.classList.remove('tip-dismissed');
+                themeToggle.addEventListener('mouseleave', resetTip);
+                themeToggle.addEventListener('blur', resetTip);
                 themeToggle._hasThemeListener = true;
             }
         };

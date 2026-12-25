@@ -22,7 +22,6 @@ interface Props {
 }
 const { skill } = Astro.props as Props;
 const index = skillsIndex as SkillsCategoryIndex;
-const totalSkills = (skillsData as SkillsData).skills.length;
 
 // Render the skill's topic listing as the backdrop; the RHS panel opens over it
 // for this skill on load (same model as /mcp/servers/{slug}). No standalone page.
@@ -67,7 +66,6 @@ const breadcrumbs = [
     sidebarHomeLabel="Skills"
     sidebarShowFavorites={false}
     sidebarPersistKey="skills-sidebar"
-    sidebarTotalCount={totalSkills}
 >
     <SoftwareApplicationSchema
         name={skill.slug}

@@ -17,10 +17,6 @@ interface Props {
     showFavorites?: boolean | undefined; // Saved tools link (default true; false for MCP v1)
     persistKey?: string | undefined; // distinct transition:persist key per vertical
     showLatestFilter?: boolean | undefined; // forwarded from Layout (currently informational)
-    // Home count override. Tools/MCP have one category per item, so the summed
-    // category counts equal the unique total. Skills are multi-category, so the
-    // sum double-counts — those pages pass the real unique count here.
-    totalCount?: number | undefined;
 }
 
 const {
@@ -30,11 +26,9 @@ const {
     homeLabel = 'Home',
     showFavorites = true,
     persistKey = 'sidebar',
-    totalCount: totalCountOverride,
 } = Astro.props;
 
 const cats = Object.entries(categoryIndex);
-const totalCount = totalCountOverride ?? cats.reduce((acc, [, meta]) => acc + meta.count, 0);
 
 const normalize = (p: string) => (p.length > 1 && p.endsWith('/') ? p.slice(0, -1) : p);
 const current = normalize(Astro.url.pathname);
@@ -64,12 +58,23 @@ const showLatest = listingPaths.has(current);
             <a href={homeHref} data-astro-prefetch class:list={['sidebar-item', { 'is-active': current === normalize(homeHref) }]}>
                 <Fragment set:html={icon('house')} />
                 <span class="sidebar-item-label">{homeLabel}</span>
-                <span class="sidebar-count" data-count={totalCount}>{totalCount}</span>
             </a>
+            {!isMcp && !isSkills && (
+                <a
+                    href="/agents"
+                    data-astro-prefetch
+                    class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
+                >
+                    <Fragment set:html={icon('chip')} />
+                    <span class="sidebar-item-label">For agents</span>
+                </a>
+            )}
+            <hr class="sidebar-divider" />
             {cats.map(([category, meta]) => (
                 <a
                     href={`${basePath}/${category}`}
                     data-astro-prefetch
+                    data-category
                     class:list={['sidebar-item', { 'is-active': current === `${basePath}/${category}` }]}
                 >
                     <Fragment set:html={categoryIcon(category)} />
@@ -90,16 +95,6 @@ const showLatest = listingPaths.has(current);
                 <Fragment set:html={icon('flash')} />
                 <span class="sidebar-item-label">Latest</span>
             </button>
-            {!isMcp && !isSkills && (
-                <a
-                    href="/agents"
-                    data-astro-prefetch
-                    class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
-                >
-                    <Fragment set:html={icon('chip')} />
-                    <span class="sidebar-item-label">For agents</span>
-                </a>
-            )}
             {!isMcp && !isSkills && (
                 <a
                     href="/insights"
@@ -296,7 +291,7 @@ const showLatest = listingPaths.has(current);
             a.classList.toggle('is-active', same);
         });
         const navHrefs = new Set(
-            [...nav.querySelectorAll<HTMLAnchorElement>('.sidebar-nav a')].map((a) =>
+            [...nav.querySelectorAll<HTMLAnchorElement>('.sidebar-nav a[data-category]')].map((a) =>
                 normalize(new URL(a.href).pathname),
             ),
         );

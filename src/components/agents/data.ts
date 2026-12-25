@@ -40,7 +40,7 @@ export const MCP_CONFIGS: ClientConfig[] = [
     {
         id: 'standard',
         label: 'Claude Desktop · Cursor · Gemini CLI',
-        note: 'Claude Desktop: claude_desktop_config.json · Cursor: ~/.cursor/mcp.json · Gemini CLI: ~/.gemini/settings.json',
+        note: 'Add the configuration to claude_desktop_config.json for Claude Desktop, ~/.cursor/mcp.json for Cursor, or ~/.gemini/settings.json for Gemini CLI.',
         code: JSON.stringify(
             {
                 mcpServers: {
@@ -57,7 +57,7 @@ export const MCP_CONFIGS: ClientConfig[] = [
     {
         id: 'vscode',
         label: 'VS Code',
-        note: 'Workspace .vscode/mcp.json or user mcp.json',
+        note: 'Add the configuration to .vscode/mcp.json in your workspace or to your user mcp.json file.',
         code: JSON.stringify(
             {
                 servers: {
@@ -74,12 +74,12 @@ export const MCP_CONFIGS: ClientConfig[] = [
 ];
 
 export const MCP_TOOLS: NamedRow[] = [
-    { name: 'list_tools', description: 'Tool summaries, newest first, paginated (24 per page).' },
-    { name: 'get_all_tools', description: 'Every tool with full records in one call.' },
-    { name: 'get_tool', description: 'A single tool by slug, with its full description and related tools.' },
-    { name: 'list_categories', description: 'All categories with tool counts.' },
-    { name: 'list_tools_by_category', description: 'Tools in a category, paginated.' },
-    { name: 'search_tools', description: 'Search by name or feature.' },
+    { name: 'list_tools', description: 'Returns tool summaries, newest first, with 24 tools per page.' },
+    { name: 'get_all_tools', description: 'Returns every tool with full records in one call.' },
+    { name: 'get_tool', description: 'Returns one tool by slug, with its full description and related tools.' },
+    { name: 'list_categories', description: 'Returns all categories with tool counts.' },
+    { name: 'list_tools_by_category', description: 'Returns tools in one category, one page at a time.' },
+    { name: 'search_tools', description: 'Searches tools by name or feature.' },
 ];
 
 export const PLUGIN_INSTALL = `/plugin marketplace add planetabhi/riseofmachine
@@ -98,22 +98,22 @@ export const PLUGIN_COMMANDS: NamedRow[] = [
     },
     {
         name: 'tool-discovery (skill)',
-        description: 'Loaded automatically when you ask which AI tool to use or what is new.',
+        description: 'Loads automatically when you ask which AI tool to use or what is new.',
     },
 ];
 
 export const API_ENDPOINTS: EndpointRow[] = [
     { path: '/index.json', href: '/api/v1/index.json', description: 'Version, newest tool date, and links to main endpoints.' },
-    { path: '/tools.json', href: '/api/v1/tools.json', description: 'First page of tools (24 per page), newest first.' },
+    { path: '/tools.json', href: '/api/v1/tools.json', description: 'First page of tools, newest first, with 24 tools per page.' },
     { path: '/tools/page/{n}.json', description: 'Later pages of tools.' },
-    { path: '/tools-all.json', href: '/api/v1/tools-all.json', description: 'The full catalog in one request.' },
-    { path: '/tools/{slug}.json', description: 'Single tool with full body and related picks.' },
+    { path: '/tools-all.json', href: '/api/v1/tools-all.json', description: 'Full catalog in one request.' },
+    { path: '/tools/{slug}.json', description: 'One tool with its full description and related tools.' },
     { path: '/tools/category/{id}.json', description: 'First page of tools in a category.' },
     { path: '/tools/category/{id}/page/{n}.json', description: 'Later pages of tools in a category.' },
     { path: '/categories.json', href: '/api/v1/categories.json', description: 'Every category with its ID, title, and count.' },
     { path: '/search-index.json', href: '/api/v1/search-index.json', description: 'Compact records for search.' },
-    { path: '/openapi.json', href: '/api/v1/openapi.json', description: 'OpenAPI 3.1 specification (JSON).' },
-    { path: '/openapi.yaml', href: '/api/v1/openapi.yaml', description: 'OpenAPI 3.1 specification (YAML).' },
+    { path: '/openapi.json', href: '/api/v1/openapi.json', description: 'OpenAPI 3.1 specification in JSON format.' },
+    { path: '/openapi.yaml', href: '/api/v1/openapi.yaml', description: 'OpenAPI 3.1 specification in YAML format.' },
 ];
 
 export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
@@ -127,7 +127,7 @@ export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
         path: '/.well-known/api-catalog',
         href: '/.well-known/api-catalog',
         standard: 'RFC 9727',
-        description: 'Linkset enumerating every vertical, category anchor, and OpenAPI spec.',
+        description: 'Linkset listing every vertical, category anchor, and OpenAPI spec.',
     },
     {
         path: '/.well-known/mcp/server-card.json',
@@ -139,13 +139,13 @@ export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
         path: '/.well-known/agent-skills/index.json',
         href: '/.well-known/agent-skills/index.json',
         standard: 'agentskills.io',
-        description: 'Agent Skills discovery index (v0.2.0) with SHA-256 digests.',
+        description: 'Agent Skills discovery index, version 0.2.0, with SHA-256 digests.',
     },
     {
         path: '/robots.txt',
         href: '/robots.txt',
         standard: 'Content Signals',
-        description: 'Crawl policy: ai-train=yes, search=yes, ai-input=yes.',
+        description: 'Crawl policy that allows search, AI input, and AI training.',
     },
     {
         path: '/rss.xml',
@@ -157,7 +157,7 @@ export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
         path: '/sitemap-index.xml',
         href: '/sitemap-index.xml',
         standard: 'Sitemap',
-        description: 'XML sitemap index for all pages and tool detail pages.',
+        description: 'XML sitemap index for every page, including tool detail pages.',
     },
     {
         path: '/insights.json',

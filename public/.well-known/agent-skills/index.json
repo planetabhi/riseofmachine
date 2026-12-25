@@ -4,14 +4,14 @@
     {
       "name": "browse-ai-tools",
       "type": "skill-md",
-      "description": "How to discover and browse 1000+ curated AI tools on Rise of Machine using llms.txt, category pages, and the API catalog.",
+      "description": "Discover and browse curated AI tools on Rise of Machine with llms.txt, category pages, and the API catalog.",
       "url": "https://riseofmachine.com/.well-known/agent-skills/browse-ai-tools/SKILL.md",
       "digest": "sha256:59e97ce2fac8e8560d9b0c271a00f43ac22af4b276c4a3c701c0f82c1fd1738c"
     },
     {
       "name": "agent-ready-features",
       "type": "skill-md",
-      "description": "Reference for all agent-ready features on Rise of Machine: well-known endpoints, Link headers, markdown negotiation, MCP server card, and Content Signals.",
+      "description": "Reference for every agent-ready feature on Rise of Machine, including well-known endpoints, Link headers, markdown negotiation, the MCP server card, and Content Signals.",
       "url": "https://riseofmachine.com/.well-known/agent-skills/agent-ready-features/SKILL.md",
       "digest": "sha256:f6f9a2e2fee0deee0d3c5fe8a05470dd87989c428ebb43ee22b15d092f43f736"
     }
