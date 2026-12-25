@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { datedPageTitle } from '../../utils/seo';
 import McpControls from '../../components/McpControls.astro';
 import McpGrid from '../../components/McpGrid.astro';
 import McpEnhancer from '../../components/McpEnhancer.astro';
@@ -37,7 +38,7 @@ const breadcrumbs = [
     site={`Rise of Machine - ${categoryTitle}`}
     title={`${categoryTitle} MCP Servers`}
     tagline=""
-    pageTitle={`${categoryTitle} MCP Servers`}
+    {...datedPageTitle(`${categoryTitle} MCP Servers`)}
     pageDescription={`Browse ${categoryTitle} MCP servers from the official Model Context Protocol registry, with client configs, transports, and setup details.`}
     canonicalUrl={`https://riseofmachine.com/mcp/${category}/`}
     showSearch={true}
