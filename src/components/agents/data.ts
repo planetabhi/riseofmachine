@@ -145,7 +145,7 @@ export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
         path: '/robots.txt',
         href: '/robots.txt',
         standard: 'Content Signals',
-        description: 'Crawl policy: ai-train=no, search=yes, ai-input=yes.',
+        description: 'Crawl policy: ai-train=yes, search=yes, ai-input=yes.',
     },
     {
         path: '/rss.xml',

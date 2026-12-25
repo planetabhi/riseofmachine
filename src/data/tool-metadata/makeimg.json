@@ -7,14 +7,14 @@
   "date-added": "2026-11-03",
   "slug": "makeimg",
   "related": [
+    "gpt-image-2-2",
     "makify-ai",
     "z-image",
     "sdxl-turbo",
     "banana-ai-1",
     "picrafts",
     "ptool",
-    "imgnai",
-    "image2ai"
+    "imgnai"
   ],
   "links": {
     "pricing": "https://makeimg.ai/pricing",

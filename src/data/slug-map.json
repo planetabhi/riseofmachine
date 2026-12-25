@@ -95,6 +95,9 @@
   "gpt-image-2-1": [
     "art"
   ],
+  "gpt-image-2-2": [
+    "art"
+  ],
   "hotpot": [
     "art"
   ],
@@ -1613,6 +1616,9 @@
   "rex": [
     "health"
   ],
+  "shapepeek": [
+    "health"
+  ],
   "your-avocado": [
     "health"
   ],
@@ -2529,6 +2535,9 @@
     "productivity"
   ],
   "remio-note-taker": [
+    "productivity"
+  ],
+  "replypick": [
     "productivity"
   ],
   "rewind-ai": [
