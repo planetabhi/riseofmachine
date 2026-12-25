@@ -4,7 +4,9 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) 12rem;
     align-items: start;
-    gap: var(--spacing-06);
+    gap: var(--spacing-10);
+    /* main already sits at --spacing-09; the hero adds its --hero-pad on top. */
+    padding-inline: var(--spacing-06);
     padding-bottom: var(--spacing-10);
 }
 
@@ -31,28 +33,23 @@
     box-sizing: border-box;
 }
 
+/* Same as .mcp-chip (McpControls), plus a gap for icons. */
 .ag-chip {
     display: inline-flex;
     align-items: center;
-    padding: var(--spacing-02) var(--spacing-03);
+    gap: var(--spacing-02);
+    padding: var(--spacing-01) var(--spacing-03);
     border: 0.5px solid var(--border-muted);
-    border-radius: var(--spacing-02);
     background: none;
-    color: var(--content-secondary);
+    color: var(--content-secondary-alt);
     text-decoration: none;
     font-size: var(--desktop-caption);
     line-height: var(--lh-desktop-caption);
-    cursor: pointer;
-    transition:
-        background-color var(--duration-fast) var(--ease-smooth-out),
-        color var(--duration-fast) var(--ease-smooth-out),
-        border-color var(--duration-fast) var(--ease-smooth-out);
 }
 
 .ag-chip:hover {
     background-color: var(--background-hover);
     color: var(--content-primary);
-    border-color: var(--border);
 }
 
 .ag-chip[aria-selected='true'] {
@@ -69,30 +66,67 @@
 .ag-card {
     min-width: 0;
     margin: 0;
-    padding: var(--spacing-06);
     border: 0.5px solid var(--border-muted);
     border-radius: var(--spacing-05);
     background-color: var(--background-high-contrast);
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-05);
+    overflow: hidden;
     scroll-margin-top: var(--spacing-06);
 }
 
 .ag-card-head {
+    padding: var(--spacing-04) var(--spacing-06);
+}
+
+/* Inset panel: rounded top edge sits flush with the card's sides and bottom. */
+.ag-card-body {
+    margin: 0 -0.5px -0.5px;
+    padding: var(--spacing-06);
+    border: 0.5px solid var(--border-muted);
+    border-radius: var(--spacing-05) var(--spacing-05) 0 0;
+    background-color: var(--background-high-contrast);
     display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--spacing-02) var(--spacing-05);
-    padding-bottom: var(--spacing-04);
-    border-bottom: 0.5px solid var(--border-muted);
+    flex-direction: column;
+    gap: var(--spacing-05);
+}
+
+.ag-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-03);
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body);
+    margin: 0;
+}
+
+.ag-icon {
+    display: inline-flex;
+    flex-shrink: 0;
+    vertical-align: -0.125em;
+}
+
+.ag-icon svg {
+    width: 1em;
+    height: 1em;
+}
+
+.ag-link .ag-icon {
+    margin-inline-start: var(--spacing-01);
+}
+
+.ag-chip .icon-check,
+.ag-chip.is-copied .icon-copy {
+    display: none;
+}
+
+.ag-chip.is-copied .icon-check {
+    display: inline-flex;
+    color: var(--support-success);
 }
 
 .ag-lead {
     margin: 0;
-    color: var(--content-secondary);
-    font-size: var(--desktop-body);
+    color: var(--content-secondary-alt);
+    font-size: var(--desktop-body-sm);
     line-height: var(--lh-desktop-body);
 }
 
@@ -103,9 +137,13 @@
     line-height: var(--lh-desktop-body-sm);
 }
 
-.ag-lead code,
-.ag-note code {
+.ag code,
+.ag pre,
+.ag kbd {
     font-family: var(--monospace);
+}
+
+.ag :not(pre) > code:not([class]) {
     font-size: var(--desktop-code);
     line-height: var(--lh-desktop-code);
     padding: 1px var(--spacing-02);
@@ -113,6 +151,7 @@
     border-radius: var(--spacing-01);
     background-color: var(--background-secondary);
     color: var(--content-primary);
+    overflow-wrap: anywhere;
 }
 
 .ag-link {
@@ -151,21 +190,21 @@
     position: relative;
 }
 
+/* Mirrors .detail-cmd in SkillsDetailPanel and McpDetailPanel; keep the two in sync. */
 .ag-cmd {
     display: block;
     box-sizing: border-box;
     width: 100%;
     margin: 0;
-    padding: var(--spacing-04) var(--spacing-09) var(--spacing-04) var(--spacing-04);
-    border: 0.5px solid var(--border-muted);
-    border-radius: var(--spacing-03);
+    padding: var(--spacing-03) var(--spacing-08) var(--spacing-03) var(--spacing-04);
+    border: .5px solid var(--border-muted);
     background-color: var(--background-secondary);
     color: var(--support-success);
     font-family: var(--monospace);
     font-size: var(--desktop-code);
     line-height: var(--lh-desktop-code);
-    overflow-x: auto;
-    white-space: pre;
+    white-space: pre-wrap;
+    word-break: break-all;
 }
 
 /* UA styles give <code> its own monospace family and size; take the pre's instead. */
@@ -186,10 +225,6 @@
     border-radius: var(--spacing-02);
     background: none;
     color: var(--content-secondary);
-    cursor: pointer;
-    transition:
-        background-color var(--duration-fast) var(--ease-smooth-out),
-        color var(--duration-fast) var(--ease-smooth-out);
 }
 
 .ag-copy:hover {
@@ -202,7 +237,8 @@
     outline-offset: -1px;
 }
 
-.ag-copy .ag-icon {
+/* Both icons share one grid cell; is-copied cross-fades to the check. */
+.ag-copy .ag-cmd-icon {
     grid-area: 1 / 1;
     transition:
         opacity var(--duration-fast) var(--ease-in-out),
@@ -215,6 +251,11 @@
     color: var(--accent);
 }
 
+.ag-copy .icon-check path {
+    stroke-dasharray: 22;
+    stroke-dashoffset: 22;
+}
+
 .ag-copy.is-copied .icon-copy {
     opacity: 0;
     transform: scale(0.5);
@@ -225,15 +266,26 @@
     transform: scale(1);
 }
 
+.ag-copy.is-copied .icon-check path {
+    animation: t-check-draw var(--duration-slow) var(--ease-smooth-out) forwards;
+}
+
 .ag-table-wrap {
     overflow-x: auto;
 }
 
 .ag-table {
     width: 100%;
+    table-layout: fixed;
     border-collapse: collapse;
     font-size: var(--desktop-body-sm);
     line-height: var(--lh-desktop-body-sm);
+}
+
+/* Every table is two columns at the same split, so they line up down the page. */
+.ag-table th:first-child,
+.ag-table td:first-child {
+    width: 33%;
 }
 
 .ag-table th {
@@ -271,8 +323,7 @@
     font-size: var(--desktop-code);
     line-height: var(--lh-desktop-code);
     color: var(--accent);
-    white-space: nowrap;
-    width: 1%;
+    overflow-wrap: anywhere;
 }
 
 .ag-sr-only {
@@ -285,6 +336,128 @@
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+}
+
+.ag-chip[aria-current='location'] {
+    border-color: var(--border);
+    color: var(--content-primary);
+}
+
+.ag-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-02);
+    min-width: 0;
+}
+
+.ag-caption {
+    margin: 0;
+    color: var(--content-secondary-alt);
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body-sm);
+}
+
+.ag-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-02);
+}
+
+.ag-stats {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: var(--spacing-04);
+    margin: 0;
+    padding-top: var(--spacing-04);
+    border-top: 0.5px solid var(--border-muted);
+}
+
+/* Value sits above its label visually; dt stays first for screen readers. */
+.ag-stat {
+    display: flex;
+    flex-direction: column-reverse;
+    padding-inline: var(--spacing-05);
+    border-left: 0.5px solid var(--border-muted);
+}
+
+.ag-stat:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+
+.ag-stat dt {
+    color: var(--content-secondary-alt);
+    font-size: var(--desktop-caption);
+    line-height: var(--lh-desktop-caption);
+}
+
+.ag-stat dd {
+    margin: 0;
+    font-family: var(--monospace);
+    font-size: var(--desktop-body);
+    line-height: var(--lh-desktop-body);
+    font-variant-numeric: tabular-nums;
+}
+
+.ag-prompts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-02);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ag-mono-muted {
+    color: var(--content-secondary-alt);
+}
+
+/* A standalone accordion is ruled above and below; a group only divides its items. */
+details.ag-faq {
+    border-top: 0.5px solid var(--border-muted);
+}
+
+.ag-details {
+    border-bottom: 0.5px solid var(--border-muted);
+}
+
+.ag-faq > .ag-details:last-child {
+    border-bottom: none;
+}
+
+.ag-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-04);
+    list-style: none;
+    cursor: pointer;
+    color: var(--content-primary);
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body-sm);
+    padding-block: var(--spacing-04);
+}
+
+.ag-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.ag-chevron {
+    color: var(--content-secondary-alt);
+    transition: transform var(--duration-fast) var(--ease-smooth-out);
+}
+
+.ag-details[open] .ag-chevron {
+    transform: rotate(180deg);
+}
+
+.ag-details summary:focus-visible {
+    outline: 1px solid var(--button-primary);
+    outline-offset: 2px;
+}
+
+.ag-details[open] > :not(summary) {
+    margin-bottom: var(--spacing-04);
 }
 
 @media (max-width: 64rem) {
@@ -300,35 +473,44 @@
 
     .ag-jump {
         position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .ag-jump .ag-chip {
+        width: auto;
+    }
+}
+
+@media (max-width: 32rem) {
+    .ag {
+        padding-inline: var(--spacing-03);
+    }
+}
+
+/* main drops to --spacing-06 here while the hero keeps --spacing-09. */
+@media (max-width: 30rem) {
+    .ag {
+        padding-inline: var(--spacing-06);
     }
 }
 
 @media (max-width: 48rem) {
-    .ag-card {
+    .ag-card-head {
+        padding-inline: var(--spacing-05);
+    }
+
+    .ag-card-body {
         padding: var(--spacing-05);
-    }
-
-    .ag-chip {
-        padding: var(--spacing-02) var(--spacing-03);
-    }
-
-    .ag-copy {
-        width: 44px;
-        height: 44px;
-        top: 0;
-        right: 0;
-    }
-
-    .ag-cmd {
-        padding-right: 48px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .ag-chip,
     .ag-link,
-    .ag-copy,
-    .ag-copy .ag-icon {
+    .ag-chevron {
         transition: none;
     }
+
+    .ag-copy .ag-cmd-icon { transition: none; }
+    .ag-copy .icon-check path { animation: none; stroke-dashoffset: 0; }
 }

@@ -36,6 +36,8 @@ export interface Props {
     showParticles?: boolean;
     showHero?: boolean;
     showMetrics?: boolean;
+    // The Tools/MCPs/Skills dock; off on pages outside the three directories.
+    showActionBar?: boolean;
     heroTitleAs?: 'h1' | 'p';
     noindex?: boolean;
     searchPlaceholder?: string;
@@ -71,6 +73,7 @@ const {
     showLatestFilter = true,
     showHero = false,
     showMetrics = false,
+    showActionBar = true,
     heroTitleAs,
     noindex = false,
     searchPlaceholder = "Search by name, category, or feature...",
@@ -235,7 +238,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
                 )}
                 <slot />
             </div>
-            <ActionBar basePath={sidebarBasePath} />
+            {showActionBar && <ActionBar basePath={sidebarBasePath} />}
         </div>
         <DetailPanel />
         <slot name="side-panel" />

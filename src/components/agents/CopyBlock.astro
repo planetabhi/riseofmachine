@@ -1,0 +1,30 @@
+---
+import Inline from "./Inline.astro";
+
+interface Props {
+    id: string;
+    code: string;
+    label: string;
+    caption?: string;
+    // Text to copy when it differs from what is shown.
+    copyText?: string;
+}
+
+const { id, code, label, caption, copyText } = Astro.props;
+---
+
+<div class="ag-block">
+    {caption && <p class="ag-caption"><Inline text={caption} /></p>}
+    <div class="ag-cmd-wrap">
+        <pre class="ag-cmd"><code id={id}>{code}</code></pre>
+        <button type="button" class="ag-copy" data-copy-target={id} data-copy-text={copyText} aria-label={`Copy ${label}`}>
+            <svg class="ag-cmd-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <svg class="ag-cmd-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+        </button>
+    </div>
+</div>

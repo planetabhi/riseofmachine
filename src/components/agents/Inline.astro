@@ -1,0 +1,25 @@
+---
+import { agIcon } from "./icons";
+
+// Renders the `code`, **bold**, and [text](href) markup used by prose fields in data.ts.
+interface Props {
+    text: string;
+}
+
+const { text } = Astro.props;
+const parts = text.split(/(`[^`]+`|\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g).filter(Boolean);
+const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/;
+---
+
+{parts.map((part) => {
+    if (part.startsWith("`") && part.endsWith("`") && part.length > 1) return <code>{part.slice(1, -1)}</code>;
+    if (part.startsWith("**") && part.endsWith("**") && part.length > 3) return <strong>{part.slice(2, -2)}</strong>;
+    const m = link.exec(part);
+    if (m) {
+        const external = /^https?:\/\//.test(m[2]!);
+        return external
+            ? <a class="ag-link" href={m[2]} target="_blank" rel="noopener noreferrer">{m[1]}<Fragment set:html={agIcon("arrow-up-right")} /><span class="ag-sr-only"> (opens in a new tab)</span></a>
+            : <a class="ag-link" href={m[2]}>{m[1]}</a>;
+    }
+    return part;
+})}

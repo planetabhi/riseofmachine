@@ -1,152 +1,197 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import CopyBlock from "../components/agents/CopyBlock.astro";
+import Inline from "../components/agents/Inline.astro";
+import { SECTION_ICONS, agIcon } from "../components/agents/icons";
 import "../components/agents/agents.css";
 import {
-    API_BASE,
+    AGENT_PROMPT,
+    API_CURL,
     API_ENDPOINTS,
+    CLIENTS,
+    DATA_NOTES,
     DISCOVERY_RESOURCES,
-    MCP_CONFIGS,
     MCP_TOOLS,
+    OPEN_IN,
     PLUGIN_COMMANDS,
-    PLUGIN_INSTALL,
+    PLUGIN_COMMANDS_BLOCK,
     SKILLS_INSTALL,
+    SURFACES,
     loadAgentSkills,
+    mcpServersJson,
 } from "../components/agents/data";
+import { buildExamples, catalogStats, formatStats, sampleToolResponse } from "../components/agents/catalog";
 
 const skills = loadAgentSkills();
+const stats = formatStats(catalogStats());
+const examples = buildExamples();
+const sample = sampleToolResponse();
 
 const breadcrumbs = [
     { name: "Home", url: "https://riseofmachine.com" },
     { name: "Agents" },
 ];
 
+const snippetKind = (lang: string) => (lang === "json" || lang === "toml" ? "configuration" : "command");
+const sectionIcon = (id: string) => agIcon(SECTION_ICONS[id] ?? "more");
+const externalIcon = agIcon("arrow-up-right");
+
 const sections = [
-    { id: "mcp-server", label: "MCP server" },
+    { id: "start", label: "Quick start" },
+    { id: "surfaces", label: "Integration options" },
+    { id: "connect", label: "Connect your agent" },
+    { id: "examples", label: "Example prompts" },
     { id: "agent-skills", label: "Agent skills" },
+    { id: "mcp-server", label: "MCP server" },
     { id: "claude-plugin", label: "Claude Code plugin" },
-    { id: "api", label: "Read-only JSON API" },
-    { id: "discovery", label: "Discovery, feeds & policy" },
+    { id: "api", label: "JSON API" },
+    { id: "discovery", label: "Discovery files" },
+    { id: "data", label: "Security and data use" },
 ];
 ---
 
 <Layout
     site="Rise of Machine - Agents"
     title="For agents"
-    tagline="Connect to Rise of Machine"
+    tagline="Give your agent the live AI tools catalog"
     pageTitle="Agents"
-    pageDescription="MCP server, Claude Code plugin, agent skills, read-only JSON API, and machine-readable discovery endpoints for Rise of Machine."
+    pageDescription="Connect Claude, Cursor, VS Code, Codex, and any MCP client to the Rise of Machine AI tools catalog. Use the MCP server, Claude Code plugin, agent skills, or read-only JSON API. You do not need an API key."
     showLatestFilter={false}
     showHero={true}
+    showActionBar={false}
 >
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
         <div id="agents" class="ag">
             <nav class="ag-jump" aria-label="On this page">
                 {sections.map((s) => (
-                    <a class="ag-chip" href={`#${s.id}`}>{s.label}</a>
+                    <a class="ag-chip" href={`#${s.id}`} data-spy={s.id}><Fragment set:html={sectionIcon(s.id)} />{s.label}</a>
                 ))}
             </nav>
 
             <div class="ag-sections">
-                <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
-                <div class="ag-card-head">
-                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-mcp-title">MCP server</h2>
-                </div>
-                <p class="ag-lead">
-                    The MCP server is a local Model Context Protocol (MCP) server that turns the directory API into MCP tools. Clients answer from the live catalog instead of from model memory. The server requires{" "}
-                    <a class="ag-link" href="https://bun.sh/" target="_blank" rel="noopener noreferrer">Bun</a> 1.2 or newer and runs with <code>bunx</code>.
-                </p>
-
-                <div class="ag-tabs" role="tablist" aria-label="MCP client configuration">
-                    {MCP_CONFIGS.map((cfg, idx) => (
-                        <button
-                            type="button"
-                            role="tab"
-                            class="ag-chip"
-                            id={`ag-tab-${cfg.id}`}
-                            aria-controls={`ag-panel-${cfg.id}`}
-                            aria-selected={idx === 0 ? "true" : "false"}
-                        >
-                            {cfg.label}
+                <section id="start" class="ag-card" aria-labelledby="ag-start-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-start-title"><Fragment set:html={sectionIcon("start")} />Quick start</h2>
+                    <div class="ag-card-body">
+                    <p class="ag-lead">Paste this prompt into any agent that can fetch a URL:</p>
+                    <CopyBlock id="ag-code-prompt" code={AGENT_PROMPT} label="agent prompt" />
+                    <div class="ag-actions">
+                        <button type="button" class="ag-chip" data-copy-url="/agents.md" aria-label="Copy this page as Markdown">
+                            <Fragment set:html={agIcon("copy", "icon-copy")} />
+                            <Fragment set:html={agIcon("tick", "icon-check")} />
+                            Copy as markdown
                         </button>
-                    ))}
-                </div>
+                        <a class="ag-chip" href="/agents.md"><Fragment set:html={agIcon("book-open")} />View as Markdown</a>
+                        {OPEN_IN.map((o) => (
+                            <a class="ag-chip" href={o.href} target="_blank" rel="noopener noreferrer">
+                                {o.label}<Fragment set:html={externalIcon} /><span class="ag-sr-only"> (opens in a new tab)</span>
+                            </a>
+                        ))}
+                    </div>
+                    <dl class="ag-stats">
+                        {stats.map((s) => (
+                            <div class="ag-stat">
+                                <dt>{s.label}</dt>
+                                <dd class="nu-u-text--primary">{s.value}</dd>
+                            </div>
+                        ))}
+                    </dl>
+                    </div>
+                </section>
 
-                {MCP_CONFIGS.map((cfg) => (
-                    <div
-                        class="ag-panel"
-                        role="tabpanel"
-                        id={`ag-panel-${cfg.id}`}
-                        aria-labelledby={`ag-tab-${cfg.id}`}
-                    >
-                        <div class="ag-cmd-wrap">
-                            <pre class="ag-cmd"><code id={`ag-code-${cfg.id}`}>{cfg.code}</code></pre>
+                <section id="surfaces" class="ag-card" aria-labelledby="ag-surfaces-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-surfaces-title"><Fragment set:html={sectionIcon("surfaces")} />Integration options</h2>
+                    <div class="ag-card-body">
+                    <div class="ag-table-wrap">
+                        <table class="ag-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Integration</th>
+                                    <th scope="col">Description</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {SURFACES.map((s) => (
+                                    <tr>
+                                        <td>
+                                            <a class="ag-link" href={`#${s.id}`}>{s.title}</a>
+                                        </td>
+                                        <td><Inline text={s.description} /></td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    </div>
+                </section>
+
+                <section id="connect" class="ag-card" aria-labelledby="ag-connect-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-connect-title"><Fragment set:html={sectionIcon("connect")} />Connect your agent</h2>
+                    <div class="ag-card-body">
+                    <div class="ag-tabs" role="tablist" aria-label="Agent client" data-persist="rom-agents-client" data-hash-key="client">
+                        {CLIENTS.map((c, idx) => (
                             <button
                                 type="button"
-                                class="ag-copy"
-                                data-copy-target={`ag-code-${cfg.id}`}
-                                aria-label={`Copy ${cfg.label} MCP config`}
+                                role="tab"
+                                class="ag-chip"
+                                id={`ag-tab-${c.id}`}
+                                data-tab-id={c.id}
+                                aria-controls={`ag-panel-${c.id}`}
+                                aria-selected={idx === 0 ? "true" : "false"}
                             >
-                                <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                                    <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
-                                    <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                                </svg>
-                                <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                                    <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
+                                {c.label}
                             </button>
-                        </div>
-                        <p class="ag-note">{cfg.note}</p>
+                        ))}
                     </div>
-                ))}
 
-                <div class="ag-table-wrap">
-                    <table class="ag-table">
-                        <thead>
-                            <tr>
-                                <th scope="col">Tool</th>
-                                <th scope="col">Description</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {MCP_TOOLS.map((t) => (
-                                <tr>
-                                    <td class="ag-mono">{t.name}</td>
-                                    <td>{t.description}</td>
-                                </tr>
+                    {CLIENTS.map((c) => (
+                        <div class="ag-panel" role="tabpanel" id={`ag-panel-${c.id}`} aria-labelledby={`ag-tab-${c.id}`}>
+                            {c.snippets.map((s, i) => (
+                                <div class={i > 0 ? "nu-u-mt-m" : undefined}>
+                                    <CopyBlock
+                                        id={`ag-code-${c.id}-${i}`}
+                                        code={s.code}
+                                        caption={s.caption}
+                                        label={`${c.label} ${snippetKind(s.lang)} ${i + 1}`}
+                                    />
+                                </div>
                             ))}
-                        </tbody>
-                    </table>
-                </div>
-            </section>
+                            {(c.summary || c.id !== "other") && (
+                                <p class="ag-lead">
+                                    {c.summary && <Fragment><Inline text={c.summary} />{" "}</Fragment>}
+                                    {c.id !== "other" && (
+                                        <Fragment>
+                                            The MCP server requires{" "}
+                                            <a class="ag-link" href="https://bun.sh/docs/installation" target="_blank" rel="noopener noreferrer">Bun<Fragment set:html={externalIcon} /><span class="ag-sr-only"> (opens in a new tab)</span></a>.
+                                        </Fragment>
+                                    )}
+                                </p>
+                            )}
+                        </div>
+                    ))}
+                    </div>
+                </section>
 
-            <section id="agent-skills" class="ag-card" aria-labelledby="ag-skills-title">
-                <div class="ag-card-head">
-                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-skills-title">Agent skills</h2>
-                </div>
-                <p class="ag-lead">
-                    Published skills teach agents how to browse the catalog and use the site's machine-readable endpoints. The{" "}
-                    <a class="ag-link" href="/.well-known/agent-skills/index.json"><code>/.well-known/agent-skills/index.json</code></a> file lists each skill with a SHA-256 digest.
-                </p>
+                <section id="examples" class="ag-card" aria-labelledby="ag-examples-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-examples-title"><Fragment set:html={sectionIcon("examples")} />Example prompts</h2>
+                    <div class="ag-card-body">
+                    <ul class="ag-prompts">
+                        {examples.map((ex, i) => (
+                            <li>
+                                <CopyBlock id={`ag-code-ex-${ex.id}`} code={ex.task} copyText={ex.prompt} label={`example prompt ${i + 1}`} />
+                            </li>
+                        ))}
+                    </ul>
+                    </div>
+                </section>
 
-                <div class="ag-cmd-wrap">
-                    <pre class="ag-cmd"><code id="ag-code-skills">{SKILLS_INSTALL}</code></pre>
-                    <button
-                        type="button"
-                        class="ag-copy"
-                        data-copy-target="ag-code-skills"
-                        aria-label="Copy agent skills install command"
-                    >
-                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
-                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                        </svg>
-                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </button>
-                </div>
+                <section id="agent-skills" class="ag-card" aria-labelledby="ag-skills-title">
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-skills-title"><Fragment set:html={sectionIcon("agent-skills")} />Agent skills</h2>
+                <div class="ag-card-body">
+                <p class="ag-lead">Install the skills:</p>
+
+                <CopyBlock id="ag-code-skills" code={SKILLS_INSTALL} label="agent skills install command" />
 
                 <div class="ag-table-wrap">
                     <table class="ag-table">
@@ -173,87 +218,86 @@ const sections = [
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        tool-discovery
+                                        tool-discovery<Fragment set:html={externalIcon} /><span class="ag-sr-only"> (opens in a new tab)</span>
                                     </a>
                                 </td>
-                                <td>Ships with the Claude Code plugin and grounds AI tool recommendations in the live v1 JSON API.</td>
+                                <td>Ships with the Claude Code plugin and recommends tools from the live API.</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
+                </div>
             </section>
 
-            <section id="claude-plugin" class="ag-card" aria-labelledby="ag-plugin-title">
-                <div class="ag-card-head">
-                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-plugin-title">Claude Code plugin</h2>
-                </div>
+            <section id="mcp-server" class="ag-card" aria-labelledby="ag-mcp-title">
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-mcp-title"><Fragment set:html={sectionIcon("mcp-server")} />MCP server</h2>
+                <div class="ag-card-body">
                 <p class="ag-lead">
-                    The Claude Code plugin queries the live directory API to find newly added and matching AI tools.
+                    The <code>ai-tool-radar</code> server runs locally and reads the live API. Add it to your MCP client:
                 </p>
 
-                <div class="ag-cmd-wrap">
-                    <pre class="ag-cmd"><code id="ag-code-plugin">{PLUGIN_INSTALL}</code></pre>
-                    <button
-                        type="button"
-                        class="ag-copy"
-                        data-copy-target="ag-code-plugin"
-                        aria-label="Copy Claude Code plugin install commands"
-                    >
-                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
-                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                        </svg>
-                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </button>
-                </div>
+                <CopyBlock id="ag-code-mcp" code={mcpServersJson} label="MCP server configuration" />
+
+                <p class="ag-lead">
+                    For per-client setup, refer to{" "}
+                    <a class="ag-link" href="#connect">Connect your agent</a>.
+                </p>
 
                 <div class="ag-table-wrap">
                     <table class="ag-table">
                         <thead>
                             <tr>
-                                <th scope="col">Command / skill</th>
-                                <th scope="col">Behavior</th>
+                                <th scope="col">Tool</th>
+                                <th scope="col">Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {MCP_TOOLS.map((t) => (
+                                <tr>
+                                    <td class="ag-mono"><code>{t.name}<span class="ag-mono-muted">({t.args === "None" ? "" : t.args})</span></code></td>
+                                    <td>{t.description}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+                </div>
+            </section>
+
+            <section id="claude-plugin" class="ag-card" aria-labelledby="ag-plugin-title">
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-plugin-title"><Fragment set:html={sectionIcon("claude-plugin")} />Claude Code plugin</h2>
+                <div class="ag-card-body">
+                <p class="ag-lead">Run these commands in Claude Code:</p>
+
+                <CopyBlock id="ag-code-plugin" code={PLUGIN_COMMANDS_BLOCK} label="Claude Code plugin install commands" />
+
+                <div class="ag-table-wrap">
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Command or skill</th>
+                                <th scope="col">Description</th>
                             </tr>
                         </thead>
                         <tbody>
                             {PLUGIN_COMMANDS.map((c) => (
                                 <tr>
-                                    <td class="ag-mono">{c.name}</td>
+                                    <td class="ag-mono"><code>{c.name}</code></td>
                                     <td>{c.description}</td>
                                 </tr>
                             ))}
                         </tbody>
                     </table>
                 </div>
+                </div>
             </section>
 
             <section id="api" class="ag-card" aria-labelledby="ag-api-title">
-                <div class="ag-card-head">
-                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-api-title">Read-only JSON API</h2>
-                </div>
-                <p class="ag-lead">
-                    The public, read-only JSON API serves the AI tools directory. You do not need an API key or an account.
-                </p>
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-api-title"><Fragment set:html={sectionIcon("api")} />JSON API</h2>
+                <div class="ag-card-body">
+                <p class="ag-lead">The API is read-only and needs no key. Request the first page of tools:</p>
 
-                <div class="ag-cmd-wrap">
-                    <pre class="ag-cmd"><code id="ag-code-api">{API_BASE}</code></pre>
-                    <button
-                        type="button"
-                        class="ag-copy"
-                        data-copy-target="ag-code-api"
-                        aria-label="Copy API base URL"
-                    >
-                        <svg class="ag-icon icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
-                            <path d="M5 15V5a2 2 0 0 1 2-2h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                        </svg>
-                        <svg class="ag-icon icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                    </button>
-                </div>
+                <CopyBlock id="ag-code-api" code={API_CURL} label="API example request" />
 
                 <div class="ag-table-wrap">
                     <table class="ag-table">
@@ -267,7 +311,8 @@ const sections = [
                             {API_ENDPOINTS.map((ep) => (
                                 <tr>
                                     <td class="ag-mono">
-                                        {ep.href ? <a class="ag-link" href={ep.href}>{ep.path}</a> : ep.path}
+                                        <span class="ag-mono-muted">GET </span>
+                                        {ep.href ? <a class="ag-link" href={ep.href}>{ep.path}</a> : <code>{ep.path}</code>}
                                     </td>
                                     <td>{ep.description}</td>
                                 </tr>
@@ -275,16 +320,19 @@ const sections = [
                         </tbody>
                     </table>
                 </div>
+
+                {sample && (
+                    <details class="ag-details ag-faq">
+                        <summary><span>Sample response for <code>{sample.path}</code></span><Fragment set:html={agIcon("chevron-down", "ag-chevron")} /></summary>
+                        <CopyBlock id="ag-code-sample" code={sample.body} label="sample API response" />
+                    </details>
+                )}
+                </div>
             </section>
 
             <section id="discovery" class="ag-card" aria-labelledby="ag-discovery-title">
-                <div class="ag-card-head">
-                    <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id="ag-discovery-title">Discovery, feeds &amp; policy</h2>
-                </div>
-                <p class="ag-lead">
-                    The homepage lists the following machine-readable entry points in RFC 8288 <code>Link</code> response headers:
-                </p>
-
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-discovery-title"><Fragment set:html={sectionIcon("discovery")} />Discovery files</h2>
+                <div class="ag-card-body">
                 <div class="ag-table-wrap">
                     <table class="ag-table">
                         <thead>
@@ -299,11 +347,26 @@ const sections = [
                                     <td class="ag-mono">
                                         <a class="ag-link" href={r.href}>{r.standard}</a>
                                     </td>
-                                    <td>{r.description}</td>
+                                    <td><Inline text={r.description} /></td>
                                 </tr>
                             ))}
                         </tbody>
                     </table>
+                </div>
+                </div>
+            </section>
+
+            <section id="data" class="ag-card" aria-labelledby="ag-data-title">
+                <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="ag-data-title"><Fragment set:html={sectionIcon("data")} />Security and data use</h2>
+                <div class="ag-card-body">
+                <div class="ag-faq">
+                    {DATA_NOTES.map((n) => (
+                        <details class="ag-details">
+                            <summary><span>{n.title}</span><Fragment set:html={agIcon("chevron-down", "ag-chevron")} /></summary>
+                            <p class="ag-lead"><Inline text={n.body} /></p>
+                        </details>
+                    ))}
+                </div>
                 </div>
             </section>
             </div>
