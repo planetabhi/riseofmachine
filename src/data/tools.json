@@ -5848,6 +5848,14 @@
           "slug": "imggen-ai"
         },
         {
+          "title": "Insect Guide: Offline ID",
+          "body": "Suggests insect IDs from photos.",
+          "tag": "Paid",
+          "url": "https://yunfanlabs.com/insect-guide?ref=riseofmachine.com",
+          "date-added": "2026-12-25",
+          "slug": "insect-guide-offline-id"
+        },
+        {
           "title": "Interior Design Planner",
           "body": "Generates interior redesigns from room photos.",
           "tag": "Free",
