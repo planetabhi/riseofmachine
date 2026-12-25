@@ -366,8 +366,7 @@
 }
 .t-learn-arm {
   transform-box: view-box;
-  transform-origin: 10px 8px;
-  vector-effect: non-scaling-stroke;
+  transform-origin: 32px 24px;
   transition: transform var(--learn-out) var(--learn-ease);
 }
 .t-learn:hover .t-learn-chevron { transform: translateX(var(--learn-shift)); transition-duration: var(--learn-in); }

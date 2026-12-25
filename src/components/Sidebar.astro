@@ -42,6 +42,11 @@ const isTools = !isMcp && !isSkills;
 // section, so exclude '/'. A script keeps this in sync after nav (sidebar persists).
 const listingPaths = new Set(cats.map(([c]) => `${basePath}/${c}`));
 const showLatest = listingPaths.has(current);
+
+// rom-icons "Chevron - Right", split into two arms for the t-learn hover spread.
+const chevron = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path class="t-learn-arm t-learn-arm-top" d="M16 8L32 24" /><path class="t-learn-arm t-learn-arm-bot" d="M32 24L16 40" /></svg></span>`;
+// rom-icons "Arrow - Up Right" for external links.
+const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M10 38L38 10M38 38V10H10" /></svg></span>`;
 ---
 
 <aside id="app-sidebar" class="app-sidebar" aria-label="Primary" transition:persist={persistKey}>
@@ -55,18 +60,20 @@ const showLatest = listingPaths.has(current);
 
         <nav class="sidebar-nav" aria-label="Categories">
             <span class="sidebar-nav-pill" aria-hidden="true"></span>
-            <a href={homeHref} data-astro-prefetch class:list={['sidebar-item', { 'is-active': current === normalize(homeHref) }]}>
+            <a href={homeHref} data-astro-prefetch class:list={['sidebar-item', 't-learn', { 'is-active': current === normalize(homeHref) }]}>
                 <Fragment set:html={icon('house')} />
                 <span class="sidebar-item-label">{homeLabel}</span>
+                <Fragment set:html={chevron} />
             </a>
             {!isMcp && !isSkills && (
                 <a
                     href="/agents"
                     data-astro-prefetch
-                    class:list={['sidebar-item', { 'is-active': current === '/agents' }]}
+                    class:list={['sidebar-item', 't-learn', { 'is-active': current === '/agents' }]}
                 >
-                    <Fragment set:html={icon('chip')} />
+                    <Fragment set:html={icon('plug')} />
                     <span class="sidebar-item-label">For agents</span>
+                    <Fragment set:html={chevron} />
                 </a>
             )}
             <hr class="sidebar-divider" />
@@ -99,10 +106,11 @@ const showLatest = listingPaths.has(current);
                 <a
                     href="/insights"
                     data-astro-prefetch
-                    class:list={['sidebar-item', { 'is-active': current === '/insights' }]}
+                    class:list={['sidebar-item', 't-learn', { 'is-active': current === '/insights' }]}
                 >
                     <Fragment set:html={icon('pie-chart')} />
                     <span class="sidebar-item-label">Insights</span>
+                    <Fragment set:html={chevron} />
                 </a>
             )}
             <a
@@ -127,12 +135,7 @@ const showLatest = listingPaths.has(current);
                     >
                         <Fragment set:html={icon('compose')} />
                         <span class="sidebar-item-label">Suggest a tool</span>
-                        <span class="t-learn-chevron" aria-hidden="true">
-                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-                                <path class="t-learn-arm t-learn-arm-top" d="M6 4L10 8" />
-                                <path class="t-learn-arm t-learn-arm-bot" d="M10 8L6 12" />
-                            </svg>
-                        </span>
+                        <Fragment set:html={externalArrow} />
                     </a>
                 </>
             )}

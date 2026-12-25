@@ -203,6 +203,19 @@
     height: 1.125em;
 }
 
+.sidebar-item-chevron {
+    flex-shrink: 0;
+    width: 0.75rem;
+    height: 0.75rem;
+    color: var(--content-secondary-alt);
+}
+
+.sidebar-item:hover .sidebar-item-chevron,
+.sidebar-item:focus-visible .sidebar-item-chevron,
+.sidebar-item.is-active .sidebar-item-chevron {
+    color: inherit;
+}
+
 .sidebar-item-label {
     flex: 1;
     min-width: 0;
