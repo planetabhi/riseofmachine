@@ -1,6 +1,6 @@
 {
-  "title": "Hopscotch",
-  "description": "OpenAI-compatible router for 500+ LLMs.",
+  "title": "Hopscotch Labs | The tools that put AI agents to work",
+  "description": "Hopscotch Labs makes the Hopscotch LLM router: 500+ models through one API at list price. The Hopscotch ADK and Hoppy, AI workers for your team, are coming soon.",
   "category": "llm",
   "url": "https://hopscotchlabs.ai/?ref=riseofmachine.com",
   "tag": "Paid",
@@ -15,5 +15,9 @@
     "openrouter",
     "coderplan",
     "teapot-router"
-  ]
+  ],
+  "links": {
+    "privacy": "https://hopscotchlabs.ai/privacy",
+    "terms": "https://hopscotchlabs.ai/terms"
+  }
 }

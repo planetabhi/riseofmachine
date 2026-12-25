@@ -1,6 +1,6 @@
 {
-  "title": "ReplyPick",
-  "description": "Generates three editable text message replies.",
+  "title": "Free Text Reply Generator | 3 Replies, No Signup | ReplyPick",
+  "description": "Paste a text and get three replies you can edit and copy. Choose how to answer an awkward message, accept an invite or politely say no. No signup needed.",
   "category": "productivity",
   "url": "https://replypick.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "tivrin",
     "novastart",
     "neverapply"
-  ]
+  ],
+  "links": {
+    "pricing": "https://replypick.com/pricing",
+    "privacy": "https://replypick.com/privacy",
+    "terms": "https://replypick.com/terms"
+  }
 }

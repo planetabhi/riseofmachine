@@ -7,6 +7,7 @@ import ContentTopbar from "../components/ContentTopbar.astro";
 import Hero from "../components/Hero.astro";
 import DetailPanel from "../components/DetailPanel.astro";
 import BookmarkSync from "../components/BookmarkSync.astro";
+import toolCategoryIndex from "../data/category-index.json";
 import '@new-ui/foundations/css';
 import '@new-ui/themes/css';
 import "../styles/transitions.css";
@@ -95,6 +96,9 @@ const path = Astro.url.pathname;
 const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
     ? undefined
     : new URL(path.endsWith("/") ? path : `${path}/`, "https://riseofmachine.com").href);
+
+const categorySlug = path.replace(/^\/|\/$/g, "");
+const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(toolCategoryIndex, categorySlug);
 ---
 
 <!doctype html>
@@ -188,15 +192,29 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
         <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
         <div class="app-shell">
             <div class="app-content">
-                <button
-                    type="button"
-                    class="theme-toggle"
-                    id="theme-toggle"
-                    aria-label="Change theme"
-                >
-                    <span class="theme-emoji" aria-hidden="true"></span>
-                    <span class="theme-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" aria-hidden="true">Change theme</span>
-                </button>
+                <div class="ghost-actions">
+                    {showNewToggle && (
+                        <button
+                            type="button"
+                            class="ghost-btn"
+                            id="new-filter-toggle"
+                            aria-label="Show new tools"
+                            aria-pressed="false"
+                        >
+                            <span class="ghost-emoji" aria-hidden="true">✨</span>
+                            <span class="ghost-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" aria-hidden="true">Show latest</span>
+                        </button>
+                    )}
+                    <button
+                        type="button"
+                        class="ghost-btn theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Change theme"
+                    >
+                        <span class="ghost-emoji theme-emoji" aria-hidden="true"></span>
+                        <span class="ghost-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" aria-hidden="true">Change theme</span>
+                    </button>
+                </div>
                 <ContentTopbar
                     title={title}
                     showSearch={showSearch}
@@ -518,11 +536,17 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
         outline-offset: 2px;
     }
 
-    .theme-toggle {
+    .ghost-actions {
         position: absolute;
         top: var(--spacing-05);
         right: var(--spacing-05);
         z-index: 10;
+        display: flex;
+        gap: var(--spacing-02);
+    }
+
+    .ghost-btn {
+        position: relative;
         width: 1.75rem;
         height: 1.75rem;
         border: .5px solid var(--border-muted);
@@ -536,11 +560,16 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
         border-radius: var(--spacing-03);
     }
 
-    .theme-toggle:hover {
+    .ghost-btn:hover {
         background-color: var(--background-hover);
     }
 
-    .theme-toggle .theme-emoji {
+    .ghost-btn[aria-pressed="true"] {
+        border-color: var(--accent);
+        background-color: var(--background-selected);
+    }
+
+    .ghost-btn .ghost-emoji {
         font-size: 1.25rem;
         line-height: 1;
         display: inline-block;
@@ -572,13 +601,13 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
         .theme-toggle .theme-emoji.is-swapping { animation: none; }
     }
 
-    .theme-toggle:focus {
+    .ghost-btn:focus {
         outline: 1px solid var(--button-primary);
         outline-offset: 2px;
     }
 
     /* Mirrors .ins-tooltip from the Insights charts. */
-    .theme-tip {
+    .ghost-tip {
         position: absolute;
         top: calc(100% + var(--spacing-02));
         right: 0;
@@ -593,24 +622,24 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
     }
 
     @media (hover: hover) {
-        .theme-toggle:hover .theme-tip {
+        .ghost-btn:hover .ghost-tip {
             opacity: 1;
             visibility: visible;
         }
     }
 
-    .theme-toggle:focus-visible .theme-tip {
+    .ghost-btn:focus-visible .ghost-tip {
         opacity: 1;
         visibility: visible;
     }
 
-    .theme-toggle.tip-dismissed .theme-tip {
+    .ghost-btn.tip-dismissed .ghost-tip {
         opacity: 0;
         visibility: hidden;
     }
 
     @media (prefers-reduced-motion: reduce) {
-        .theme-tip { transition: none; }
+        .ghost-tip { transition: none; }
     }
 
     .favorites-link {
@@ -910,21 +939,28 @@ const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
                         emoji.classList.add('is-swapping');
                     }
                 });
-                // Escape dismisses the tooltip (WCAG 1.4.13) until pointer or focus leaves.
-                if (!document._hasThemeTipListener) {
-                    document.addEventListener('keydown', (e) => {
-                        const btn = document.getElementById('theme-toggle');
-                        if (e.key === 'Escape' && btn && (btn.matches(':hover') || btn === document.activeElement)) {
+                themeToggle._hasThemeListener = true;
+            }
+
+            // Escape dismisses ghost-button tooltips (WCAG 1.4.13) until pointer or focus leaves.
+            if (!document._hasGhostTipListener) {
+                document.addEventListener('keydown', (e) => {
+                    if (e.key !== 'Escape') return;
+                    document.querySelectorAll('.ghost-btn').forEach((btn) => {
+                        if (btn.matches(':hover') || btn === document.activeElement) {
                             btn.classList.add('tip-dismissed');
                         }
                     });
-                    document._hasThemeTipListener = true;
-                }
-                const resetTip = () => themeToggle.classList.remove('tip-dismissed');
-                themeToggle.addEventListener('mouseleave', resetTip);
-                themeToggle.addEventListener('blur', resetTip);
-                themeToggle._hasThemeListener = true;
+                });
+                document._hasGhostTipListener = true;
             }
+            document.querySelectorAll('.ghost-btn').forEach((btn) => {
+                if (btn._hasTipReset) return;
+                const resetTip = () => btn.classList.remove('tip-dismissed');
+                btn.addEventListener('mouseleave', resetTip);
+                btn.addEventListener('blur', resetTip);
+                btn._hasTipReset = true;
+            });
         };
 
         // Mobile sidebar drawer

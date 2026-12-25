@@ -98,12 +98,6 @@
     "description": "Transform any face photo into professional 3D models in minutes with our AI-powered face to 3D converter. World's most advanced face to 3D model generator. Try free!",
     "ogImage": "https://faceto3d.com/logo.png"
   },
-  "fast-image-ai": {
-    "slug": "fast-image-ai",
-    "title": "No-Style Generator - Fast Image AI",
-    "description": "Generate AI images using Fast Image AI No-Style Mode, creating high-quality, original visuals directly from text prompts without any artistic style modifications.",
-    "ogImage": "https://fastimage.ai/images/library/library-type-13.webp"
-  },
   "fastimage": {
     "slug": "fastimage",
     "title": "Fast Image AI - Free Online Convert Image to Any Style",
@@ -600,11 +594,6 @@
     "slug": "notevocal",
     "title": "NoteVocal",
     "description": "From thoughts to text, instantly."
-  },
-  "eleven-ai": {
-    "slug": "eleven-ai",
-    "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
-    "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 5,000+ voices in 70+ languages with secure APIs and SDKs."
   },
   "fullcastbook": {
     "slug": "fullcastbook",
@@ -6114,5 +6103,59 @@
     "title": "Developer Data MCP Server and API for AI Agents | Firecrawl",
     "description": "Developer data MCP server and developer data API for AI agents, with GitHub, OSV.dev and NVD. Use it in Claude, ChatGPT or Cursor.",
     "ogImage": "https://www.firecrawl.dev/images/alexandria/alexandria-og.webp"
+  },
+  "gpt-image-2-2": {
+    "slug": "gpt-image-2-2",
+    "title": "GPT Image 2: Free AI Image Generator & Photo Editor Online",
+    "description": "Create, edit & enhance images with GPT Image 2. Text-to-image in 4K, accurate text rendering & cinematic quality. No skills needed. Try free today.",
+    "ogImage": "https://gpt-image2.net/examples/showcase/01.jpeg"
+  },
+  "fruit-ai-relay": {
+    "slug": "fruit-ai-relay",
+    "title": "Fruit AI 中转站 · 模型价格与费用对比",
+    "description": "对比 Claude、GPT、Gemini 和 DeepSeek 的参考价与Fruit API 价格，按自己的用量估算节省金额。新注册不赠送额度。",
+    "ogImage": "https://www.cscxigua.com/assets/og-card.jpg"
+  },
+  "shapepeek": {
+    "slug": "shapepeek",
+    "title": "Free 3D & 2D Body Visualizer & Simulator | ShapePeek",
+    "description": "Preview adult body proportions by height, weight, waist, hips, and chest in 2D and interactive 3D. Free browser body simulator, US & metric units, no signup.",
+    "ogImage": "https://shapepeek.com/opengraph-image?bc199780a10a636b"
+  },
+  "hopscotch": {
+    "slug": "hopscotch",
+    "title": "Hopscotch Labs | The tools that put AI agents to work",
+    "description": "Hopscotch Labs makes the Hopscotch LLM router: 500+ models through one API at list price. The Hopscotch ADK and Hoppy, AI workers for your team, are coming soon.",
+    "ogImage": "https://hopscotchlabs.ai/brand/og-2026-10.png"
+  },
+  "personalized-song": {
+    "slug": "personalized-song",
+    "title": "Personalized Song They'll Never Forget, Created in Minutes",
+    "description": "Turn your story into a personalized song for someone you love. Read the lyrics first, hear a free preview, and pay only for a song you want to keep.",
+    "ogImage": "https://img.personalizedsong.ai/s_2b2m6m1q290933/share.06b349814c.png"
+  },
+  "lodol": {
+    "slug": "lodol",
+    "title": "Lodol | Workflow automation you ask for in Slack or ChatGPT",
+    "description": "Lodol is workflow automation you ask for in Slack, Teams, Discord, Claude or ChatGPT. It builds the workflow and the website your team needs, then does the job every time.",
+    "ogImage": "https://www.lodol.com/og-image.png?v=6"
+  },
+  "image-editor-ai": {
+    "slug": "image-editor-ai",
+    "title": "Free AI Image Editor – Edit Images with a Text Prompt",
+    "description": "Upload an image to the AI image editor and describe your changes in plain language. Remove unwanted objects, replace backgrounds, or adjust colors.",
+    "ogImage": "https://imageeditor-ai.com/icon.png"
+  },
+  "replypick": {
+    "slug": "replypick",
+    "title": "Free Text Reply Generator | 3 Replies, No Signup | ReplyPick",
+    "description": "Paste a text and get three replies you can edit and copy. Choose how to answer an awkward message, accept an invite or politely say no. No signup needed.",
+    "ogImage": "https://replypick.com/opengraph-image?3a192ae79e3c04c2"
+  },
+  "seoaeogeo": {
+    "slug": "seoaeogeo",
+    "title": "See Your Site Like AI Sees It | SEO·AEO·GEO Audit",
+    "description": "Check whether ChatGPT, Google AI Overviews, Perplexity and Claude can read and cite your site, what each crawler encounters, and the technical fixes required.",
+    "ogImage": "https://seoaeogeo.app/opengraph-image"
   }
 }

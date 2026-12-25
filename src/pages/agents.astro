@@ -289,7 +289,6 @@ const sections = [
                     <table class="ag-table">
                         <thead>
                             <tr>
-                                <th scope="col">Path</th>
                                 <th scope="col">Standard</th>
                                 <th scope="col">Description</th>
                             </tr>
@@ -298,9 +297,8 @@ const sections = [
                             {DISCOVERY_RESOURCES.map((r) => (
                                 <tr>
                                     <td class="ag-mono">
-                                        <a class="ag-link" href={r.href}>{r.path}</a>
+                                        <a class="ag-link" href={r.href}>{r.standard}</a>
                                     </td>
-                                    <td class="ag-meta">{r.standard}</td>
                                     <td>{r.description}</td>
                                 </tr>
                             ))}

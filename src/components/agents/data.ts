@@ -27,7 +27,6 @@ export interface ClientConfig {
 }
 
 export interface DiscoveryRow {
-    path: string;
     href: string;
     standard: string;
     description: string;
@@ -105,62 +104,54 @@ export const PLUGIN_COMMANDS: NamedRow[] = [
 export const API_ENDPOINTS: EndpointRow[] = [
     { path: '/index.json', href: '/api/v1/index.json', description: 'Version, newest tool date, and links to main endpoints.' },
     { path: '/tools.json', href: '/api/v1/tools.json', description: 'First page of tools, newest first, with 24 tools per page.' },
-    { path: '/tools/page/{n}.json', description: 'Later pages of tools.' },
     { path: '/tools-all.json', href: '/api/v1/tools-all.json', description: 'Full catalog in one request.' },
-    { path: '/tools/{slug}.json', description: 'One tool with its full description and related tools.' },
-    { path: '/tools/category/{id}.json', description: 'First page of tools in a category.' },
-    { path: '/tools/category/{id}/page/{n}.json', description: 'Later pages of tools in a category.' },
     { path: '/categories.json', href: '/api/v1/categories.json', description: 'Every category with its ID, title, and count.' },
     { path: '/search-index.json', href: '/api/v1/search-index.json', description: 'Compact records for search.' },
     { path: '/openapi.json', href: '/api/v1/openapi.json', description: 'OpenAPI 3.1 specification in JSON format.' },
     { path: '/openapi.yaml', href: '/api/v1/openapi.yaml', description: 'OpenAPI 3.1 specification in YAML format.' },
+    { path: '/tools/page/{n}.json', description: 'Later pages of tools.' },
+    { path: '/tools/{slug}.json', description: 'One tool with its full description and related tools.' },
+    { path: '/tools/category/{id}.json', description: 'First page of tools in a category.' },
+    { path: '/tools/category/{id}/page/{n}.json', description: 'Later pages of tools in a category.' },
 ];
 
 export const DISCOVERY_RESOURCES: DiscoveryRow[] = [
     {
-        path: '/llms.txt',
         href: '/llms.txt',
         standard: 'llms.txt',
         description: 'Compact, token-efficient site overview across tools, MCP servers, skills, and API.',
     },
     {
-        path: '/.well-known/api-catalog',
         href: '/.well-known/api-catalog',
         standard: 'RFC 9727',
         description: 'Linkset listing every vertical, category anchor, and OpenAPI spec.',
     },
     {
-        path: '/.well-known/mcp/server-card.json',
         href: '/.well-known/mcp/server-card.json',
         standard: 'SEP-1649',
         description: 'MCP Server Card describing site resources and capabilities.',
     },
     {
-        path: '/.well-known/agent-skills/index.json',
         href: '/.well-known/agent-skills/index.json',
         standard: 'agentskills.io',
         description: 'Agent Skills discovery index, version 0.2.0, with SHA-256 digests.',
     },
     {
-        path: '/robots.txt',
         href: '/robots.txt',
         standard: 'Content Signals',
         description: 'Crawl policy that allows search, AI input, and AI training.',
     },
     {
-        path: '/rss.xml',
         href: '/rss.xml',
         standard: 'RSS 2.0',
         description: 'Latest 50 AI tools added to the directory.',
     },
     {
-        path: '/sitemap-index.xml',
         href: '/sitemap-index.xml',
         standard: 'Sitemap',
         description: 'XML sitemap index for every page, including tool detail pages.',
     },
     {
-        path: '/insights.json',
         href: '/insights.json',
         standard: 'JSON',
         description: 'Snapshot dataset backing the /insights charts.',

@@ -1,6 +1,6 @@
 {
-  "title": "Lodol",
-  "description": "Builds and runs workflows from chat.",
+  "title": "Lodol | Workflow automation you ask for in Slack or ChatGPT",
+  "description": "Lodol is workflow automation you ask for in Slack, Teams, Discord, Claude or ChatGPT. It builds the workflow and the website your team needs, then does the job every time.",
   "category": "nocode",
   "url": "https://www.lodol.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,12 @@
     "unideck-beta",
     "easysite",
     "akkio"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/lodol",
+    "pricing": "https://www.lodol.com/pricing",
+    "privacy": "https://www.lodol.com/privacy",
+    "terms": "https://www.lodol.com/terms",
+    "x": "https://x.com/LodolHQ"
+  }
 }

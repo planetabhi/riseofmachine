@@ -235,15 +235,6 @@
     font-variant-numeric: tabular-nums;
 }
 
-.sidebar-toggle-item[aria-pressed='true'] {
-    color: var(--accent);
-}
-
-.sidebar-toggle-item[aria-pressed='true'] .sidebar-item-label::after {
-    content: ' ✨';
-    color: var(--accent);
-}
-
 .sidebar-legal {
     margin-block: var(--spacing-06);
     padding: 0 var(--spacing-03);

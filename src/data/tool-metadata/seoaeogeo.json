@@ -1,6 +1,6 @@
 {
-  "title": "SEO·AEO·GEO",
-  "description": "Audits sites for AI search visibility.",
+  "title": "See Your Site Like AI Sees It | SEO·AEO·GEO Audit",
+  "description": "Check whether ChatGPT, Google AI Overviews, Perplexity and Claude can read and cite your site, what each crawler encounters, and the technical fixes required.",
   "category": "seo",
   "url": "https://seoaeogeo.app/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "writetext-shopify",
     "seonix",
     "aeonut"
-  ]
+  ],
+  "links": {
+    "pricing": "https://seoaeogeo.app/pricing",
+    "privacy": "https://seoaeogeo.app/privacy",
+    "terms": "https://seoaeogeo.app/terms"
+  }
 }

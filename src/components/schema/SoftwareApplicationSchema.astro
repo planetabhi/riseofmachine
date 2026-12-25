@@ -91,24 +91,33 @@ const getCategoryMapping = (toolCategory?: string): string => {
     return categoryMap[toolCategory.toLowerCase()] || "BusinessApplication";
 };
 
-// Parse pricing from tag
-const getPricing = (tag?: string) => {
-    if (!tag) return { price: "0", priceCurrency: "USD" };
+// Only describe a price the tag actually states; unknown pricing omits `offers` entirely.
+const FREE_TAGS = new Set(["free", "freemium", "open-source"]);
+// ¥ is ambiguous (JPY/CNY), so it is left out.
+const CURRENCIES: Record<string, string> = { "$": "USD", "€": "EUR", "£": "GBP" };
 
-    if (tag === "Free" || tag === "Freemium") {
-        return { price: "0", priceCurrency: "USD" };
+const getOffers = (tag?: string) => {
+    if (!tag) return undefined;
+
+    const primary = (tag.split(",")[0] ?? "").trim().toLowerCase();
+    if (FREE_TAGS.has(primary)) {
+        return { "@type": "Offer", price: "0", priceCurrency: "USD" };
     }
 
-    // Extract price from tags like "From $9/mo" or "$12/mo"
-    const priceMatch = tag.match(/\$(\d+\.?\d*)/);
-    if (priceMatch) {
-        return { price: priceMatch[1], priceCurrency: "USD" };
-    }
+    // e.g. "From $9/mo", "$12/mo", "From €97/mo"
+    const match = tag.match(/([$€£])\s?(\d+(?:\.\d+)?)/);
+    const symbol = match?.[1];
+    const amount = match?.[2];
+    if (!symbol || !amount) return undefined;
+    const priceCurrency = CURRENCIES[symbol];
 
-    return { price: "0", priceCurrency: "USD" };
+    if (/\bfrom\b/i.test(tag)) {
+        return { "@type": "AggregateOffer", lowPrice: amount, priceCurrency };
+    }
+    return { "@type": "Offer", price: amount, priceCurrency };
 };
 
-const pricing = getPricing(tag);
+const offers = getOffers(tag);
 const applicationCategory = getCategoryMapping(category);
 
 const schema: any = {
@@ -119,12 +128,11 @@ const schema: any = {
     description: description,
     applicationCategory: applicationCategory,
     operatingSystem: "Web",
-    offers: {
-        "@type": "Offer",
-        price: pricing.price,
-        priceCurrency: pricing.priceCurrency,
-    },
 };
+
+if (offers) {
+    schema.offers = offers;
+}
 
 // Add datePublished if available
 if (dateAdded) {
