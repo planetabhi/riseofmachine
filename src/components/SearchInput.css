@@ -2,6 +2,36 @@
     margin-top: var(--spacing-06);
 }
 
+.search-row {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-03);
+}
+
+.search-agent {
+    flex-shrink: 0;
+    color: var(--content-secondary);
+}
+
+.search-agent:hover {
+    color: var(--content-primary);
+}
+
+.search-agent .icon-wand {
+    width: 16px;
+    height: 16px;
+}
+
+.search-agent .icon-check,
+.search-agent.is-copied .icon-wand {
+    display: none;
+}
+
+.search-agent.is-copied .icon-check {
+    display: block;
+    color: var(--accent);
+}
+
 .search-input-wrapper {
     position: relative;
     display: flex;
