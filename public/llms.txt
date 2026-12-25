@@ -73,6 +73,8 @@ Agent skills for coding agents from skills.sh, grouped by topic.
 Read-only JSON API, MCP server, Claude Code plugin, and agent skills for Rise of Machine.
 
 - [Agentic tooling reference](https://riseofmachine.com/agents)
+- [Agentic tooling reference (Markdown)](https://riseofmachine.com/agents.md)
+- [Agent entry point (SKILL.md)](https://riseofmachine.com/SKILL.md)
 - [API root](https://riseofmachine.com/api/v1/index.json)
 - [All tools (bulk)](https://riseofmachine.com/api/v1/tools-all.json)
 - [Tools (paginated)](https://riseofmachine.com/api/v1/tools.json)
