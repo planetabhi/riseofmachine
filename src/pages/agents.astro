@@ -378,5 +378,7 @@ const sections = [
 
 <script>
     import { initAgents } from "../components/agents/main.ts";
+    // On a client-side navigation this module can load after astro:page-load has fired; initAgents is idempotent.
+    initAgents();
     document.addEventListener("astro:page-load", initAgents);
 </script>

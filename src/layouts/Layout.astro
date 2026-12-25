@@ -127,6 +127,8 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
             title="Rise of Machine — Latest AI Tools"
             href="/rss.xml"
         />
+        <!-- Static site on Cloudflare Pages; the host's status page is the real uptime source. -->
+        <link rel="status" href="https://www.cloudflarestatus.com" />
         <meta name="generator" content={Astro.generator} />
         <title>{documentTitle}</title>
         <meta name="author" content="@planetabhi" />

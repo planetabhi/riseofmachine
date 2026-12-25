@@ -1,1 +1,6 @@
 /api/v1    /api/v1/index.json    200
+/openapi.json    /api/v1/openapi.json    200
+/openapi.yaml    /api/v1/openapi.yaml    200
+/.well-known/openapi.json    /api/v1/openapi.json    200
+/api/openapi.json    /api/v1/openapi.json    200
+/swagger.json    /api/v1/openapi.json    200
