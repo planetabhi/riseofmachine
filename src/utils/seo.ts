@@ -27,6 +27,15 @@ export function categorySeo(slug: string, categoryTitle: string): CategorySeo {
 // Tool pages drop the site suffix, so the whole title gets the ~60 chars search results show.
 export const MAX_TOOL_PAGE_TITLE = 60;
 
+// Build month, so titles stay current as long as the site redeploys at least monthly.
+const BUILD_MONTH = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date());
+
+// "Best AI Art Generators in December 2026"; drops the site suffix when both would overflow the result snippet.
+export function datedPageTitle(title: string): { pageTitle: string; pageTitleSuffix: boolean } {
+    const pageTitle = `${title} in ${BUILD_MONTH}`;
+    return { pageTitle, pageTitleSuffix: pageTitle.length <= MAX_PAGE_TITLE };
+}
+
 // "{Name}: {body}" when it fits, else just the name.
 export function toolPageTitle(name: string, body?: string): string {
     const summary = (body ?? '').replace(/[.\s]+$/, '').trim();

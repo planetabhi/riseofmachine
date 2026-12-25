@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { datedPageTitle } from '../../utils/seo';
 import SkillsGrid from '../../components/SkillsGrid.astro';
 import SkillsEnhancer from '../../components/SkillsEnhancer.astro';
 import SkillsDetailPanel from '../../components/SkillsDetailPanel.astro';
@@ -40,7 +41,7 @@ const breadcrumbs = [
     site={`Rise of Machine - ${categoryTitle}`}
     title={`${categoryTitle} skills`}
     tagline=""
-    pageTitle={`${categoryTitle} Agent Skills`}
+    {...datedPageTitle(`${categoryTitle} Agent Skills`)}
     pageDescription={`${categoryTitle} agent skills for Claude Code and other coding agents, with install commands and source repos from skills.sh.`}
     canonicalUrl={`https://riseofmachine.com/skills/${category}/`}
     showSearch={true}

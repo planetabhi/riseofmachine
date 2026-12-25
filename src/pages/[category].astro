@@ -5,7 +5,7 @@ import GridEnhancer from "../components/GridEnhancer.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import data from "../data/tools.json";
-import { categorySeo } from "../utils/seo";
+import { categorySeo, datedPageTitle } from "../utils/seo";
 
 export function getStaticPaths() {
   return data.tools.map((cat: any) => ({
@@ -37,7 +37,7 @@ const breadcrumbs = [
   site={`Rise of Machine - ${category}`}
   title={seo.h1}
   tagline={seo.intro}
-  pageTitle={seoTitle}
+  {...datedPageTitle(seoTitle)}
   pageDescription={seoDescription}
   canonicalUrl={canonicalUrl}
   ogTitle={seoTitle}
