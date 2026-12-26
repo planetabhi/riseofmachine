@@ -770,6 +770,9 @@
   "illustroke": [
     "design"
   ],
+  "image-to-3d-model": [
+    "design"
+  ],
   "imagebranch": [
     "design"
   ],
@@ -935,6 +938,9 @@
   "amazon-sagemaker": [
     "developer"
   ],
+  "apidly-cloud": [
+    "developer"
+  ],
   "artigram": [
     "developer"
   ],
@@ -963,6 +969,9 @@
     "developer"
   ],
   "capmonster-cloud": [
+    "developer"
+  ],
+  "capy": [
     "developer"
   ],
   "cekura": [
@@ -2153,6 +2162,9 @@
   "imagine2": [
     "photos"
   ],
+  "imgai": [
+    "photos"
+  ],
   "imggen-ai": [
     "photos"
   ],
@@ -2910,6 +2922,9 @@
     "social"
   ],
   "ogimage": [
+    "social"
+  ],
+  "overdrive-lab-agent": [
     "social"
   ],
   "postli": [

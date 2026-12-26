@@ -11,10 +11,10 @@
     "ai3dgen",
     "tripo",
     "textomap",
+    "image-to-3d-model",
     "banana-nano",
     "nano-banana",
-    "luma-ai",
-    "napkin-ai"
+    "luma-ai"
   ],
   "links": {
     "pricing": "https://flux2ai.org/pricing",

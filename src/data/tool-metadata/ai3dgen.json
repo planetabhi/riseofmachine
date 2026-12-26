@@ -10,11 +10,11 @@
     "imgto3d",
     "tripo",
     "to3dmodel",
+    "image-to-3d-model",
     "phototostl",
     "trellis-2",
     "x-design",
-    "luma-ai",
-    "flux2ai"
+    "luma-ai"
   ],
   "links": {
     "pricing": "https://www.ai3dgen.com/pricing",

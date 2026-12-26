@@ -8,13 +8,13 @@
   "slug": "betterpic",
   "related": [
     "aragon-ai",
+    "imgai",
     "image-editor-ai",
     "flux-3",
     "freeupscaler",
     "holiday-portraits",
     "pictcraft",
-    "aichristmas",
-    "removebackgroundme"
+    "aichristmas"
   ],
   "links": {
     "pricing": "https://www.betterpic.io/pricing",

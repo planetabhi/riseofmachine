@@ -1,0 +1,19 @@
+{
+  "title": "Overdrive Lab Agent",
+  "description": "MCP connector for social post scheduling.",
+  "category": "social",
+  "url": "https://overdrivelab.com/agents?ref=riseofmachine.com",
+  "tag": "From $24.99/mo",
+  "date-added": "2026-12-25",
+  "slug": "overdrive-lab-agent",
+  "related": [
+    "influence",
+    "ocoya",
+    "postli",
+    "surudo-search",
+    "timetotok",
+    "selljam-ai",
+    "bulkpublish",
+    "repixify"
+  ]
+}
