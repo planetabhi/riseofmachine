@@ -1,0 +1,19 @@
+{
+  "title": "Apidly Cloud",
+  "description": "Managed GPU servers for AI, billed by the second.",
+  "category": "developer",
+  "url": "https://apidly.com?ref=riseofmachine.com",
+  "tag": "Pay-as-you-go",
+  "date-added": "2026-12-25",
+  "slug": "apidly-cloud",
+  "related": [
+    "stackgen",
+    "capy",
+    "capmonster-cloud",
+    "alphaosint-mcp-servers",
+    "not-human-search",
+    "firecrawl",
+    "fruit-ai-relay",
+    "beiluo-api"
+  ]
+}

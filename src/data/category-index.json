@@ -17,11 +17,11 @@
   },
   "design": {
     "title": "Design",
-    "count": 71
+    "count": 72
   },
   "developer": {
     "title": "Developer",
-    "count": 102
+    "count": 104
   },
   "education": {
     "title": "Education",
@@ -61,7 +61,7 @@
   },
   "photos": {
     "title": "Photos",
-    "count": 106
+    "count": 107
   },
   "productivity": {
     "title": "Productivity",
@@ -81,7 +81,7 @@
   },
   "social": {
     "title": "Social Media",
-    "count": 31
+    "count": 32
   },
   "video": {
     "title": "Video",

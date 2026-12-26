@@ -8,13 +8,13 @@
   "slug": "meme-generator",
   "related": [
     "repixify",
+    "overdrive-lab-agent",
     "selljam-ai",
     "datex",
     "tweenery",
     "influence",
     "wavegrain",
-    "bulkpublish",
-    "maeve-social"
+    "bulkpublish"
   ],
   "links": {
     "privacy": "https://aimemegenerator.io/privacy-policy",

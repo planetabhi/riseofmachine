@@ -13,8 +13,8 @@
     "luma-ai",
     "napkin-ai",
     "flux2ai",
-    "phototostl",
-    "to3dmodel"
+    "image-to-3d-model",
+    "phototostl"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/textomap",

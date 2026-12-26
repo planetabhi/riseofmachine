@@ -32,6 +32,14 @@
     "slug": "amazon-sagemaker"
   },
   {
+    "title": "Apidly Cloud",
+    "body": "Managed GPU servers for AI, billed by the second.",
+    "tag": "Pay-as-you-go",
+    "url": "https://apidly.com?ref=riseofmachine.com",
+    "date-added": "2026-12-25",
+    "slug": "apidly-cloud"
+  },
+  {
     "title": "ArtiGram",
     "body": "Free gallery of interactive HTML artifacts, with MCP.",
     "tag": "Free",
@@ -110,6 +118,14 @@
     "url": "https://capmonster.cloud/en/?ref=riseofmachine.com",
     "date-added": "2025-06-17",
     "slug": "capmonster-cloud"
+  },
+  {
+    "title": "Capy",
+    "body": "Orchestrates agents across cloud and machines.",
+    "tag": "Freemium",
+    "url": "https://capy.ai/?ref=riseofmachine.com",
+    "date-added": "2026-12-26",
+    "slug": "capy"
   },
   {
     "title": "Cekura",
