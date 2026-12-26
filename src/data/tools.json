@@ -5840,6 +5840,14 @@
           "slug": "imagine2"
         },
         {
+          "title": "ImgAI",
+          "body": "Create product photos from reference images.",
+          "tag": "Paid",
+          "url": "https://imgai.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-26",
+          "slug": "imgai"
+        },
+        {
           "title": "Imggen AI",
           "body": "Free online AI image generator.",
           "tag": "Free",
