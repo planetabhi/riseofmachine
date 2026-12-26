@@ -9,12 +9,12 @@
   "related": [
     "multimodal",
     "chat-agents",
-    "convozen",
     "normal",
     "nametrust",
     "lead-scorer",
     "corpusiq",
-    "naoma-ai"
+    "naoma-ai",
+    "ellie"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/useconduitai",

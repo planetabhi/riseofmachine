@@ -96,14 +96,6 @@
     "slug": "copyai"
   },
   {
-    "title": "Copymatic",
-    "body": "Generate content, copy & images.",
-    "tag": "From $19/mo",
-    "url": "https://copymatic.ai/?ref=riseofmachine.com",
-    "date-added": "2023-12-12",
-    "slug": "copymatic"
-  },
-  {
     "title": "Cowriter",
     "body": "Platform for creative writing.",
     "tag": "Free",
@@ -174,14 +166,6 @@
     "url": "https://www.fastwrite.io/en?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "fastwrite"
-  },
-  {
-    "title": "Generor",
-    "body": "Content.",
-    "tag": "Freemium",
-    "url": "https://generor.com/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "generor"
   },
   {
     "title": "Grammarly",
@@ -310,14 +294,6 @@
     "url": "https://migma.ai/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "migma"
-  },
-  {
-    "title": "News Article Gen",
-    "body": "Craft news articles with AI precision & integrity.",
-    "tag": "Free",
-    "url": "https://theresanaiforthat.com/@ellustar/ai-news-article-generator/?ref=riseofmachine.com",
-    "date-added": "2025-06-19",
-    "slug": "news-article-gen"
   },
   {
     "title": "Newsletter Name Generator",

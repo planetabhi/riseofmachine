@@ -9,11 +9,11 @@
   "related": [
     "ai-agents-live",
     "deepseekv4dev",
-    "gemini",
     "grok",
     "microsoft-copilot",
     "qwen",
     "chat100",
-    "agents-by-athena"
+    "agents-by-athena",
+    "flowpoint"
   ]
 }

@@ -12,9 +12,9 @@
     "openart",
     "prompthero",
     "prompt-library",
-    "smartgpt",
-    "promptvibe",
-    "goodprompts"
+    "goodprompts",
+    "promptbox",
+    "promptlayer"
   ],
   "links": {
     "pricing": "https://webprompts.dev/pricing",

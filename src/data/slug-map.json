@@ -2,9 +2,6 @@
   "anyimg": [
     "art"
   ],
-  "artpose": [
-    "art"
-  ],
   "astria": [
     "art"
   ],
@@ -119,9 +116,6 @@
   "image-to-image-maker": [
     "art"
   ],
-  "image-to-prompt": [
-    "art"
-  ],
   "image2ai": [
     "art"
   ],
@@ -200,9 +194,6 @@
   "nanobanana-pro": [
     "art"
   ],
-  "nanobananaimage": [
-    "art"
-  ],
   "nero-ai": [
     "art"
   ],
@@ -224,13 +215,7 @@
   "picture-generator": [
     "art"
   ],
-  "pixarai": [
-    "art"
-  ],
   "prisma": [
-    "art"
-  ],
-  "ptool": [
     "art"
   ],
   "rundiffusion": [
@@ -240,9 +225,6 @@
     "art"
   ],
   "seede-ai": [
-    "art"
-  ],
-  "skybox-ai": [
     "art"
   ],
   "sref-midjourney": [
@@ -294,9 +276,6 @@
     "audio"
   ],
   "audjust-ai": [
-    "audio"
-  ],
-  "blogaudio": [
     "audio"
   ],
   "calldock": [
@@ -533,9 +512,6 @@
   "copyai": [
     "copywriting"
   ],
-  "copymatic": [
-    "copywriting"
-  ],
   "cowriter": [
     "copywriting"
   ],
@@ -561,9 +537,6 @@
     "copywriting"
   ],
   "fastwrite": [
-    "copywriting"
-  ],
-  "generor": [
     "copywriting"
   ],
   "grammarly": [
@@ -612,9 +585,6 @@
     "copywriting"
   ],
   "migma": [
-    "copywriting"
-  ],
-  "news-article-gen": [
     "copywriting"
   ],
   "newsletter-name-generator": [
@@ -782,9 +752,6 @@
   "kaedim": [
     "design"
   ],
-  "kinetix": [
-    "design"
-  ],
   "kitchen-interior-design-ai": [
     "design"
   ],
@@ -792,9 +759,6 @@
     "design"
   ],
   "kittl": [
-    "design"
-  ],
-  "knit": [
     "design"
   ],
   "landscapioai": [
@@ -921,9 +885,6 @@
     "design"
   ],
   "yard-landscape-design": [
-    "design"
-  ],
-  "yenex": [
     "design"
   ],
   "aident-loadout": [
@@ -1229,9 +1190,6 @@
   "wiro-ai": [
     "developer"
   ],
-  "x-note-writer-api": [
-    "developer"
-  ],
   "yylo": [
     "developer"
   ],
@@ -1313,9 +1271,6 @@
   "thesify": [
     "education"
   ],
-  "thesisai": [
-    "education"
-  ],
   "toeflhub": [
     "education"
   ],
@@ -1343,16 +1298,10 @@
   "chatclient": [
     "enterprise"
   ],
-  "chatsimple": [
-    "enterprise"
-  ],
   "cody": [
     "enterprise"
   ],
   "conduit": [
-    "enterprise"
-  ],
-  "convozen": [
     "enterprise"
   ],
   "corpusiq": [
@@ -1485,9 +1434,6 @@
     "enterprise"
   ],
   "scale-ai": [
-    "enterprise"
-  ],
-  "security-questionnaire": [
     "enterprise"
   ],
   "simple-phones": [
@@ -1677,9 +1623,6 @@
     "llm"
   ],
   "flowpoint": [
-    "llm"
-  ],
-  "gemini": [
     "llm"
   ],
   "giga-ml": [
@@ -1913,9 +1856,6 @@
   "buildai": [
     "nocode"
   ],
-  "butternut": [
-    "nocode"
-  ],
   "chaindesk": [
     "nocode"
   ],
@@ -1932,9 +1872,6 @@
     "nocode"
   ],
   "grigora": [
-    "nocode"
-  ],
-  "imagica": [
     "nocode"
   ],
   "kleap": [
@@ -1959,9 +1896,6 @@
     "nocode"
   ],
   "pageree": [
-    "nocode"
-  ],
-  "ai-rapper": [
     "nocode"
   ],
   "riku": [
@@ -2555,9 +2489,6 @@
   "replypick": [
     "productivity"
   ],
-  "rewind-ai": [
-    "productivity"
-  ],
   "reztune": [
     "productivity"
   ],
@@ -2624,9 +2555,6 @@
   "walles": [
     "productivity"
   ],
-  "wave": [
-    "productivity"
-  ],
   "wudpecker": [
     "productivity"
   ],
@@ -2687,13 +2615,7 @@
   "promptlayer": [
     "prompts"
   ],
-  "promptvibe": [
-    "prompts"
-  ],
   "shottoprompt": [
-    "prompts"
-  ],
-  "smartgpt": [
     "prompts"
   ],
   "srefhunter": [
@@ -2918,9 +2840,6 @@
   "maeve-social": [
     "social"
   ],
-  "meme-generator": [
-    "social"
-  ],
   "ocoya": [
     "social"
   ],
@@ -2937,9 +2856,6 @@
     "social"
   ],
   "repixify": [
-    "social"
-  ],
-  "rizz-ai": [
     "social"
   ],
   "rizz-app-ai": [
@@ -3078,9 +2994,6 @@
     "video"
   ],
   "freebeat": [
-    "video"
-  ],
-  "funy-video-image": [
     "video"
   ],
   "gemini-omni-ai": [
@@ -3267,9 +3180,6 @@
     "video"
   ],
   "rask-ai": [
-    "video"
-  ],
-  "recapoai": [
     "video"
   ],
   "reelpeat": [
@@ -3485,9 +3395,6 @@
   "compare-heights": [
     "xtras"
   ],
-  "conference-sponsor": [
-    "xtras"
-  ],
   "deepseek-v31": [
     "xtras"
   ],
@@ -3525,9 +3432,6 @@
     "xtras"
   ],
   "ig-follower-export": [
-    "xtras"
-  ],
-  "imagebyqwen": [
     "xtras"
   ],
   "insect-guide-offline-id": [
@@ -3587,9 +3491,6 @@
   "profilespider": [
     "xtras"
   ],
-  "prompt-pro": [
-    "xtras"
-  ],
   "pxzai": [
     "xtras"
   ],
@@ -3621,9 +3522,6 @@
     "xtras"
   ],
   "speedvitals-rum": [
-    "xtras"
-  ],
-  "stamp-generator": [
     "xtras"
   ],
   "storybox": [

@@ -10,10 +10,10 @@
     "gpt-prompts",
     "webprompts-dev",
     "prompt-library",
-    "smartgpt",
     "openart",
     "prompthero",
     "img2prompt",
-    "prompt-generator"
+    "prompt-generator",
+    "shottoprompt"
   ]
 }

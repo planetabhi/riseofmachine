@@ -808,14 +808,6 @@
     "slug": "wiro-ai"
   },
   {
-    "title": "X Note Writer API",
-    "body": "API for AI to propose X Community Notes.",
-    "tag": "Free",
-    "url": "https://communitynotes.x.com/guide/en/api/overview?ref=riseofmachine.com",
-    "date-added": "2025-07-03",
-    "slug": "x-note-writer-api"
-  },
-  {
     "title": "YYLO",
     "body": "Command-line orchestrator for coding agents.",
     "tag": "Open-source",

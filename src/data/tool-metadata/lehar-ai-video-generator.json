@@ -8,13 +8,13 @@
   "slug": "lehar-ai-video-generator",
   "related": [
     "stivio",
-    "funy-video-image",
     "lyric-video-studio",
     "video-translator",
     "video-to-prompt",
     "veo-video",
     "img2video",
-    "airapvideo"
+    "airapvideo",
+    "seedance"
   ],
   "links": {
     "privacy": "https://policies.google.com/privacy"

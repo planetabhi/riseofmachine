@@ -7,14 +7,14 @@
   "date-added": "2024-09-11",
   "slug": "sref-midjourney",
   "related": [
-    "image-to-prompt",
     "gpt-image-2-2",
     "coloring-book-creator",
     "image2ai",
     "image-to-anime",
     "makeimg",
     "makify-ai",
-    "meigen-ai"
+    "meigen-ai",
+    "cpages"
   ],
   "links": {
     "privacy": "https://sref-midjourney.com/privacy",

@@ -13,14 +13,6 @@
           "slug": "anyimg"
         },
         {
-          "title": "ArtPose",
-          "body": "Pose generator for artists.",
-          "tag": "Freemium",
-          "url": "https://posegenerator.net?ref=riseofmachine.com",
-          "date-added": "2025-12-14",
-          "slug": "artpose"
-        },
-        {
           "title": "Astria",
           "body": "Create custom images.",
           "tag": "From $0.10/prompt",
@@ -325,14 +317,6 @@
           "slug": "image-to-image-maker"
         },
         {
-          "title": "Image to Prompt",
-          "body": "Generate detailed AI art prompts from images for Midjourney & SD.",
-          "tag": "Freemium",
-          "url": "https://image2prompts.com?ref=riseofmachine.com",
-          "date-added": "2025-12-21",
-          "slug": "image-to-prompt"
-        },
-        {
           "title": "image2ai",
           "body": "Generate and edit images from text.",
           "tag": "Freemium",
@@ -541,14 +525,6 @@
           "slug": "nanobanana-pro"
         },
         {
-          "title": "Nanobananaimage",
-          "body": "Powerful AI image generation tools.",
-          "tag": "Freemium",
-          "url": "https://nanobananaimage.me/?ref=riseofmachine.com",
-          "date-added": "2025-12-14",
-          "slug": "nanobananaimage"
-        },
-        {
           "title": "Nero AI",
           "body": "AI picture upscale, AI repair scratches.",
           "tag": "Freemium",
@@ -605,28 +581,12 @@
           "slug": "picture-generator"
         },
         {
-          "title": "PixarAI",
-          "body": "Disney pixar-inspired AI generator.",
-          "tag": "Freemium",
-          "url": "https://www.pixarai.com/?ref=riseofmachine.com",
-          "date-added": "2024-10-22",
-          "slug": "pixarai"
-        },
-        {
           "title": "Prisma",
           "body": "Transform photos into art with AI quickly.",
           "tag": "Freemium",
           "url": "https://prisma-ai.com/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "prisma"
-        },
-        {
-          "title": "Ptool",
-          "body": "NSFW AI image generator.",
-          "tag": "Freemium",
-          "url": "https://www.ptool.ai/?ref=riseofmachine.com",
-          "date-added": "2024-10-04",
-          "slug": "ptool"
         },
         {
           "title": "RunDiffusion",
@@ -651,14 +611,6 @@
           "url": "https://seede.ai?ref=riseofmachine.com",
           "date-added": "2025-06-14",
           "slug": "seede-ai"
-        },
-        {
-          "title": "Skybox AI",
-          "body": "Generate 360-degree panoramic images using text.",
-          "tag": "Freemium",
-          "url": "https://skybox.blockadelabs.com?ref=riseofmachine.com",
-          "date-added": "2025-06-14",
-          "slug": "skybox-ai"
         },
         {
           "title": "SREF Midjourney",
@@ -801,14 +753,6 @@
           "url": "https://audjust.ai/?ref=riseofmachine.com",
           "date-added": "2026-08-05",
           "slug": "audjust-ai"
-        },
-        {
-          "title": "BlogAudio",
-          "body": "Convert text to audio speech.",
-          "tag": "From $16/mo",
-          "url": "https://blogaudio.co/?ref=riseofmachine.com",
-          "date-added": "2023-12-11",
-          "slug": "blogaudio"
         },
         {
           "title": "Calldock",
@@ -1447,14 +1391,6 @@
           "slug": "copyai"
         },
         {
-          "title": "Copymatic",
-          "body": "Generate content, copy & images.",
-          "tag": "From $19/mo",
-          "url": "https://copymatic.ai/?ref=riseofmachine.com",
-          "date-added": "2023-12-12",
-          "slug": "copymatic"
-        },
-        {
           "title": "Cowriter",
           "body": "Platform for creative writing.",
           "tag": "Free",
@@ -1525,14 +1461,6 @@
           "url": "https://www.fastwrite.io/en?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "fastwrite"
-        },
-        {
-          "title": "Generor",
-          "body": "Content.",
-          "tag": "Freemium",
-          "url": "https://generor.com/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "generor"
         },
         {
           "title": "Grammarly",
@@ -1661,14 +1589,6 @@
           "url": "https://migma.ai/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "migma"
-        },
-        {
-          "title": "News Article Gen",
-          "body": "Craft news articles with AI precision & integrity.",
-          "tag": "Free",
-          "url": "https://theresanaiforthat.com/@ellustar/ai-news-article-generator/?ref=riseofmachine.com",
-          "date-added": "2025-06-19",
-          "slug": "news-article-gen"
         },
         {
           "title": "Newsletter Name Generator",
@@ -2117,14 +2037,6 @@
           "slug": "kaedim"
         },
         {
-          "title": "Kinetix",
-          "body": "Revolutionize 3D animation with AI for all.",
-          "tag": "Paid",
-          "url": "https://www.kinetix.tech/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "kinetix"
-        },
-        {
           "title": "Kitchen Interior Design AI",
           "body": "Remodel kitchen concepts from uploaded photos.",
           "tag": "Freemium",
@@ -2147,14 +2059,6 @@
           "url": "https://www.kittl.com/?ref=riseofmachine.com",
           "date-added": "2023-12-12",
           "slug": "kittl"
-        },
-        {
-          "title": "Knit",
-          "body": "AI-assisted PCB placement and routing.",
-          "tag": "Free Trial",
-          "url": "https://knitpcb.com/en/?ref=riseofmachine.com",
-          "date-added": "2026-12-17",
-          "slug": "knit"
         },
         {
           "title": "LandscapioAI",
@@ -2491,14 +2395,6 @@
           "url": "https://www.ai-yard-design.com/?ref=riseofmachine.com",
           "date-added": "2025-06-21",
           "slug": "yard-landscape-design"
-        },
-        {
-          "title": "Yenex",
-          "body": "Create the perfect renewable energy system for home.",
-          "tag": "$9.99 One-time",
-          "url": "https://yenex.com/?ref=riseofmachine.com",
-          "date-added": "2025-06-02",
-          "slug": "yenex"
         }
       ]
     },
@@ -3315,14 +3211,6 @@
           "slug": "wiro-ai"
         },
         {
-          "title": "X Note Writer API",
-          "body": "API for AI to propose X Community Notes.",
-          "tag": "Free",
-          "url": "https://communitynotes.x.com/guide/en/api/overview?ref=riseofmachine.com",
-          "date-added": "2025-07-03",
-          "slug": "x-note-writer-api"
-        },
-        {
           "title": "YYLO",
           "body": "Command-line orchestrator for coding agents.",
           "tag": "Open-source",
@@ -3545,14 +3433,6 @@
           "slug": "thesify"
         },
         {
-          "title": "Thesisai",
-          "body": "Academic writing.",
-          "tag": "Freemium",
-          "url": "https://theresanaiforthat.com/ai/thesisai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "thesisai"
-        },
-        {
           "title": "TOEFLHub",
           "body": "Online TOEFL iBT mock test platform.",
           "tag": "Freemium",
@@ -3631,14 +3511,6 @@
           "slug": "chatclient"
         },
         {
-          "title": "Chatsimple",
-          "body": "AI-powered virtual agent.",
-          "tag": "Freemium",
-          "url": "https://www.chatsimple.ai/?ref=riseofmachine.com",
-          "date-added": "2023-12-15",
-          "slug": "chatsimple"
-        },
-        {
           "title": "Cody",
           "body": "AI assistant for business.",
           "tag": "$29/mo",
@@ -3653,14 +3525,6 @@
           "tag": "Freemium",
           "date-added": "2025-09-24",
           "slug": "conduit"
-        },
-        {
-          "title": "ConvoZen",
-          "body": "Conversational intelligence for customer success.",
-          "tag": "Freemium",
-          "url": "https://convozen.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "convozen"
         },
         {
           "title": "CorpusIQ",
@@ -4013,14 +3877,6 @@
           "url": "https://scale.com/?ref=riseofmachine.com",
           "date-added": "2023-12-15",
           "slug": "scale-ai"
-        },
-        {
-          "title": "Security Questionnaire",
-          "body": "AI that answers Security Questionnaires & RFP.",
-          "url": "https://sprinto.com/security-questionnaire/?ref=riseofmachine.com",
-          "tag": "Free",
-          "date-added": "2025-09-24",
-          "slug": "security-questionnaire"
         },
         {
           "title": "Simple Phones",
@@ -4549,14 +4405,6 @@
           "url": "https://flowpoint.ai/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "flowpoint"
-        },
-        {
-          "title": "Gemini",
-          "body": "Google's conversational, AI chat service.",
-          "tag": "Free",
-          "url": "https://gemini.google.com?ref=riseofmachine.com",
-          "date-added": "2025-06-14",
-          "slug": "gemini"
         },
         {
           "title": "Giga ML",
@@ -5194,14 +5042,6 @@
           "slug": "buildai"
         },
         {
-          "title": "Butternut",
-          "body": "Build websites instantly using generative AI.",
-          "tag": "Freemium",
-          "url": "https://butternut.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "butternut"
-        },
-        {
           "title": "Chaindesk",
           "body": "Custom AI chatbot.",
           "tag": "Freemium",
@@ -5248,14 +5088,6 @@
           "url": "https://www.grigora.co/?ref=riseofmachine.com",
           "date-added": "2026-10-26",
           "slug": "grigora"
-        },
-        {
-          "title": "Imagica",
-          "body": "Build no-code AI apps.",
-          "tag": "Freemium",
-          "url": "https://get.imagica.ai/?ref=riseofmachine.com",
-          "date-added": "2023-12-26",
-          "slug": "imagica"
         },
         {
           "title": "Kleap",
@@ -5320,14 +5152,6 @@
           "url": "https://pageree.com/?ref=riseofmachine.com",
           "date-added": "2026-11-26",
           "slug": "pageree"
-        },
-        {
-          "title": "Rapper",
-          "body": "Generate your own rap songs",
-          "tag": "Free",
-          "url": "https://rapper.im/?ref=riseofmachine.com",
-          "date-added": "2026-05-13",
-          "slug": "ai-rapper"
         },
         {
           "title": "Riku",
@@ -6917,14 +6741,6 @@
           "slug": "replypick"
         },
         {
-          "title": "Rewind AI",
-          "body": "Find anything you have seen, said, or heard.",
-          "tag": "Freemium",
-          "url": "https://www.rewind.ai/?ref=riseofmachine.com",
-          "date-added": "2023-12-15",
-          "slug": "rewind-ai"
-        },
-        {
           "title": "Reztune",
           "body": "Rewrite and format your resume for any job.",
           "tag": "Freemium",
@@ -7101,14 +6917,6 @@
           "slug": "walles"
         },
         {
-          "title": "Wave",
-          "body": "Task automation.",
-          "tag": "Freemium",
-          "url": "https://thatswave.com/login?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "wave"
-        },
-        {
           "title": "Wudpecker",
           "body": "Storing meeting knowledge.",
           "tag": "Freemium",
@@ -7275,28 +7083,12 @@
           "slug": "promptlayer"
         },
         {
-          "title": "PromptVibe",
-          "body": "Prompts.",
-          "tag": "From $10/mo",
-          "url": "https://promptvibe.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "promptvibe"
-        },
-        {
           "title": "ShotToPrompt",
           "body": "Video analysis generating reusable prompts.",
           "tag": "Free",
           "url": "https://shottoprompt.com/?ref=riseofmachine.com",
           "date-added": "2026-08-08",
           "slug": "shottoprompt"
-        },
-        {
-          "title": "SmartGPT",
-          "body": "AI enhanced prompts for expert-level results.",
-          "tag": "Freemium",
-          "url": "https://getsmartgpt.com/?ref=riseofmachine.com",
-          "date-added": "2025-06-01",
-          "slug": "smartgpt"
         },
         {
           "title": "SrefHunter",
@@ -7908,14 +7700,6 @@
           "slug": "maeve-social"
         },
         {
-          "title": "Meme Generator",
-          "body": "Free AI meme generator, no sign-up.",
-          "tag": "Free",
-          "url": "https://aimemegenerator.io?ref=riseofmachine.com",
-          "date-added": "2026-04-07",
-          "slug": "meme-generator"
-        },
-        {
           "title": "Ocoya",
           "body": "Create & post social media content.",
           "tag": "From $15/mo",
@@ -7962,14 +7746,6 @@
           "url": "https://www.repixify.com/?ref=riseofmachine.com",
           "date-added": "2024-06-17",
           "slug": "repixify"
-        },
-        {
-          "title": "Rizz AI",
-          "body": "AI dating assistant.",
-          "tag": "From $4/mo",
-          "url": "https://rizzai.ai/?ref=riseofmachine.com",
-          "date-added": "2024-07-27",
-          "slug": "rizz-ai"
         },
         {
           "title": "Rizz App AI",
@@ -8344,14 +8120,6 @@
           "url": "https://freebeat.ai/?ref=riseofmachine.com",
           "date-added": "2025-06-06",
           "slug": "freebeat"
-        },
-        {
-          "title": "Funy Video, Image",
-          "body": "Videos.",
-          "tag": "Freemium",
-          "url": "https://funy.ai/ai-kissing-video-free/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "funy-video-image"
         },
         {
           "title": "Gemini Omni AI",
@@ -8848,14 +8616,6 @@
           "url": "https://www.rask.ai/?ref=riseofmachine.com",
           "date-added": "2023-12-15",
           "slug": "rask-ai"
-        },
-        {
-          "title": "Recapo.ai",
-          "body": "AI video editing and scripting",
-          "tag": "Freemium",
-          "url": "https://recapo.ai?ref=riseofmachine.com",
-          "date-added": "2026-07-07",
-          "slug": "recapoai"
         },
         {
           "title": "Reelpeat",
@@ -9431,14 +9191,6 @@
           "slug": "compare-heights"
         },
         {
-          "title": "Conference Sponsor",
-          "body": "Get sponsor info for every conference.",
-          "tag": "From $20/mo",
-          "url": "https://www.conferencedatabase.com/?ref=riseofmachine.com",
-          "date-added": "2025-07-03",
-          "slug": "conference-sponsor"
-        },
-        {
           "title": "DeepSeek-V3.1",
           "body": "Our first step toward the agent era.",
           "tag": "Open-source",
@@ -9541,14 +9293,6 @@
           "url": "https://instalab.ai/ig-follower-export-tool/?ref=riseofmachine.com",
           "date-added": "2025-09-12",
           "slug": "ig-follower-export"
-        },
-        {
-          "title": "Imagebyqwen",
-          "body": "AI photo generator with Qwen models.",
-          "tag": "Freemium",
-          "url": "https://www.imagebyqwen.com/?ref=riseofmachine.com",
-          "date-added": "2025-10-03",
-          "slug": "imagebyqwen"
         },
         {
           "title": "Insect Guide: Offline ID",
@@ -9703,14 +9447,6 @@
           "slug": "profilespider"
         },
         {
-          "title": "Prompt Pro",
-          "body": "Master AI prompt like a pro with a framework.",
-          "tag": "Free",
-          "url": "https://ai-prompt.pro/?ref=riseofmachine.com",
-          "date-added": "2025-08-20",
-          "slug": "prompt-pro"
-        },
-        {
           "title": "PXZ.AI",
           "body": "AI toolkit for video, image, and graphic needs.",
           "tag": "Freemium",
@@ -9797,14 +9533,6 @@
           "url": "https://speedvitals.com/rum?ref=riseofmachine.com",
           "date-added": "2025-08-21",
           "slug": "speedvitals-rum"
-        },
-        {
-          "title": "Stamp Generator",
-          "body": "Create custom stamps in seconds.",
-          "tag": "Free",
-          "url": "https://stampgenerator.net?ref=riseofmachine.com",
-          "date-added": "2026-01-04",
-          "slug": "stamp-generator"
         },
         {
           "title": "StoryBox",

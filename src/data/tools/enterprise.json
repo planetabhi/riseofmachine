@@ -64,14 +64,6 @@
     "slug": "chatclient"
   },
   {
-    "title": "Chatsimple",
-    "body": "AI-powered virtual agent.",
-    "tag": "Freemium",
-    "url": "https://www.chatsimple.ai/?ref=riseofmachine.com",
-    "date-added": "2023-12-15",
-    "slug": "chatsimple"
-  },
-  {
     "title": "Cody",
     "body": "AI assistant for business.",
     "tag": "$29/mo",
@@ -86,14 +78,6 @@
     "tag": "Freemium",
     "date-added": "2025-09-24",
     "slug": "conduit"
-  },
-  {
-    "title": "ConvoZen",
-    "body": "Conversational intelligence for customer success.",
-    "tag": "Freemium",
-    "url": "https://convozen.ai/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "convozen"
   },
   {
     "title": "CorpusIQ",
@@ -446,14 +430,6 @@
     "url": "https://scale.com/?ref=riseofmachine.com",
     "date-added": "2023-12-15",
     "slug": "scale-ai"
-  },
-  {
-    "title": "Security Questionnaire",
-    "body": "AI that answers Security Questionnaires & RFP.",
-    "url": "https://sprinto.com/security-questionnaire/?ref=riseofmachine.com",
-    "tag": "Free",
-    "date-added": "2025-09-24",
-    "slug": "security-questionnaire"
   },
   {
     "title": "Simple Phones",

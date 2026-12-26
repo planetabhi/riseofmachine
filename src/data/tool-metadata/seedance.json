@@ -12,8 +12,8 @@
     "seedance-ai-video-generator",
     "seedclip",
     "openseedance",
-    "funy-video-image",
     "lyric-video-studio",
-    "video-translator"
+    "video-translator",
+    "gemini-omni-ai"
   ]
 }

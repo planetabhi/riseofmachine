@@ -8,13 +8,13 @@
   "slug": "lyric-video-studio",
   "related": [
     "pixwit",
-    "funy-video-image",
     "video-translator",
     "kleo",
     "lehar-ai-video-generator",
     "video-to-prompt",
     "airapvideo",
-    "seedance"
+    "seedance",
+    "vidu-studio"
   ],
   "links": {
     "privacy": "https://lyricvideo.studio/privacy-policy"

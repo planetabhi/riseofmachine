@@ -9,11 +9,11 @@
   "related": [
     "carejobs-career-tools",
     "sickleaveemail",
-    "news-article-gen",
     "newsletter-name-generator",
     "bexiai",
     "detector-writer",
     "humanize",
-    "wordstudio"
+    "wordstudio",
+    "cowriter"
   ]
 }
