@@ -2731,6 +2731,14 @@
           "slug": "keenable"
         },
         {
+          "title": "Kilowatt",
+          "body": "Flat-rate API for open-weight coding models.",
+          "tag": "From $10/mo",
+          "url": "https://kilowatt.sh/?ref=riseofmachine.com",
+          "date-added": "2026-12-26",
+          "slug": "kilowatt"
+        },
+        {
           "title": "KitOps",
           "body": "Packaging for AI/ML projects.",
           "tag": "Free",
