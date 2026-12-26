@@ -2,5 +2,9 @@
   {
     "repo": "planetabhi/skills",
     "categories": ["agent-workflows"]
+  },
+  {
+    "repo": "planetabhi/riseofmachine",
+    "categories": ["agent-workflows"]
   }
 ]

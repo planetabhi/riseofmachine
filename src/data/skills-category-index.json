@@ -1,27 +1,27 @@
 {
   "agent-workflows": {
     "title": "Agent workflows",
-    "count": 21
+    "count": 24
   },
   "design": {
     "title": "Design",
     "count": 14
   },
-  "databases": {
-    "title": "Databases",
-    "count": 12
-  },
   "marketing": {
     "title": "Marketing",
     "count": 12
   },
-  "react": {
-    "title": "React",
-    "count": 7
+  "databases": {
+    "title": "Databases",
+    "count": 11
   },
   "nextjs": {
     "title": "Next.js",
-    "count": 5
+    "count": 7
+  },
+  "react": {
+    "title": "React",
+    "count": 7
   },
   "testing": {
     "title": "Testing",
