@@ -7924,6 +7924,14 @@
           "slug": "ogimage"
         },
         {
+          "title": "Overdrive Lab Agent",
+          "body": "MCP connector for social post scheduling.",
+          "tag": "From $24.99/mo",
+          "url": "https://overdrivelab.com/agents?ref=riseofmachine.com",
+          "date-added": "2026-12-25",
+          "slug": "overdrive-lab-agent"
+        },
+        {
           "title": "Postli",
           "body": "LinkedIn post generator.",
           "tag": "Freemium",
