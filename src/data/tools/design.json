@@ -192,14 +192,6 @@
     "slug": "kaedim"
   },
   {
-    "title": "Kinetix",
-    "body": "Revolutionize 3D animation with AI for all.",
-    "tag": "Paid",
-    "url": "https://www.kinetix.tech/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "kinetix"
-  },
-  {
     "title": "Kitchen Interior Design AI",
     "body": "Remodel kitchen concepts from uploaded photos.",
     "tag": "Freemium",
@@ -222,14 +214,6 @@
     "url": "https://www.kittl.com/?ref=riseofmachine.com",
     "date-added": "2023-12-12",
     "slug": "kittl"
-  },
-  {
-    "title": "Knit",
-    "body": "AI-assisted PCB placement and routing.",
-    "tag": "Free Trial",
-    "url": "https://knitpcb.com/en/?ref=riseofmachine.com",
-    "date-added": "2026-12-17",
-    "slug": "knit"
   },
   {
     "title": "LandscapioAI",
@@ -566,13 +550,5 @@
     "url": "https://www.ai-yard-design.com/?ref=riseofmachine.com",
     "date-added": "2025-06-21",
     "slug": "yard-landscape-design"
-  },
-  {
-    "title": "Yenex",
-    "body": "Create the perfect renewable energy system for home.",
-    "tag": "$9.99 One-time",
-    "url": "https://yenex.com/?ref=riseofmachine.com",
-    "date-added": "2025-06-02",
-    "slug": "yenex"
   }
 ]

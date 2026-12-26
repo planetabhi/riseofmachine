@@ -10,11 +10,11 @@
     "kyutai-tts",
     "audio-transcriber-ai",
     "voicetype",
-    "blogaudio",
     "sound-tools",
     "voqusa",
     "sonicker",
-    "nicevoice"
+    "nicevoice",
+    "dubbing-ai"
   ],
   "links": {
     "privacy": "https://www.f5tts.net/privacy"

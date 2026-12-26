@@ -9,12 +9,12 @@
   "related": [
     "carejobs-career-tools",
     "sickleaveemail",
-    "news-article-gen",
     "newsletter-name-generator",
     "headcanon-generator",
     "bexiai",
     "detector-writer",
-    "humanize"
+    "humanize",
+    "cowriter"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/wordstudioai",

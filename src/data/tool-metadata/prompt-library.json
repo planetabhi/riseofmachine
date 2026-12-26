@@ -12,8 +12,8 @@
     "openart",
     "webprompts-dev",
     "prompthero",
-    "smartgpt",
     "goodprompts",
-    "flowgpt"
+    "flowgpt",
+    "xprompts"
   ]
 }

@@ -120,14 +120,6 @@
     "slug": "flowpoint"
   },
   {
-    "title": "Gemini",
-    "body": "Google's conversational, AI chat service.",
-    "tag": "Free",
-    "url": "https://gemini.google.com?ref=riseofmachine.com",
-    "date-added": "2025-06-14",
-    "slug": "gemini"
-  },
-  {
     "title": "Giga ML",
     "body": "On premise secure LLM.",
     "tag": "Freemium",

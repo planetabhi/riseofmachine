@@ -7,14 +7,14 @@
   "date-added": "2026-01-29",
   "slug": "deepseekv4dev",
   "related": [
-    "gemini",
     "grok",
     "microsoft-copilot",
     "qwen",
     "ai-agents-live",
     "ai-agents-list",
     "chat100",
-    "deepseek"
+    "deepseek",
+    "hopscotch"
   ],
   "links": {
     "privacy": "https://deepseekv4.dev/privacy",

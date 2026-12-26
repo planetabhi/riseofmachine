@@ -7,14 +7,14 @@
   "date-added": "2024-10-23",
   "slug": "chat100",
   "related": [
-    "gemini",
     "deepseekv4dev",
     "grok",
     "microsoft-copilot",
     "qwen",
     "ai-agents-live",
     "ai-agents-list",
-    "gpt4o"
+    "gpt4o",
+    "kunavo"
   ],
   "links": {
     "privacy": "https://chat100.ai/privacy-policy",

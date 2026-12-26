@@ -8,12 +8,12 @@
   "slug": "flowgpt",
   "related": [
     "prompt-library",
-    "promptvibe",
     "gpt-prompts",
     "goodprompts",
     "promptbox",
     "promptlayer",
     "openart",
-    "promptbase"
+    "promptbase",
+    "webprompts-dev"
   ]
 }

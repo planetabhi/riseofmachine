@@ -11,10 +11,10 @@
     "z-image",
     "imgkits",
     "picrafts",
-    "ptool",
     "gpt-image-2-2",
     "makify-ai",
-    "imgstyler"
+    "imgstyler",
+    "gpt-image-2-1"
   ],
   "links": {
     "pricing": "https://banana-ai.art/pricing",

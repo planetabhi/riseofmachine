@@ -7,13 +7,13 @@
   "date-added": "2023-12-15",
   "slug": "promptbase",
   "related": [
-    "promptvibe",
     "gpt-prompts",
     "goodprompts",
     "promptbox",
     "promptlayer",
     "flowgpt",
     "openart",
-    "webprompts-dev"
+    "webprompts-dev",
+    "xprompts"
   ]
 }

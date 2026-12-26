@@ -9,12 +9,12 @@
   "related": [
     "ai-agents-list",
     "deepseekv4dev",
-    "gemini",
     "grok",
     "microsoft-copilot",
     "qwen",
     "chat100",
-    "agents-by-athena"
+    "agents-by-athena",
+    "flowpoint"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/ai-agents-live",

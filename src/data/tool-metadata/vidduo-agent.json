@@ -8,13 +8,13 @@
   "slug": "vidduo-agent",
   "related": [
     "step-video-t2v",
-    "funy-video-image",
     "lyric-video-studio",
     "video-translator",
     "lehar-ai-video-generator",
     "video-to-prompt",
     "airapvideo",
-    "seedance"
+    "seedance",
+    "viralrot"
   ],
   "links": {
     "pricing": "https://www.vidduo.com/pricing",

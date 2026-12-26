@@ -32,14 +32,6 @@
     "slug": "buildai"
   },
   {
-    "title": "Butternut",
-    "body": "Build websites instantly using generative AI.",
-    "tag": "Freemium",
-    "url": "https://butternut.ai/?ref=riseofmachine.com",
-    "date-added": "2025-06-06",
-    "slug": "butternut"
-  },
-  {
     "title": "Chaindesk",
     "body": "Custom AI chatbot.",
     "tag": "Freemium",
@@ -86,14 +78,6 @@
     "url": "https://www.grigora.co/?ref=riseofmachine.com",
     "date-added": "2026-10-26",
     "slug": "grigora"
-  },
-  {
-    "title": "Imagica",
-    "body": "Build no-code AI apps.",
-    "tag": "Freemium",
-    "url": "https://get.imagica.ai/?ref=riseofmachine.com",
-    "date-added": "2023-12-26",
-    "slug": "imagica"
   },
   {
     "title": "Kleap",
@@ -158,14 +142,6 @@
     "url": "https://pageree.com/?ref=riseofmachine.com",
     "date-added": "2026-11-26",
     "slug": "pageree"
-  },
-  {
-    "title": "Rapper",
-    "body": "Generate your own rap songs",
-    "tag": "Free",
-    "url": "https://rapper.im/?ref=riseofmachine.com",
-    "date-added": "2026-05-13",
-    "slug": "ai-rapper"
   },
   {
     "title": "Riku",

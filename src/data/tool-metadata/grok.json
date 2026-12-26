@@ -10,10 +10,10 @@
     "microsoft-copilot",
     "qwen",
     "deepseekv4dev",
-    "gemini",
     "ai-agents-live",
     "ai-agents-list",
     "chat100",
-    "deepseek"
+    "deepseek",
+    "hopscotch"
   ]
 }

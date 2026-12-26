@@ -9,12 +9,12 @@
   "related": [
     "vidduo-agent",
     "haiper-ai-video-generator",
-    "funy-video-image",
     "lyric-video-studio",
     "neural-frames",
     "creatify",
     "video-translator",
-    "lehar-ai-video-generator"
+    "lehar-ai-video-generator",
+    "video-to-prompt"
   ],
   "links": {
     "pricing": "https://stepvideot2v.net/pricing",

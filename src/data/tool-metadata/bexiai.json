@@ -10,11 +10,11 @@
     "humanize",
     "carejobs-career-tools",
     "sickleaveemail",
-    "news-article-gen",
     "newsletter-name-generator",
     "headcanon-generator",
     "detector-writer",
-    "wordstudio"
+    "wordstudio",
+    "cowriter"
   ],
   "links": {
     "privacy": "https://bexi.ai/privacy-policy",

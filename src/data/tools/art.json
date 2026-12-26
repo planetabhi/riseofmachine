@@ -8,14 +8,6 @@
     "slug": "anyimg"
   },
   {
-    "title": "ArtPose",
-    "body": "Pose generator for artists.",
-    "tag": "Freemium",
-    "url": "https://posegenerator.net?ref=riseofmachine.com",
-    "date-added": "2025-12-14",
-    "slug": "artpose"
-  },
-  {
     "title": "Astria",
     "body": "Create custom images.",
     "tag": "From $0.10/prompt",
@@ -320,14 +312,6 @@
     "slug": "image-to-image-maker"
   },
   {
-    "title": "Image to Prompt",
-    "body": "Generate detailed AI art prompts from images for Midjourney & SD.",
-    "tag": "Freemium",
-    "url": "https://image2prompts.com?ref=riseofmachine.com",
-    "date-added": "2025-12-21",
-    "slug": "image-to-prompt"
-  },
-  {
     "title": "image2ai",
     "body": "Generate and edit images from text.",
     "tag": "Freemium",
@@ -536,14 +520,6 @@
     "slug": "nanobanana-pro"
   },
   {
-    "title": "Nanobananaimage",
-    "body": "Powerful AI image generation tools.",
-    "tag": "Freemium",
-    "url": "https://nanobananaimage.me/?ref=riseofmachine.com",
-    "date-added": "2025-12-14",
-    "slug": "nanobananaimage"
-  },
-  {
     "title": "Nero AI",
     "body": "AI picture upscale, AI repair scratches.",
     "tag": "Freemium",
@@ -600,28 +576,12 @@
     "slug": "picture-generator"
   },
   {
-    "title": "PixarAI",
-    "body": "Disney pixar-inspired AI generator.",
-    "tag": "Freemium",
-    "url": "https://www.pixarai.com/?ref=riseofmachine.com",
-    "date-added": "2024-10-22",
-    "slug": "pixarai"
-  },
-  {
     "title": "Prisma",
     "body": "Transform photos into art with AI quickly.",
     "tag": "Freemium",
     "url": "https://prisma-ai.com/?ref=riseofmachine.com",
     "date-added": "2025-06-06",
     "slug": "prisma"
-  },
-  {
-    "title": "Ptool",
-    "body": "NSFW AI image generator.",
-    "tag": "Freemium",
-    "url": "https://www.ptool.ai/?ref=riseofmachine.com",
-    "date-added": "2024-10-04",
-    "slug": "ptool"
   },
   {
     "title": "RunDiffusion",
@@ -646,14 +606,6 @@
     "url": "https://seede.ai?ref=riseofmachine.com",
     "date-added": "2025-06-14",
     "slug": "seede-ai"
-  },
-  {
-    "title": "Skybox AI",
-    "body": "Generate 360-degree panoramic images using text.",
-    "tag": "Freemium",
-    "url": "https://skybox.blockadelabs.com?ref=riseofmachine.com",
-    "date-added": "2025-06-14",
-    "slug": "skybox-ai"
   },
   {
     "title": "SREF Midjourney",

@@ -8,12 +8,12 @@
   "slug": "create-apidev",
   "related": [
     "tensorblock-forge",
-    "x-note-writer-api",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
-    "not-human-search"
+    "not-human-search",
+    "nat-checker"
   ]
 }
