@@ -1064,6 +1064,9 @@
   "lobe-chat": [
     "developer"
   ],
+  "loops": [
+    "developer"
+  ],
   "makehub": [
     "developer"
   ],
@@ -3525,6 +3528,9 @@
     "xtras"
   ],
   "imagebyqwen": [
+    "xtras"
+  ],
+  "insect-guide-offline-id": [
     "xtras"
   ],
   "jobbuddy-2": [

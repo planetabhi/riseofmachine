@@ -1,0 +1,27 @@
+{
+  "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
+  "description": "Run marketing campaigns, trigger workflows from product events and send transactional email in Loops. One API and a visual editor for your team and your agents.",
+  "category": "developer",
+  "url": "https://loops.so/?ref=riseofmachine.com",
+  "tag": "Freemium",
+  "date-added": "2026-12-26",
+  "slug": "loops",
+  "related": [
+    "cooper-email",
+    "cactal",
+    "elva",
+    "atla",
+    "capy",
+    "strata",
+    "portia-ai",
+    "smythos"
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/sendwithloops",
+    "pricing": "https://loops.so/pricing",
+    "privacy": "https://loops.so/privacy",
+    "terms": "https://loops.so/terms",
+    "x": "https://x.com/loops",
+    "youtube": "https://www.youtube.com/@sendwithloops"
+  }
+}

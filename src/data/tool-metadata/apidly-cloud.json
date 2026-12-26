@@ -1,6 +1,6 @@
 {
-  "title": "Apidly Cloud",
-  "description": "Managed GPU servers for AI, billed by the second.",
+  "title": "Rent GPU servers per second: RTX 4090, H100, A100 | Apidly",
+  "description": "GPU cloud with RTX 5090, RTX 4090, and H100 SXM: rent GPU servers by the second from prepaid credit, plus serverless endpoints, templates and an API.",
   "category": "developer",
   "url": "https://apidly.com?ref=riseofmachine.com",
   "tag": "Pay-as-you-go",
@@ -12,8 +12,13 @@
     "capmonster-cloud",
     "alphaosint-mcp-servers",
     "not-human-search",
+    "loops",
     "firecrawl",
-    "fruit-ai-relay",
-    "beiluo-api"
-  ]
+    "fruit-ai-relay"
+  ],
+  "links": {
+    "pricing": "https://apidly.com/pricing",
+    "privacy": "https://apidly.com/legal/privacy",
+    "terms": "https://apidly.com/legal/terms"
+  }
 }

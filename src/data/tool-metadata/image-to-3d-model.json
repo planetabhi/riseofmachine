@@ -1,6 +1,6 @@
 {
-  "title": "Image to 3D Model",
-  "description": "Converts photos into textured 3D models.",
+  "title": "Image to 3D Model — AI Converter, Free Trial",
+  "description": "Image to 3D model with AI — turn one photo into a fully textured 3D model with realistic materials, in minutes. Free trial, no install.",
   "category": "design",
   "url": "https://image-to-3d-model.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,11 @@
     "trellis-2",
     "banana-nano",
     "nano-banana"
-  ]
+  ],
+  "links": {
+    "pricing": "https://image-to-3d-model.com/pricing",
+    "privacy": "https://image-to-3d-model.com/privacy",
+    "terms": "https://image-to-3d-model.com/terms",
+    "x": "https://x.com/PeterAndersonE"
+  }
 }

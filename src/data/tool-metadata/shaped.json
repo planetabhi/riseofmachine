@@ -12,9 +12,9 @@
     "lightning",
     "amazon-sagemaker",
     "capy",
+    "loops",
     "apidly-cloud",
-    "firecrawl",
-    "fruit-ai-relay"
+    "firecrawl"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/shapedai",

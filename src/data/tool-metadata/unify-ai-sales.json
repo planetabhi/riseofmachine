@@ -3,18 +3,18 @@
   "description": "Capture intent signals, run AI agents, and engage every prospect with personalized outbound in one system of action.",
   "category": "enterprise",
   "url": "https://www.unifygtm.com/?ref=riseofmachine.com",
-  "tag": "From $1000/mo",
+  "tag": "Freemium",
   "date-added": "2025-07-03",
   "slug": "unify-ai-sales",
   "related": [
     "magicblocks",
     "explee",
-    "streaml",
-    "mimikflow",
     "naoma-ai",
     "flowla",
     "salestarget",
-    "nametrust"
+    "nametrust",
+    "lead-scorer",
+    "corpusiq"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/unifygtm",

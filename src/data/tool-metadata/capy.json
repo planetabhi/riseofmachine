@@ -1,6 +1,6 @@
 {
-  "title": "Capy",
-  "description": "Orchestrates agents across cloud and machines.",
+  "title": "Capy | Agent swarms for your engineering team",
+  "description": "Orchestrate thousands of agents on any model, across the cloud and your machines.",
   "category": "developer",
   "url": "https://capy.ai/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -10,10 +10,16 @@
     "cactal",
     "elva",
     "stackgen",
+    "loops",
     "cooper-email",
     "atla",
     "strata",
-    "portia-ai",
-    "smythos"
-  ]
+    "portia-ai"
+  ],
+  "links": {
+    "pricing": "https://capy.ai/pricing",
+    "privacy": "https://capy.ai/privacy-policy",
+    "terms": "https://capy.ai/terms-of-service",
+    "x": "https://x.com/capydotai"
+  }
 }
