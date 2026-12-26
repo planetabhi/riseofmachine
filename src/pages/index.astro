@@ -4,6 +4,7 @@ import Layout from "../layouts/Layout.astro";
 import CardList from "../components/CardList.astro";
 import HomeEnhancer from "../components/HomeEnhancer.astro";
 import Contributors from "../components/Contributors.astro";
+import NewsletterSignup from "../components/NewsletterSignup.astro";
 import OrganizationSchema from "../components/schema/OrganizationSchema.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import data from "../data/tools.json";
@@ -64,6 +65,8 @@ for (const s of featured.slugs as string[]) {
 
     <Contributors />
 
+    <NewsletterSignup />
+
     <section class="home-section" id="section-all">
       <h2 class="home-section-title" id="section-all-title">Home</h2>
       <ul id="home-all-grid" role="list" class="link-card-grid"></ul>
@@ -77,7 +80,7 @@ for (const s of featured.slugs as string[]) {
         <p class="nu-u-text--secondary">No results found.</p>
       </div>
     </section>
-
+    <NewsletterSignup source="homepage-footer" />
     {badges.length > 0 && (
       <section class="home-section" id="section-badges" aria-labelledby="section-badges-title">
         <h2 class="home-section-title" id="section-badges-title">Featured on</h2>

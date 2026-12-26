@@ -4,6 +4,7 @@ import SkillsGrid from '../../components/SkillsGrid.astro';
 import SkillsEnhancer from '../../components/SkillsEnhancer.astro';
 import SkillsDetailPanel from '../../components/SkillsDetailPanel.astro';
 import ItemListSchema from '../../components/schema/ItemListSchema.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import skillsData from '../../data/skills.json';
 import skillsIndex from '../../data/skills-category-index.json';
 import type { SkillsData, SkillsCategoryIndex } from '../../types/skills';
@@ -44,6 +45,8 @@ const schemaItems = data.skills.slice(0, 100).map((s) => ({
             <SkillsGrid />
             <SkillsEnhancer />
         </section>
+
+        <NewsletterSignup source="skills" />
     </main>
     <SkillsDetailPanel slot="side-panel" />
 </Layout>

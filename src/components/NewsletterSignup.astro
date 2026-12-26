@@ -1,0 +1,259 @@
+---
+import './SearchInput.css';
+import { loadIcons } from '../utils/svg-icons';
+
+const FORM_ACTION = 'https://app.loops.so/api/newsletter-form/cmy0m1qbd009n0k1k4xbnjls3';
+
+interface Props {
+    source?: string;
+}
+
+const { source = 'homepage' } = Astro.props;
+// Unique per instance, since a page can render more than one signup.
+const uid = `newsletter-${source}`;
+
+const icons = loadIcons(
+    import.meta.glob<string>('../assets/agent-icons/{mail,spinner,information,danger}.svg', {
+        query: '?raw',
+        import: 'default',
+        eager: true,
+    }),
+    'nl-icon',
+);
+const icon = (name: string, cls: string) => (icons[name] ?? '').replace('class="nl-icon"', `class="nl-icon ${cls}"`);
+---
+
+<section class="home-section" id={uid} aria-labelledby={`${uid}-title`}>
+    <div class="nl-box">
+        <h2 class="nu-c-h5 nu-u-text--primary nl-title" id={`${uid}-title`} tabindex="-1">Tried and useful AI tools, every month</h2>
+        <p class="nu-c-fs-small nu-u-text--secondary nl-copy">
+            Once a month, we email you quality new AI tools and what's changed across the AI ecosystem. Unsubscribe anytime.
+        </p>
+        <form class="nl-form" method="post" action={FORM_ACTION} data-newsletter>
+            <label class="visually-hidden" for={`${uid}-email`}>Email address</label>
+            <div class="search-input-wrapper nl-field">
+                <Fragment set:html={icon('mail', 'search-icon')} />
+                <input
+                    type="email"
+                    id={`${uid}-email`}
+                    name="email"
+                    class="search-input nl-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                />
+                <button type="submit" class="submit-btn nl-submit">
+                    <Fragment set:html={icon('spinner', 'nl-spinner')} />
+                    <span data-newsletter-label>Subscribe</span>
+                </button>
+            </div>
+            <input type="hidden" name="userGroup" value="Monthly digest" />
+            <input type="hidden" name="source" value={source} />
+            {/* Spam trap: unnamed so it never reaches Loops; the script drops submissions that fill it. */}
+            <div class="visually-hidden" aria-hidden="true">
+                <input type="text" tabindex="-1" autocomplete="off" data-newsletter-trap />
+            </div>
+        </form>
+        <p class="nu-c-fs-small nl-status" role="status" data-newsletter-status>
+            <Fragment set:html={icon('information', 'nl-state-icon nl-state-icon--info')} />
+            <Fragment set:html={icon('danger', 'nl-state-icon nl-state-icon--error')} />
+            <span data-newsletter-message></span>
+        </p>
+    </div>
+</section>
+
+<style>
+    .nl-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-04);
+        padding: var(--spacing-09) var(--spacing-06);
+        border: 0.5px solid var(--border-muted);
+        border-radius: var(--spacing-05);
+        background-color: var(--background-high-contrast);
+        text-align: center;
+    }
+
+    .nl-title,
+    .nl-copy {
+        margin: 0;
+    }
+
+    .nl-title:focus {
+        outline: none;
+    }
+
+    .nl-copy {
+        max-width: 32rem;
+        color: var(--content-secondary-alt);
+        text-wrap: pretty;
+    }
+
+    .nl-form {
+        width: 100%;
+        max-width: 28rem;
+        margin-top: var(--spacing-03);
+    }
+
+    .nl-field {
+        max-width: 100%;
+    }
+
+    .nl-form :global(.nl-icon) {
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+    }
+
+    .nl-input {
+        padding-right: 9rem;
+    }
+
+    .nl-submit {
+        position: absolute;
+        right: var(--spacing-01);
+        display: inline-flex;
+        align-items: center;
+        gap: var(--spacing-02);
+        border-radius: 0.625rem;
+        background: var(--background-high-contrast);
+    }
+
+    .nl-submit :global(.nl-spinner) {
+        display: none;
+        width: 14px;
+        height: 14px;
+    }
+
+    .nl-submit.is-loading :global(.nl-spinner) {
+        display: block;
+        animation: nl-spin 0.9s linear infinite;
+    }
+
+    @keyframes nl-spin {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .nl-submit.is-loading :global(.nl-spinner) {
+            animation: none;
+        }
+    }
+
+    .nl-status {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--spacing-02);
+        margin: 0;
+        text-wrap: pretty;
+    }
+
+    .nl-status:focus {
+        outline: none;
+    }
+
+    .nl-status :global(.nl-state-icon) {
+        display: none;
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+    }
+
+    .nl-status[data-state='info'] {
+        color: var(--support-info);
+    }
+
+    .nl-status[data-state='error'] {
+        color: var(--content-error);
+    }
+
+    .nl-status[data-state='info'] :global(.nl-state-icon--info),
+    .nl-status[data-state='error'] :global(.nl-state-icon--error) {
+        display: block;
+    }
+</style>
+
+<script>
+    type State = 'info' | 'error';
+
+    const MESSAGES: Record<'rateLimited' | 'error', [State, string]> = {
+        rateLimited: ['info', 'Too many attempts. Try again in a minute.'],
+        error: ['error', 'Something went wrong. Try again.'],
+    };
+
+    // Swaps the heading and copy for the double opt-in prompt. Loops also returns success for existing contacts.
+    const showConfirm = (form: HTMLFormElement, email: string) => {
+        const title = form.parentElement?.querySelector<HTMLElement>('.nl-title');
+        const copy = form.parentElement?.querySelector<HTMLElement>('.nl-copy');
+        if (!title || !copy) return;
+        const address = document.createElement('strong');
+        address.className = 'nu-u-text--primary';
+        address.textContent = email;
+        title.textContent = 'Confirm your email address';
+        copy.replaceChildren(
+            'We sent an email to ',
+            address,
+            ' with a confirmation link. Click the link to finish your subscription. Didn’t get an email? Check your spam folder.',
+        );
+        form.hidden = true;
+        title.focus();
+    };
+
+    // Delegated once, so it survives ClientRouter page swaps.
+    document.addEventListener('submit', async (event) => {
+        const form = event.target;
+        if (!(form instanceof HTMLFormElement) || !form.matches('[data-newsletter]')) return;
+        event.preventDefault();
+
+        const status = form.parentElement?.querySelector<HTMLElement>('[data-newsletter-status]');
+        const message = status?.querySelector<HTMLElement>('[data-newsletter-message]');
+        const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+        const label = button?.querySelector<HTMLElement>('[data-newsletter-label]');
+        const trap = form.querySelector<HTMLInputElement>('[data-newsletter-trap]');
+        const email = (new FormData(form).get('email') ?? '').toString().trim();
+        if (!status || !message || !button || !label || button.disabled) return;
+
+        const show = ([state, text]: [State, string]) => {
+            status.dataset.state = state;
+            message.textContent = text;
+        };
+
+        if (trap?.value) {
+            showConfirm(form, email);
+            return;
+        }
+
+        button.disabled = true;
+        button.classList.add('disabled', 'is-loading');
+        label.textContent = 'Subscribing…';
+        delete status.dataset.state;
+        message.textContent = '';
+
+        let result: [State, string] | null = MESSAGES.error;
+        try {
+            const res = await fetch(form.action, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
+            });
+            if (res.status === 429) {
+                result = MESSAGES.rateLimited;
+            } else {
+                const data = await res.json().catch(() => ({}));
+                if (data.success) result = null;
+            }
+        } catch {
+            // Network failure keeps the default error message.
+        }
+
+        button.disabled = false;
+        button.classList.remove('disabled', 'is-loading');
+        label.textContent = 'Subscribe';
+        if (result) show(result);
+        else showConfirm(form, email);
+    });
+</script>
