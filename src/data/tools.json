@@ -2611,6 +2611,14 @@
           "slug": "capmonster-cloud"
         },
         {
+          "title": "Capy",
+          "body": "Orchestrates agents across cloud and machines.",
+          "tag": "Not available",
+          "url": "https://capy.ai/?ref=riseofmachine.com",
+          "date-added": "2026-12-26",
+          "slug": "capy"
+        },
+        {
           "title": "Cekura",
           "body": "Launch reliable voice & chat AI agents faster. Automates QA.",
           "tag": "Freemium",
