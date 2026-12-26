@@ -5,8 +5,6 @@
     grid-template-columns: minmax(0, 1fr) 12rem;
     align-items: start;
     gap: var(--spacing-10);
-    /* main already sits at --spacing-09; the hero adds its --hero-pad on top. */
-    padding-inline: var(--spacing-06);
     padding-bottom: var(--spacing-10);
 }
 
@@ -479,19 +477,6 @@ details.ag-faq {
 
     .ag-jump .ag-chip {
         width: auto;
-    }
-}
-
-@media (max-width: 32rem) {
-    .ag {
-        padding-inline: var(--spacing-03);
-    }
-}
-
-/* main drops to --spacing-06 here while the hero keeps --spacing-09. */
-@media (max-width: 30rem) {
-    .ag {
-        padding-inline: var(--spacing-06);
     }
 }
 
