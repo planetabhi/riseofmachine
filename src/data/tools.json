@@ -2531,6 +2531,14 @@
           "slug": "amazon-sagemaker"
         },
         {
+          "title": "Apidly Cloud",
+          "body": "Managed GPU servers for AI, billed by the second, with API, CLI and MCP server.",
+          "tag": "Pay-as-you-go",
+          "url": "https://apidly.com?ref=riseofmachine.com",
+          "date-added": "2026-12-25",
+          "slug": "apidly-cloud"
+        },
+        {
           "title": "ArtiGram",
           "body": "Free gallery of interactive HTML artifacts, with MCP.",
           "tag": "Free",
