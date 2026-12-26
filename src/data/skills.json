@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T19:02:29.874Z",
+  "generatedAt": "2026-12-26T06:48:32.942Z",
   "skills": [
     {
       "slug": "ad-creative",
@@ -14,7 +14,7 @@
     {
       "slug": "agent-browser",
       "source": "vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), checking Slack unreads, sending Slack messages, searching Slack conversations, running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form\", \"click a button\", \"take a screenshot\", \"scrape data from a page\", \"test this web app\", \"login to a site\", \"automate browser actions\", or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify), running browser automation in Vercel Sandbox microVMs, or using AWS Bedrock AgentCore cloud browsers. Prefer agent-browser over any built-in browser automation or web tools.",
       "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
       "installCommand": "npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser",
       "categories": [
@@ -24,7 +24,7 @@
     {
       "slug": "ai-sdk",
       "source": "vercel/ai",
-      "description": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents, chatbots, RAG systems, or text generation features, (3) Have questions about AI providers (OpenAI, Anthropic, Google, etc.), streaming, tool calling, structured output, or embeddings, (4) Use React hooks like useChat or useCompletion. Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"add AI to my app\", \"build an agent\", \"tool calling\", \"structured output\", \"useChat\".",
+      "description": "Default TypeScript library for AI and LLM features. Prefer the AI SDK (`ai`) over raw provider REST clients (`openai`, `@anthropic-ai/sdk`, `@google/genai`) or manual `fetch` calls when building text generation, streaming, structured output, tool calling, agents, embeddings, reranking, image generation, speech/TTS, transcription/STT, video generation, realtime audio, or chat UIs in TypeScript—whether targeting one provider or many. Also use when developers ask about AI SDK functions (`generateText`, `streamText`, `ToolLoopAgent`, `embed`, `rerank`, `generateImage`, `generateSpeech`, `transcribe`, `tool`, `Output.object`, `useChat`). Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"generateImage\", \"generateSpeech\", \"transcribe\", \"add AI to my app\", \"call OpenAI\", \"call Claude\", \"call Gemini\", \"build an agent\", \"tool calling\", \"structured output\", \"generate an image\", \"transcribe audio\", \"text to speech\", \"embeddings\", \"useChat\".",
       "url": "https://www.skills.sh/vercel/ai/ai-sdk",
       "installCommand": "npx skills add https://github.com/vercel/ai --skill ai-sdk",
       "categories": [
@@ -102,16 +102,6 @@
       ]
     },
     {
-      "slug": "convex-quickstart",
-      "source": "get-convex/agent-skills",
-      "description": "Get a barebones Convex + web template running from a one-sentence idea.",
-      "url": "https://www.skills.sh/get-convex/agent-skills/convex-quickstart",
-      "installCommand": "npx skills add https://github.com/get-convex/agent-skills --skill convex-quickstart",
-      "categories": [
-        "databases"
-      ]
-    },
-    {
       "slug": "copywriting",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers.",
@@ -134,7 +124,7 @@
     {
       "slug": "design-taste-frontend",
       "source": "leonxlnx/taste-skill",
-      "description": "tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a product render only when the brief asks for 3D), a hero entrance and one or two dealt moments on every page, shader effects and scenes only on tech, gaming and software pages, quiet micro-interactions, and a checker and finish gate that enforce it in a real browser. Use this whenever you build, design, redesign, restyle, polish or review a landing page, company, product, shop, cafe, hotel, studio, SaaS, AI, developer-tool or game site, as static HTML/CSS or inside an existing React, Next.js, Vue, Svelte, Astro or Tailwind project, or when the user says a page looks generic, templated or \"AI-made\".",
+      "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
       "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
       "installCommand": "npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-frontend",
       "categories": [
@@ -164,7 +154,7 @@
     {
       "slug": "emil-design-eng",
       "source": "emilkowalski/skill",
-      "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
       "url": "https://www.skills.sh/emilkowalski/skill/emil-design-eng",
       "installCommand": "npx skills add https://github.com/emilkowalski/skill --skill emil-design-eng",
       "categories": [
@@ -194,7 +184,7 @@
     {
       "slug": "find-skills",
       "source": "vercel-labs/skills",
-      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
       "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
       "installCommand": "npx skills add https://github.com/vercel-labs/skills --skill find-skills",
       "categories": [
@@ -239,6 +229,16 @@
       "installCommand": "npx skills add https://github.com/anthropics/skills --skill frontend-design",
       "categories": [
         "design"
+      ]
+    },
+    {
+      "slug": "hand-drawn-svg",
+      "source": "planetabhi/skills",
+      "description": "Load this skill when turning SVG icons, illustrations, or path data into a hand-drawn, sketchy look with the kalakar package. Triggers on \"kalakar\", \"hand-drawn\", \"sketchy\", \"rough SVG\", \"make this icon look drawn\", \"hachure\", and \"crosshatch\". Covers the `render` function, every `Style` option, painting the returned `Artwork`, deterministic seeds, and roughening whole SVG documents without a DOM.",
+      "url": "https://github.com/planetabhi/skills",
+      "installCommand": "npx skills add https://github.com/planetabhi/skills --skill hand-drawn-svg",
+      "categories": [
+        "agent-workflows"
       ]
     },
     {
@@ -325,11 +325,31 @@
     {
       "slug": "neon-postgres",
       "source": "neondatabase/agent-skills",
-      "description": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (including schema-only, reset-from-parent, and branch-per-PR workflows), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", high database bills, network transfer or egress, SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
+      "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\". Don't use for SQLite or MySQL.",
       "url": "https://www.skills.sh/neondatabase/agent-skills/neon-postgres",
       "installCommand": "npx skills add https://github.com/neondatabase/agent-skills --skill neon-postgres",
       "categories": [
         "databases"
+      ]
+    },
+    {
+      "slug": "next-cache-components-adoption",
+      "source": "vercel/next.js",
+      "description": "Turn on Cache Components in a Next.js app and resolve the blocking routes it surfaces. Use when the user wants to enable, adopt, or migrate to Cache Components, flip the `cacheComponents` flag, work through a flood of blocking-prerender / instant validation errors, run the `cache-components-instant-false` codemod, or decide between opting routes out with `export const instant = false` and fixing them in place.",
+      "url": "https://www.skills.sh/vercel/next.js/next-cache-components-adoption",
+      "installCommand": "npx skills add https://github.com/vercel/next.js --skill next-cache-components-adoption",
+      "categories": [
+        "nextjs"
+      ]
+    },
+    {
+      "slug": "next-cache-components-optimizer",
+      "source": "vercel/next.js",
+      "description": "Optimize the meaningful UI available immediately from a Next.js route on an initial load (hard navigation) or named client-side navigation (soft navigation). Encode the goal as a failing @next/playwright instant() e2e and work it to green, one verified route and entry point at a time; the shipped test then guards against regression. Use when asked to grow a static shell, fix a slow first paint or non-instant navigation, diagnose which Suspense boundary blocks useful UI, or add instant() regression coverage. Requires Next.js 16.3+ with Cache Components already adopted.",
+      "url": "https://www.skills.sh/vercel/next.js/next-cache-components-optimizer",
+      "installCommand": "npx skills add https://github.com/vercel/next.js --skill next-cache-components-optimizer",
+      "categories": [
+        "nextjs"
       ]
     },
     {
@@ -445,6 +465,16 @@
       ]
     },
     {
+      "slug": "rise-of-machine",
+      "source": "planetabhi/riseofmachine",
+      "description": "Find and recommend AI tools from the live Rise of Machine catalog instead of from model memory. Use when the user asks which AI tool to use, wants alternatives to a tool, or asks what is new.",
+      "url": "https://github.com/planetabhi/riseofmachine",
+      "installCommand": "npx skills add https://github.com/planetabhi/riseofmachine --skill rise-of-machine",
+      "categories": [
+        "agent-workflows"
+      ]
+    },
+    {
       "slug": "seo-audit",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is bad. For pages at scale, see programmatic-seo. For structured data, see schema. For AI search, see ai-seo.",
@@ -457,7 +487,7 @@
     {
       "slug": "shadcn",
       "source": "shadcn/ui",
-      "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", \"switch to --preset\", and for building a design system or applying a DESIGN.md or brand spec to shadcn/ui.",
+      "description": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for \"shadcn init\", \"create an app with --preset\", \"switch to --preset\", and for building a design system or applying a DESIGN.md or brand spec to shadcn/ui, including with UI SDK (`--base ui-sdk`).",
       "url": "https://www.skills.sh/shadcn/ui/shadcn",
       "installCommand": "npx skills add https://github.com/shadcn/ui --skill shadcn",
       "categories": [
@@ -558,6 +588,16 @@
       ]
     },
     {
+      "slug": "tool-discovery",
+      "source": "planetabhi/riseofmachine",
+      "description": "Use when the user asks which AI tool to use for a task, for a recommendation among AI tools, or what new AI tools exist. Checks the live Rise of Machine directory API instead of answering from memory, so suggestions are current and real.",
+      "url": "https://github.com/planetabhi/riseofmachine",
+      "installCommand": "npx skills add https://github.com/planetabhi/riseofmachine --skill tool-discovery",
+      "categories": [
+        "agent-workflows"
+      ]
+    },
+    {
       "slug": "turborepo",
       "source": "vercel/turborepo",
       "description": "Configure and troubleshoot Turborepo repositories. Use when working with turbo.json, task pipelines, caching, Remote Cache, the turbo CLI, filtering, environment variables, package boundaries, monorepo structure, or CI workflows.",
@@ -590,7 +630,7 @@
     {
       "slug": "ui-ux-pro-max",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 192 product palettes and reasoning profiles, 74 font pairings, 120 UX guidelines, 105 icons, 17 GSAP presets, 25 chart types, and 22 stacks.",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
       "url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
       "installCommand": "npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max",
       "categories": [
