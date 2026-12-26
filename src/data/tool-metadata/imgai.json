@@ -1,6 +1,6 @@
 {
-  "title": "ImgAI",
-  "description": "Create product photos from reference images.",
+  "title": "Image AI (ImgAI) — Create and Edit Images with AI",
+  "description": "Create images, animate photos, make music and generate voiceovers with ImgAI. Browse models and templates in one workspace.",
   "category": "photos",
   "url": "https://imgai.ai/?ref=riseofmachine.com",
   "tag": "Paid",
@@ -15,5 +15,11 @@
     "fromimage-ai",
     "sellerpic",
     "photo"
-  ]
+  ],
+  "links": {
+    "pricing": "https://imgai.ai/pricing",
+    "privacy": "https://imgai.ai/privacy-policy",
+    "terms": "https://imgai.ai/terms-of-service",
+    "x": "https://x.com/imgai_ai"
+  }
 }

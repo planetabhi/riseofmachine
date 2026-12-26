@@ -6157,5 +6157,46 @@
     "title": "See Your Site Like AI Sees It | SEO·AEO·GEO Audit",
     "description": "Check whether ChatGPT, Google AI Overviews, Perplexity and Claude can read and cite your site, what each crawler encounters, and the technical fixes required.",
     "ogImage": "https://seoaeogeo.app/opengraph-image"
+  },
+  "image-to-3d-model": {
+    "slug": "image-to-3d-model",
+    "title": "Image to 3D Model — AI Converter, Free Trial",
+    "description": "Image to 3D model with AI — turn one photo into a fully textured 3D model with realistic materials, in minutes. Free trial, no install.",
+    "ogImage": "https://image-to-3d-model.com/opengraph-image"
+  },
+  "apidly-cloud": {
+    "slug": "apidly-cloud",
+    "title": "Rent GPU servers per second: RTX 4090, H100, A100 | Apidly",
+    "description": "GPU cloud with RTX 5090, RTX 4090, and H100 SXM: rent GPU servers by the second from prepaid credit, plus serverless endpoints, templates and an API.",
+    "ogImage": "https://apidly.com/og/en/home.6c2f22a6.png"
+  },
+  "capy": {
+    "slug": "capy",
+    "title": "Capy | Agent swarms for your engineering team",
+    "description": "Orchestrate thousands of agents on any model, across the cloud and your machines.",
+    "ogImage": "https://capy.ai/_marketing/videos/og/capy-og-poster.jpg"
+  },
+  "loops": {
+    "slug": "loops",
+    "title": "Loops | Email Platform for SaaS: Marketing & Transactional",
+    "description": "Run marketing campaigns, trigger workflows from product events and send transactional email in Loops. One API and a visual editor for your team and your agents.",
+    "ogImage": "https://framerusercontent.com/assets/TO2ezZGpoXNGQMJ0WD0zDr3uJo.jpg"
+  },
+  "imgai": {
+    "slug": "imgai",
+    "title": "Image AI (ImgAI) — Create and Edit Images with AI",
+    "description": "Create images, animate photos, make music and generate voiceovers with ImgAI. Browse models and templates in one workspace.",
+    "ogImage": "https://imgai.ai/og-default.png"
+  },
+  "overdrive-lab-agent": {
+    "slug": "overdrive-lab-agent",
+    "title": "Overdrive Lab in your AI app | Overdrive Lab",
+    "description": "Connect your AI app to Overdrive Lab to draft, queue, schedule and report on a brand’s social posts. One connector address, sign-in by email code."
+  },
+  "insect-guide-offline-id": {
+    "slug": "insect-guide-offline-id",
+    "title": "Insect Guide: Offline ID — Nature reference | YunFanLabs",
+    "description": "An offline insect guide with on-device image assistance, trait filters, and private field notes for everyday bug identification and nature observation.",
+    "ogImage": "https://yunfanlabs.com/og/insect-guide"
   }
 }

@@ -8,13 +8,13 @@
   "slug": "cooper-email",
   "related": [
     "elva",
+    "loops",
     "curlshot",
     "cactal",
     "router",
     "poe-api",
     "keenable",
-    "atla",
-    "capy"
+    "atla"
   ],
   "links": {
     "pricing": "https://cooperemail.com/pricing",

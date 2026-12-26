@@ -8,13 +8,13 @@
   "slug": "chartcraft",
   "related": [
     "capy",
+    "loops",
     "firecrawl",
     "keenable",
     "super-agent",
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels",
-    "scalekit",
-    "router"
+    "scalekit"
   ],
   "links": {
     "pricing": "https://www.chartcraft.dev/pricing",

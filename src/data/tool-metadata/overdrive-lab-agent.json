@@ -1,6 +1,6 @@
 {
-  "title": "Overdrive Lab Agent",
-  "description": "MCP connector for social post scheduling.",
+  "title": "Overdrive Lab in your AI app | Overdrive Lab",
+  "description": "Connect your AI app to Overdrive Lab to draft, queue, schedule and report on a brand’s social posts. One connector address, sign-in by email code.",
   "category": "social",
   "url": "https://overdrivelab.com/agents?ref=riseofmachine.com",
   "tag": "From $24.99/mo",
@@ -15,5 +15,9 @@
     "selljam-ai",
     "bulkpublish",
     "repixify"
-  ]
+  ],
+  "links": {
+    "privacy": "https://overdrivelab.com/privacy",
+    "terms": "https://overdrivelab.com/terms"
+  }
 }

@@ -8,13 +8,13 @@
   "slug": "synexa",
   "related": [
     "capy",
+    "loops",
     "firecrawl",
     "keenable",
     "super-agent",
     "alphaosint-mcp-servers",
     "destiny-by-nandai-jewels",
-    "scalekit",
-    "router"
+    "scalekit"
   ],
   "links": {
     "pricing": "https://synexa.ai/pricing",

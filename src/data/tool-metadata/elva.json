@@ -13,8 +13,8 @@
     "router",
     "poe-api",
     "stackgen",
-    "keenable",
-    "atla"
+    "loops",
+    "keenable"
   ],
   "links": {
     "pricing": "https://getelva.ai/pricing"
