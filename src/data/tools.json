@@ -1083,6 +1083,14 @@
           "slug": "sync"
         },
         {
+          "title": "Take Dictation",
+          "body": "On-device speech to text for Mac.",
+          "tag": "Not available",
+          "url": "https://takedictation.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-25",
+          "slug": "take-dictation"
+        },
+        {
           "title": "TextTranscript",
           "body": "Instagram Reels and videos to transcripts.",
           "tag": "Freemium",
