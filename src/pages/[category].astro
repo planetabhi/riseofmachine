@@ -2,6 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import ToolGrid from "../components/ToolGrid.astro";
 import GridEnhancer from "../components/GridEnhancer.astro";
+import NewsletterSignup from "../components/NewsletterSignup.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import data from "../data/tools.json";
@@ -56,5 +57,6 @@ const breadcrumbs = [
   <main id="main-content">
     <ToolGrid tools={categoryTools} />
     <GridEnhancer />
+    <NewsletterSignup source="category" />
   </main>
 </Layout>

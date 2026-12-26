@@ -6,6 +6,7 @@ import McpGrid from '../../components/McpGrid.astro';
 import McpEnhancer from '../../components/McpEnhancer.astro';
 import McpDetailPanel from '../../components/McpDetailPanel.astro';
 import ItemListSchema from '../../components/schema/ItemListSchema.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import mcpData from '../../data/mcp-servers.json';
 import mcpIndex from '../../data/mcp-category-index.json';
 import type { McpData, McpServer, McpCategoryIndex } from '../../types/mcp';
@@ -90,6 +91,8 @@ const schemaItems = recent.map((s) => ({ title: s.title, body: s.description, ur
                 ))}
             </ul>
         </section>
+
+        <NewsletterSignup source="mcp" />
 
         <section class="home-section">
             <h2 class="home-section-title">All servers ({data.servers.length})</h2>
