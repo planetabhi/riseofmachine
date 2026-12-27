@@ -3,17 +3,17 @@
   "description": "Text-to-video and image generation platform.",
   "category": "video",
   "url": "https://wan.video/?ref=riseofmachine.com",
-  "tag": "Not available",
+  "tag": "Freemium",
   "date-added": "2026-12-25",
   "slug": "wan-ai",
   "related": [
     "haiper-ai-video-generator",
     "wan-22-ai",
     "image-to-video",
-    "textideo",
     "veo-video",
-    "vivagoaivideo",
-    "towan-ai",
-    "vidu-studio"
+    "vidu-studio",
+    "image2video",
+    "plimo",
+    "ugcad-ai"
   ]
 }

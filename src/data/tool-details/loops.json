@@ -1,0 +1,12 @@
+{
+  "slug": "loops",
+  "about": "Loops is an email platform for software companies that covers marketing campaigns, automated product emails, and transactional emails such as password resets. Teams build workflows that start when a user signs up, triggers an event, or changes a property, then wait, branch, and send. Every email shares one theme and can be edited by the team or by an AI agent in Claude, ChatGPT, or Codex. Developers connect product data through an API, SDKs, webhooks, and integrations such as Stripe and Supabase.",
+  "faqs": [
+    { "q": "Is Loops free?", "a": "Yes. The free plan stores unlimited contacts and sends up to 4,000 emails every 30 days to the first 1,000 subscribed contacts, with Loops branding. Paid plans start at $49 a month." },
+    { "q": "How does Loops pricing work?", "a": "By the number of subscribed contacts. Paid plans include unlimited sends, and unsubscribed contacts don't count." },
+    { "q": "Does Loops charge for team seats?", "a": "No. Every plan includes unlimited team members at no extra cost." },
+    { "q": "Is Loops free for open-source projects?", "a": "Yes. Approved open-source projects with fewer than 50,000 subscribed contacts get unlimited sends without branding." }
+  ],
+  "sources": ["https://loops.so/", "https://loops.so/pricing"],
+  "checked": "2026-12-27"
+}

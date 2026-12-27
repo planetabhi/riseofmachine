@@ -1,0 +1,12 @@
+{
+  "slug": "ai-lawyer",
+  "about": "AI Lawyer is a legal assistant that answers legal questions in plain language and drafts documents. It can summarize and compare contracts, translate documents, turn images into text, and research the laws of a given country. Common uses include demand letters, termination letters, cease and desist letters, and contract clauses. It serves consumers, students, solo lawyers, and law firms on the web, iOS, and Android.",
+  "faqs": [
+    { "q": "Is AI Lawyer free?", "a": "Partly. The free plan includes a limited number of requests and one agreement draft, with no card needed. Paid plans cost $27 a week, $79 a month, or $379 a year." },
+    { "q": "Are AI Lawyer chats private?", "a": "Chats are encrypted in transit and at rest, and they aren't used to train AI models. Users can delete them at any time." },
+    { "q": "Does AI Lawyer offer refunds?", "a": "Yes. The first payment has a 30-day money-back guarantee." },
+    { "q": "Does AI Lawyer work with ChatGPT or Claude?", "a": "Yes. Paid plans include AI Lawyer inside both." }
+  ],
+  "sources": ["https://ailawyer.pro/", "https://ailawyer.pro/pricing"],
+  "checked": "2026-12-27"
+}
