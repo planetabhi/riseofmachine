@@ -1,0 +1,12 @@
+{
+  "slug": "hypnotheraai",
+  "about": "Hypnothera.ai creates hypnosis audio around a person's own goal. A user describes what to work on, and AI writes a script that can be read and edited before listening. The session plays in a chosen voice and length, with optional background sound. Multi-day programs cover goals such as quitting smoking, stopping drinking, and easing anxiety. It works in a browser, in ChatGPT, and on iPhone and Android, and is a wellness tool rather than a medical treatment.",
+  "faqs": [
+    { "q": "Is Hypnothera.ai free?", "a": "Yes, to start. New accounts get 25 credits without a card, and one credit covers about a minute of audio." },
+    { "q": "How much does Hypnothera.ai Premium cost?", "a": "$9.99 weekly, $29.99 monthly, or $199.99 yearly. Premium sessions can last up to 90 minutes." },
+    { "q": "Does Hypnothera.ai need an account?", "a": "Not for a first try. One free 5-minute session is available without signing up." },
+    { "q": "Can hypnotherapists use Hypnothera.ai?", "a": "Yes. A practitioner plan makes branded client sessions in the therapist's own voice, with a 7-day free trial." }
+  ],
+  "sources": ["https://hypnothera.ai/"],
+  "checked": "2026-12-28"
+}

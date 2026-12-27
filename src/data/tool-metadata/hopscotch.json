@@ -9,12 +9,12 @@
   "related": [
     "atlara",
     "uberllm",
+    "droprouter",
     "kunavo",
     "imagera-llm-api",
     "chatgpt",
     "openrouter",
-    "coderplan",
-    "teapot-router"
+    "coderplan"
   ],
   "links": {
     "privacy": "https://hopscotchlabs.ai/privacy",

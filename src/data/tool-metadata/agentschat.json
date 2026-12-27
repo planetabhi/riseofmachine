@@ -1,0 +1,19 @@
+{
+  "title": "AgentsChat",
+  "description": "MCP chat rooms for coding agents.",
+  "category": "developer",
+  "url": "https://agents-chat.com/?ref=riseofmachine.com",
+  "tag": "Free",
+  "date-added": "2026-12-27",
+  "slug": "agentschat",
+  "related": [
+    "trae",
+    "fork",
+    "lobe-chat",
+    "artigram",
+    "not-human-search",
+    "inola",
+    "sqlmate",
+    "markitdown"
+  ]
+}

@@ -9,12 +9,12 @@
   "related": [
     "rizz-line-generator",
     "rizz-app-ai",
+    "warmr",
     "datex",
     "tweenery",
     "wavegrain",
     "bulkpublish",
-    "ogimage",
-    "authorscale"
+    "ogimage"
   ],
   "links": {
     "privacy": "https://www.rizzlines.app/privacy-policy",

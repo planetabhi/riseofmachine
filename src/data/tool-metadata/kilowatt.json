@@ -1,0 +1,19 @@
+{
+  "title": "Kilowatt",
+  "description": "Flat-rate API for open-weight coding models.",
+  "category": "developer",
+  "url": "https://kilowatt.sh/?ref=riseofmachine.com",
+  "tag": "From $10/mo",
+  "date-added": "2026-12-26",
+  "slug": "kilowatt",
+  "related": [
+    "aigocode",
+    "router",
+    "poe-api",
+    "wiro-ai",
+    "tensorblock-forge",
+    "fruit-ai-relay",
+    "beiluo-api",
+    "onenode"
+  ]
+}

@@ -8,13 +8,13 @@
   "slug": "sqlmate",
   "related": [
     "oss-insight",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "markitdown",
     "not-human-search",
-    "nat-checker",
-    "tensorblock-forge"
+    "nat-checker"
   ],
   "links": {
     "privacy": "https://sqlmate.io/privacy"

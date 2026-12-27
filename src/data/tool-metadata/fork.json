@@ -7,14 +7,14 @@
   "date-added": "2026-11-27",
   "slug": "fork",
   "related": [
+    "agentschat",
     "inola",
     "artigram",
     "sqlmate",
     "markitdown",
     "not-human-search",
     "nat-checker",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ],
   "links": {
     "privacy": "https://fork.zone/privacy",

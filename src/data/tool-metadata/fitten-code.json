@@ -8,12 +8,12 @@
   "slug": "fitten-code",
   "related": [
     "marscode",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "not-human-search"
   ]
 }

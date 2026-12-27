@@ -7,13 +7,13 @@
   "date-added": "2025-06-04",
   "slug": "lobe-chat",
   "related": [
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
     "not-human-search",
-    "nat-checker",
-    "tensorblock-forge"
+    "nat-checker"
   ]
 }

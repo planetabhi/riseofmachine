@@ -1,0 +1,13 @@
+{
+  "slug": "shapepeek",
+  "about": "ShapePeek is a browser tool that shows how a body looks at a given height and weight. A user enters measurements, and the front, side, and 3D models update. Two models can stand next to each other to compare a current build with a goal. Separate AI features use an uploaded photo to preview a goal weight, estimate body fat, or try on dresses. The measurement tools run on the user's device, and the site is meant for adults.",
+  "faqs": [
+    { "q": "Is ShapePeek free?", "a": "Yes, for the visualizers and calculators. AI features include a limited free preview, then need paid credits." },
+    { "q": "Is ShapePeek a subscription?", "a": "No. Credit packs are bought once: $5.99 for 8 credits or $12.99 for 25." },
+    { "q": "Does ShapePeek need an account?", "a": "No. A recovery code moves purchases to another device." },
+    { "q": "Does ShapePeek store photos?", "a": "No. Outside AI providers process the photos, and ShapePeek says it doesn't keep them on its servers." },
+    { "q": "How accurate is ShapePeek?", "a": "It gives an illustration, not a body scan. Frame, posture, and muscle vary from person to person." }
+  ],
+  "sources": ["https://shapepeek.com/", "https://shapepeek.com/pricing"],
+  "checked": "2026-12-28"
+}

@@ -7,14 +7,14 @@
   "date-added": "2026-04-21",
   "slug": "markitdown",
   "related": [
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "not-human-search",
     "nat-checker",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ],
   "links": {
     "pricing": "https://markitdown.tech/pricing",

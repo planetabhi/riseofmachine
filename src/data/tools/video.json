@@ -352,6 +352,14 @@
     "slug": "happyhorse"
   },
   {
+    "title": "HaryAI",
+    "body": "Video, image and chat model API.",
+    "tag": "Paid",
+    "url": "https://haryai.com/en?ref=riseofmachine.com",
+    "date-added": "2026-12-28",
+    "slug": "haryai"
+  },
+  {
     "title": "Heygen",
     "body": "Produce videos with AI-generated avatars & voices.",
     "tag": "Freemium",
@@ -558,6 +566,14 @@
     "tag": "Freemium",
     "date-added": "2025-10-22",
     "slug": "magiclight-ai"
+  },
+  {
+    "title": "Marly Studio",
+    "body": "Finds captioned vertical clips from uploads.",
+    "tag": "Freemium",
+    "url": "https://marly.studio/?ref=riseofmachine.com",
+    "date-added": "2026-12-28",
+    "slug": "marly-studio"
   },
   {
     "title": "MICT",

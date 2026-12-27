@@ -9,12 +9,12 @@
   "related": [
     "gptgeminigrokai",
     "whizi",
+    "droprouter",
     "hopscotch",
     "kunavo",
     "atlara",
     "imagera-llm-api",
-    "teapot-router",
-    "uberllm"
+    "teapot-router"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/archetype-ai",

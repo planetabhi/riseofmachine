@@ -1,0 +1,19 @@
+{
+  "title": "DropRouter",
+  "description": "One API for GPT, Claude, Gemini.",
+  "category": "llm",
+  "url": "https://droprouter.com/?ref=riseofmachine.com",
+  "tag": "Paid",
+  "date-added": "2026-12-26",
+  "slug": "droprouter",
+  "related": [
+    "kunavo",
+    "uberllm",
+    "imagera-llm-api",
+    "atlara",
+    "hopscotch",
+    "coderplan",
+    "teapot-router",
+    "gpt4o"
+  ]
+}

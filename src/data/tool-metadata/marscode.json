@@ -8,13 +8,13 @@
   "slug": "marscode",
   "related": [
     "fitten-code",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "not-human-search"
   ],
   "links": {
     "privacy": "https://www.marscode.com/privacy-policy",

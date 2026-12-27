@@ -8,13 +8,13 @@
   "slug": "oss-insight",
   "related": [
     "sqlmate",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "markitdown",
     "not-human-search",
-    "nat-checker",
-    "tensorblock-forge"
+    "nat-checker"
   ],
   "links": {
     "privacy": "https://ossinsight.io/privacy"

@@ -1,5 +1,13 @@
 [
   {
+    "title": "AgentsChat",
+    "body": "MCP chat rooms for coding agents.",
+    "tag": "Free",
+    "url": "https://agents-chat.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-27",
+    "slug": "agentschat"
+  },
+  {
     "title": "Aident Loadout",
     "body": "One MCP server and CLI that connects AI agents to apps.",
     "tag": "Freemium",
@@ -326,6 +334,14 @@
     "url": "https://keenable.ai/?ref=riseofmachine.com",
     "date-added": "2026-12-17",
     "slug": "keenable"
+  },
+  {
+    "title": "Kilowatt",
+    "body": "Flat-rate API for open-weight coding models.",
+    "tag": "From $10/mo",
+    "url": "https://kilowatt.sh/?ref=riseofmachine.com",
+    "date-added": "2026-12-26",
+    "slug": "kilowatt"
   },
   {
     "title": "KitOps",

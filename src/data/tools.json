@@ -4233,28 +4233,12 @@
           "slug": "hypnotheraai"
         },
         {
-          "title": "MealByMeal",
-          "body": "Nutrition tracker.",
-          "tag": "From $7/mo",
-          "url": "https://www.mealbymeal.com/?ref=riseofmachine.com",
-          "date-added": "2023-12-24",
-          "slug": "mealbymeal"
-        },
-        {
           "title": "Meals.chat",
           "body": "Track your diet with a photo.",
-          "tag": "Free",
+          "tag": "Freemium",
           "url": "https://meals.chat/?ref=riseofmachine.com",
           "date-added": "2024-04-18",
           "slug": "mealschat"
-        },
-        {
-          "title": "My.Breath",
-          "body": "Breathing solutions from AI.",
-          "tag": "Freemium",
-          "url": "https://mybreath.io/?ref=riseofmachine.com",
-          "date-added": "2025-02-19",
-          "slug": "mybreath"
         },
         {
           "title": "Noetik",
@@ -4263,14 +4247,6 @@
           "url": "https://www.noetik.ai/?ref=riseofmachine.com",
           "date-added": "2023-12-28",
           "slug": "noetik"
-        },
-        {
-          "title": "RAADS-R Test Online",
-          "body": "Online AI-assisted autistic trait self-assessment.",
-          "tag": "Free",
-          "url": "https://raads-rtest.online?ref=riseofmachine.com",
-          "date-added": "2026-09-16",
-          "slug": "raads-r-test-online"
         },
         {
           "title": "Rex",
@@ -4670,22 +4646,6 @@
           "slug": "draftlex"
         },
         {
-          "title": "Genie",
-          "body": "Your AI legal assistant for various tasks.",
-          "tag": "Freemium",
-          "url": "https://genie.ai/?ref=riseofmachine.com",
-          "date-added": "2025-06-06",
-          "slug": "genie"
-        },
-        {
-          "title": "Law School AI",
-          "body": "AI chatbot for law learning.",
-          "tag": "Freemium",
-          "url": "https://www.lawschoolai.com/?ref=riseofmachine.com",
-          "date-added": "2023-12-26",
-          "slug": "law-school-ai"
-        },
-        {
           "title": "Lawyer",
           "body": "Personal legal AI assistant.",
           "tag": "Freemium",
@@ -4700,14 +4660,6 @@
           "url": "https://www.spellbook.legal/?ref=riseofmachine.com",
           "date-added": "2023-12-24",
           "slug": "spellbook"
-        },
-        {
-          "title": "Westaway Ace",
-          "body": "AI startup legal assistant.",
-          "tag": "Freemium",
-          "url": "https://westaway.com/ace/?ref=riseofmachine.com",
-          "date-added": "2023-12-27",
-          "slug": "westaway-ace"
         }
       ]
     },

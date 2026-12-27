@@ -8,12 +8,12 @@
   "slug": "teapot-router",
   "related": [
     "kunavo",
+    "droprouter",
     "gpt4o",
     "chat100",
     "hopscotch",
     "atlara",
     "whizi",
-    "imagera-llm-api",
-    "uberllm"
+    "imagera-llm-api"
   ]
 }
