@@ -1,0 +1,11 @@
+{
+  "slug": "keenable",
+  "about": "Keenable is a web search engine built for AI agents and AI labs. It runs its own crawler, index, and ranking instead of relying on another search provider. Developers connect agents through a search API, an MCP server, SDKs, or a command-line tool, and can also fetch the content of a single page. Other products include SELECT, which turns many web pages into a table of answers with a source for each row, and Live Monitors, which track a topic and report new updates.",
+  "faqs": [
+    { "q": "Is Keenable free?", "a": "Partly. New accounts get 100,000 free search requests, then pay-as-you-go costs $4 per 1,000 requests." },
+    { "q": "Does Keenable have an MCP server?", "a": "Yes. Agents connect at api.keenable.ai/mcp to search the web and fetch page content." },
+    { "q": "What does Keenable cost at high volume?", "a": "$1 per 1,000 requests at 100 or more requests per second, on the Frontier tier for AI labs. That tier also offers on-premises hosting and zero data retention." }
+  ],
+  "sources": ["https://keenable.ai/"],
+  "checked": "2026-12-27"
+}

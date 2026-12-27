@@ -1,0 +1,11 @@
+{
+  "slug": "draftlex",
+  "about": "Draftlex creates contract templates with AI. A user enters a contract title and picks a language, then reviews and edits the draft. Its library holds hundreds of ready-made templates, from NDAs and leases to employment and sale agreements. Templates come in many languages, including English, German, Spanish, French, Polish, and Turkish. Many have two versions, each favoring one side of the deal, and are labeled for business or personal use.",
+  "faqs": [
+    { "q": "How much does Draftlex cost?", "a": "$60 a month or $360 a year for unlimited templates. Teams can ask for custom pricing by email." },
+    { "q": "Which languages does Draftlex support?", "a": "Many, including English, German, Spanish, Portuguese, French, Italian, Polish, Turkish, Czech, and Indonesian." },
+    { "q": "Can a Draftlex contract favor one party?", "a": "Yes. Many templates come in two versions, one for each side, such as buyer-friendly or seller-friendly." }
+  ],
+  "sources": ["https://draftlex.com/", "https://draftlex.com/templates"],
+  "checked": "2026-12-27"
+}

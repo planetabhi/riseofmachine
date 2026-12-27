@@ -1,0 +1,11 @@
+{
+  "slug": "nametrust",
+  "about": "Nametrust is a domain registrar for businesses. Teams register, transfer, and manage all their domains in one place, with approval steps for sensitive changes such as nameserver edits. Paid plans add audit logs, custom roles, change rules, and required two-step sign-in. Higher tiers include registry lock and enterprise single sign-on. Nametrust is accredited by ICANN.",
+  "faqs": [
+    { "q": "Is Nametrust free?", "a": "Yes. The free plan covers unlimited domains and team members, DNSSEC, contact privacy, and an AI domain assistant. Paid plans start at $9 a month." },
+    { "q": "How much do domains cost on Nametrust?", "a": "Domains sell at wholesale cost with no markup. Prices for each extension are on its domain price list." },
+    { "q": "Does Nametrust help move domains from another registrar?", "a": "Yes. Its team handles domain transfers on every plan, including Free." }
+  ],
+  "sources": ["https://nametrust.com/", "https://nametrust.com/pricing"],
+  "checked": "2026-12-27"
+}

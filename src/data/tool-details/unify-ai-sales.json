@@ -1,0 +1,11 @@
+{
+  "slug": "unify-ai-sales",
+  "about": "Unify is an AI sales platform for running outbound prospecting from a single chat. A seller describes who to target, and an AI agent builds lead lists, finds contact details, researches accounts, and writes email sequences. Its database covers more than 1.1 billion people and 65 million companies from over 40 data sources. Signals such as job changes, hiring, funding, and website visits can start automated plays. It includes a calling dialer and connects to HubSpot and Salesforce.",
+  "faqs": [
+    { "q": "Is Unify free?", "a": "Yes. The free plan includes limited credits, AI outbound, sequencing, and up to 3 seats. Paid plans start at $20 per seat a month." },
+    { "q": "Does Unify work with Salesforce and HubSpot?", "a": "Yes. The Pro plan syncs read-only with both, and the Business plan adds two-way sync." },
+    { "q": "Can teams try Unify before paying for Pro?", "a": "Yes. Pro has a 14-day free trial with no credit card needed." }
+  ],
+  "sources": ["https://www.unifygtm.com/", "https://www.unifygtm.com/pricing"],
+  "checked": "2026-12-27"
+}

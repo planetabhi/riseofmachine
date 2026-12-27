@@ -1,0 +1,11 @@
+{
+  "slug": "spellbook",
+  "about": "Spellbook is contract software for law firms and in-house legal teams. It redlines contracts in Microsoft Word against a team's own standards and playbooks, and drafts first versions from a firm's past documents. An Associate feature handles larger legal projects, and Autonomous Contract Management tracks contracts from start to finish. Ready-made setups cover industries such as energy, healthcare, financial services, and technology.",
+  "faqs": [
+    { "q": "Does Spellbook work in Microsoft Word?", "a": "Yes. It reviews and redlines third-party contracts directly in Word." },
+    { "q": "How does a team get started with Spellbook?", "a": "By booking a demo on the Spellbook website." },
+    { "q": "Does Spellbook offer help from lawyers?", "a": "Yes. Expert lawyers help teams build playbooks and workflows." }
+  ],
+  "sources": ["https://spellbook.com/"],
+  "checked": "2026-12-27"
+}

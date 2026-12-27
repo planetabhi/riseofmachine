@@ -1,0 +1,11 @@
+{
+  "slug": "adalat",
+  "about": "Adalat AI builds software for courts, aimed at cutting delays in India's judicial system. Its tools turn live court hearings into text in more than 15 Indian languages. A case dashboard pulls details from court systems and tracks documents and hearing dates. Other tools scan paper records into searchable files, summarize long legal documents for judges, and send litigants case updates over WhatsApp in regional languages. It works with courts and governments rather than individual users.",
+  "faqs": [
+    { "q": "Who is Adalat AI for?", "a": "Courts, judges, and court staff. Litigants can also get case updates through its WhatsApp chatbot." },
+    { "q": "Which languages does Adalat AI support?", "a": "More than 15 Indian languages for courtroom transcription. The WhatsApp chatbot also answers in regional languages such as Assamese." },
+    { "q": "How do litigants get updates from Adalat AI?", "a": "Through WhatsApp. The chatbot shares case status and plain-language summaries in the chosen language." }
+  ],
+  "sources": ["https://www.adalat.ai/", "https://www.adalat.ai/products"],
+  "checked": "2026-12-27"
+}

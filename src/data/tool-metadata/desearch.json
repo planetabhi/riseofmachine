@@ -3,18 +3,18 @@
   "description": "Search the live web and social platforms, find people and companies, and extract clean pages through one API for AI agents.",
   "category": "developer",
   "url": "https://www.desearch.ai/?ref=riseofmachine.com",
-  "tag": "Not available",
+  "tag": "Pay as you go",
   "date-added": "2026-12-07",
   "slug": "desearch",
   "related": [
     "specstream",
+    "aigocode",
     "keenable",
     "elva",
     "curlshot",
     "cooper-email",
     "firecrawl",
-    "cactal",
-    "director"
+    "cactal"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/desearch-ai",

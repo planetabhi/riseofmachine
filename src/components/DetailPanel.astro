@@ -82,6 +82,11 @@ import { detailIcon } from './detail-icons';
             </article>
         </div>
 
+        <section class="detail-section" id="detail-faq" aria-labelledby="detail-faq-label" hidden>
+            <p class="detail-label" id="detail-faq-label">FAQ</p>
+            <div class="detail-faq-list" id="detail-faq-list"></div>
+        </section>
+
         <section class="detail-section detail-similar" id="detail-similar" hidden>
             <p class="detail-label">Similar tools</p>
             <div class="detail-similar-list" id="detail-similar-list"></div>
@@ -197,6 +202,7 @@ import { detailIcon } from './detail-icons';
         display: flex;
         flex-direction: column;
         gap: var(--spacing-02);
+        margin-block-end: var(--spacing-06);
     }
 
     .detail-label {
@@ -211,8 +217,28 @@ import { detailIcon } from './detail-icons';
 
     .detail-body {
         margin: 0;
-        font-size: var(--desktop-body);
-        line-height: var(--lh-desktop-body);
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
+    }
+
+    .detail-faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-05);
+    }
+
+    /* FAQ items are created in JS, so they miss Astro's scope attribute. */
+    :global(.detail-faq-q) {
+        margin: 0 0 var(--spacing-01);
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
+        font-weight: 700;
+    }
+
+    :global(.detail-faq-a) {
+        margin: 0;
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
     }
 
     .detail-snapshot {
@@ -229,6 +255,12 @@ import { detailIcon } from './detail-icons';
         row-gap: var(--spacing-01);
         padding-bottom: var(--spacing-04);
         box-shadow: inset 0 -0.5px 0 var(--background-secondary);
+    }
+
+    /* Last visible fact: trailing items may be hidden, so :last-child isn't enough. */
+    .detail-fact:not(:has(~ .detail-fact:not([hidden]))) {
+        box-shadow: none;
+        margin-block-end: var(--spacing-06);
     }
 
     /* Tiles are injected via set:html, so they miss Astro's scope attribute. */
@@ -300,6 +332,7 @@ import { detailIcon } from './detail-icons';
         text-decoration: underline;
     }
 
+    .detail-section[hidden],
     .detail-fact[hidden],
     .detail-link[hidden],
     .detail-domain[hidden] {
@@ -444,8 +477,8 @@ import { detailIcon } from './detail-icons';
     let originUrl = '';
 
     // Panel-open payload from /tool-descriptions.json: fuller description (d) +
-    // precomputed related slugs (r). Loaded once and cached.
-    type Panel = { d?: string; r?: string[] };
+    // precomputed related slugs (r) + FAQs (f). Loaded once and cached.
+    type Panel = { d?: string; r?: string[]; f?: [string, string][] };
     let descMap: Record<string, Panel> | null = null;
     let descPromise: Promise<Record<string, Panel>> | null = null;
     let currentSlug = '';
@@ -714,11 +747,31 @@ import { detailIcon } from './detail-icons';
         });
     }
 
+    function renderFaq(faqs: [string, string][] | undefined) {
+        const section = document.getElementById('detail-faq');
+        const list = document.getElementById('detail-faq-list');
+        if (!section || !list) return;
+        list.replaceChildren();
+        for (const [q, a] of faqs ?? []) {
+            const item = document.createElement('div');
+            const question = document.createElement('h3');
+            question.className = 'detail-faq-q nu-u-text--primary';
+            question.textContent = q;
+            const answer = document.createElement('p');
+            answer.className = 'detail-faq-a nu-u-text--secondary';
+            answer.textContent = a;
+            item.append(question, answer);
+            list.appendChild(item);
+        }
+        section.hidden = !list.childElementCount;
+    }
+
     function populate(link: HTMLAnchorElement) {
         const d = link.dataset;
         setText('detail-title', d.title ?? '');
         setText('detail-body', d.body ?? '');
         setText('detail-tag', d.tag || 'Not provided');
+        renderFaq(undefined);
 
         // Swap in the fuller fetched description when available (instant if cached).
         currentSlug = d.slug ?? '';
@@ -730,11 +783,14 @@ import { detailIcon } from './detail-icons';
             void loadLinks(slug).then((links) => {
                 if (currentSlug === slug) renderLinks(links, title, tag);
             });
-            if (descMap?.[slug]?.d) {
-                setText('detail-body', descMap[slug]!.d!);
+            if (descMap?.[slug]) {
+                if (descMap[slug]!.d) setText('detail-body', descMap[slug]!.d!);
+                renderFaq(descMap[slug]!.f);
             } else {
                 void ensureDescMap().then((m) => {
-                    if (currentSlug === slug && m[slug]?.d) setText('detail-body', m[slug]!.d!);
+                    if (currentSlug !== slug) return;
+                    if (m[slug]?.d) setText('detail-body', m[slug]!.d!);
+                    renderFaq(m[slug]?.f);
                 });
             }
         }

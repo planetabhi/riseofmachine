@@ -28,5 +28,9 @@ lerna-debug.log*
 # planning notes
 plan.md
 plans/
-.agents
+# installed skills stay local; only project-owned skills are tracked
+.agents/*
+!.agents/skills/
+.agents/skills/*
+!.agents/skills/enrich-tool-detail/
 skills-lock.json
