@@ -2403,6 +2403,14 @@
       "category": "developer",
       "content": [
         {
+          "title": "AgentsChat",
+          "body": "MCP chat rooms for coding agents.",
+          "tag": "Free",
+          "url": "https://agents-chat.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-27",
+          "slug": "agentschat"
+        },
+        {
           "title": "Aident Loadout",
           "body": "One MCP server and CLI that connects AI agents to apps.",
           "tag": "Freemium",
