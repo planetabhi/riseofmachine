@@ -3,7 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 import Layout from "../layouts/Layout.astro";
 import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import "../components/agents/agents.css";
 import "../components/insights/insights.css";
+import { agIcon } from "../components/agents/icons";
 import { ENDING_LABELS, ENDINGS, parseData, PRICING, PRICING_SLUG } from "../components/insights/aggregate.ts";
 import { fmtInt } from "../components/insights/shared.ts";
 
@@ -26,12 +28,14 @@ const breadcrumbs = [
 const charts = [
   {
     id: "pricing",
+    icon: "credit-card",
     title: "Pricing models by category",
     legendLabel: "Pricing models",
     legend: PRICING.map((p) => ({ label: p, cls: `ins-p-${PRICING_SLUG[p]}` })),
   },
   {
     id: "endings",
+    icon: "globe",
     title: "Domain endings among new tools",
     legendLabel: "Domain endings",
     legend: ENDINGS.map((e) => ({ label: ENDING_LABELS[e], cls: `ins-d-${e}` })),
@@ -53,9 +57,9 @@ const charts = [
   <main id="main-content">
     <div id="insights" class="ins">
       {charts.map((c) => (
-        <figure class="ins-card" aria-labelledby={`ins-${c.id}-title`}>
-          <figcaption class="ins-card-head">
-            <h2 class="nu-c-h6 nu-u-text--primary nu-u-m-zero" id={`ins-${c.id}-title`}>{c.title}</h2>
+        <figure class="ag-card" aria-labelledby={`ins-${c.id}-title`}>
+          <figcaption class="ag-card-head ins-card-head">
+            <h2 class="ag-title nu-c-h6 nu-u-text--secondary" id={`ins-${c.id}-title`}><Fragment set:html={agIcon(c.icon)} />{c.title}</h2>
             <ul class="ins-legend" aria-label={c.legendLabel}>
               {c.legend.map((l) => (
                 <li>
@@ -65,7 +69,9 @@ const charts = [
               ))}
             </ul>
           </figcaption>
-          <div class="ins-plot" data-chart={c.id}></div>
+          <div class="ag-card-body">
+            <div class="ins-plot" data-chart={c.id}></div>
+          </div>
         </figure>
       ))}
 

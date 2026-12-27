@@ -1,4 +1,4 @@
-/* Mirrors the site's card (.ins-card), chip (.mcp-chip), and code (.detail-cmd) styles. */
+/* Shared card shell (also used by /insights), chip (.mcp-chip), and code (.detail-cmd) styles. */
 
 .ag {
     display: grid;

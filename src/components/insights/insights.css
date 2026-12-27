@@ -3,25 +3,16 @@
 
 .ins {
     display: grid;
-    gap: var(--spacing-05);
+    gap: var(--spacing-06);
 }
 
-.ins-card {
-    min-width: 0;
-    margin: 0;
-    padding: var(--spacing-06);
-    border: 0.5px solid var(--border-muted);
-    border-radius: var(--spacing-05);
-    background-color: var(--background-high-contrast);
-}
-
+/* Card shell comes from .ag-card (agents.css); this only lays out the legend beside the title. */
 .ins-card-head {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
     gap: var(--spacing-03) var(--spacing-06);
-    margin-bottom: var(--spacing-06);
 }
 
 /* Same type treatment as the site's monospace captions (.last-updated). */
@@ -140,12 +131,6 @@
 
 .ins-drawer li + li {
     border-top: 0.5px solid var(--border-muted);
-}
-
-@media (max-width: 48rem) {
-    .ins-card {
-        padding: var(--spacing-05);
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {

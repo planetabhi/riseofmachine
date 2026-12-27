@@ -110,7 +110,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
 ---
 
 <!doctype html>
-<html lang="en" data-new-ui-theme="monokai">
+<html lang="en" data-new-ui-theme="flexoki-dark">
     <head>
         <script is:inline>
             (function(){try{var T=['sargam-dark','aura','ayu-dark','catppuccin-mocha','dracula','flexoki-dark','monokai','night-owl','synthwave-84','tokyo-night'];var t=localStorage.getItem('rom_theme');if(T.indexOf(t)>-1)document.documentElement.setAttribute('data-new-ui-theme',t);}catch(e){}})();
@@ -341,7 +341,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
         display: flex;
         align-items: stretch;
         overflow: hidden;
-        background-color: var(--background);
+        background-color: var(--background-high-contrast);
         isolation: isolate;
     }
 
@@ -911,7 +911,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
             { id: 'tokyo-night', label: 'Tokyo Night' },
         ];
         const THEME_IDS = THEMES.map((t) => t.id);
-        const DEFAULT_THEME = 'monokai';
+        const DEFAULT_THEME = 'flexoki-dark';
 
         const getSavedTheme = () => {
             try {
