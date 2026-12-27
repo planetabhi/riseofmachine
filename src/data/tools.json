@@ -8458,6 +8458,14 @@
           "slug": "magiclight-ai"
         },
         {
+          "title": "Marly Studio",
+          "body": "Finds captioned vertical clips from uploads.",
+          "tag": "Freemium",
+          "url": "https://marly.studio/?ref=riseofmachine.com",
+          "date-added": "2026-12-28",
+          "slug": "marly-studio"
+        },
+        {
           "title": "MICT",
           "body": "Generates videos from prompts or images.",
           "tag": "From $15/mo",
