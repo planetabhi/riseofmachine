@@ -10,6 +10,7 @@
         "@astrojs/rss": "^4.0.19",
         "@astrojs/sitemap": "^3.7.4",
         "@new-ui/foundations": "^3.2.0",
+        "@paper-design/shaders-react": "0.0.84",
         "astro": "^7.4.1",
         "d3-array": "3.2.5",
         "d3-axis": "3.0.1",
@@ -23,7 +24,6 @@
       },
       "devDependencies": {
         "@apidevtools/swagger-parser": "^10.1.0",
-        "@lucasmarkes/motes": "^0.3.0",
         "@new-ui/themes": "^3.2.0",
         "@testing-library/dom": "^10.4.2",
         "@testing-library/react": "^16.3.3",
@@ -255,8 +255,6 @@
 
     "@jsdevtools/ono": ["@jsdevtools/ono@7.1.3", "", {}, "sha512-4JQNk+3mVzK3xh2rqd6RB4J46qUR19azEHBneZyTZM+c456qOrbbM/5xcR8huNCCcbVt7+UmizG6GuUvPvKUYg=="],
 
-    "@lucasmarkes/motes": ["@lucasmarkes/motes@0.3.0", "", {}, "sha512-eoxIf4vHXkBPCjuHhh2zTF/4bUvgsehM7fPH7jRB1BIVQ09XuDCjfTp+uGFMdCbPi/eVxhqGqOTNCMDqUtspyg=="],
-
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.2.5", "", { "dependencies": { "@tybys/wasm-util": "^0.10.3" }, "peerDependencies": { "@emnapi/core": "^1.7.1 || ^2.0.0-alpha.4", "@emnapi/runtime": "^1.7.1 || ^2.0.0-alpha.4" } }, "sha512-HshSvXzmBxNzqejd3k/KemgQ3hdREUYFRRrgxOZ+gPljDIsO2SDZrVZMd4Z/HsxudQbE62OVyVFE8z9BCurfjA=="],
 
     "@new-ui/colors": ["@new-ui/colors@3.2.0", "", {}, "sha512-tPA3JT5KxUZWK8UPcUb5x/7H+pDjt2vpEd49cTj+ioDsGGiJUMxwudqeuqBlpqp5rCl54AhUZHT7CA+BZec7TQ=="],
@@ -280,6 +278,10 @@
     "@oslojs/encoding": ["@oslojs/encoding@1.1.0", "", {}, "sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.154.0", "", {}, "sha512-KYOUGQFlLWR+s4QMV2Q9ko38TZm7EdO87Qm7rvZLqk/webse/cDjtyxKhg/47l0byCbs/k46LT8qc4PKjAikzA=="],
+
+    "@paper-design/shaders": ["@paper-design/shaders@0.0.84", "", {}, "sha512-Ujcxv+nMB6Mvp7Ew3fRWU/QtEXSxR4KOZTKrgMkVV7Q66EEuDlhpFasbMcmIs9Qd2mzfnIGDxpYCTS0Q1gdQxA=="],
+
+    "@paper-design/shaders-react": ["@paper-design/shaders-react@0.0.84", "", { "dependencies": { "@paper-design/shaders": "0.0.84" }, "peerDependencies": { "@types/react": "^18 || ^19", "react": "^18 || ^19" }, "optionalPeers": ["@types/react"] }, "sha512-Lq7OsitcVnDpZAFzZN3SPWYI9vfuQFsj9o7vmHPWDOLOmiwTFYyGOx7+yngc9+M2zjohn5nNME/SVdbXLIxVrw=="],
 
     "@qwik.dev/partytown": ["@qwik.dev/partytown@0.14.5", "", { "bin": { "partytown": "bin/partytown.cjs" } }, "sha512-DxVGNgz2oWZvNT76LmMwxSroN1+r8rHqH/55fLGpO7tiVbYtC8PoXICyS1vGwL2mvmvfQhccqbudKrDnQO1mgg=="],
 

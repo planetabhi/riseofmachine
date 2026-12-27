@@ -3,9 +3,8 @@
   "compilerOptions": {
     "jsx": "react-jsx",
     "jsxImportSource": "react",
-    "baseUrl": ".",
     "paths": {
-      "@api/*": ["src/api/*"]
+      "@api/*": ["./src/api/*"]
     }
   }
 }
