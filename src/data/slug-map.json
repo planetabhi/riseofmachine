@@ -887,6 +887,9 @@
   "yard-landscape-design": [
     "design"
   ],
+  "agentschat": [
+    "developer"
+  ],
   "aident-loadout": [
     "developer"
   ],
@@ -1008,6 +1011,9 @@
     "developer"
   ],
   "keenable": [
+    "developer"
+  ],
+  "kilowatt": [
     "developer"
   ],
   "kitops": [
@@ -1556,19 +1562,10 @@
   "hypnotheraai": [
     "health"
   ],
-  "mealbymeal": [
-    "health"
-  ],
   "mealschat": [
     "health"
   ],
-  "mybreath": [
-    "health"
-  ],
   "noetik": [
-    "health"
-  ],
-  "raads-r-test-online": [
     "health"
   ],
   "rex": [
@@ -1620,6 +1617,9 @@
     "llm"
   ],
   "delphi": [
+    "llm"
+  ],
+  "droprouter": [
     "llm"
   ],
   "flowpoint": [
@@ -1712,19 +1712,10 @@
   "draftlex": [
     "legal"
   ],
-  "genie": [
-    "legal"
-  ],
-  "law-school-ai": [
-    "legal"
-  ],
   "ai-lawyer": [
     "legal"
   ],
   "spellbook": [
-    "legal"
-  ],
-  "westaway-ace": [
     "legal"
   ],
   "audiostrip": [
@@ -2897,6 +2888,9 @@
   "videolulu": [
     "social"
   ],
+  "warmr": [
+    "social"
+  ],
   "wavegrain": [
     "social"
   ],
@@ -3032,6 +3026,9 @@
   "happyhorse": [
     "video"
   ],
+  "haryai": [
+    "video"
+  ],
   "heygen": [
     "video"
   ],
@@ -3108,6 +3105,9 @@
     "video"
   ],
   "magiclight-ai": [
+    "video"
+  ],
+  "marly-studio": [
     "video"
   ],
   "mict": [

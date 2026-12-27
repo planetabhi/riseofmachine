@@ -1,0 +1,12 @@
+{
+  "slug": "your-avocado",
+  "about": "Your Avocado, also called Avocado, is an AI companion app for daily check-ins. A user can talk through a problem, write short notes, and work out what to do next. It also offers prompts and small routines for reflection and self-care. The app is available at any hour on iPhone and Android. It isn't a therapist, a medical service, or a crisis line.",
+  "faqs": [
+    { "q": "How much does Your Avocado cost?", "a": "A 7-day trial costs $1, $2, $10, or $17.34, chosen by the user. After that it is $28.99 monthly, with a $69.99 yearly option." },
+    { "q": "Does the Your Avocado trial price change the features?", "a": "No. Every price opens the same plan." },
+    { "q": "How is Your Avocado canceled?", "a": "From the Subscription page in the app's Profile section." },
+    { "q": "Does Your Avocado share conversations?", "a": "No. The site says data goes to third parties only with explicit consent." }
+  ],
+  "sources": ["https://youravocado.app/", "https://youravocado.app/pricing/", "https://youravocado.app/faq/"],
+  "checked": "2026-12-28"
+}

@@ -11,9 +11,9 @@
     "teachable-machine",
     "create-apidev",
     "poe-api",
+    "agentschat",
     "fork",
     "artigram",
-    "sqlmate",
-    "markitdown"
+    "sqlmate"
   ]
 }

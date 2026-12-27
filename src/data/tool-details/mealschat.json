@@ -1,0 +1,12 @@
+{
+  "slug": "mealschat",
+  "about": "Meals.chat is a calorie counter that works inside a chat app. A user sends a photo of a meal or drink, or types a short description. The reply lists ingredients, calories, caffeine, and macros, along with how much of the daily goal is left. Mistakes can be fixed by replying with a correction. It is available on iMessage, WhatsApp, and Telegram, and as an iPhone app.",
+  "faqs": [
+    { "q": "Is Meals.chat free?", "a": "Only for the first 15 meals, with no card needed. After that, Pro costs $4.99 monthly or $39.99 yearly in the chat apps." },
+    { "q": "How much does the Meals.chat iPhone app cost?", "a": "Pro is $7.99 monthly or $59.99 yearly. It costs more than the chat apps because Apple takes a share." },
+    { "q": "Does Meals.chat need an account?", "a": "No. The chat itself acts as the account, so there is no login." },
+    { "q": "Does one Meals.chat subscription cover every chat app?", "a": "No. Each chat app has its own history and subscription." }
+  ],
+  "sources": ["https://meals.chat/", "https://meals.chat/pricing/"],
+  "checked": "2026-12-28"
+}

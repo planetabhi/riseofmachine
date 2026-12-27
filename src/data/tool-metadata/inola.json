@@ -9,12 +9,12 @@
   "related": [
     "tensorblock-forge",
     "create-apidev",
+    "agentschat",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "not-human-search"
   ],
   "links": {
     "pricing": "https://inola.ai/pricing",

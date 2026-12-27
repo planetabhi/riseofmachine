@@ -7,14 +7,14 @@
   "date-added": "2026-11-07",
   "slug": "artigram",
   "related": [
+    "agentschat",
     "not-human-search",
     "inola",
     "fork",
     "sqlmate",
     "markitdown",
     "nat-checker",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ],
   "links": {
     "privacy": "https://artigram.cafeboon.com/privacy",

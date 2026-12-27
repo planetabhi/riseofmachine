@@ -7,14 +7,14 @@
   "date-added": "2026-12-19",
   "slug": "kunavo",
   "related": [
+    "droprouter",
     "teapot-router",
     "hopscotch",
     "atlara",
     "imagera-llm-api",
     "uberllm",
     "gpt4o",
-    "chat100",
-    "whizi"
+    "chat100"
   ],
   "links": {
     "pricing": "https://kunavo.com/pricing",

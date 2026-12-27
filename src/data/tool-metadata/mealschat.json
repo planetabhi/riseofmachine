@@ -3,18 +3,15 @@
   "description": "Send me 📸 pics of your meals. I'll analyse the calories and macros and help you set goals.",
   "category": "health",
   "url": "https://meals.chat/?ref=riseofmachine.com",
-  "tag": "Free",
+  "tag": "Freemium",
   "date-added": "2024-04-18",
   "slug": "mealschat",
   "related": [
-    "raads-r-test-online",
     "shapepeek",
     "hypnotheraai",
     "your-avocado",
-    "mybreath",
-    "noetik",
     "rex",
-    "mealbymeal"
+    "noetik"
   ],
   "links": {
     "pricing": "https://meals.chat/pricing",

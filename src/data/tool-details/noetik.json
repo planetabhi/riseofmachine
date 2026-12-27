@@ -1,0 +1,11 @@
+{
+  "slug": "noetik",
+  "about": "Noetik is a biotechnology company that uses AI to develop cancer treatments. It collects tumor samples and records their tissue images, proteins, gene activity, and DNA. It trains AI models on this data to predict how tumors behave and which patients are likely to respond to a drug. The models are used to plan clinical trials, match drugs to patients, and find new drug targets. Its dataset covers more than 4,500 patients.",
+  "faqs": [
+    { "q": "What data does Noetik use?", "a": "About 2.9 petabytes of tumor data. It covers 450 million cells from 196,000 tissue cores." },
+    { "q": "How do Noetik's models learn?", "a": "By filling in gaps. Part of a tumor's data is hidden, and the model predicts it from the surrounding tissue." },
+    { "q": "Where is Noetik based?", "a": "South San Francisco, California." }
+  ],
+  "sources": ["https://www.noetik.ai/", "https://www.noetik.ai/human-data", "https://www.noetik.ai/foundation-models"],
+  "checked": "2026-12-28"
+}

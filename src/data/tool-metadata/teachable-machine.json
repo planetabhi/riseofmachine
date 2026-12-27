@@ -9,11 +9,11 @@
   "related": [
     "tensorblock-forge",
     "not-human-search",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
-    "markitdown",
-    "nat-checker"
+    "markitdown"
   ]
 }

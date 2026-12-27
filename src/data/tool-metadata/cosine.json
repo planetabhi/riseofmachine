@@ -8,13 +8,13 @@
   "slug": "cosine",
   "related": [
     "not-human-search",
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
-    "nat-checker",
-    "tensorblock-forge"
+    "nat-checker"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/cosine-ai",

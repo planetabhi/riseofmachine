@@ -8,13 +8,13 @@
   "slug": "imagera-llm-api",
   "related": [
     "uberllm",
+    "droprouter",
     "atlara",
     "hopscotch",
     "kunavo",
     "coderplan",
     "giga-ml",
-    "langchain",
-    "modal"
+    "langchain"
   ],
   "links": {
     "pricing": "https://imagera.ai/pricing",

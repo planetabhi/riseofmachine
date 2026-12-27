@@ -1,0 +1,12 @@
+{
+  "slug": "rex",
+  "about": "Rex is a nutrition and fitness coach that works through WhatsApp messages. A user sends a meal photo or a text description, and Rex logs the calories. It also tracks workouts, suggests exercises, and sends a daily report with feedback. A body scanner uses AI to give readings on body metrics. The company is also taking pre-orders for the Drop, a device that records meals automatically.",
+  "faqs": [
+    { "q": "Is Rex free?", "a": "Only during a trial. The chat coach then needs a Rex Premium subscription." },
+    { "q": "Does Rex work on Telegram?", "a": "Yes. The terms cover both WhatsApp and Telegram, and signing up needs an active account on one of them." },
+    { "q": "How is a Rex subscription canceled?", "a": "By texting \"cancel subscription\" to Rex. Access lasts until the billing period ends." },
+    { "q": "Is there an age limit for Rex?", "a": "Yes. Users must be at least 14, and those under 18 need permission from a parent or guardian." }
+  ],
+  "sources": ["https://www.rex.fit/", "https://www.rex.fit/myfitnesspal-alternative-rex", "https://www.rex.fit/terms-of-service"],
+  "checked": "2026-12-28"
+}

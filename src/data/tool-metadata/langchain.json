@@ -12,9 +12,9 @@
     "langfuse",
     "litellm",
     "imagera-llm-api",
+    "droprouter",
     "hopscotch",
-    "kunavo",
-    "atlara"
+    "kunavo"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/langchain",

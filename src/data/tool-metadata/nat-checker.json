@@ -7,14 +7,14 @@
   "date-added": "2026-01-06",
   "slug": "nat-checker",
   "related": [
+    "agentschat",
     "inola",
     "fork",
     "artigram",
     "sqlmate",
     "markitdown",
     "not-human-search",
-    "tensorblock-forge",
-    "create-apidev"
+    "tensorblock-forge"
   ],
   "links": {
     "privacy": "https://natchecker.com/privacy",
