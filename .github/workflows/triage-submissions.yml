@@ -94,7 +94,7 @@ jobs:
             if (!isHttpsUrl(submittedUrl)) {
               fails.push('Website URL must be a valid `https://` link.');
             } else {
-              // CONTRIBUTING.md: the tool must live on its own domain, not a code host or platform subdomain.
+              // The tool must live on its own domain, not a code host or platform subdomain.
               const host = new URL(submittedUrl).hostname.toLowerCase();
               const blocked = ['github.com', 'github.io', 'gitlab.com', 'vercel.app', 'pages.dev', 'workers.dev', 'netlify.app', 'herokuapp.com'];
               if (blocked.some((d) => host === d || host.endsWith(`.${d}`))) {

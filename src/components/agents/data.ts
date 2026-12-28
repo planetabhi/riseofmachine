@@ -253,7 +253,7 @@ export const DATA_NOTES: DataNote[] = [
     },
     {
         title: 'Add a tool to the catalog',
-        body: `Open a pull request with one tool entry. Refer to the [contributing guide](${REPO_URL}/blob/main/CONTRIBUTING.md) for fields and criteria.`,
+        body: `Create an issue with the [tool suggestion template](${REPO_URL}/issues/new?template=suggest-a-new-tool.md). Submit one tool per issue.`,
     },
     {
         title: 'Source code and security',

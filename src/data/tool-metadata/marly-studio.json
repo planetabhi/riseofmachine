@@ -1,6 +1,6 @@
 {
-  "title": "Marly Studio",
-  "description": "Finds captioned vertical clips from uploads.",
+  "title": "marly.studio | AI Shorts Clipper",
+  "description": "Upload a file or try a supported URL for AI-selected vertical clips. Review each pick. Get free watermarked MP4s without signing up.",
   "category": "video",
   "url": "https://marly.studio/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,8 @@
     "imagineclip",
     "clipreap",
     "vidu-studio"
-  ]
+  ],
+  "links": {
+    "pricing": "https://marly.studio/pricing"
+  }
 }
