@@ -1,0 +1,13 @@
+{
+  "slug": "ocmaker",
+  "about": "OCMaker is an online tool for creating original characters, known as OCs. A user describes a character or picks traits, and the AI draws it. The image can then be animated or given added text. Other tools suggest names, write backstories, and let users chat with characters. It is aimed at writers, artists, and gamers, with styles based on popular games and cartoons.",
+  "faqs": [
+    { "q": "Is OCMaker free?", "a": "Yes, with limits. The free plan gives 20 credits a month, and a standard image uses one." },
+    { "q": "How much does OCMaker cost?", "a": "Premium is $6.90 a month for 1,600 credits. Pro is $14.90 for 4,000." },
+    { "q": "Can OCMaker characters be used commercially?", "a": "Only on Premium and Pro, which include commercial rights." },
+    { "q": "Are OCMaker characters private?", "a": "Only on paid plans, which keep them out of the community gallery." },
+    { "q": "What format are OCMaker animations?", "a": "MP4." }
+  ],
+  "sources": ["https://www.ocmaker.net/", "https://www.ocmaker.net/pricing"],
+  "checked": "2026-12-28"
+}

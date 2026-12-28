@@ -1,0 +1,12 @@
+{
+  "slug": "videoswapface",
+  "about": "Videoswapface is a web tool that replaces faces in video clips. A user uploads a video, adds a photo of the new face, and trims the part to change. One mode swaps a single face, and another matches different faces to several people. It also works on photos and GIFs. It is aimed at meme makers, short-video creators, marketers, and video editors.",
+  "faqs": [
+    { "q": "Is Videoswapface free?", "a": "Yes, for short clips. Guests get up to 30 seconds and logged-in users up to 60, while longer clips need credits." },
+    { "q": "Does Videoswapface need an account?", "a": "No. Guest results are kept for 2 hours, and signing in keeps new ones for 2 days." },
+    { "q": "What video formats does Videoswapface support?", "a": "MP4, WebM, and MOV files under 300 MB." },
+    { "q": "Does Videoswapface add a watermark?", "a": "No. Free clips have no watermark either." }
+  ],
+  "sources": ["https://videoswapface.com/", "https://videoswapface.com/pricing"],
+  "checked": "2026-12-28"
+}

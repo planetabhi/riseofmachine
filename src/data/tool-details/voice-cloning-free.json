@@ -1,0 +1,13 @@
+{
+  "slug": "voice-cloning-free",
+  "about": "Voice Cloning Free, also called MixVoice, copies a voice from a short recording and uses it to read text aloud. A user uploads or records 5 to 20 seconds of speech, types a script, and plays the result. The site also offers ready-made voices, dubbing, transcription, and noise removal. It is used for videos, podcasts, audiobooks, and ads. It works in desktop and mobile browsers.",
+  "faqs": [
+    { "q": "Is Voice Cloning Free really free?", "a": "Yes, for short previews. Visitors get two a day without an account, each up to 200 characters." },
+    { "q": "How much does Voice Cloning Free cost?", "a": "Paid plans start at $4.95 a month for 1 million characters. Yearly billing costs less." },
+    { "q": "Can Voice Cloning Free audio be used commercially?", "a": "Only on eligible paid plans. Free audio is for personal use." },
+    { "q": "Can Voice Cloning Free speak other languages?", "a": "Yes. A sample in one language can produce speech in others, including English, Chinese, Japanese, and Korean." },
+    { "q": "Whose voice can Voice Cloning Free copy?", "a": "Only the user's own voice, or one they have permission to use. Impersonation and fraud are banned." }
+  ],
+  "sources": ["https://aiclonevoicefree.com/", "https://aiclonevoicefree.com/pricing"],
+  "checked": "2026-12-28"
+}

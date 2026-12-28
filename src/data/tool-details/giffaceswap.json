@@ -1,0 +1,11 @@
+{
+  "slug": "giffaceswap",
+  "about": "Giffaceswap is a web tool that puts a new face onto an animated GIF. A user uploads a GIF and a photo showing one face, and the AI swaps the face across the animation. A separate mode handles GIFs with several people. The site also swaps faces in photos and videos, and can process files in batches. Each output can last up to 10 seconds.",
+  "faqs": [
+    { "q": "Is Giffaceswap free?", "a": "Yes, GIF swaps can be run for free. Credit packs are also sold as one-time purchases, from $9.99." },
+    { "q": "What files does Giffaceswap support?", "a": "GIFs under 20 MB, plus a face photo in JPG, PNG, WebP, or HEIC." },
+    { "q": "Do Giffaceswap credits expire?", "a": "No. Credits used on a failed job are also returned." }
+  ],
+  "sources": ["https://giffaceswap.ai/", "https://giffaceswap.ai/pricing"],
+  "checked": "2026-12-28"
+}

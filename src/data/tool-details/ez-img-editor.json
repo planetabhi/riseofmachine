@@ -1,0 +1,12 @@
+{
+  "slug": "ez-img-editor",
+  "about": "Ez Img Editor is an online image editor that follows written instructions. A user uploads a picture and describes the change, such as removing an object or replacing the background. A second mode combines several pictures into one. It can also turn a casual photo into a work headshot or create an image from text. It is aimed at online sellers, designers, photographers, and social media creators.",
+  "faqs": [
+    { "q": "Is Ez Img Editor free?", "a": "Yes. Free credits renew every day, and a paid upgrade gives more use or faster processing." },
+    { "q": "What image formats does Ez Img Editor support?", "a": "JPEG, PNG, and WebP, up to 20 MB." },
+    { "q": "Can Ez Img Editor images be used commercially?", "a": "Yes, as long as the user has the rights to the original picture." },
+    { "q": "Does Ez Img Editor keep uploaded images?", "a": "No. Files are removed after processing and aren't used for AI training." }
+  ],
+  "sources": ["https://ezimgeditor.io/", "https://ezimgeditor.io/text-to-image/"],
+  "checked": "2026-12-28"
+}

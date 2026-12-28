@@ -1,0 +1,13 @@
+{
+  "slug": "ai-image-combiner",
+  "about": "Image Combiner is an online tool that merges several photos into one picture. A user uploads the photos, writes a short prompt, and picks a shape for the result. The AI matches light and edges so the parts look like a single scene. It can place people from separate photos together, swap a background, or set pictures side by side. It suits family portraits, travel collages, posters, and phone wallpapers.",
+  "faqs": [
+    { "q": "Is Image Combiner free?", "a": "Only to try. New accounts get 10 credits, and each image uses 6." },
+    { "q": "How much does Image Combiner cost?", "a": "With yearly billing, Plus works out to $8.39 a month and Pro to $13.99." },
+    { "q": "How many photos can Image Combiner merge?", "a": "Two on the free plan and up to five on paid plans." },
+    { "q": "Does Image Combiner add a watermark?", "a": "No. Downloads have no watermark on any plan." },
+    { "q": "What formats does Image Combiner support?", "a": "JPG, PNG, and WebP uploads up to 10 MB. Results are saved as PNG." }
+  ],
+  "sources": ["https://aiimagecombiner.app/", "https://aiimagecombiner.app/pricing"],
+  "checked": "2026-12-28"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "ezmaker-ai",
+  "about": "EzMaker AI is a browser-based photo editor that changes images from text prompts. A user uploads up to three pictures, types the change, and downloads the result. It can erase objects, swap backgrounds, sharpen blurry photos, and enlarge images. Other tools on the site generate images and videos. It suits online sellers, marketers, and social media posts, and accepts JPG, PNG, and WebP files up to 20 MB.",
+  "faqs": [
+    { "q": "Is EzMaker AI free?", "a": "Yes, within a daily allowance of free credits. Heavier use needs a credit pack, which is a one-time purchase." },
+    { "q": "Does EzMaker AI need an account?", "a": "No. The site says images can be edited without signing up." },
+    { "q": "Does EzMaker AI add a watermark?", "a": "No. Downloads carry no watermark." },
+    { "q": "Does EzMaker AI work on a phone?", "a": "Yes. It runs in a mobile browser." },
+    { "q": "How long does EzMaker AI keep photos?", "a": "Up to 24 hours. Uploads are then deleted." }
+  ],
+  "sources": ["https://ezmaker.ai/", "https://ezmaker.ai/pricing/"],
+  "checked": "2026-12-28"
+}

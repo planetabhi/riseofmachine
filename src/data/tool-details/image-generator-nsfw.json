@@ -1,0 +1,12 @@
+{
+  "slug": "image-generator-nsfw",
+  "about": "Image Generator NSFW is a browser tool that creates adult images from text prompts. A user types a description, waits a few seconds, and downloads the result. It can also rework an uploaded image, in styles such as realistic, anime, fantasy, and digital art. It runs on the Flux and Stable Diffusion image models and works on phones, tablets, and computers. The site also publishes guides and prompt tools.",
+  "faqs": [
+    { "q": "Is Image Generator NSFW free?", "a": "Yes. The site says it has no paid plans or credits." },
+    { "q": "Does Image Generator NSFW need an account?", "a": "No. It opens and runs without a login." },
+    { "q": "Why does Image Generator NSFW show an error?", "a": "Free computing power is shared between users. The site suggests waiting 1 to 2 minutes before another try." },
+    { "q": "Does Image Generator NSFW store images?", "a": "No. The site says prompts and images aren't kept on its servers." }
+  ],
+  "sources": ["https://aiimagegeneratornsfw.com/"],
+  "checked": "2026-12-28"
+}
