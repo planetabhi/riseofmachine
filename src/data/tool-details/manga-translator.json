@@ -1,0 +1,12 @@
+{
+  "slug": "manga-translator",
+  "about": "Manga Translator turns the text in manga and comic pages into another language. A user uploads a page, picks a language, and saves the translated version. The AI finds speech bubbles, captions, and sound effects, then replaces the words while leaving the artwork alone. It handles Japanese manga, Korean manhwa, and Western comics in 131 languages. The tool now runs under the name AnimeGeniusHub.",
+  "faqs": [
+    { "q": "Is Manga Translator free?", "a": "Yes, to start. Paid plans begin at $9 a month for 500 translations." },
+    { "q": "Does Manga Translator need an account?", "a": "No. Pages can be translated without registering." },
+    { "q": "Can Manga Translator handle several pages at once?", "a": "Yes. The site has a separate batch translator." },
+    { "q": "Does Manga Translator work on adult content?", "a": "No. The site doesn't translate NSFW pages." }
+  ],
+  "sources": ["https://animegeniushub.com/", "https://animegeniushub.com/price/"],
+  "checked": "2026-12-28"
+}

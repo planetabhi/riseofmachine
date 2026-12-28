@@ -1,0 +1,12 @@
+{
+  "slug": "watermark-remover",
+  "about": "Watermark Remover is an online tool from AI Ease that erases marks from videos. A user uploads a clip, brushes over the mark, and downloads the cleaned version. It handles logos, text, subtitles, and icons, including marks that cover the full screen. A video can be split into parts when the mark changes place. The tool is meant for beginners and runs in a browser.",
+  "faqs": [
+    { "q": "Is Watermark Remover free?", "a": "Partly. Free trials let users preview the result." },
+    { "q": "What video formats does Watermark Remover support?", "a": "MP4 and MOV." },
+    { "q": "What resolution does Watermark Remover export?", "a": "The same as the original video." },
+    { "q": "How long does Watermark Remover take?", "a": "Usually minutes, depending on the length of the video." }
+  ],
+  "sources": ["https://www.aiease.ai/remove-video-watermark/"],
+  "checked": "2026-12-28"
+}

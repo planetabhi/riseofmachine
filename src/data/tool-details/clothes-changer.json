@@ -1,0 +1,12 @@
+{
+  "slug": "clothes-changer",
+  "about": "Clothes Changer is an online tool that shows a person in different outfits. A user uploads a full-body photo and picks from more than 500 styles. They can also upload a picture of a real garment, copy clothing or a pose from another image, or describe an outfit in words. The face, pose, and background stay the same. It suits online shoppers, stylists, and fashion sellers.",
+  "faqs": [
+    { "q": "Is Clothes Changer free?", "a": "Only for one try. New accounts get credits for a single outfit change, then a monthly plan is needed." },
+    { "q": "How much does Clothes Changer cost?", "a": "The Basic plan is listed at $12.90 for 80 images a month, with a temporary discount to $4.90." },
+    { "q": "Does Clothes Changer need an account?", "a": "Yes. Signing in is required before creating an image." },
+    { "q": "Can Clothes Changer images be used commercially?", "a": "Yes. The site allows both personal and business use." }
+  ],
+  "sources": ["https://www.clothes-changer.com/", "https://www.clothes-changer.com/pricing"],
+  "checked": "2026-12-28"
+}

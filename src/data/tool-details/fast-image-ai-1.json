@@ -1,0 +1,13 @@
+{
+  "slug": "fast-image-ai-1",
+  "about": "Fast Image AI is a browser tool that creates pictures from text and restyles existing photos. A user types a description or uploads an image, picks a style, and downloads the result. Styles include anime, cartoon, painting, sketch, and realistic. A written description or reference image can also set a custom style. It is aimed at beginners, designers, and people who make social media posts.",
+  "faqs": [
+    { "q": "Is Fast Image AI free?", "a": "Yes, within a daily allowance of free credits. Memberships add more credits and tools." },
+    { "q": "Can Fast Image AI pictures be used commercially?", "a": "Only with a subscription. Free images are for personal use." },
+    { "q": "How long does Fast Image AI take?", "a": "About 10 to 30 seconds per image." },
+    { "q": "Does Fast Image AI keep uploaded photos?", "a": "No. The site says they are used only to create the image." },
+    { "q": "Do Fast Image AI subscriptions renew automatically?", "a": "Yes, until canceled." }
+  ],
+  "sources": ["https://fastimage.ai/", "https://fastimage.ai/price"],
+  "checked": "2026-12-28"
+}

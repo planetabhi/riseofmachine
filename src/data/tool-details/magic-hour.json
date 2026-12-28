@@ -1,0 +1,13 @@
+{
+  "slug": "magic-hour",
+  "about": "Magic Hour is a website for making and editing videos, images, and audio with AI. It turns text or photos into video, swaps faces, syncs lips to speech, and translates spoken dialogue. Image tools create pictures, headshots, and edits from written prompts. Several AI models, including Kling, Veo, and Seedance, are available in one account. It runs in a browser on phones and computers and has an API for developers.",
+  "faqs": [
+    { "q": "Is Magic Hour free?", "a": "Yes. A free account starts with 300 credits and can claim 100 more a day, within limits." },
+    { "q": "How much does Magic Hour cost?", "a": "In the U.S., plans start at $19 a month or $144 a year. One-time credit packs start at $10." },
+    { "q": "Does Magic Hour need an account?", "a": "Not for every tool. Several can be tried without signing up, within daily limits." },
+    { "q": "Does Magic Hour add a watermark?", "a": "Not to images or audio. Free videos may carry one, which a paid plan or credit pack removes." },
+    { "q": "Does Magic Hour have a mobile app?", "a": "No. It works only in a browser, and the company says any store app with its name isn't theirs." }
+  ],
+  "sources": ["https://magichour.ai/", "https://magichour.ai/pricing", "https://magichour.ai/faq"],
+  "checked": "2026-12-28"
+}

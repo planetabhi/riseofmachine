@@ -1,0 +1,13 @@
+{
+  "slug": "upscaler",
+  "about": "Upscaler, named Nano 4K Upscaler on its site, is an online tool that raises video quality to 4K. A user uploads a clip, picks 1080p, 2K, or 4K, and downloads the new version. The AI adds detail, reduces noise, and keeps movement steady. It suits old home footage, sports clips, product videos, and social media posts. Other tools on the site enlarge images and restore old photos.",
+  "faqs": [
+    { "q": "Is Upscaler free?", "a": "Only to try. New users get 6 credits without a card, which covers about one second of 1080p video." },
+    { "q": "How much does Upscaler cost?", "a": "Yearly plans are $70 for 2,000 credits or $90 for 5,000." },
+    { "q": "What video formats does Upscaler support?", "a": "GIF, MP4, M4V, MOV, and WebM." },
+    { "q": "Can Upscaler convert a YouTube link?", "a": "No. The video file has to be uploaded." },
+    { "q": "Can Upscaler videos be used commercially?", "a": "Yes. Every plan includes commercial use." }
+  ],
+  "sources": ["https://4kupscaler.com/tools/convert-video-to-4k", "https://4kupscaler.com/pricing"],
+  "checked": "2026-12-28"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "faceswapfree",
+  "about": "FaceSwap.Free is a browser tool that swaps faces in photos and short GIFs. A user picks a target picture, adds a photo of the new face, and checks the match before starting. It can replace one person in a group photo or several faces at once. Video files need ClapClip, a separate desktop app from the same company. The site asks people to use only faces they have permission to use.",
+  "faqs": [
+    { "q": "Is FaceSwap.Free free?", "a": "Yes, for three credits a day. A single face swap uses one credit, and failed swaps are refunded." },
+    { "q": "Does FaceSwap.Free need an account?", "a": "No. It works without signing in, on phones and computers." },
+    { "q": "Does FaceSwap.Free add a watermark?", "a": "Yes. Results carry two small, see-through marks in the corners." },
+    { "q": "What is the GIF limit on FaceSwap.Free?", "a": "2 MiB, 1,024 pixels per side, 300 frames, and 30 seconds." },
+    { "q": "Does FaceSwap.Free upload photos?", "a": "Only in part. Photo swaps send just the cropped faces, while GIFs are uploaded in full." }
+  ],
+  "sources": ["https://faceswap.free/", "https://faceswap.free/gif-face-swap"],
+  "checked": "2026-12-28"
+}

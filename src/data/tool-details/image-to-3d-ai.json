@@ -1,0 +1,13 @@
+{
+  "slug": "image-to-3d-ai",
+  "about": "Image to 3D AI turns a flat picture into a 3D model. A user uploads an image, picks an AI model, and downloads the finished 3D file. It can also build models from text, sketches, or several photos of the same object. Extra tools edit textures, simplify shapes, and convert file types. It is used for games, 3D printing, interior design, and teaching.",
+  "faqs": [
+    { "q": "Is Image to 3D AI free?", "a": "Yes, with limits. The basic model allows at least 20 free uses, and the advanced ones at least 2." },
+    { "q": "Does Image to 3D AI need an account?", "a": "Not for basic models. An account is needed for advanced models and saved history." },
+    { "q": "What file formats does Image to 3D AI export?", "a": "GLB by default. A free converter also handles OBJ, STL, USDZ, GLTF, PLY, and 3MF." },
+    { "q": "How long does Image to 3D AI take?", "a": "From under 1 minute to about 5 minutes, depending on the AI model." },
+    { "q": "Can Image to 3D AI models be used commercially?", "a": "Paid plans include a private commercial license. Free models come under a CC BY 4.0 license." }
+  ],
+  "sources": ["https://image-to-3d.ai/", "https://image-to-3d.ai/pricing/"],
+  "checked": "2026-12-28"
+}

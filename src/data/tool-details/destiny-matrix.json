@@ -1,0 +1,12 @@
+{
+  "slug": "destiny-matrix",
+  "about": "Destiny Matrix is a numerology website that builds a chart from a birth date. The chart shows 22 numbers linked to tarot themes, with lines for areas such as love, money, and karma. AI then explains what the combination means in everyday language. Paid users can ask the AI follow-up questions about their report. A second mode compares two birth dates to describe a relationship.",
+  "faqs": [
+    { "q": "Is Destiny Matrix free?", "a": "Partly. The chart and a report preview are free, while the full report starts at $4.90." },
+    { "q": "What do the paid Destiny Matrix plans include?", "a": "The $4.90 plan opens the full web report. The $9.90 and $14.90 plans add a PDF, a compatibility report, and more AI questions." },
+    { "q": "Does Destiny Matrix need an account?", "a": "No. The free preview works without registration." },
+    { "q": "Is Destiny Matrix based on science?", "a": "It is based on Destiny Matrix tradition. The site calls it a self-exploration tool, not a substitute for medical or psychological advice." }
+  ],
+  "sources": ["https://matrix-destiny.net/"],
+  "checked": "2026-12-28"
+}

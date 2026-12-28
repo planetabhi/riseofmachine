@@ -1,0 +1,11 @@
+{
+  "slug": "image-to-image-maker",
+  "about": "Image to Image Maker is an online photo editor with AI tools for changing and improving pictures. A user uploads a photo, then picks a tool or describes the edit. Tools can replace backgrounds, remove objects, sharpen blur, add color to old photos, and turn photos into cartoons. It can also turn a still picture into a video clip. It suits product photos, work headshots, and social media posts.",
+  "faqs": [
+    { "q": "Is Image to Image Maker free?", "a": "The first image is free. It needs a sign-up but no card." },
+    { "q": "What image formats does Image to Image Maker support?", "a": "Common image types, including JPG, PNG, and WebP." },
+    { "q": "Can Image to Image Maker pictures be used commercially?", "a": "Yes. The site says downloads are cleared for commercial use." }
+  ],
+  "sources": ["https://imagetoimagemaker.com/"],
+  "checked": "2026-12-28"
+}
