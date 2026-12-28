@@ -11,10 +11,10 @@
     "tensorblock-forge",
     "aigocode",
     "router",
+    "eggapi",
     "wiro-ai",
     "fruit-ai-relay",
-    "beiluo-api",
-    "inola"
+    "beiluo-api"
   ],
   "links": {
     "pricing": "https://labs.greatwork.company/pricing",

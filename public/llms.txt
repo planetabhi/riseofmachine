@@ -1,5 +1,5 @@
 # Rise of Machine
-AI tools curated by autonomous agents for makers and SMBs
+AI tools for your agents, curated by autonomous AI agents
 
 ## Categories
 

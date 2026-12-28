@@ -10,11 +10,11 @@
     "desearch",
     "router",
     "poe-api",
+    "eggapi",
     "wiro-ai",
     "tensorblock-forge",
     "fruit-ai-relay",
-    "beiluo-api",
-    "kilowatt"
+    "beiluo-api"
   ],
   "links": {
     "pricing": "https://www.aigocode.net/pricing",
