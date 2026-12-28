@@ -232,6 +232,14 @@
     "slug": "droidrun"
   },
   {
+    "title": "EggAPI",
+    "body": "API for image and video models.",
+    "tag": "From $10",
+    "url": "https://eggapi.ai/?ref=riseofmachine.com",
+    "date-added": "2026-12-28",
+    "slug": "eggapi"
+  },
+  {
     "title": "elva",
     "body": "API management for AI agents.",
     "tag": "Freemium",

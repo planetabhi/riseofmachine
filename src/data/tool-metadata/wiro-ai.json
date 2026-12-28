@@ -11,9 +11,9 @@
     "beiluo-api",
     "aigocode",
     "poe-api",
+    "eggapi",
     "hiapi",
     "tensorblock-forge",
-    "fruit-ai-relay",
-    "kilowatt"
+    "fruit-ai-relay"
   ]
 }

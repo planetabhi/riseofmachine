@@ -12,9 +12,9 @@
     "capmonster-cloud",
     "alphaosint-mcp-servers",
     "not-human-search",
+    "eggapi",
     "agentschat",
-    "kilowatt",
-    "loops"
+    "kilowatt"
   ],
   "links": {
     "pricing": "https://apidly.com/pricing",

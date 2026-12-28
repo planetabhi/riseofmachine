@@ -10,11 +10,11 @@
     "aigocode",
     "router",
     "poe-api",
+    "eggapi",
     "wiro-ai",
     "tensorblock-forge",
     "fruit-ai-relay",
-    "beiluo-api",
-    "onenode"
+    "beiluo-api"
   ],
   "links": {
     "pricing": "https://kilowatt.sh/pricing",
