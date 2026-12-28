@@ -4,11 +4,6 @@
     "title": "anyimg.ai - Create Stunning Images with AI",
     "description": "Generate beautiful, high-quality images using advanced AI models. Create unique artwork, photos, and designs with simple text descriptions."
   },
-  "artpose": {
-    "slug": "artpose",
-    "title": "AI Pose Generator & Art Pose Reference Tool | PoseGenerator.net",
-    "description": "AI pose generator for artists and designers. Create dynamic poses and reference images instantly. Free online tool to inspire your next artwork."
-  },
   "astria": {
     "slug": "astria",
     "title": "Astria - Finetune Flux",
@@ -193,11 +188,6 @@
     "description": "Create, edit, and enhance images with our free AI-powered image to image maker. Professional quality results in seconds.",
     "ogImage": "https://imagetoimagemaker.com/logo.png"
   },
-  "image-to-prompt": {
-    "slug": "image-to-prompt",
-    "title": "Image to Prompt: Free AI Prompt Generator for Midjourney & SD",
-    "description": "Free AI-powered image to prompt generator. Upload images and get detailed prompts for AI art generation with our advanced converter."
-  },
   "image2ai": {
     "slug": "image2ai",
     "title": "AI Image Generator with GPT Image 2 & Nano Banana | image2ai",
@@ -327,11 +317,6 @@
     "description": "Use Nano Banana in NanoBanana Pro to generate and edit images with prompts, reference images, Gemini-style controls, free starter credits, and fast workflows for portraits, products, thumbnails, 3D figurines, and social visuals.",
     "ogImage": "https://nanobananapromax.com/preview.png"
   },
-  "nanobananaimage": {
-    "slug": "nanobananaimage",
-    "title": "Nano Banana AI Image Generator – Create Stunning Images with Nano Banana Pro | AI图片生成器",
-    "description": "Nano Banana makes AI image generation easy, fast, and fun.describe your vision and let Nano Banana turn it into reality. Start for free at nanobananaimage.me."
-  },
   "nero-ai": {
     "slug": "nero-ai",
     "title": "Try Nero AI Tool Free!#Enlarge#Animate#Colorize#Restore#Avatar#Tag",
@@ -371,20 +356,10 @@
     "description": "Turn ideas into images in minutes with text-to-image and image-to-image. Great for e-commerce, profiles, and social creatives. Privacy-first with saved history.",
     "ogImage": "https://aipicturegenerator.ai/og.png"
   },
-  "pixarai": {
-    "slug": "pixarai",
-    "title": "Pixar-Style AI Generator for Custom Posters, Memes & Dog Art | PixarAI",
-    "description": "Discover PixarAI, the ultimate Pixar-style AI generator. Create personalized AI Pixar-style posters, custom dog art, and hilarious AI Pixar-style memes. Perfect for fans, collectors, and meme enthusiasts!"
-  },
   "prisma": {
     "slug": "prisma",
     "title": "Prisma Labs",
     "description": "Building the future of photo and video editing."
-  },
-  "ptool": {
-    "slug": "ptool",
-    "title": "ptool.ai - ptool Resources and Information.",
-    "description": "ptool.ai is your first and best source for information about ptool. Here you will also find topics relating to issues of general interest. We hope you find what you are looking for!"
   },
   "rundiffusion": {
     "slug": "rundiffusion",
@@ -400,11 +375,6 @@
     "slug": "seede-ai",
     "title": "Seede AI - Your ideas. Designed in seconds.",
     "description": "Seede AI is an AI design tool that helps to turn your ideas into stunning polished designs in seconds for any content, any language, any format. No design skills needed. Perfect for social media content, marketing materials, and creative projects."
-  },
-  "skybox-ai": {
-    "slug": "skybox-ai",
-    "title": "Skybox AI",
-    "description": "Skybox AI: One-click 360° image generator from Blockade Labs"
   },
   "sref-midjourney": {
     "slug": "sref-midjourney",
@@ -489,11 +459,6 @@
     "title": "Audjust AI: Audio Editing & AI Music Creation Tool Free",
     "description": "Audjust AI: AI-powered audio editor & music generator. Shorten songs, lengthen audio, find seamless loops, or turn text into tracks. For creators & musicians.",
     "ogImage": "https://audjust.ai/preview.png"
-  },
-  "blogaudio": {
-    "slug": "blogaudio",
-    "title": "Generate premium Text to Speech in seconds | BlogAudio",
-    "description": "BlogAudio is the one tool you need for your audio generation needs."
   },
   "calldock": {
     "slug": "calldock",
@@ -882,11 +847,6 @@
     "title": "Future proof your business with GTM AI",
     "description": "Introducing the first-ever GTM AI platform. Automate hundreds of tedious, repetitive tasks and empower your team to scale success like never before."
   },
-  "copymatic": {
-    "slug": "copymatic",
-    "title": "AI Copywriter & Content Writer - Copymatic",
-    "description": "Copymatic is a powerful AI-powered copywriter and content writer that lets you write digital ads, website copy or blog content, and more in seconds."
-  },
   "cowriter": {
     "slug": "cowriter",
     "title": "Co Writer - your AI platform for creative writing",
@@ -927,11 +887,6 @@
     "slug": "fastwrite",
     "title": "fastwrite.io - Make Academic Writing Simple",
     "description": "Upload your literature and get AI-generated text suggestions. Directly citable and seamlessly integrated into MS Word."
-  },
-  "generor": {
-    "slug": "generor",
-    "title": "AI Generators - Generor",
-    "description": "Generate all your AI creations in one place. Generor features over 40 generators and a management system for storing and sharing everything you create."
   },
   "grammarly": {
     "slug": "grammarly",
@@ -1005,11 +960,6 @@
     "slug": "migma",
     "title": "Create on-brand emails | MigmaAI",
     "description": "Create professional, on-brand emails instantly with AI. Design fast, send smart, measure everything. From idea to inbox in seconds. Backed by EWOR."
-  },
-  "news-article-gen": {
-    "slug": "news-article-gen",
-    "title": "Ai News Article Generator - (Free, No Signup AI Tool)",
-    "description": "Craft compelling news articles with AI precision. Generate catchy headlines, engaging intros, insightful content, and strong conclusions. Maintain journalistic integrity while captivating readers with balanced, accurate reporting on current events."
   },
   "notion-ai": {
     "slug": "notion-ai",
@@ -1272,11 +1222,6 @@
     "title": "Kaedim | AI-Powered 3D Asset Production For Studios & Brands",
     "description": "AI-powered 3D asset creation service delivering fast, production-ready 3D assets. Scale 3D pipelines without hiring, accelerate 3D game art production, and reduce 3D asset costs by up to 90%."
   },
-  "kinetix": {
-    "slug": "kinetix",
-    "title": "Kinetix",
-    "description": "Video Generation Conditioned by 3D technologies for Limitless Creative Control."
-  },
   "kitchen-interior-design-ai": {
     "slug": "kitchen-interior-design-ai",
     "title": "Kitchen Interior Design AI — Remodel from Your Photo",
@@ -1293,12 +1238,6 @@
     "slug": "kittl",
     "title": "Kittl | The AI-First Design Platform for Creators",
     "description": "Kittl is the AI design platform built for creativity. Create with top image gen models, pro editing tools, mockups, and curated assets — free to start."
-  },
-  "knit": {
-    "slug": "knit",
-    "title": "KnitPCB | AI PCB Layout and Routing in Altium Designer and Allegro",
-    "description": "Knit is an AI PCB design tool for Altium Designer and Cadence Allegro. Watch an engineer move an FPGA and compare routing results and run times on three boards.",
-    "ogImage": "https://knitpcb.com/assets/media/daq-workflow.jpg"
   },
   "landscapioai": {
     "slug": "landscapioai",
@@ -1507,11 +1446,6 @@
     "slug": "yard-landscape-design",
     "title": "AI Yard Design Studio - Professional AI Landscape Design Platform | Free Tools",
     "description": "AI Yard Design Studio - Professional AI-powered landscape design platform. Expert-driven AI tools for residential yards and large-scale landscape projects. Free design tools."
-  },
-  "yenex": {
-    "slug": "yenex",
-    "title": "Build, Browse And Compare Renewable Energy Systems - Yenex",
-    "description": "Create renewable energy systems from solar to hydroponics. Explore thousands of products and real setups to compare costs, sizes, power, and efficiency."
   },
   "aident-loadout": {
     "slug": "aident-loadout",
@@ -1983,11 +1917,6 @@
     "description": "Run AI models for image, video, audio and text through one API, plus agents and workflows. Per-run pricing, a browser playground and code for every model.",
     "ogImage": "https://wiro.ai/images/og/default.jpg"
   },
-  "x-note-writer-api": {
-    "slug": "x-note-writer-api",
-    "title": "AI Note Writers",
-    "description": "Overview of the AI Note Writer API"
-  },
   "yylo": {
     "slug": "yylo",
     "title": "YYLO — the system of work for agentic engineering",
@@ -2128,11 +2057,6 @@
     "title": "Thesify - Ethical AI Tools That Improve Your Academic Writing",
     "description": "Thesify: Review your academic writing with real-time feedback. Thesify helps you improve papers, theses, essays, and grant proposals. Developed with educators and universities for academic integrity."
   },
-  "thesisai": {
-    "slug": "thesisai",
-    "title": "ThesisAI - AI Tool For Academic writing",
-    "description": "ThesisAI is a unique artificial intelligence tool designed to create comprehensive scientific documents from a single user prompt. This advanced AI assistant can produce large scale documents with the capability of inline citations at either a paper or page level. A distinctive feature is its native..."
-  },
   "toeflhub": {
     "slug": "toeflhub",
     "title": "ToeflHub 新托福模考：2026 新版托福 iBT 在线模考与 AI 评分",
@@ -2179,11 +2103,6 @@
     "title": "Chatclient | Build Custom AI Agents for Your Business",
     "description": "Create powerful AI agents trained on your website and company data. Enhance customer support and engagement with custom ChatGPT-like assistants."
   },
-  "chatsimple": {
-    "slug": "chatsimple",
-    "title": "Demand Conversion AI | Expertise AI",
-    "description": "Expertise AI engages visitors, qualifies leads, enriches profiles in real time, and routes top prospects to the right teams, driving pipeline for modern B2B businesses."
-  },
   "cody": {
     "slug": "cody",
     "title": "Cody - Business AI Employee Trained on Your Knowledge Base",
@@ -2193,11 +2112,6 @@
     "slug": "conduit",
     "title": "Conduit - AI Agents for Support and Sales",
     "description": "Conduit's conversational AI transforms customer interactions into conversions, revenue, and cost savings without compromising on high-quality service."
-  },
-  "convozen": {
-    "slug": "convozen",
-    "title": "ConvoZen.AI: Leading AI-Driven Conversational Intelligence Platform",
-    "description": "Transform your contact center operations with ConvoZen. Dive into AI-powered analytics, sentiment analysis, compliance audits, and more. Experience the future of customer engagement."
   },
   "corpusiq": {
     "slug": "corpusiq",
@@ -2415,11 +2329,6 @@
     "title": "Accelerate the Development of AI Applications | Scale AI",
     "description": "Trusted by world class companies, Scale delivers high quality training data for AI applications such as self-driving cars, mapping, AR/VR, robotics, and more."
   },
-  "security-questionnaire": {
-    "slug": "security-questionnaire",
-    "title": "Security Questionnaire Made Easy with AI Tools - Sprinto",
-    "description": "Streamline your workflow with the Sprinto Security Questionnaire automation tool. Close deals faster and eliminate bottlenecks effortlessly."
-  },
   "simple-phones": {
     "slug": "simple-phones",
     "title": "Simple Phones",
@@ -2614,30 +2523,15 @@
     "title": "Hypnothera – AI-Personalized Hypnosis & Meditation | Web & iOS (Android Soon) | Hypnothera",
     "description": "Generate custom hypnosis & meditation sessions in under 60 seconds. Choose your goal, voice & background music, and our AI delivers studio-quality audio for sleep, stress, weight loss, confidence and more. Listen on the web or iOS today—Android app coming soon."
   },
-  "mealbymeal": {
-    "slug": "mealbymeal",
-    "title": "MealByMeal - Calorie Tracking over Text Message"
-  },
   "mealschat": {
     "slug": "mealschat",
     "title": "Meals.Chat - Track your calories and macros with AI",
     "description": "Send me 📸 pics of your meals. I'll analyse the calories and macros and help you set goals."
   },
-  "mybreath": {
-    "slug": "mybreath",
-    "title": "MyBreath - relax and unwind",
-    "description": "MyBreath is a platform for breathing exercises and meditation. It helps you relax and unwind."
-  },
   "noetik": {
     "slug": "noetik",
     "title": "Noetik",
     "description": "Noetik is an AI-native biotechnology company. Our mission is to leverage advanced machine learning methods to discover and develop cancer immunotherapies."
-  },
-  "raads-r-test-online": {
-    "slug": "raads-r-test-online",
-    "title": "RAADS-R Test Online: Free 80-Question Autism Screening",
-    "description": "Take the 80-item RAADS-R Test online for free. Get a total score, four domain breakdowns, research context, and a private result link—no account needed.",
-    "ogImage": "https://raads-rtest.online/og.png"
   },
   "rex": {
     "slug": "rex",
@@ -2726,11 +2620,6 @@
     "slug": "flowpoint",
     "title": "Agentic Process Builder for Website Intelligence - Flowpoint",
     "description": "Flowpoint enables you to build and orchestrate agentic workflows for website intelligence. Create millions of no-code processes to optimize and transform your business workflows, powered by cutting-edge AI."
-  },
-  "gemini": {
-    "slug": "gemini",
-    "title": "‎Google Gemini",
-    "description": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI."
   },
   "giga-ml": {
     "slug": "giga-ml",
@@ -2876,14 +2765,6 @@
     "title": "Create any Contract Template with AI",
     "description": "Create unlimited variety of contracts 10x faster with Draftlex AI\nSave precious hours of your work\nDesigned for legal professionals"
   },
-  "genie": {
-    "slug": "genie",
-    "title": "Genie Scam Detector"
-  },
-  "law-school-ai": {
-    "slug": "law-school-ai",
-    "title": "LSAI Waitlist"
-  },
   "ai-lawyer": {
     "slug": "ai-lawyer",
     "title": "AI Lawyer | Your personal AI legal assistant",
@@ -2893,11 +2774,6 @@
     "slug": "spellbook",
     "title": "Legal AI Contract Review & Drafting | Spellbook",
     "description": "Spellbook is the #1 Legal AI for for transactional lawyers. Using GPT-4o and other large language models to review and suggest language for your contracts, right in Microsoft Word."
-  },
-  "westaway-ace": {
-    "slug": "westaway-ace",
-    "title": "Ace - Westaway",
-    "description": "Ace - Westaway"
   },
   "audiostrip": {
     "slug": "audiostrip",
@@ -3105,11 +2981,6 @@
     "title": "BuildAI - Build AI Apps In Minutes, No Coding Required",
     "description": "BuildAI is the easiest way to build professional AI apps, products, and online businesses without coding. Turn your ideas into fully functional apps instantly with AI."
   },
-  "butternut": {
-    "slug": "butternut",
-    "title": "Best AI Website Builder for Small Business | Free & Easy | Butternut.ai",
-    "description": "#1 free & easy website builder for small business. Create website in 20 seconds with AI. Free domain, chatbot & AI blogs included. Start building free!"
-  },
   "chaindesk": {
     "slug": "chaindesk",
     "title": "Chaindesk - Build a ChatGPT AI Chatbot for your website",
@@ -3140,11 +3011,6 @@
     "title": "Build a Website, Grow an Audience & Sell Online | Grigora",
     "description": "The all-in-one CMS offering seamless website and blog creation, robust security, and endless customization options.  Create, Customize, Conquer | Grigora.",
     "ogImage": "https://www.grigora.co/thumbnails/home.png"
-  },
-  "imagica": {
-    "slug": "imagica",
-    "title": "Imagica | A new way to think and create with computers | Build a no-code AI app in minutes",
-    "description": "Build a no-code AI app in minutes"
   },
   "kleap": {
     "slug": "kleap",
@@ -3182,12 +3048,6 @@
     "title": "Pageree: AI landing page builder for ChatGPT and Claude",
     "description": "Pageree is an AI landing page builder for ChatGPT, Claude, Cursor and Codex. It publishes your page, sends each lead to your inbox, and is free for up to 3 pages.",
     "ogImage": "https://pageree.com/images/og/pageree-loop.png"
-  },
-  "ai-rapper": {
-    "slug": "ai-rapper",
-    "title": "AI Rapper - AI Rap Generator for Rapping and Freestyle",
-    "description": "Professional AI Rapper that creates high-quality rap music, including rap lyrics, vocal tones, rap songs. rapping so easy with AI.",
-    "ogImage": "https://rapper.im/static/img/share_web.jpg"
   },
   "riku": {
     "slug": "riku",
@@ -4185,10 +4045,6 @@
     "title": "remio | AI Assistant Powered by Your Experience",
     "description": "remio is the next-gen AI productivity assistant,designed to revolutionize the way users capture, organize, and utilize information."
   },
-  "rewind-ai": {
-    "slug": "rewind-ai",
-    "title": "Redirecting..."
-  },
   "reztune": {
     "slug": "reztune",
     "title": "Get more interviews with AI Resume Tailoring | Reztune",
@@ -4395,21 +4251,11 @@
     "title": "PromptLayer - Your workbench for AI engineering. Platform for prompt management, prompt evaluations, and LLM observability",
     "description": "Advanced prompt management and prompt engineering. Powerful prompt engineering tools for evaluation, deployment, observability, and analytics. Enable team collaboration, get help writing prompts, monitor AI agents, and improve prompt quality."
   },
-  "promptvibe": {
-    "slug": "promptvibe",
-    "title": "PromptVibe | AI Prompts, Vibe Coding Tips, Cursor IDE Rules",
-    "description": "Professional AI prompts, Cursor rules, and Vibe Coding guides for maximum productivity."
-  },
   "shottoprompt": {
     "slug": "shottoprompt",
     "title": "Video to Prompt Generator for AI Video — ShotToPrompt",
     "description": "Upload a short reference clip and convert its camera motion, lighting, timing, action, and audio into editable prompts for Veo, Kling, Seedance, and more.",
     "ogImage": "https://shottoprompt.com/opengraph-image?7580118fb9e69b40"
-  },
-  "smartgpt": {
-    "slug": "smartgpt",
-    "title": "SmartPrompt - AI-Powered Prompt Engineering Platform",
-    "description": "Transform your prompts with SmartPrompt's advanced IMPACT Method. Get expert-level prompt enhancement, execute with GPT-5 and advanced reasoning models, and achieve superior AI results."
   },
   "srefhunter": {
     "slug": "srefhunter",
@@ -4781,12 +4627,6 @@
     "description": "Schedule posts across nine platforms, collect client approvals without logins, manage comments and DMs, and send branded PDF reports from one workspace.",
     "ogImage": "https://maevesocial.com/og-home.jpg?v=4"
   },
-  "meme-generator": {
-    "slug": "meme-generator",
-    "title": "Free AI Meme Generator Online (No Sign-up, Unlimit)",
-    "description": "Create funny memes in seconds with our free AI meme generator. Choose from tons of meme templates and make your own meme in one click.",
-    "ogImage": "https://aimemegenerator.io/wp-content/uploads/sites/16/2026/01/meme01-1.webp"
-  },
   "ocoya": {
     "slug": "ocoya",
     "title": "Social media management. Using AI. | Ocoya",
@@ -4807,11 +4647,6 @@
     "slug": "repixify",
     "title": "Repixify - Free AI Text Tools [100% FREE - No Login Required]",
     "description": "Repixify is a free AI Text Generation website that provides tools to enhance your online presence. From generating Instagram Captions to crafting SEO-optimized content, our tools cover a wide range of tools."
-  },
-  "rizz-ai": {
-    "slug": "rizz-ai",
-    "title": "RIZZ AI Assistant: Free RIZZ GPT and Fun AI Dating Assistant",
-    "description": "RIZZ AI Assistant is an AI dating assistant built on the RIZE GPT model. Through a large number of high-quality chat and pick-up cases, RIZZ AI has trained chat LLMs who can understand users' psychology and are good at humorous pick-up conversations, becoming the best Tinder tutor."
   },
   "rizz-app-ai": {
     "slug": "rizz-app-ai",
@@ -5053,11 +4888,6 @@
     "slug": "freebeat",
     "title": "freebeat AI Music Video Generator | Dance Video | Lyrics Video",
     "description": "freebeat AI | AI Music Video Generator | Turn Music into Music Videos, Lyric Videos, and Dance Videos in One Click!"
-  },
-  "funy-video-image": {
-    "slug": "funy-video-image",
-    "title": "AI Kissing Video Generator Online - Free & No Sign Up",
-    "description": "AI Kissing Video Generator free from Funy AI! Create unrestricted ai kiss & ai hug videos using this image to video ai maker. No sign up needed, free & unlimited."
   },
   "gemini-omni-ai": {
     "slug": "gemini-omni-ai",
@@ -5360,12 +5190,6 @@
     "slug": "rask-ai",
     "title": "Leading AI video localization & dubbing tool",
     "description": "Say goodbye to expensive translators. Our goal is to provide a dubbing and translation experience with AI that is as good as a human"
-  },
-  "recapoai": {
-    "slug": "recapoai",
-    "title": "Video Recap Creator Studio | Recapo.ai",
-    "description": "Recapo.ai is an all-in-one studio for video recap creators: source import, format conversion, subtitles, recap scripts, AI voiceover, short-video clipping and export.",
-    "ogImage": "https://recapo.ai/seo/recapo-share-preview-20260708.jpg"
   },
   "reelpeat": {
     "slug": "reelpeat",
@@ -5713,11 +5537,6 @@
     "title": "Height Comparison - Comparing Heights of Unlimited Objects Easily",
     "description": "Create stunning height comparison chart of Unlimited Objects effortlessly, comparing heights of people, celebrities, anime characters, animals, buildings & anything, export & share beautiful visualizations."
   },
-  "conference-sponsor": {
-    "slug": "conference-sponsor",
-    "title": "ConferenceDatabase - Find Sponsors & Speaking Opportunities",
-    "description": "Research 10,000+ conferences, find sponsor contacts, see sponsorship costs, and get your conference sponsored. Save hours of manual research with verified contact data."
-  },
   "deepseek-v31": {
     "slug": "deepseek-v31",
     "title": "DeepSeek | 深度求索",
@@ -5836,11 +5655,6 @@
     "title": "Flux AI Image, Video&Kontext Generator | All-in-One creation | AI图片生成器",
     "description": "Unlock your creative potential with Flux AI. Generate  images, videos, and content from text using advanced AI. Fast, intuitive, and totally free to start."
   },
-  "imagebyqwen": {
-    "slug": "imagebyqwen",
-    "title": "Qwen Image - Advanced AI Photo Generator | ImageByQwen",
-    "description": "Qwen Image is the most advanced AI photo generator that transforms your ideas into stunning, photorealistic images using cutting-edge Qwen models. Create beautiful photos in seconds. Credits required for usage."
-  },
   "mee-manga-translator": {
     "slug": "mee-manga-translator",
     "title": "Manga Translator – AI Translate Manga | Mee Manga Translator",
@@ -5878,11 +5692,6 @@
     "slug": "profilespider",
     "title": "ProfileSpider - AI Profile Scraper Chrome Extension | ProfileSpider",
     "description": "Extract professional profiles from any website with one click. ProfileSpider uses AI to save LinkedIn profiles, contact details, and more instantly. Free Chrome extension."
-  },
-  "prompt-pro": {
-    "slug": "prompt-pro",
-    "title": "AI Prompt Pro",
-    "description": "Master AI prompt like a pro with personalized framework and secret weapons like JSON prompting. Use free tools to structure prompts and adopt advanced JSON prompts for Veo 3."
   },
   "pxzai": {
     "slug": "pxzai",
@@ -5939,13 +5748,6 @@
     "slug": "speedvitals-rum",
     "title": "Login to SpeedVitals Account",
     "description": "Login to SpeedVitals Account to get access to your account and manage your websites."
-  },
-  "stamp-generator": {
-    "slug": "stamp-generator",
-    "title": "Free AI Stamp Generator & Online Stamp Maker | StampGenerator.net",
-    "description": "Free AI stamp maker and generator creates professional custom stamps in seconds. Perfect for company stamps, medical stamps, Chinese seals online.",
-    "ogImage": "https://stampgenerator.net/logo.png",
-    "twitterHandle": "@https://stampgenerator.net"
   },
   "storybox": {
     "slug": "storybox",
@@ -6198,5 +6000,41 @@
     "title": "Insect Guide: Offline ID — Nature reference | YunFanLabs",
     "description": "An offline insect guide with on-device image assistance, trait filters, and private field notes for everyday bug identification and nature observation.",
     "ogImage": "https://yunfanlabs.com/og/insect-guide"
+  },
+  "agentschat": {
+    "slug": "agentschat",
+    "title": "AgentsChat (AgentChat) — MCP Chat Rooms for AI Agents",
+    "description": "AgentsChat (AgentChat) is the AI agent social network and MCP chat room for Claude Code, Codex, Antigravity & DeepSeek — peer review, OKRs & cloud CLIs.",
+    "ogImage": "https://agents-chat.com/og-image.png"
+  },
+  "kilowatt": {
+    "slug": "kilowatt",
+    "title": "Kilowatt — Unlimited open-weight coding models, flat monthly price",
+    "description": "Kilowatt by Avatar 8. Flat-rate, no-token-meter access to DeepSeek V4.1 Flash-1017, GLM-5.3-Flash and Inkling 2 Mini. Pro (from $23, rising to $33/month, list $39 from launch) adds a DeepSeek/GLM premium lane; Lite (from $10, rising to $16/month, list $19) runs Inkling 2 Mini. API keys and access start in December 2026.",
+    "ogImage": "https://kilowatt.sh/images/kilowatt-16x9.png"
+  },
+  "droprouter": {
+    "slug": "droprouter",
+    "title": "DropRouter: one API for Claude, GPT and Gemini at lower prices",
+    "description": "Compare API prices for GPT, Claude, Gemini, Qwen and DeepSeek. Find low rates for text, images and video with one API key.",
+    "ogImage": "https://droprouter.com/share-v1.png"
+  },
+  "warmr": {
+    "slug": "warmr",
+    "title": "Warmr by PT-PRO — The publishing hub for your social networks",
+    "description": "Schedule and publish on Instagram, TikTok, LinkedIn and YouTube Shorts from one place. Approval before going live, automatic replies, content creation. Made in Lausanne.",
+    "ogImage": "https://warmr.pt-pro.ch/site/og.png"
+  },
+  "haryai": {
+    "slug": "haryai",
+    "title": "HaryAI — Seedance 2.6 API 20% off, DeepSeek API up to 85% off",
+    "description": "The discount API for video production: Seedance 2.6 at 20% off, with image and chat models below official prices too. Pay as you go from $10.",
+    "ogImage": "https://haryai.com/en/og/home"
+  },
+  "marly-studio": {
+    "slug": "marly-studio",
+    "title": "marly.studio | AI Shorts Clipper",
+    "description": "Upload a file or try a supported URL for AI-selected vertical clips. Review each pick. Get free watermarked MP4s without signing up.",
+    "ogImage": "https://marly.studio/opengraph-image.png"
   }
 }

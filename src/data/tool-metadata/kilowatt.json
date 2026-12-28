@@ -1,6 +1,6 @@
 {
-  "title": "Kilowatt",
-  "description": "Flat-rate API for open-weight coding models.",
+  "title": "Kilowatt — Unlimited open-weight coding models, flat monthly price",
+  "description": "Kilowatt by Avatar 8. Flat-rate, no-token-meter access to DeepSeek V4.1 Flash-1017, GLM-5.3-Flash and Inkling 2 Mini. Pro (from $23, rising to $33/month, list $39 from launch) adds a DeepSeek/GLM premium lane; Lite (from $10, rising to $16/month, list $19) runs Inkling 2 Mini. API keys and access start in December 2026.",
   "category": "developer",
   "url": "https://kilowatt.sh/?ref=riseofmachine.com",
   "tag": "From $10/mo",
@@ -15,5 +15,10 @@
     "fruit-ai-relay",
     "beiluo-api",
     "onenode"
-  ]
+  ],
+  "links": {
+    "pricing": "https://kilowatt.sh/pricing",
+    "privacy": "https://kilowatt.sh/privacy",
+    "terms": "https://kilowatt.sh/terms"
+  }
 }
