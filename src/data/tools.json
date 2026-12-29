@@ -7075,6 +7075,14 @@
           "slug": "promptlayer"
         },
         {
+          "title": "Seedance2Prompt",
+          "body": "Seedance prompt library with video examples.",
+          "tag": "Freemium",
+          "url": "https://www.seedance2prompt.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-29",
+          "slug": "seedance2prompt"
+        },
+        {
           "title": "ShotToPrompt",
           "body": "Video analysis generating reusable prompts.",
           "tag": "Free",
