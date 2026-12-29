@@ -1,6 +1,6 @@
 {
-  "title": "HomeTourClip",
-  "description": "Listing photos become property tour videos.",
+  "title": "AI Real Estate Video Maker from Photos | HomeTourClip",
+  "description": "Turn listing photos into a home tour, a vertical Reel and an unbranded video. Arrange rooms with on-device AI, record a voiceover and export without a watermark.",
   "category": "video",
   "url": "https://hometourclip.com/?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "hoox",
     "supermaker",
     "genmo"
-  ]
+  ],
+  "links": {
+    "pricing": "https://hometourclip.com/pricing",
+    "privacy": "https://hometourclip.com/privacy",
+    "terms": "https://hometourclip.com/terms"
+  }
 }

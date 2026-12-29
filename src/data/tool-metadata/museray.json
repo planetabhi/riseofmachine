@@ -7,14 +7,14 @@
   "date-added": "2026-12-20",
   "slug": "museray",
   "related": [
-    "image-to-video",
     "kleo",
     "vidu-studio",
     "image2video",
     "plimo",
     "pixwit",
     "haiper-ai-video-generator",
-    "animate-image-ai"
+    "animate-image-ai",
+    "grok-video-generator"
   ],
   "links": {
     "pricing": "https://museray.ai/pricing",

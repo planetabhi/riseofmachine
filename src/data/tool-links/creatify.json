@@ -1,7 +1,6 @@
 {
-  "checkedAt": "2026-12-21T13:49:45.647Z",
+  "checkedAt": "2026-12-29T13:16:21.201Z",
   "links": {
-    "api": "https://creatify.ai/api",
     "discord": "https://discord.com/invite/bkPe5C98tu",
     "linkedin": "https://www.linkedin.com/company/creatify-ai",
     "pricing": "https://creatify.ai/pricing",
@@ -10,5 +9,5 @@
     "x": "https://x.com/Creatify_AI",
     "youtube": "https://www.youtube.com/@CreatifyAI"
   },
-  "status": "failed"
+  "status": "ok"
 }

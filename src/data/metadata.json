@@ -6036,5 +6036,23 @@
     "title": "marly.studio | AI Shorts Clipper",
     "description": "Upload a file or try a supported URL for AI-selected vertical clips. Review each pick. Get free watermarked MP4s without signing up.",
     "ogImage": "https://marly.studio/opengraph-image.png"
+  },
+  "eggapi": {
+    "slug": "eggapi",
+    "title": "EggAPI — low-cost API for top image & video models",
+    "description": "Call Nano Banana, GPT Image, Seedream, Seedance, Wan and more with one API key. Pay as you go, no subscription, and upstream errors are refunded in full.",
+    "ogImage": "https://eggapi.ai/brand/eggapi-og-v3.png"
+  },
+  "bulk-watermark-remover": {
+    "slug": "bulk-watermark-remover",
+    "title": "Free Watermark Remover for Photos | AI Photo Tools",
+    "description": "Remove watermarks, logos and dates from your own images in your browser. Try Quick Repair or AI Repair, then save a full-size PNG without signing up.",
+    "ogImage": "https://aiphototools.top/share.png"
+  },
+  "hometourclip": {
+    "slug": "hometourclip",
+    "title": "AI Real Estate Video Maker from Photos | HomeTourClip",
+    "description": "Turn listing photos into a home tour, a vertical Reel and an unbranded video. Arrange rooms with on-device AI, record a voiceover and export without a watermark.",
+    "ogImage": "https://hometourclip.com/og/home.jpg"
   }
 }

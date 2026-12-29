@@ -9,12 +9,12 @@
   "related": [
     "video-to-prompt",
     "viralrot",
-    "image-to-video",
     "vivago",
     "decohere",
     "grok-video-maker",
     "seedance-2-ai-video-generator",
-    "dadan"
+    "dadan",
+    "freebeat"
   ],
   "links": {
     "pricing": "https://videotovideoai.online/pricing",

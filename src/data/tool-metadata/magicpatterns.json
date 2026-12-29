@@ -15,5 +15,10 @@
     "uxmagic-ai",
     "banani",
     "ximagin"
-  ]
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/company/magicpatterns",
+    "pricing": "https://www.magicpatterns.com/pricing",
+    "x": "https://x.com/magicpatterns"
+  }
 }

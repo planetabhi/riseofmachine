@@ -1,6 +1,6 @@
 {
-  "title": "EggAPI",
-  "description": "API for image and video models.",
+  "title": "EggAPI — low-cost API for top image & video models",
+  "description": "Call Nano Banana, GPT Image, Seedream, Seedance, Wan and more with one API key. Pay as you go, no subscription, and upstream errors are refunded in full.",
   "category": "developer",
   "url": "https://eggapi.ai/?ref=riseofmachine.com",
   "tag": "From $10",
@@ -15,5 +15,11 @@
     "tensorblock-forge",
     "fruit-ai-relay",
     "beiluo-api"
-  ]
+  ],
+  "links": {
+    "pricing": "https://eggapi.ai/pricing",
+    "privacy": "https://eggapi.ai/privacy",
+    "terms": "https://eggapi.ai/terms",
+    "x": "https://x.com/EggAPI"
+  }
 }
