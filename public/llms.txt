@@ -82,5 +82,9 @@ Read-only JSON API, MCP server, Claude Code plugin, and agent skills for Rise of
 - [OpenAPI 3.1 (JSON)](https://riseofmachine.com/api/v1/openapi.json)
 - [OpenAPI 3.1 (YAML)](https://riseofmachine.com/api/v1/openapi.yaml)
 
+## Submit
+
+- [Submit an AI tool](https://riseofmachine.com/submit)
+
 
 

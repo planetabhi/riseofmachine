@@ -39,8 +39,6 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 
 // rom-icons "Chevron - Right", split into two arms for the t-learn hover spread.
 const chevron = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path class="t-learn-arm t-learn-arm-top" d="M16 8L32 24" /><path class="t-learn-arm t-learn-arm-bot" d="M32 24L16 40" /></svg></span>`;
-// rom-icons "Arrow - Up Right" for external links.
-const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M10 38L38 10M38 38V10H10" /></svg></span>`;
 ---
 
 <aside id="app-sidebar" class="app-sidebar" aria-label="Primary" transition:persist={persistKey}>
@@ -111,14 +109,13 @@ const externalArrow = `<span class="t-learn-chevron" aria-hidden="true"><svg cla
                 <>
                     <hr class="sidebar-divider" />
                     <a
-                        href="https://github.com/planetabhi/riseofmachine/issues"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="sidebar-item t-learn"
+                        href="/submit"
+                        data-astro-prefetch
+                        class:list={['sidebar-item', 't-learn', { 'is-active': current === '/submit' }]}
                     >
-                        <Fragment set:html={icon('compose')} />
-                        <span class="sidebar-item-label">Suggest a tool</span>
-                        <Fragment set:html={externalArrow} />
+                        <Fragment set:html={icon('add')} />
+                        <span class="sidebar-item-label">Submit a tool</span>
+                        <Fragment set:html={chevron} />
                     </a>
                 </>
             )}

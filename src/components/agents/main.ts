@@ -1,5 +1,5 @@
 export function initAgents(): void {
-    const root = document.getElementById('agents');
+    const root = document.querySelector<HTMLElement>('.ag');
     if (!root || root.dataset.bound === '1') return;
     root.dataset.bound = '1';
 

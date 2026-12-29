@@ -28,7 +28,6 @@ https://
 
 ## Required checks
 
-- [ ] I starred the [Rise of Machine repo](https://github.com/planetabhi/riseofmachine).
 - [ ] The tool uses AI or machine learning.
 - [ ] The tool is live and actively maintained.
 - [ ] The [catalog](https://riseofmachine.com/) doesn't already include the tool.
