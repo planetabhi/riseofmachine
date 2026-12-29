@@ -4,6 +4,7 @@ import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import Inline from "../components/agents/Inline.astro";
 import { agIcon } from "../components/agents/icons";
 import { SITE_URL, SUBMIT_URL } from "../components/agents/data";
+import siteMetrics from "../data/site-metrics.json";
 import "../components/agents/agents.css";
 
 const CONTACT_EMAIL = "hello@riseofmachine.com";
@@ -22,14 +23,21 @@ const sections = [
 ];
 const sectionIcon = (id: string) => agIcon(sections.find((s) => s.id === id)?.icon ?? "more");
 
+const compact = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
+
 const benefits = [
+    { title: "AI agents", body: "Searchable through our [MCP server, plugin, skills, and API](/agents)." },
+    { title: "Your own page", body: "Description and a link to your site." },
+    { title: "Homepage", body: "New tools appear in Latest." },
+    { title: "Traffic", body: `${compact.format(siteMetrics.monthlyVisitors)}+ site visitors a month.` },
     {
-        title: "Found by AI agents",
-        body: "Agents search the catalog through our [MCP server, plugin, skills, and API](/agents).",
+        title: "Google Search",
+        body: `${compact.format(siteMetrics.monthlyImpressions)}+ site impressions a month. Some tool pages rank.`,
     },
-    { title: "Your own page", body: "Description, links, and related tools." },
-    { title: "Website link", body: "Your page links to your site." },
-    { title: "A spot in Latest", body: "New tools appear on the homepage." },
+    {
+        title: "Newsletter",
+        body: `Featured tools and a few others reach ${compact.format(siteMetrics.newsletterSubscribers)}+ founders.`,
+    },
 ];
 
 const requirements = [
