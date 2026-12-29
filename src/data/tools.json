@@ -2451,6 +2451,14 @@
           "slug": "apidly-cloud"
         },
         {
+          "title": "APIHot",
+          "body": "Video and image generation REST API.",
+          "tag": "Pay-as-you-go",
+          "url": "https://apihot.ai/en?ref=riseofmachine.com",
+          "date-added": "2026-12-29",
+          "slug": "apihot"
+        },
+        {
           "title": "ArtiGram",
           "body": "Free gallery of interactive HTML artifacts, with MCP.",
           "tag": "Free",
