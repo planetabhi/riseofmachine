@@ -60,6 +60,7 @@ export interface DataNote {
 export const SITE_URL = 'https://riseofmachine.com';
 export const API_BASE = `${SITE_URL}/api/v1`;
 export const REPO_URL = 'https://github.com/planetabhi/riseofmachine';
+export const SUBMIT_URL = `${REPO_URL}/issues/new?template=suggest-a-new-tool.md`;
 
 export const AGENT_PROMPT = `Help me find the right AI tool for my task.
 Fetch and follow the instructions at:
@@ -253,7 +254,7 @@ export const DATA_NOTES: DataNote[] = [
     },
     {
         title: 'Add a tool to the catalog',
-        body: `Create an issue with the [tool suggestion template](${REPO_URL}/issues/new?template=suggest-a-new-tool.md). Submit one tool per issue.`,
+        body: `Create an issue with the [tool suggestion template](${SUBMIT_URL}). Submit one tool per issue.`,
     },
     {
         title: 'Source code and security',

@@ -1,0 +1,220 @@
+---
+import Layout from "../layouts/Layout.astro";
+import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import Inline from "../components/agents/Inline.astro";
+import { agIcon } from "../components/agents/icons";
+import { SITE_URL, SUBMIT_URL } from "../components/agents/data";
+import "../components/agents/agents.css";
+
+const CONTACT_EMAIL = "hello@riseofmachine.com";
+
+const breadcrumbs = [
+    { name: "Home", url: SITE_URL },
+    { name: "Submit" },
+];
+
+const sections = [
+    { id: "why", label: "Why submit", icon: "flash" },
+    { id: "requirements", label: "Before you submit", icon: "check-all" },
+    { id: "how", label: "How to submit", icon: "compose" },
+    { id: "badge", label: "Badge", icon: "trophy" },
+    { id: "contact", label: "Contact", icon: "mail" },
+];
+const sectionIcon = (id: string) => agIcon(sections.find((s) => s.id === id)?.icon ?? "more");
+
+const benefits = [
+    {
+        title: "Found by AI agents",
+        body: "Agents search the catalog through our [MCP server, plugin, skills, and API](/agents).",
+    },
+    { title: "Your own page", body: "Description, links, and related tools." },
+    { title: "Website link", body: "Your page links to your site." },
+    { title: "A spot in Latest", body: "New tools appear on the homepage." },
+];
+
+const requirements = [
+    "Uses AI or machine learning.",
+    "Live on its own HTTPS domain, not GitHub or a subdomain such as `*.vercel.app`.",
+    "Not already in the [catalog](/).",
+    "You have no other open submissions.",
+];
+
+const steps = [
+    "**Open an issue.** Fill in the template.",
+    "**Automated check.** We validate your URL.",
+    "**Agent review.** An agent reviews your site and drafts the listing or explains the rejection.",
+    "**Final decision.** A maintainer decides.",
+];
+
+const badgeHtml = (variant: string) =>
+    `<a href="${SITE_URL}/" target="_blank" rel="noopener"><img src="${SITE_URL}/badges/badge-${variant}.svg" alt="Featured on Rise of Machine" width="172" height="48" /></a>`;
+const badges = ["light", "dark"];
+---
+
+<Layout
+    site="Rise of Machine - Submit"
+    title="Submit your AI tool"
+    tagline="Get listed where agents look for AI tools"
+    pageTitle="Submit your AI tool"
+    pageDescription="Submit your AI tool to Rise of Machine. Get a dedicated tool page, a category and pricing label, and a listing that AI agents can search."
+    showLatestFilter={false}
+    showHero={true}
+    showActionBar={false}
+>
+    <BreadcrumbSchema items={breadcrumbs} />
+    <main id="main-content">
+        <div class="ag">
+            <nav class="ag-jump" aria-label="On this page">
+                {sections.map((s) => (
+                    <a class="ag-chip" href={`#${s.id}`} data-spy={s.id}><Fragment set:html={agIcon(s.icon)} />{s.label}</a>
+                ))}
+            </nav>
+
+            <div class="ag-sections">
+                <section id="why" class="ag-card" aria-labelledby="sb-why-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-why-title"><Fragment set:html={sectionIcon("why")} />Why submit</h2>
+                    <div class="ag-card-body">
+                        <div class="ag-table-wrap">
+                            <table class="ag-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Benefit</th>
+                                        <th scope="col">Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {benefits.map((b) => (
+                                        <tr>
+                                            <td class="nu-u-text--primary">{b.title}</td>
+                                            <td><Inline text={b.body} /></td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="ag-actions">
+                            <a class="submit-btn" href={SUBMIT_URL} target="_blank" rel="noopener noreferrer">
+                                Submit on GitHub <Fragment set:html={agIcon("arrow-up-right")} /><span class="ag-sr-only"> (opens in a new tab)</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="requirements" class="ag-card" aria-labelledby="sb-requirements-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-requirements-title"><Fragment set:html={sectionIcon("requirements")} />Before you submit</h2>
+                    <div class="ag-card-body">
+                        <ul class="sb-list">
+                            {requirements.map((r) => <li><Inline text={r} /></li>)}
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="how" class="ag-card" aria-labelledby="sb-how-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-how-title"><Fragment set:html={sectionIcon("how")} />How to submit</h2>
+                    <div class="ag-card-body">
+                        <p class="ag-lead">Requires a GitHub account. One tool per issue.</p>
+                        <ol class="sb-list">
+                            {steps.map((s) => <li><Inline text={s} /></li>)}
+                        </ol>
+                        <div class="ag-actions">
+                            <a class="submit-btn" href={SUBMIT_URL} target="_blank" rel="noopener noreferrer">
+                                Submit on GitHub <Fragment set:html={agIcon("arrow-up-right")} /><span class="ag-sr-only"> (opens in a new tab)</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="badge" class="ag-card" aria-labelledby="sb-badge-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-badge-title"><Fragment set:html={sectionIcon("badge")} />Badge</h2>
+                    <div class="ag-card-body">
+                        <p class="ag-lead">The badge is optional and doesn't affect your review. If we list your tool, copy the badge and wear it proudly on your site.</p>
+                        <ul class="sb-badges" role="list">
+                            {badges.map((variant) => (
+                                <li class="sb-badge">
+                                    <div class:list={["sb-badge-preview", `sb-badge-preview--${variant}`]}>
+                                        <img src={`/badges/badge-${variant}.svg`} alt={`Featured on Rise of Machine, ${variant} badge`} width="172" height="48" loading="lazy" decoding="async" />
+                                    </div>
+                                    <button type="button" class="ag-chip" data-copy-target="" data-copy-text={badgeHtml(variant)} aria-label={`Copy HTML for ${variant} badge`}>
+                                        <Fragment set:html={agIcon("copy", "icon-copy")} />
+                                        <Fragment set:html={agIcon("tick", "icon-check")} />
+                                        Copy HTML
+                                    </button>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="contact" class="ag-card" aria-labelledby="sb-contact-title">
+                    <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-contact-title"><Fragment set:html={sectionIcon("contact")} />Contact</h2>
+                    <div class="ag-card-body">
+                        <p class="ag-lead">To ask a question, correct a listing, or get featured on our site and in our newsletter for one month, email <a class="ag-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+                    </div>
+                </section>
+            </div>
+
+            <p id="ag-status" class="ag-sr-only" role="status" aria-live="polite"></p>
+        </div>
+    </main>
+</Layout>
+
+<script>
+    import { initAgents } from "../components/agents/main.ts";
+    // On a client-side navigation this module can load after astro:page-load has fired; initAgents is idempotent.
+    initAgents();
+    document.addEventListener("astro:page-load", initAgents);
+</script>
+
+<style>
+    .sb-list {
+        display: grid;
+        gap: var(--spacing-03);
+        margin: 0;
+        padding-inline-start: var(--spacing-06);
+        color: var(--content-secondary);
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
+    }
+
+    .sb-badges {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+        gap: var(--spacing-05);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .sb-badge {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-05);
+        padding: var(--spacing-05);
+        border: 0.5px solid var(--border-muted);
+        background-color: var(--background-secondary);
+    }
+
+    .sb-badge-preview {
+        display: grid;
+        place-items: center;
+        box-sizing: border-box;
+        width: 100%;
+        padding: var(--spacing-08) var(--spacing-04);
+        border-radius: var(--spacing-02);
+    }
+
+    .sb-badge-preview img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Fixed colors: these stand in for the visitor's own light or dark page, not our theme. */
+    .sb-badge-preview--light {
+        background-color: #fff;
+    }
+
+    .sb-badge-preview--dark {
+        background-color: #000;
+    }
+</style>

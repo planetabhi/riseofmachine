@@ -2,7 +2,7 @@
 
 ## Report a vulnerability
 
-Email **info@planetabhi.com**. Don't open a public issue.
+Email **hello@riseofmachine.com**. Don't open a public issue.
 
 Include:
 
