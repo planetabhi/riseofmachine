@@ -8,12 +8,12 @@
   "slug": "foosh",
   "related": [
     "photoshootsi",
+    "bulk-watermark-remover",
     "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
     "saypix",
-    "age-filter",
-    "beardstyles"
+    "age-filter"
   ]
 }

@@ -217,6 +217,14 @@
     "height": 40
   },
   {
+    "name": "TinyShelf",
+    "href": "https://www.tinyshelf.co/?ref=riseofmachine.com",
+    "src": "https://www.tinyshelf.co/badge/tinyshelf-badge-dark-f4d1216a.svg",
+    "alt": "Featured on TinyShelf",
+    "width": 135,
+    "height": 40
+  },
+  {
     "name": "RealRank",
     "href": "https://www.realrank.lol/listed/riseofmachine.com",
     "text": "Listed on RealRank"

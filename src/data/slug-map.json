@@ -1961,6 +1961,9 @@
   "bulk-image-generator": [
     "photos"
   ],
+  "bulk-watermark-remover": [
+    "photos"
+  ],
   "bulkgen-ai": [
     "photos"
   ],
