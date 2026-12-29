@@ -7,14 +7,14 @@
   "date-added": "2024-10-23",
   "slug": "hairstyle",
   "related": [
+    "bulk-watermark-remover",
     "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
     "saypix",
     "age-filter",
-    "photoshootsi",
-    "beardstyles"
+    "photoshootsi"
   ],
   "links": {
     "privacy": "https://aihairstyle.net/privacy-policy",

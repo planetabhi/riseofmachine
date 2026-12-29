@@ -11,9 +11,9 @@
     "freemaker-ai",
     "picsart",
     "giffaceswap",
+    "bulk-watermark-remover",
     "imgai",
     "image-editor-ai",
-    "flux-3",
-    "freeupscaler"
+    "flux-3"
   ]
 }
