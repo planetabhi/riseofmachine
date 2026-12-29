@@ -6,9 +6,6 @@ import type { InsightsData, Selection, ToolRow } from './aggregate.ts';
 export const fmtPct = format('.0%');
 export const fmtInt = format(',');
 
-export const reducedMotion = (): boolean => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-export const duration = (): number => (reducedMotion() ? 0 : 250);
-
 export interface ChartState {
     data: InsightsData;
     rows: ToolRow[]; // filters applied

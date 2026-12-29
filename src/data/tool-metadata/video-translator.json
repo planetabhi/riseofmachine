@@ -9,12 +9,12 @@
   "related": [
     "videotranslatororg",
     "lyric-video-studio",
-    "lehar-ai-video-generator",
     "video-to-prompt",
     "airapvideo",
     "seedance",
     "vidduo-agent",
-    "viralrot"
+    "viralrot",
+    "step-video-t2v"
   ],
   "links": {
     "pricing": "https://ai-video-translator.com/pricing",

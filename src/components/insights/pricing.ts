@@ -1,10 +1,9 @@
 // Chart 3: pricing mix by category. 100% stacked bars, one row per category, sorted by tool count.
 
 import { select } from 'd3-selection';
-import 'd3-transition';
 import { scaleLinear } from 'd3-scale';
 import { byCategory, PRICING, PRICING_SLUG, type CategoryStat, type Pricing } from './aggregate.ts';
-import { duration, ensureTabStop, fmtInt, fmtPct, roving, Tooltip, type Chart, type Handlers } from './shared.ts';
+import { ensureTabStop, fmtInt, fmtPct, roving, Tooltip, type Chart, type Handlers } from './shared.ts';
 
 interface Segment {
     key: string;
@@ -46,7 +45,6 @@ export function createPricing(host: HTMLElement, h: Handlers): Chart {
             svg.attr('viewBox', `0 0 ${width} ${Math.max(height, 1)}`).attr('width', width).attr('height', Math.max(height, 1))
                 .attr('role', 'group').attr('aria-label', `Pricing mix for ${stats.length} categories`);
 
-            const t = svg.transition().duration(duration());
             const rows = rowsG.selectAll<SVGGElement, CategoryStat>('g.ins-row')
                 .data(stats, (d) => d.id)
                 .join((enter) => {
@@ -55,7 +53,7 @@ export function createPricing(host: HTMLElement, h: Handlers): Chart {
                     g.append('text').attr('class', 'ins-row-count');
                     return g;
                 });
-            rows.transition(t).attr('transform', (_d, i) => `translate(0,${i * (ROW + GAP)})`);
+            rows.attr('transform', (_d, i) => `translate(0,${i * (ROW + GAP)})`);
             rows.select('.ins-row-label')
                 .attr('x', labelW - 8).attr('y', ROW / 2 + 4).attr('text-anchor', 'end')
                 .text((d) => d.title);
@@ -79,9 +77,7 @@ export function createPricing(host: HTMLElement, h: Handlers): Chart {
                         .attr('rx', 2)
                         .attr('tabindex', '-1')
                         .attr('role', 'button')
-                        .attr('height', ROW)
-                        .attr('x', labelW)
-                        .attr('width', 0);
+                        .attr('height', ROW);
                     g.append('text').attr('class', 'ins-seg-text').attr('aria-hidden', 'true').attr('y', ROW / 2 + 4);
                     return g;
                 })
@@ -94,7 +90,6 @@ export function createPricing(host: HTMLElement, h: Handlers): Chart {
                         .on('focus', function () { tip.showAtElement(this, ...describe(s)); })
                         .on('blur', () => tip.hide())
                         .on('click', () => open(s))
-                        .transition(t)
                         .attr('x', x(s.x0))
                         .attr('width', Math.max(0, x(s.x1) - x(s.x0) - 1));
                     const w = x(s.x1) - x(s.x0);

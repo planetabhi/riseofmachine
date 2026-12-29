@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-21T13:49:45.647Z",
+  "checkedAt": "2026-12-29T13:16:21.201Z",
   "links": {
     "pricing": "https://lumen5.com/pricing",
     "privacy": "https://lumen5.com/privacy",
     "status": "https://status.lumen5.com/",
     "terms": "https://lumen5.com/terms"
   },
-  "status": "failed"
+  "status": "ok"
 }

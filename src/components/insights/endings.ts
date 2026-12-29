@@ -1,11 +1,10 @@
 // Domain endings among new tools: 100% stacked columns, one per domain registration year.
 
 import { select } from 'd3-selection';
-import 'd3-transition';
 import { scaleBand, scaleLinear } from 'd3-scale';
 import { axisLeft } from 'd3-axis';
 import { ENDING_LABELS, ENDINGS, endingsByYear, type Ending, type EndingYear } from './aggregate.ts';
-import { duration, ensureTabStop, fmtInt, fmtPct, roving, Tooltip, type Chart, type Handlers } from './shared.ts';
+import { ensureTabStop, fmtInt, fmtPct, roving, Tooltip, type Chart, type Handlers } from './shared.ts';
 
 interface Segment {
     key: Ending;
@@ -50,7 +49,6 @@ export function createEndings(host: HTMLElement, h: Handlers): Chart {
                 .call(axisLeft(y).ticks(4).tickSize(-(width - m.left - m.right)).tickPadding(8).tickFormat((v) => fmtPct(v as number)))
                 .call((g) => g.select('.domain').remove());
 
-            const t = svg.transition().duration(duration());
             const cols = colsG.selectAll<SVGGElement, EndingYear>('g.ins-col')
                 .data(years, (d) => String(d.year))
                 .join((enter) => {
@@ -81,9 +79,7 @@ export function createEndings(host: HTMLElement, h: Handlers): Chart {
                         .attr('class', (s) => `ins-seg ins-d-${s.key}`)
                         .attr('rx', 2)
                         .attr('tabindex', '-1')
-                        .attr('role', 'button')
-                        .attr('y', y(0))
-                        .attr('height', 0);
+                        .attr('role', 'button');
                     g.append('text').attr('class', 'ins-seg-text').attr('aria-hidden', 'true').attr('text-anchor', 'middle');
                     return g;
                 })
@@ -101,7 +97,6 @@ export function createEndings(host: HTMLElement, h: Handlers): Chart {
                         .on('focus', function () { tip.showAtElement(this, ...describe(s)); })
                         .on('blur', () => tip.hide())
                         .on('click', () => open(s))
-                        .transition(t)
                         .attr('y', top)
                         .attr('height', hgt);
                     g.select('text')

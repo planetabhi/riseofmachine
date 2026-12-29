@@ -8,13 +8,13 @@
   "slug": "vivago",
   "related": [
     "viralrot",
-    "image-to-video",
     "decohere",
     "video-to-video-ai",
     "grok-video-maker",
     "seedance-2-ai-video-generator",
     "dadan",
-    "freebeat"
+    "freebeat",
+    "image2video"
   ],
   "links": {
     "x": "https://x.com/vivago_ai",

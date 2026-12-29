@@ -56,7 +56,7 @@ const steps = [
 
 const badgeHtml = (variant: string) =>
     `<a href="${SITE_URL}/" target="_blank" rel="noopener"><img src="${SITE_URL}/badges/badge-${variant}.svg" alt="Featured on Rise of Machine" width="172" height="48" /></a>`;
-const badges = ["light", "dark", "gold"];
+const badges = ["gold", "light", "dark"];
 ---
 
 <Layout
@@ -182,6 +182,10 @@ const badges = ["light", "dark", "gold"];
         color: var(--content-secondary);
         font-size: var(--desktop-body-sm);
         line-height: var(--lh-desktop-body-sm);
+    }
+
+    ul.sb-list {
+        list-style-type: "⚬  ";
     }
 
     .sb-badges {

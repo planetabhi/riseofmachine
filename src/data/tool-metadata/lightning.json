@@ -19,6 +19,8 @@
   "links": {
     "linkedin": "https://www.linkedin.com/company/pytorch-lightning",
     "pricing": "https://lightning.ai/pricing",
+    "privacy": "https://lightning.ai/legal/privacy",
+    "terms": "https://lightning.ai/legal/terms-and-conditions",
     "x": "https://x.com/LightningAI",
     "youtube": "https://www.youtube.com/c/PyTorchLightning"
   }

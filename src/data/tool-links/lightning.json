@@ -1,13 +1,15 @@
 {
-  "checkedAt": "2026-12-21T13:49:45.647Z",
+  "checkedAt": "2026-12-29T13:16:21.201Z",
   "links": {
     "discord": "https://discord.com/invite/MWAEvnC5fU",
     "docs": "https://lightning.ai/docs",
     "github": "https://github.com/Lightning-AI/lightning",
     "linkedin": "https://www.linkedin.com/company/pytorch-lightning",
     "pricing": "https://lightning.ai/pricing",
+    "privacy": "https://lightning.ai/legal/privacy",
+    "terms": "https://lightning.ai/legal/terms-and-conditions",
     "x": "https://x.com/LightningAI",
     "youtube": "https://www.youtube.com/c/PyTorchLightning"
   },
-  "status": "failed"
+  "status": "ok"
 }

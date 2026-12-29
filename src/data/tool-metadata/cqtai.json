@@ -10,11 +10,11 @@
     "fliki",
     "ltx2",
     "viralrot",
-    "image-to-video",
     "vivago",
     "decohere",
     "ombak",
-    "video-to-video-ai"
+    "video-to-video-ai",
+    "grok-video-maker"
   ],
   "links": {
     "privacy": "https://www.cqtai.com/legal/privacy",

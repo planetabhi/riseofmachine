@@ -1,6 +1,6 @@
 {
-  "title": "Bulk Watermark Remover",
-  "description": "Batch watermark removal for ten photos.",
+  "title": "Free Watermark Remover for Photos | AI Photo Tools",
+  "description": "Remove watermarks, logos and dates from your own images in your browser. Try Quick Repair or AI Repair, then save a full-size PNG without signing up.",
   "category": "photos",
   "url": "https://aiphototools.top?ref=riseofmachine.com",
   "tag": "Freemium",
@@ -15,5 +15,10 @@
     "fromimage-ai",
     "ai-image-combiner",
     "add-person-to-photo"
-  ]
+  ],
+  "links": {
+    "pricing": "https://aiphototools.top/pricing",
+    "privacy": "https://aiphototools.top/privacy",
+    "terms": "https://aiphototools.top/terms"
+  }
 }
