@@ -39,7 +39,7 @@
     padding: var(--spacing-01) var(--spacing-03);
     border: 0.5px solid var(--border-muted);
     background: none;
-    color: var(--content-secondary-alt);
+    color: var(--content-secondary);
     text-decoration: none;
     font-size: var(--desktop-caption);
     line-height: var(--lh-desktop-caption);

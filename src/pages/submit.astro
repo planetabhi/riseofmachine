@@ -56,7 +56,7 @@ const steps = [
 
 const badgeHtml = (variant: string) =>
     `<a href="${SITE_URL}/" target="_blank" rel="noopener"><img src="${SITE_URL}/badges/badge-${variant}.svg" alt="Featured on Rise of Machine" width="172" height="48" /></a>`;
-const badges = ["light", "dark"];
+const badges = ["light", "dark", "gold"];
 ---
 
 <Layout
@@ -135,7 +135,7 @@ const badges = ["light", "dark"];
                 <section id="badge" class="ag-card" aria-labelledby="sb-badge-title">
                     <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="sb-badge-title"><Fragment set:html={sectionIcon("badge")} />Badge</h2>
                     <div class="ag-card-body">
-                        <p class="ag-lead">The badge is optional and doesn't affect your review. If we list your tool, copy the badge and wear it proudly on your site.</p>
+                        <p class="ag-lead">The badge is optional and doesn't affect your review. If we list your tool, copy the badge and wear it proudly.</p>
                         <ul class="sb-badges" role="list">
                             {badges.map((variant) => (
                                 <li class="sb-badge">
@@ -186,10 +186,11 @@ const badges = ["light", "dark"];
 
     .sb-badges {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
         gap: var(--spacing-05);
         margin: 0;
         padding: 0;
+        margin-block-end: var(--spacing-06);
         list-style: none;
     }
 
@@ -197,10 +198,7 @@ const badges = ["light", "dark"];
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: var(--spacing-05);
-        padding: var(--spacing-05);
-        border: 0.5px solid var(--border-muted);
-        background-color: var(--background-secondary);
+        background-color: var(--background-high-contrast);
     }
 
     .sb-badge-preview {
@@ -209,7 +207,6 @@ const badges = ["light", "dark"];
         box-sizing: border-box;
         width: 100%;
         padding: var(--spacing-08) var(--spacing-04);
-        border-radius: var(--spacing-02);
     }
 
     .sb-badge-preview img {
@@ -217,12 +214,12 @@ const badges = ["light", "dark"];
         height: auto;
     }
 
-    /* Fixed colors: these stand in for the visitor's own light or dark page, not our theme. */
     .sb-badge-preview--light {
-        background-color: #fff;
+        background-color: var(--background-high-contrast);
     }
 
-    .sb-badge-preview--dark {
-        background-color: #000;
+    .sb-badge-preview--dark,
+    .sb-badge-preview--gold {
+        background-color: var(--background-high-contrast);
     }
 </style>
