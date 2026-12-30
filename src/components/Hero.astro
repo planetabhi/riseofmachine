@@ -31,7 +31,7 @@ const asOf = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', 
     .format(new Date(`${siteMetrics.asOf}-01T00:00:00Z`));
 const metrics = [
     { value: `${compact.format(siteMetrics.monthlyVisitors)}+`, label: 'Monthly visitors', short: 'Visitors / mo', note: `As of ${asOf}` },
-    { value: `${compact.format(siteMetrics.monthlyImpressions)}+`, label: 'Monthly search impr.', short: 'Impressions / mo', note: `Google Search, as of ${asOf}` },
+    { value: `${compact.format(siteMetrics.monthlyImpressions)}+`, label: 'Monthly search impr.', short: 'Impr. / mo', note: `Google Search, as of ${asOf}` },
     { value: `${new Intl.NumberFormat('en-US').format(contributors.length)}+`, label: 'Contributors', short: 'Contributors' },
 ];
 ---
@@ -149,6 +149,15 @@ const metrics = [
 
     .hero-metric-short {
         display: none;
+    }
+
+    /* Pulls the art up behind the menu bar; matches .content-topbar--minimal's height so the text stays put. */
+    @media (max-width: 48rem) {
+        .hero-shell {
+            --topbar-height: calc(var(--spacing-05) + var(--spacing-09));
+            margin-top: calc(-1 * var(--topbar-height));
+            padding-top: var(--topbar-height);
+        }
     }
 
     /* Narrow screens show short labels; the full label stays for screen readers. */
