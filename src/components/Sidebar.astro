@@ -1,7 +1,7 @@
 ---
 import './Sidebar.css';
 import defaultCategoryIndex from '../data/category-index.json';
-import { icon, categoryIcon } from './sidebar-icons';
+import { icon, categoryIcon, chevron } from './sidebar-icons';
 
 type CategoryIndex = Record<string, { title: string; count: number }>;
 
@@ -37,8 +37,6 @@ const current = normalize(Astro.url.pathname);
 const isMcp = basePath === '/mcp' || current === '/mcp' || current.startsWith('/mcp/');
 const isSkills = basePath === '/skills' || current === '/skills' || current.startsWith('/skills/');
 
-// rom-icons "Chevron - Right", split into two arms for the t-learn hover spread.
-const chevron = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path class="t-learn-arm t-learn-arm-top" d="M16 8L32 24" /><path class="t-learn-arm t-learn-arm-bot" d="M32 24L16 40" /></svg></span>`;
 ---
 
 <aside id="app-sidebar" class="app-sidebar" aria-label="Primary" transition:persist={persistKey}>

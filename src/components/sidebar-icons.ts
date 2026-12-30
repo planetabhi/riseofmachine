@@ -66,6 +66,9 @@ export function icon(name: string): string {
     return icons[name] ?? icons.more ?? '';
 }
 
+// rom-icons "Chevron - Right", split into two arms for the t-learn hover spread.
+export const chevron = `<span class="t-learn-chevron" aria-hidden="true"><svg class="sidebar-item-chevron" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path class="t-learn-arm t-learn-arm-top" d="M16 8L32 24" /><path class="t-learn-arm t-learn-arm-bot" d="M32 24L16 40" /></svg></span>`;
+
 export function categoryIcon(slug: string): string {
     return icon(CATEGORY_ICONS[slug] ?? 'more');
 }

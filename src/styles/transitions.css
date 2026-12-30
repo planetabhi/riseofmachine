@@ -369,10 +369,10 @@
   transform-origin: 32px 24px;
   transition: transform var(--learn-out) var(--learn-ease);
 }
-.t-learn:hover .t-learn-chevron { transform: translateX(var(--learn-shift)); transition-duration: var(--learn-in); }
-.t-learn:hover .t-learn-arm { transition-duration: var(--learn-in); }
-.t-learn:hover .t-learn-arm-top { transform: rotate(var(--learn-spread)); }
-.t-learn:hover .t-learn-arm-bot { transform: rotate(calc(var(--learn-spread) * -1)); }
+.t-learn:is(:hover, :focus-visible) .t-learn-chevron { transform: translateX(var(--learn-shift)); transition-duration: var(--learn-in); }
+.t-learn:is(:hover, :focus-visible) .t-learn-arm { transition-duration: var(--learn-in); }
+.t-learn:is(:hover, :focus-visible) .t-learn-arm-top { transform: rotate(var(--learn-spread)); }
+.t-learn:is(:hover, :focus-visible) .t-learn-arm-bot { transform: rotate(calc(var(--learn-spread) * -1)); }
 @media (prefers-reduced-motion: reduce) {
   .t-learn-chevron, .t-learn-arm { transition: none !important; }
 }
