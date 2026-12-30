@@ -1233,6 +1233,14 @@
           "slug": "developer-pal"
         },
         {
+          "title": "Duck",
+          "body": "Agentic code editor for Mac.",
+          "tag": "Not available",
+          "url": "https://duckide.com/?ref=riseofmachine.com",
+          "date-added": "2026-12-30",
+          "slug": "duck"
+        },
+        {
           "title": "Forge",
           "body": "AI app builder for Next.js and Supabase.",
           "tag": "Freemium",
