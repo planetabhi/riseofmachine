@@ -2003,11 +2003,6 @@
     "slug": "tinygrad",
     "title": "tinygrad: A simple and powerful neural network framework"
   },
-  "manna": {
-    "slug": "manna",
-    "title": "Manna – Gamified Bible Study App for Daily Devotionals & Quizzes",
-    "description": "Gamify Bible study with Manna and build a daily faith habit through short lessons, Bible quizzes, devotionals, verse widget and interactive Scripture study."
-  },
   "my-math-solver-ai": {
     "slug": "my-math-solver-ai",
     "title": "AI Math Solver Powered by Math GPT Free Online",
@@ -5026,12 +5021,6 @@
     "title": "AI Kungfu - Turn Your Photos into Kungfu Videos | Free AI Video Tool",
     "description": "AI Kungfu Video Generator is a fun and easy tool that turns your photos into authentic martial arts videos in seconds. Upload any photo and watch it come alive with real kungfu moves."
   },
-  "lehar-ai-video-generator": {
-    "slug": "lehar-ai-video-generator",
-    "title": "LEHAR AI Studio- Video & Music - Apps on Google Play",
-    "description": "Create amazing AI images, videos, art and more. Your all in one creative studio.",
-    "ogImage": "https://play-lh.googleusercontent.com/gCXr3L4N4m55knrmaGp9T8yZ2USmCZN6yv_RLBYuHFBkgtojErNTDgX2S89YW-Kle0FpjgnY7uYT7575QT3R"
-  },
   "libretto": {
     "slug": "libretto",
     "title": "Libretto | Podcast recording & editing in your browser."
@@ -6054,5 +6043,35 @@
     "title": "AI Real Estate Video Maker from Photos | HomeTourClip",
     "description": "Turn listing photos into a home tour, a vertical Reel and an unbranded video. Arrange rooms with on-device AI, record a voiceover and export without a watermark.",
     "ogImage": "https://hometourclip.com/og/home.jpg"
+  },
+  "drento": {
+    "slug": "drento",
+    "title": "Drento: AI UI Design Tool, Idea to Finished Screens",
+    "description": "Your first design is free. Drento is an AI UI design tool that turns one idea into matching app or web screens. Credit packs from $10, plans from $20 a month.",
+    "ogImage": "https://drento.app/opengraph-image?2cd925a122c5a2a3"
+  },
+  "t-shirt-design-ai": {
+    "slug": "t-shirt-design-ai",
+    "title": "T-Shirt Design AI – Custom Tee Graphics for Print on Demand",
+    "description": "AI t-shirt design generator for POD sellers and creators. Turn a sentence into custom tee graphics — print-ready 300 DPI PNG, live shirt preview. Free trial.",
+    "ogImage": "https://tshirtdesignai.com/og.jpg"
+  },
+  "apihot": {
+    "slug": "apihot",
+    "title": "AI Image, Video and Language Model APIs | APIHot",
+    "description": "Browse AI models for images, video and text. Compare prices, try a prompt or integrate a model using the API.",
+    "ogImage": "https://apihot.ai/brand/apihot-social-v1.png"
+  },
+  "seedance2prompt": {
+    "slug": "seedance2prompt",
+    "title": "Seedance 2 Prompts & AI Video Prompt Library | Seedance2Prompt",
+    "description": "Explore free Seedance 2.6 prompts, watch a Flash example and adapt camera moves for your next video. Browse the 2.5 and 2.0 libraries or generate with credits.",
+    "ogImage": "https://www.seedance2prompt.com/seedance-share.png"
+  },
+  "linkedcamp": {
+    "slug": "linkedcamp",
+    "title": "Agentic LinkedIn Outreach for Lead Gen Agencies | Linkedcamp",
+    "description": "Run every client's LinkedIn and email outreach from ChatGPT or Claude. One owner key, isolated client accounts, AI agents that book meetings.",
+    "ogImage": "https://www.linkedcamp.com/opengraph-image"
   }
 }

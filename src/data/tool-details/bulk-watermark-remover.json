@@ -1,0 +1,12 @@
+{
+  "slug": "bulk-watermark-remover",
+  "about": "Bulk Watermark Remover is a browser-based photo editor that removes watermarks, logos, date stamps, and text from images. A user marks the area with a box or brush, runs a repair, and compares the result with the original. Quick Repair suits plain backgrounds, and AI Repair handles textures such as fabric. One batch can hold 10 photos in JPG, PNG, or WebP format, and the results download as a ZIP. It is meant for photos the user owns or has permission to edit.",
+  "faqs": [
+    { "q": "Is Bulk Watermark Remover free?", "a": "Yes, for repairs that run on the device. Optional Cloud AI repairs cost $4.99 for 30 credits or $9.99 for 80." },
+    { "q": "Does Bulk Watermark Remover need an account?", "a": "No. The free tools work without signing in, but buying credits requires a Google sign-in." },
+    { "q": "Does Bulk Watermark Remover upload photos?", "a": "Not for the free repairs. A Cloud AI repair sends the selected crop to an outside service after the user confirms it." },
+    { "q": "What is the file size limit in Bulk Watermark Remover?", "a": "40 MiB per photo, with a maximum of 16 megapixels." }
+  ],
+  "sources": ["https://aiphototools.top/", "https://aiphototools.top/pricing"],
+  "checked": "2026-12-30"
+}

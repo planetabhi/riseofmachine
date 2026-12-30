@@ -8,12 +8,12 @@
   "slug": "prompt-library",
   "related": [
     "gpt-prompts",
+    "seedance2prompt",
     "eye-for-ai",
     "openart",
     "webprompts-dev",
     "prompthero",
     "goodprompts",
-    "flowgpt",
-    "xprompts"
+    "flowgpt"
   ]
 }

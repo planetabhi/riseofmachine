@@ -12,9 +12,9 @@
     "openart",
     "prompthero",
     "prompt-library",
+    "seedance2prompt",
     "goodprompts",
-    "promptbox",
-    "promptlayer"
+    "promptbox"
   ],
   "links": {
     "pricing": "https://webprompts.dev/pricing",

@@ -1,0 +1,13 @@
+{
+  "slug": "marly-studio",
+  "about": "Marly Studio is a video tool that finds short clips in long recordings and streams. A user uploads a file or pastes a link from Twitch, Kick, or TikTok, and the tool scans the footage for strong moments. Each clip comes back in vertical format with captions, a thumbnail, and a written reason for the pick. The user reviews the clips and downloads them as MP4 files. It is aimed at streamers and also handles podcasts and webinars.",
+  "faqs": [
+    { "q": "Is Marly Studio free?", "a": "Yes, with limits. Guests get one hour of footage a week, a free Google sign-in raises that to three, and paid plans start at $9 a month." },
+    { "q": "Does Marly Studio add a watermark?", "a": "Yes, on free exports. Paid plans remove it." },
+    { "q": "Does Marly Studio work with YouTube links?", "a": "No. YouTube imports are turned off for now, so the video file has to be uploaded instead." },
+    { "q": "How long can a Marly Studio video be?", "a": "Up to one hour for guests and 3.5 hours with a free sign-in. Paid plans allow longer videos." },
+    { "q": "Can Marly Studio post clips to YouTube?", "a": "Yes, as private uploads for signed-in users who connect a channel." }
+  ],
+  "sources": ["https://marly.studio/", "https://marly.studio/pricing", "https://marly.studio/help"],
+  "checked": "2026-12-30"
+}

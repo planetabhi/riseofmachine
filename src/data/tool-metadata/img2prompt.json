@@ -10,10 +10,10 @@
     "prompt-generator",
     "gpt-prompts",
     "eye-for-ai",
+    "seedance2prompt",
     "prompt-library",
     "shottoprompt",
     "webprompts-dev",
-    "xprompts",
-    "banana-prompts"
+    "xprompts"
   ]
 }

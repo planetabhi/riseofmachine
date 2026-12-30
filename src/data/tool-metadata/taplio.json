@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "taplio",
   "related": [
-    "postli",
     "surudo-search",
     "warmr",
     "liseller",
     "datex",
     "tweenery",
     "wavegrain",
-    "bulkpublish"
+    "bulkpublish",
+    "ogimage"
   ],
   "links": {
     "pricing": "https://taplio.com/pricing",

@@ -7,14 +7,14 @@
   "date-added": "2026-12-28",
   "slug": "eggapi",
   "related": [
+    "apihot",
     "evolink",
     "aigocode",
     "router",
     "poe-api",
     "wiro-ai",
     "tensorblock-forge",
-    "fruit-ai-relay",
-    "beiluo-api"
+    "fruit-ai-relay"
   ],
   "links": {
     "pricing": "https://eggapi.ai/pricing",

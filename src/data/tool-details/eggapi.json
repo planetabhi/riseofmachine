@@ -1,0 +1,12 @@
+{
+  "slug": "eggapi",
+  "about": "EggAPI is an API that lets developers add image and video generation to their apps with one key. It covers models such as Seedream, Wan, GPT Image, Nano Banana, and Seedance. Developers send a prompt and a model name, receive a task ID, and collect the file when it's ready. Changing models means changing one setting in the request. EggAPI also connects to AI assistants that support MCP, including ChatGPT, Claude Code, and Cursor.",
+  "faqs": [
+    { "q": "How much does EggAPI cost?", "a": "Prepaid credit starts at $10. Images are charged per output and videos per second, at a published price for each model." },
+    { "q": "Does EggAPI need a subscription?", "a": "No. There is no monthly fee, and usage is paid from the prepaid balance." },
+    { "q": "Does EggAPI charge for failed requests?", "a": "Usually not. Failed tasks are refunded, unless they run past a time limit set in the request." },
+    { "q": "Can EggAPI edit images?", "a": "Yes. Several models accept reference images for editing, and others turn an image into a video." }
+  ],
+  "sources": ["https://eggapi.ai/", "https://eggapi.ai/pricing"],
+  "checked": "2026-12-30"
+}
