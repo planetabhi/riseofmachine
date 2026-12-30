@@ -2,6 +2,8 @@
 import './BookmarkButton.css';
 import DetailVisitButton from './DetailVisitButton.tsx';
 import { detailIcon } from './detail-icons';
+import { chevron } from './sidebar-icons';
+import { agIcon } from './agents/icons';
 
 // Inline (non-modal) tool detail panel: slides in as a flex sibling, pushing the
 // content column left. Populated from the clicked card's data-* (zero fetch).
@@ -91,6 +93,25 @@ import { detailIcon } from './detail-icons';
             <p class="detail-label">Similar tools</p>
             <div class="detail-similar-list" id="detail-similar-list"></div>
         </section>
+
+        <template id="detail-faq-row">
+            <details class="detail-faq-item">
+                <summary>
+                    <h3 class="detail-faq-q"></h3>
+                    <Fragment set:html={agIcon('chevron-down', 'detail-faq-chevron')} />
+                </summary>
+                <p class="detail-faq-a nu-u-text--secondary"></p>
+            </details>
+        </template>
+
+        <template id="detail-similar-row">
+            <a class="detail-similar-item t-learn" data-tool-link>
+                <img width="24" height="24" alt="" loading="lazy" />
+                <span class="detail-similar-name"></span>
+                <span class="detail-similar-desc"></span>
+                <Fragment set:html={chevron} />
+            </a>
+        </template>
     </div>
 </aside>
 
@@ -224,19 +245,63 @@ import { detailIcon } from './detail-icons';
     .detail-faq-list {
         display: flex;
         flex-direction: column;
-        gap: var(--spacing-05);
     }
 
-    /* FAQ items are created in JS, so they miss Astro's scope attribute. */
+    /* FAQ rows are cloned in JS and hold injected icons, so these rules are global. Mirrors .ag-details. */
+    :global(.detail-faq-item) {
+        border-bottom: 0.5px solid var(--border-muted);
+    }
+
+    :global(.detail-faq-item:last-child) {
+        border-bottom: none;
+    }
+
+    :global(.detail-faq-item summary) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--spacing-04);
+        padding-block: var(--spacing-04);
+        list-style: none;
+        cursor: pointer;
+        color: var(--content-primary);
+    }
+
+    :global(.detail-faq-item summary::-webkit-details-marker) {
+        display: none;
+    }
+
+    :global(.detail-faq-item summary:focus-visible) {
+        outline: 1px solid var(--button-primary);
+        outline-offset: 2px;
+    }
+
     :global(.detail-faq-q) {
-        margin: 0 0 var(--spacing-01);
+        margin: 0;
+        font-family: inherit;
         font-size: var(--desktop-body-sm);
         line-height: var(--lh-desktop-body-sm);
-        font-weight: 700;
+        font-weight: normal;
+    }
+
+    :global(.detail-faq-chevron) {
+        display: inline-flex;
+        flex-shrink: 0;
+        color: var(--content-secondary-alt);
+        transition: transform var(--duration-fast) var(--ease-smooth-out);
+    }
+
+    :global(.detail-faq-chevron svg) {
+        width: 0.75rem;
+        height: 0.75rem;
+    }
+
+    :global(.detail-faq-item[open] .detail-faq-chevron) {
+        transform: rotate(180deg);
     }
 
     :global(.detail-faq-a) {
-        margin: 0;
+        margin: 0 0 var(--spacing-04);
         font-size: var(--desktop-body-sm);
         line-height: var(--lh-desktop-body-sm);
     }
@@ -402,11 +467,13 @@ import { detailIcon } from './detail-icons';
         gap: var(--spacing-01);
     }
 
-    /* Similar items are created in JS, so they miss Astro's scope attribute. */
+    /* Similar rows are cloned in JS and hold an injected icon, so these rules are global. */
     :global(.detail-similar-item) {
         display: flex;
         align-items: center;
         gap: var(--spacing-05);
+        /* Lines icons up with the section label; the hover background extends past it. */
+        margin-inline: calc(-1 * var(--spacing-03));
         padding: var(--spacing-02) var(--spacing-03);
         border-radius: var(--spacing-02);
         text-decoration: none;
@@ -420,15 +487,49 @@ import { detailIcon } from './detail-icons';
         color: var(--content-primary);
     }
 
+    :global(.detail-similar-item:focus-visible) {
+        outline: 1px solid var(--button-primary);
+        outline-offset: -1px;
+    }
+
     :global(.detail-similar-item img) {
         flex-shrink: 0;
         border-radius: var(--spacing-16);
     }
 
-    :global(.detail-similar-item span) {
+    :global(.detail-similar-name),
+    :global(.detail-similar-desc) {
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
+    }
+
+    :global(.detail-similar-name) {
+        flex-shrink: 0;
+        max-width: 60%;
+    }
+
+    /* Hidden with opacity so it stays in the link's accessible name. */
+    :global(.detail-similar-desc) {
+        flex: 1;
+        min-width: 0;
+        color: var(--content-secondary-alt);
+        opacity: 0;
+        transition: opacity var(--duration-fast) var(--ease-smooth-out);
+    }
+
+    :global(.detail-similar-item:is(:hover, :focus-visible) .detail-similar-desc) {
+        opacity: 1;
+    }
+
+    :global(.detail-similar-item:is(:hover, :focus-visible) .sidebar-item-chevron) {
+        color: inherit;
+    }
+
+    @media (hover: none) {
+        :global(.detail-similar-desc) {
+            opacity: 1;
+        }
     }
 
     /* Mobile: overlay full-width (pushing isn't practical on a phone). */
@@ -454,7 +555,9 @@ import { detailIcon } from './detail-icons';
     }
 
     @media (prefers-reduced-motion: reduce) {
-        .detail-panel {
+        .detail-panel,
+        :global(.detail-faq-chevron),
+        :global(.detail-similar-desc) {
             transition: none;
         }
     }
@@ -673,6 +776,11 @@ import { detailIcon } from './detail-icons';
         });
     }
 
+    // importNode, not cloneNode: images owned by a template's inert document don't load.
+    function cloneRow(id: string): HTMLElement | null {
+        const row = (document.getElementById(id) as HTMLTemplateElement | null)?.content.firstElementChild;
+        return row ? (document.importNode(row, true) as HTMLElement) : null;
+    }
 
     function renderSimilarItems(items: Rec[]) {
         const section = document.getElementById('detail-similar');
@@ -682,10 +790,9 @@ import { detailIcon } from './detail-icons';
         if (!items.length) { section.hidden = true; return; }
         section.hidden = false;
         items.forEach((r) => {
-            const item = document.createElement('a');
-            item.className = 'detail-similar-item';
+            const item = cloneRow('detail-similar-row') as HTMLAnchorElement | null;
+            if (!item) return;
             item.href = `/tools/${r.s}`;
-            item.setAttribute('data-tool-link', '');
             item.dataset.title = r.t;
             item.dataset.body = r.b;
             item.dataset.tag = r.g;
@@ -694,16 +801,11 @@ import { detailIcon } from './detail-icons';
             item.dataset.slug = r.s;
             item.dataset.category = r.c;
             item.dataset.categoryTitle = catTitles[r.c] ?? r.c;
-            const img = document.createElement('img');
-            img.width = 24;
-            img.height = 24;
-            img.alt = '';
-            img.loading = 'lazy';
+            const img = item.querySelector('img')!;
             img.onerror = () => { img.style.display = 'none'; };
             img.src = `/favicons/${r.s}.png`;
-            const span = document.createElement('span');
-            span.textContent = r.t;
-            item.append(img, span);
+            item.querySelector('.detail-similar-name')!.textContent = r.t;
+            item.querySelector('.detail-similar-desc')!.textContent = r.b;
             list.appendChild(item);
         });
     }
@@ -753,14 +855,10 @@ import { detailIcon } from './detail-icons';
         if (!section || !list) return;
         list.replaceChildren();
         for (const [q, a] of faqs ?? []) {
-            const item = document.createElement('div');
-            const question = document.createElement('h3');
-            question.className = 'detail-faq-q nu-u-text--primary';
-            question.textContent = q;
-            const answer = document.createElement('p');
-            answer.className = 'detail-faq-a nu-u-text--secondary';
-            answer.textContent = a;
-            item.append(question, answer);
+            const item = cloneRow('detail-faq-row');
+            if (!item) return;
+            item.querySelector('.detail-faq-q')!.textContent = q;
+            item.querySelector('.detail-faq-a')!.textContent = a;
             list.appendChild(item);
         }
         section.hidden = !list.childElementCount;
