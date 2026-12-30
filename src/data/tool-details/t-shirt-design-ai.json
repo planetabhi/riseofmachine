@@ -1,0 +1,12 @@
+{
+  "slug": "t-shirt-design-ai",
+  "about": "T-Shirt Design AI is an online generator that creates t-shirt artwork from a written prompt or an uploaded image. A user describes the design, adds an optional slogan, and picks one of nine art styles. The result appears on a shirt preview with six garment types and 12 colors. Finished artwork downloads as a transparent PNG, 4500×5400 pixels at 300 DPI, sized for direct-to-garment and screen printing. It suits designers, merch creators, and print-on-demand sellers.",
+  "faqs": [
+    { "q": "Is T-Shirt Design AI free?", "a": "Partly. Sign-up includes two credits, enough for one design and its print file, and the Pro plan costs $19 a month for 300 credits." },
+    { "q": "Does T-Shirt Design AI need an account?", "a": "Yes. Generating a design requires signing in with Google." },
+    { "q": "Can T-Shirt Design AI designs be sold?", "a": "Yes, on paid plans. They include commercial rights for online stores, print-on-demand sites, and client work." },
+    { "q": "Can T-Shirt Design AI make designs in bulk?", "a": "Yes. Batch mode handles 20 designs at a time on Pro and 50 on Team." }
+  ],
+  "sources": ["https://tshirtdesignai.com/"],
+  "checked": "2026-12-30"
+}

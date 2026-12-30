@@ -707,6 +707,9 @@
   "designstripe": [
     "design"
   ],
+  "drento": [
+    "design"
+  ],
   "durable": [
     "design"
   ],
@@ -842,6 +845,9 @@
   "svg-animation": [
     "design"
   ],
+  "t-shirt-design-ai": [
+    "design"
+  ],
   "tempo": [
     "design"
   ],
@@ -903,6 +909,9 @@
     "developer"
   ],
   "apidly-cloud": [
+    "developer"
+  ],
+  "apihot": [
     "developer"
   ],
   "artigram": [
@@ -2609,6 +2618,9 @@
   "promptlayer": [
     "prompts"
   ],
+  "seedance2prompt": [
+    "prompts"
+  ],
   "shottoprompt": [
     "prompts"
   ],
@@ -2828,6 +2840,9 @@
   "instaclip": [
     "social"
   ],
+  "linkedcamp": [
+    "social"
+  ],
   "liseller": [
     "social"
   ],
@@ -2841,9 +2856,6 @@
     "social"
   ],
   "overdrive-lab-agent": [
-    "social"
-  ],
-  "postli": [
     "social"
   ],
   "quickads": [

@@ -1,0 +1,12 @@
+{
+  "slug": "apihot",
+  "about": "APIHot is an API service that gives developers access to video, image, and chat models from several providers with one key. It lists 75 models, all paid from a single account balance. Video requests return a task ID, which developers use to check progress and get the download link. People who don't code can use the same models in the Creative Hub on the website. A budget calculator estimates what a video will cost, based on its resolution and length.",
+  "faqs": [
+    { "q": "How much does APIHot cost?", "a": "It depends on the model. Videos are priced by resolution and length, images by size and quantity, and text by tokens." },
+    { "q": "Can APIHot be used without coding?", "a": "Yes. The Creative Hub runs in the browser and doesn't need an API key." },
+    { "q": "How long does APIHot keep generated files?", "a": "For 72 hours. Files need to be downloaded before then." },
+    { "q": "Can APIHot make videos from images?", "a": "Yes. A user uploads a reference image, picks a model that supports it, and describes the movement." }
+  ],
+  "sources": ["https://apihot.ai/en", "https://apihot.ai/en/pricing"],
+  "checked": "2026-12-30"
+}

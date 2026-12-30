@@ -8,13 +8,13 @@
   "slug": "evolink",
   "related": [
     "eggapi",
+    "apihot",
     "fruit-ai-relay",
     "aigocode",
     "router",
     "poe-api",
     "wiro-ai",
-    "hiapi",
-    "tensorblock-forge"
+    "hiapi"
   ],
   "links": {
     "pricing": "https://evolink.ai/pricing",

@@ -1,0 +1,12 @@
+{
+  "slug": "warmr",
+  "about": "Warmr is a scheduling tool that publishes posts to LinkedIn, Instagram, YouTube, and TikTok from one calendar. A user uploads a photo or video, writes a caption, picks a time, and approves the post. AI assistants such as Claude, ChatGPT, and Grok can connect to it and prepare posts from a chat message. It also shows followers, reach, and top posts for each account. Warmr is run by a company in Lausanne, Switzerland, and is aimed at Swiss businesses.",
+  "faqs": [
+    { "q": "Is Warmr free?", "a": "Yes, with limits. The free plan allows 12 posts a month on each network, and paid plans start at CHF 19 a month." },
+    { "q": "Can Warmr post without approval?", "a": "No. Every post has to be approved first, including those prepared by an AI assistant." },
+    { "q": "Can Warmr reply to comments automatically?", "a": "Yes. It answers comments that contain a chosen keyword, on plans from CHF 79 a month or as a CHF 20 add-on to the Assistant plan." },
+    { "q": "Does Warmr need social media passwords?", "a": "No. Accounts connect on the login page of each network, and access can be withdrawn at any time." }
+  ],
+  "sources": ["https://warmr.pt-pro.ch/en/", "https://warmr.pt-pro.ch/en/pricing", "https://warmr.pt-pro.ch/en/faq"],
+  "checked": "2026-12-30"
+}

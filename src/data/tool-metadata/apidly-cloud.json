@@ -7,14 +7,14 @@
   "date-added": "2026-12-25",
   "slug": "apidly-cloud",
   "related": [
+    "apihot",
     "stackgen",
     "capy",
     "capmonster-cloud",
     "alphaosint-mcp-servers",
     "not-human-search",
     "eggapi",
-    "agentschat",
-    "kilowatt"
+    "agentschat"
   ],
   "links": {
     "pricing": "https://apidly.com/pricing",

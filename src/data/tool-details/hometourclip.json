@@ -1,0 +1,13 @@
+{
+  "slug": "hometourclip",
+  "about": "HomeTourClip is a browser-based video maker that turns property photos into home tour videos. A user adds 3 to 30 photos, and the tool suggests room labels, shot order, and camera moves that can all be changed. It exports landscape tours, vertical Reels, and versions without agent branding. Voice recordings, captions, music, and 3D titles can be added. It is made for real estate agents, property photographers, and Airbnb hosts, and exports at 720p or 1080p.",
+  "faqs": [
+    { "q": "Is HomeTourClip free?", "a": "Yes. The browser editor is free, needs no account, and adds no watermark." },
+    { "q": "Does HomeTourClip have paid plans?", "a": "Not yet. Proposed cloud plans start at $12 for one listing, but checkout is closed." },
+    { "q": "Does HomeTourClip change how a property looks?", "a": "Not in the standard editor, which only pans and zooms within the original photos. Separate photo tools can edit skies or remove clutter." },
+    { "q": "What photo formats does HomeTourClip accept?", "a": "JPG, PNG, WebP, and HEIC, up to 30 MB each." },
+    { "q": "Can HomeTourClip videos be used on an MLS?", "a": "Possibly. It exports an unbranded version, but each MLS sets its own rules and acceptance isn't guaranteed." }
+  ],
+  "sources": ["https://hometourclip.com/", "https://hometourclip.com/pricing", "https://hometourclip.com/help"],
+  "checked": "2026-12-30"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "linkedcamp",
+  "about": "LinkedCamp is outreach software that runs LinkedIn and email campaigns, built mainly for B2B lead generation agencies. Users connect an AI assistant such as ChatGPT or Claude, which can build campaigns, check reply rates, and draft client reports. Its own AI agents schedule meetings through Calendly, answer early replies, and score leads. The assistant asks for confirmation before it launches a campaign or sends a message. Each LinkedIn account runs from its own IP address, and replies from both channels arrive in one inbox.",
+  "faqs": [
+    { "q": "How much does LinkedCamp cost?", "a": "The Pro plan costs $79 a month for a company's own outreach. The Agency plan costs $99 a month, and each client account adds $69." },
+    { "q": "Does LinkedCamp have a free trial?", "a": "Yes. The Pro plan has a 14-day trial that doesn't need a credit card." },
+    { "q": "Is LinkedCamp safe for LinkedIn accounts?", "a": "Not without risk. LinkedIn doesn't approve third-party automation tools, so LinkedCamp uses sending limits and a gradual warm-up to lower the chance of restrictions." },
+    { "q": "Does LinkedCamp offer white-label branding?", "a": "Yes. Agencies can use their own logo, colors, and domain on the Agency, Growth, and Scale plans." }
+  ],
+  "sources": ["https://www.linkedcamp.com/", "https://www.linkedcamp.com/pricing"],
+  "checked": "2026-12-30"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "haryai",
+  "about": "HaryAI is a website and API that sells access to video, image, audio, and chat models at discounts on their official prices. Models include Seedance, Kling, Nano Banana, GPT-Image, DeepSeek, and Claude. Users can create videos and images on the site, or connect the API to their own apps. It also works with coding tools such as Claude Code and Codex. One prepaid balance covers every model, and video makers can use it for ads, short dramas, and product clips.",
+  "faqs": [
+    { "q": "How much does HaryAI cost?", "a": "Top-ups start at $10, and there is no subscription. Each model has its own price per token, second, image, or minute." },
+    { "q": "Is HaryAI free to join?", "a": "Yes. Creating an account is free and doesn't need a card." },
+    { "q": "Does HaryAI credit expire?", "a": "Yes. Each top-up can be used for six months." },
+    { "q": "Does HaryAI charge for failed videos?", "a": "No. Failed videos and images cost nothing." },
+    { "q": "Which payment methods does HaryAI accept?", "a": "Cards, Alipay, and WeChat Pay." }
+  ],
+  "sources": ["https://haryai.com/en", "https://haryai.com/en/pricing"],
+  "checked": "2026-12-30"
+}

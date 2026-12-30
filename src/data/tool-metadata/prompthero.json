@@ -11,10 +11,10 @@
     "openart",
     "webprompts-dev",
     "prompt-library",
+    "seedance2prompt",
     "eye-for-ai",
     "goodprompts",
-    "promptbox",
-    "srefhunter"
+    "promptbox"
   ],
   "links": {
     "privacy": "https://prompthero.com/privacy-policy",

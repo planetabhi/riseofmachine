@@ -1,0 +1,12 @@
+{
+  "slug": "sqlmate",
+  "about": "sqlMate is a desktop app for working with PostgreSQL, MySQL, and SQLite databases on macOS and Windows. Users can browse tables, write and save queries, and follow links between related tables. Row edits wait for review before they are saved, and a safe mode prevents all changes. Two databases can be compared side by side to find differences in structure or rows. An optional AI feature writes, explains, or fixes SQL with the user's own API key, and nothing it writes runs on its own.",
+  "faqs": [
+    { "q": "Is sqlMate free?", "a": "Yes. The app costs nothing, needs no account, and its MIT-licensed code is public." },
+    { "q": "Which AI providers does sqlMate support?", "a": "Gemini, Groq, Claude, and OpenAI. Each needs the user's own API key, and the provider may charge for usage." },
+    { "q": "Does sqlMate send database traffic through its own servers?", "a": "No. The app connects straight to the database, though it does collect limited usage data." },
+    { "q": "Can sqlMate sync two databases?", "a": "No. Comparisons are read-only, and row comparisons cover up to 200 rows per side." }
+  ],
+  "sources": ["https://sqlmate.io/", "https://sqlmate.io/support/"],
+  "checked": "2026-12-30"
+}

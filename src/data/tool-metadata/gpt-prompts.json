@@ -12,9 +12,9 @@
     "openart",
     "webprompts-dev",
     "prompthero",
+    "seedance2prompt",
     "prompt-generator",
-    "goodprompts",
-    "img2prompt"
+    "goodprompts"
   ],
   "links": {
     "privacy": "https://gptprompts.ai/privacy",

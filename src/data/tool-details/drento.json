@@ -1,0 +1,12 @@
+{
+  "slug": "drento",
+  "about": "Drento is a design tool that turns a short description of an app or website into a set of matching screens. It first plans the pages, then suggests colors and fonts for approval before it designs anything. Single screens can be edited or redone while the rest stay the same. Finished projects can be published to a .drento.app address, shared through a view-only link, or downloaded as HTML, CSS, and PNG files on a monthly plan. It produces the design only, with no backend or app logic.",
+  "faqs": [
+    { "q": "Is Drento free?", "a": "Partly. The first design is free, then monthly plans start at $20 and one-time credit packs start at $10." },
+    { "q": "Can Drento export code?", "a": "Yes. Monthly subscribers can download a ZIP of every screen, but a credit pack alone doesn't include it." },
+    { "q": "Does Drento work with Claude or ChatGPT?", "a": "Yes. Monthly plans include access from Claude, ChatGPT, and Cursor to request plans, screens, or logos." },
+    { "q": "Does Drento train AI on user projects?", "a": "No. Drento says project content isn't used for AI training and user data isn't sold." }
+  ],
+  "sources": ["https://drento.app/", "https://drento.app/pricing", "https://drento.app/help"],
+  "checked": "2026-12-30"
+}

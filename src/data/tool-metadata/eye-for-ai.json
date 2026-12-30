@@ -9,11 +9,11 @@
   "related": [
     "gpt-prompts",
     "webprompts-dev",
+    "seedance2prompt",
     "prompt-library",
     "openart",
     "prompthero",
     "img2prompt",
-    "prompt-generator",
-    "shottoprompt"
+    "prompt-generator"
   ]
 }

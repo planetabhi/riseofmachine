@@ -1,0 +1,12 @@
+{
+  "slug": "seedance2prompt",
+  "about": "Seedance2Prompt is a library of more than 6,500 prompts for the Seedance video models, many shown with example videos. A user can copy a prompt for free or send it to the built-in generator with its references filled in. The generator makes videos from text, reference files, or start and end frames. The site also has a prompt generator, templates, guides, and video tutorials. It is an unofficial community project for people who make AI videos.",
+  "faqs": [
+    { "q": "Is Seedance2Prompt free?", "a": "Partly. Prompts are free to browse and copy, but making videos uses credits, with plans from $12 a month or packs from $4." },
+    { "q": "Which models does Seedance2Prompt support?", "a": "Seedance 2.6, 2.5, and 2.0, including their faster versions. The newer models make videos up to 30 seconds long." },
+    { "q": "Does Seedance2Prompt refund failed videos?", "a": "Yes. Credits are returned automatically when a generation fails." },
+    { "q": "Does Seedance2Prompt show ads?", "a": "Only to visitors who aren't signed in. A free account removes them." }
+  ],
+  "sources": ["https://www.seedance2prompt.com/", "https://www.seedance2prompt.com/pricing"],
+  "checked": "2026-12-30"
+}
