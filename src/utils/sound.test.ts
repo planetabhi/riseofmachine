@@ -52,6 +52,34 @@ describe('sound', () => {
         expect(engine.play).not.toHaveBeenCalled();
     });
 
+    it('follows other tabs without playing a cue', async () => {
+        const { initSound, isSoundOn, SOUND_KEY } = await fresh();
+        document.body.innerHTML = '<button id="sound-toggle" aria-pressed="true"></button>';
+        const toggle = document.getElementById('sound-toggle')!;
+        const changedElsewhere = (key: string | null) =>
+            window.dispatchEvent(new StorageEvent('storage', { key }));
+
+        localStorage.setItem(SOUND_KEY, 'off');
+        initSound();
+        expect(toggle.getAttribute('aria-pressed')).toBe('false');
+
+        localStorage.setItem(SOUND_KEY, 'on');
+        changedElsewhere(SOUND_KEY);
+        await vi.waitFor(() => expect(engine.bind).toHaveBeenCalled());
+        expect(toggle.getAttribute('aria-pressed')).toBe('true');
+
+        localStorage.setItem(SOUND_KEY, 'off');
+        changedElsewhere(SOUND_KEY);
+        expect(isSoundOn()).toBe(false);
+        expect(engine.setEnabled).toHaveBeenLastCalledWith(false);
+
+        localStorage.clear();
+        changedElsewhere(null);
+        expect(isSoundOn()).toBe(true);
+        expect(engine.setEnabled).toHaveBeenLastCalledWith(true);
+        expect(engine.play).not.toHaveBeenCalled();
+    });
+
     it('does not throw when storage is blocked', async () => {
         vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
             throw new Error('blocked');

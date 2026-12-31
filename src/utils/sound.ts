@@ -66,6 +66,16 @@ function syncToggle(): void {
     document.getElementById('sound-toggle')?.setAttribute('aria-pressed', String(isSoundOn()));
 }
 
+function syncFromStorage(e: StorageEvent): void {
+    // A null key means another tab cleared storage.
+    if (e.key !== null && e.key !== SOUND_KEY) return;
+    on = undefined;
+    const next = isSoundOn();
+    syncToggle();
+    engine?.setEnabled(next);
+    if (next) void load();
+}
+
 // Browsers keep audio blocked until a gesture; unlocking early lets cues after an await play.
 function wake(): void {
     if (!engine || !isSoundOn()) return;
@@ -85,6 +95,7 @@ export function initSound(): void {
         syncToggle();
     });
     document.addEventListener('astro:after-swap', syncToggle);
+    window.addEventListener('storage', syncFromStorage);
     syncToggle();
     if (isSoundOn()) void load();
 }
