@@ -8,13 +8,13 @@
   "slug": "age-filter",
   "related": [
     "blonde-filter",
+    "photoed",
     "bulk-watermark-remover",
     "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
-    "saypix",
-    "photoshootsi"
+    "saypix"
   ],
   "links": {
     "pricing": "https://aiagefilter.net/pricing",

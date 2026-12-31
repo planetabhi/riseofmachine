@@ -7,13 +7,13 @@
   "date-added": "2026-12-29",
   "slug": "apihot",
   "related": [
+    "outrun",
     "eggapi",
     "apidly-cloud",
     "evolink",
     "aigocode",
     "router",
     "elva",
-    "poe-api",
-    "keenable"
+    "poe-api"
   ]
 }

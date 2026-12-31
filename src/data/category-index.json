@@ -9,7 +9,7 @@
   },
   "code": {
     "title": "Code",
-    "count": 19
+    "count": 20
   },
   "copywriting": {
     "title": "Copywriting",
@@ -21,7 +21,7 @@
   },
   "developer": {
     "title": "Developer",
-    "count": 108
+    "count": 109
   },
   "education": {
     "title": "Education",
@@ -29,7 +29,7 @@
   },
   "enterprise": {
     "title": "Enterprise",
-    "count": 67
+    "count": 68
   },
   "fashion": {
     "title": "Fashion",
@@ -61,11 +61,11 @@
   },
   "photos": {
     "title": "Photos",
-    "count": 108
+    "count": 109
   },
   "productivity": {
     "title": "Productivity",
-    "count": 112
+    "count": 113
   },
   "prompts": {
     "title": "Prompts",
@@ -85,7 +85,7 @@
   },
   "video": {
     "title": "Video",
-    "count": 152
+    "count": 154
   },
   "xtras": {
     "title": "Xtras",

@@ -1,0 +1,20 @@
+{
+  "slug": "flowgpt",
+  "about": "FlowGPT is a website for finding and publishing AI apps made by creators worldwide. Visitors search or browse the apps, and creators can add their own. The apps cover work, school, and fun, with categories such as job hunting, business, programming, marketing, and image generation. The site also offers chat characters grouped by themes such as anime, games, fantasy, and romance.",
+  "faqs": [
+    {
+      "q": "Does FlowGPT have ChatGPT prompts?",
+      "a": "Yes. Users can find prompts for particular needs and share their own with other members."
+    },
+    {
+      "q": "What types of characters does FlowGPT have?",
+      "a": "Character themes include original characters, villains, protectors, celebrities, classrooms, and siblings. Filters narrow them by style and gender."
+    },
+    {
+      "q": "Does FlowGPT have a Discord server?",
+      "a": "Yes. Visitors can join it from the About page."
+    }
+  ],
+  "sources": ["https://flowgpt.com/", "https://flowgpt.com/about"],
+  "checked": "2026-12-31"
+}

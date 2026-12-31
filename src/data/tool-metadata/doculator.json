@@ -8,13 +8,13 @@
   "slug": "doculator",
   "related": [
     "context",
+    "frontrunner-jobs",
     "replypick",
     "careerboom",
     "tivrin",
     "novastart",
     "neverapply",
-    "screenpipe",
-    "orkas"
+    "screenpipe"
   ],
   "links": {
     "pricing": "https://doculator.org/pricing",

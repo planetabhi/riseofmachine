@@ -8,13 +8,13 @@
   "slug": "orbi",
   "related": [
     "continue",
+    "duck",
     "graphify",
     "imagera-code",
     "forge",
     "blackbox-ai",
     "builderio",
-    "cody-by-sourcegraph",
-    "developer-pal"
+    "cody-by-sourcegraph"
   ],
   "links": {
     "privacy": "https://orbi.build/privacy",
