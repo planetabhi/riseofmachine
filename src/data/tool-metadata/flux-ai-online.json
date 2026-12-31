@@ -12,9 +12,9 @@
     "gemini-flash-image",
     "preset-generator",
     "image-changer-app",
+    "photoed",
     "bulk-watermark-remover",
-    "image-editor-ai",
-    "pictcraft"
+    "image-editor-ai"
   ],
   "links": {
     "privacy": "https://fluxaiweb.com/privacy-policy"

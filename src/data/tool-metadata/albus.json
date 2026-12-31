@@ -9,12 +9,12 @@
   "related": [
     "gptbotsai",
     "social-intents",
+    "evidova",
     "nametrust",
     "electe",
     "lead-scorer",
     "mimikflow",
-    "genaya",
-    "corpusiq"
+    "genaya"
   ],
   "links": {
     "privacy": "https://www.springworks.in/privacy-policy"

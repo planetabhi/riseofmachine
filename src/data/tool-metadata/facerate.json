@@ -7,14 +7,14 @@
   "date-added": "2024-10-30",
   "slug": "facerate",
   "related": [
+    "photoed",
     "bulk-watermark-remover",
     "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
     "saypix",
-    "age-filter",
-    "photoshootsi"
+    "age-filter"
   ],
   "links": {
     "privacy": "https://facerate.ai/privacy-policy",

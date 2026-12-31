@@ -8,13 +8,13 @@
   "slug": "pfpmaker",
   "related": [
     "lets-enhance",
+    "photoed",
     "bulk-watermark-remover",
     "image-editor-ai",
     "flux-3",
     "pictcraft",
     "removebackgroundme",
-    "saypix",
-    "age-filter"
+    "saypix"
   ],
   "links": {
     "privacy": "https://pfpmaker.com/privacy-policy",

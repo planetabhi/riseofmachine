@@ -4648,11 +4648,6 @@
     "title": "AI Rizz Lines Generator | Smart Dating Messages | Rizz App AI",
     "description": "Generate smooth rizz lines and creative pickup lines with AI. Boost your flirting game with our free AI-powered generator for authentic conversations."
   },
-  "postli": {
-    "slug": "postli",
-    "title": "Postli | AI-Powered LinkedIn Content Creation",
-    "description": "Postli: Revolutionize your LinkedIn presence with AI-driven post creation. Use 1000 templates to create posts. Generate engaging, professional content effortlessly. Ideal for marketers, influencers, and professionals."
-  },
   "rizz-line-generator": {
     "slug": "rizz-line-generator",
     "title": "#1 Free AI Rizz Generator | Smooth Rizz Text & Chat Lines",
@@ -6073,5 +6068,51 @@
     "title": "Agentic LinkedIn Outreach for Lead Gen Agencies | Linkedcamp",
     "description": "Run every client's LinkedIn and email outreach from ChatGPT or Claude. One owner key, isolated client accounts, AI agents that book meetings.",
     "ogImage": "https://www.linkedcamp.com/opengraph-image"
+  },
+  "duck": {
+    "slug": "duck",
+    "title": "Duck, the AI code editor for founders who finish",
+    "description": "Duck is the calm AI code editor for founders who finish. Agents build in real files on your Mac, ask before they guess, check your app like a visitor, remember why you decided things, and ship it to a link. Any model, your own key. Free for 14 days.",
+    "ogImage": "https://duckide.com/assets/og.jpg?v=3"
+  },
+  "outrun": {
+    "slug": "outrun",
+    "title": "GPT, Claude, Gemini up to 97% Less + Uncensored AI | Outrun",
+    "description": "Prepaid AI API: official GPT, Claude and Gemini models up to 97% below official Standard list prices, plus 38 uncensored models. One key, one USD balance.",
+    "ogImage": "https://outrun.to/account/assets/og/cards/en/home-e247ba9c20.jpg?v=9fcb6f27f71e"
+  },
+  "evidova": {
+    "slug": "evidova",
+    "title": "Evidova: AI agent evaluation for chat and voice",
+    "description": "Evaluate and monitor AI agents on real chats and calls. See what customers wanted, whether they got it and where the conversation went wrong.",
+    "ogImage": "https://evidova.com/og.png"
+  },
+  "photoed": {
+    "slug": "photoed",
+    "title": "Free AI Photo Editor Online – No Sign-Up | Photoed",
+    "description": "Free AI photo editor online, no sign-up. Upload a photo, type what to change, and the AI image editor makes the edit. 50 free credits on your first day.",
+    "ogImage": "https://photoed.io/imgs/home/sky-after.webp"
+  },
+  "frontrunner-jobs": {
+    "slug": "frontrunner-jobs",
+    "title": "Frontrunner Jobs: AI job search agent that reaches the person hiring",
+    "description": "Frontrunner Jobs is an AI job search agent. Upload your resume and it finds roles you can get hired for, around the clock, then reaches the hiring manager and recruiter on LinkedIn and email from your own accounts.",
+    "ogImage": "https://jobsfrontrunner.com/og-image.png?v=2fb9da0b"
+  },
+  "storm": {
+    "slug": "storm",
+    "title": "STORM"
+  },
+  "mv-creator": {
+    "slug": "mv-creator",
+    "title": "Music Video Maker — Turn Songs Into Videos | MV Creator",
+    "description": "Use this music video maker to turn your own songs, photos and lyrics into lyric videos, music visualizers, slideshows, karaoke and lip-sync videos.",
+    "ogImage": "https://assets.mvcreator.ai/example/static/brand/app-square-logo-1024.19c0ff1d2dcf.png"
+  },
+  "video-grid-ai": {
+    "slug": "video-grid-ai",
+    "title": "Video Grid AI: Online AI Video Generator & Studio",
+    "description": "Video Grid AI is an online AI video generator with 9 models (Seedance, Kling, Veo, Wan, LTX). Turn text or photos into video with sound and clear credits.",
+    "ogImage": "https://videogrid-ai.com/og.png"
   }
 }

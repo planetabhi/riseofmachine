@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-31T17:07:49.246Z",
+  "links": {
+    "api": "https://api.outrun.to/",
+    "changelog": "https://outrun.to/changelog",
+    "docs": "https://outrun.to/docs",
+    "pricing": "https://outrun.to/pricing",
+    "privacy": "https://outrun.to/privacy",
+    "terms": "https://outrun.to/terms",
+    "x": "https://x.com/outrunai"
+  },
+  "status": "ok"
+}

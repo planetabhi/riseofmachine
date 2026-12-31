@@ -9,12 +9,12 @@
   "related": [
     "melty",
     "codestream",
+    "duck",
     "cody-by-sourcegraph",
     "qodo",
     "imagera-code",
     "graphify",
-    "orbi",
-    "forge"
+    "orbi"
   ],
   "links": {
     "pricing": "https://codesnippets.ai/pricing",

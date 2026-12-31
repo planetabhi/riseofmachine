@@ -13,8 +13,8 @@
     "router",
     "eggapi",
     "wiro-ai",
-    "fruit-ai-relay",
-    "beiluo-api"
+    "outrun",
+    "fruit-ai-relay"
   ],
   "links": {
     "pricing": "https://labs.greatwork.company/pricing",

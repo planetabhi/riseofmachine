@@ -8,13 +8,13 @@
   "slug": "saypix",
   "related": [
     "pictcraft",
+    "photoed",
     "image-text-editor",
     "image-editor-ai",
     "photify",
     "photoleap",
     "hama",
-    "imagine2",
-    "add-person-to-photo"
+    "imagine2"
   ],
   "links": {
     "pricing": "https://saypix.io/pricing",

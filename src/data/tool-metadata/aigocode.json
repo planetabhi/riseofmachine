@@ -13,8 +13,8 @@
     "eggapi",
     "wiro-ai",
     "tensorblock-forge",
-    "fruit-ai-relay",
-    "beiluo-api"
+    "outrun",
+    "fruit-ai-relay"
   ],
   "links": {
     "pricing": "https://www.aigocode.net/pricing",

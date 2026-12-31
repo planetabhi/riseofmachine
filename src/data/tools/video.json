@@ -616,6 +616,14 @@
     "slug": "museray"
   },
   {
+    "title": "MV Creator",
+    "body": "Browser editor for music video creation.",
+    "tag": "Freemium",
+    "url": "https://mvcreator.ai/?ref=riseofmachine.com",
+    "date-added": "2026-12-31",
+    "slug": "mv-creator"
+  },
+  {
     "title": "Neural Frames",
     "body": "Text to video.",
     "tag": "Freemium",
@@ -1014,6 +1022,14 @@
     "url": "https://www.vidduo.com?ref=riseofmachine.com",
     "date-added": "2025-06-29",
     "slug": "vidduo-agent"
+  },
+  {
+    "title": "Video Grid AI",
+    "body": "Online generator turning prompts into video.",
+    "tag": "Freemium",
+    "url": "https://videogrid-ai.com/?ref=riseofmachine.com",
+    "date-added": "2026-12-30",
+    "slug": "video-grid-ai"
   },
   {
     "title": "Video Marketer",

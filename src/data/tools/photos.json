@@ -656,6 +656,14 @@
     "slug": "photo-style"
   },
   {
+    "title": "Photoed",
+    "body": "Online photo editor using text prompts.",
+    "tag": "Freemium",
+    "url": "https://photoed.io/?ref=riseofmachine.com",
+    "date-added": "2026-12-31",
+    "slug": "photoed"
+  },
+  {
     "title": "Photoleap",
     "body": "Photo editing app.",
     "tag": "Freemium",

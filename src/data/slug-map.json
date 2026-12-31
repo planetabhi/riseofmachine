@@ -455,6 +455,9 @@
   "developer-pal": [
     "code"
   ],
+  "duck": [
+    "code"
+  ],
   "forge": [
     "code"
   ],
@@ -1085,6 +1088,9 @@
   "oss-insight": [
     "developer"
   ],
+  "outrun": [
+    "developer"
+  ],
   "pieces": [
     "developer"
   ],
@@ -1338,6 +1344,9 @@
     "enterprise"
   ],
   "ellie": [
+    "enterprise"
+  ],
+  "evidova": [
     "enterprise"
   ],
   "explee": [
@@ -2162,6 +2171,9 @@
   "photo-style": [
     "photos"
   ],
+  "photoed": [
+    "photos"
+  ],
   "photoleap": [
     "photos"
   ],
@@ -2328,6 +2340,9 @@
     "productivity"
   ],
   "focusflowai": [
+    "productivity"
+  ],
+  "frontrunner-jobs": [
     "productivity"
   ],
   "genppt": [
@@ -3140,6 +3155,9 @@
   "museray": [
     "video"
   ],
+  "mv-creator": [
+    "video"
+  ],
   "neural-frames": [
     "video"
   ],
@@ -3288,6 +3306,9 @@
     "video"
   ],
   "vidduo-agent": [
+    "video"
+  ],
+  "video-grid-ai": [
     "video"
   ],
   "video-marketer": [

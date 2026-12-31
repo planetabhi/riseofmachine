@@ -9,12 +9,12 @@
   "related": [
     "chat-agents",
     "multimodal",
+    "evidova",
     "naoma-ai",
     "conduit",
     "nametrust",
     "electe",
-    "lead-scorer",
-    "mimikflow"
+    "lead-scorer"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/raykolabs",
