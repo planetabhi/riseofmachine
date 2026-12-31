@@ -42,7 +42,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 <aside id="app-sidebar" class="app-sidebar" aria-label="Primary" transition:persist={persistKey}>
     <div class="sidebar-scroll">
         <div class="sidebar-header">
-            <a href="/" class="sidebar-logo" aria-label="home page">
+            <a href="/" class="sidebar-logo" aria-label="home page" data-ruido="select">
                 <img src="/rise-of-machine.svg" width="28" height="28" alt="Rise of Machine" />
                 <span class="sidebar-brand">Rise of Machine</span>
             </a>
@@ -50,7 +50,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 
         <nav class="sidebar-nav" aria-label="Categories">
             <span class="sidebar-nav-pill" aria-hidden="true"></span>
-            <a href={homeHref} data-astro-prefetch class:list={['sidebar-item', 't-learn', { 'is-active': current === normalize(homeHref) }]}>
+            <a href={homeHref} data-astro-prefetch data-ruido="select" class:list={['sidebar-item', 't-learn', { 'is-active': current === normalize(homeHref) }]}>
                 <Fragment set:html={icon('house')} />
                 <span class="sidebar-item-label">{homeLabel}</span>
                 <Fragment set:html={chevron} />
@@ -59,6 +59,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
                 <a
                     href="/agents"
                     data-astro-prefetch
+                    data-ruido="select"
                     class:list={['sidebar-item', 't-learn', { 'is-active': current === '/agents' }]}
                 >
                     <Fragment set:html={icon('plug')} />
@@ -71,6 +72,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
                 <a
                     href={`${basePath}/${category}`}
                     data-astro-prefetch
+                    data-ruido="select"
                     class:list={['sidebar-item', { 'is-active': current === `${basePath}/${category}` }]}
                 >
                     <Fragment set:html={categoryIcon(category)} />
@@ -85,6 +87,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
                 <a
                     href="/insights"
                     data-astro-prefetch
+                    data-ruido="select"
                     class:list={['sidebar-item', 't-learn', { 'is-active': current === '/insights' }]}
                 >
                     <Fragment set:html={icon('pie-chart')} />
@@ -96,6 +99,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
                 href="/saved"
                 id="favoritesLink"
                 data-astro-prefetch
+                data-ruido="select"
                 class:list={['sidebar-item', { 'is-active': current === '/saved' }]}
                 style={showFavorites ? undefined : 'display: none;'}
             >
@@ -109,6 +113,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
                     <a
                         href="/submit"
                         data-astro-prefetch
+                        data-ruido="select"
                         class:list={['sidebar-item', 't-learn', { 'is-active': current === '/submit' }]}
                     >
                         <Fragment set:html={icon('add')} />

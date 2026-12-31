@@ -18,15 +18,15 @@ const isTools = !isMcp && !isSkills;
 
 <div class="action-bar-dock" transition:persist="action-bar">
     <div class="action-bar" role="group" aria-label="Switch between Tools, MCP servers, and Skills">
-        <a href="/" data-astro-prefetch class:list={['action-bar-segment', { 'is-active': isTools }]} aria-current={isTools ? 'page' : undefined}>
+        <a href="/" data-astro-prefetch data-ruido="select" class:list={['action-bar-segment', { 'is-active': isTools }]} aria-current={isTools ? 'page' : undefined}>
             <span class="action-bar-avatar"><ActionBarAvatar client:only="react" type="droid" /></span>
             <span class="action-bar-label">Tools</span>
         </a>
-        <a href="/mcp" data-astro-prefetch class:list={['action-bar-segment', { 'is-active': isMcp }]} aria-current={isMcp ? 'page' : undefined}>
+        <a href="/mcp" data-astro-prefetch data-ruido="select" class:list={['action-bar-segment', { 'is-active': isMcp }]} aria-current={isMcp ? 'page' : undefined}>
             <span class="action-bar-avatar"><ActionBarAvatar client:only="react" type="drop" /></span>
             <span class="action-bar-label">MCPs</span>
         </a>
-        <a href="/skills" data-astro-prefetch class:list={['action-bar-segment', { 'is-active': isSkills }]} aria-current={isSkills ? 'page' : undefined}>
+        <a href="/skills" data-astro-prefetch data-ruido="select" class:list={['action-bar-segment', { 'is-active': isSkills }]} aria-current={isSkills ? 'page' : undefined}>
             <span class="action-bar-avatar"><ActionBarAvatar client:only="react" type="cat" /></span>
             <span class="action-bar-label">Skills</span>
         </a>

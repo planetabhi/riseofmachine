@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { isBookmarked, toggleBookmark } from '../utils/bookmarks';
+import { playCue } from '../utils/sound';
 import './BookmarkButton.css';
 
 interface BookmarkButtonProps {
@@ -74,6 +75,7 @@ export default function BookmarkButton({
 
         const newState = toggleBookmark(slug);
         setBookmarked(newState);
+        playCue(newState ? 'success' : 'toggle');
         if (newState) fireBurst();
     };
 

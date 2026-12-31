@@ -1,3 +1,5 @@
+import { playCue } from '../../utils/sound';
+
 export function initAgents(): void {
     const root = document.querySelector<HTMLElement>('.ag');
     if (!root || root.dataset.bound === '1') return;
@@ -15,12 +17,14 @@ export function initAgents(): void {
             try {
                 await navigator.clipboard.writeText(code);
                 btn.classList.add('is-copied');
+                playCue('success');
                 if (status) status.textContent = `${btn.getAttribute('aria-label') || 'Snippet'} copied.`;
                 window.clearTimeout(timer);
                 timer = window.setTimeout(() => {
                     btn.classList.remove('is-copied');
                 }, 1600);
             } catch {
+                playCue('error');
                 if (status) status.textContent = 'Copy failed.';
             }
         });
@@ -45,9 +49,11 @@ export function initAgents(): void {
                 }
                 if (status) status.textContent = 'Page copied as Markdown.';
                 btn.classList.add('is-copied');
+                playCue('success');
                 window.clearTimeout(timer);
                 timer = window.setTimeout(() => btn.classList.remove('is-copied'), 1600);
             } catch {
+                playCue('error');
                 if (status) status.textContent = 'Copy failed.';
             }
         });
@@ -106,7 +112,10 @@ function initTablist(tablist: HTMLElement): void {
     };
 
     tabs.forEach((tab, idx) => {
-        tab.addEventListener('click', () => select(tab, false));
+        tab.addEventListener('click', () => {
+            playCue('select');
+            select(tab, false);
+        });
         tab.addEventListener('keydown', (e) => {
             let nextIdx = -1;
             if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
@@ -115,6 +124,7 @@ function initTablist(tablist: HTMLElement): void {
             else if (e.key === 'End') nextIdx = tabs.length - 1;
             if (nextIdx >= 0) {
                 e.preventDefault();
+                playCue('select');
                 select(tabs[nextIdx]!, true);
             }
         });

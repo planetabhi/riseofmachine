@@ -37,6 +37,7 @@ const wandIcon = agentPrompt
         <input
             type="text"
             id="tool-search"
+            data-ruido="type"
             class="search-input"
             placeholder={placeholder}
             aria-label="Search AI tools"
@@ -70,6 +71,8 @@ const wandIcon = agentPrompt
 </div>
 
 <script>
+    import { playCue } from '../utils/sound';
+
     const QUERY_PARAM = 'q';
 
     const readUrl = () => {
@@ -159,6 +162,7 @@ const wandIcon = agentPrompt
     // Reset search instantly, then fly the old text down with blur + a glow streak.
     const dissolveClear = (el: HTMLInputElement) => {
         const val = el.value;
+        playCue('close');
         el.value = '';
         toggleClear(el);
         dispatch('');
@@ -242,8 +246,10 @@ const wandIcon = agentPrompt
                 btn.classList.add('is-copied');
                 if (tip) tip.textContent = 'Prompt copied';
                 if (status) status.textContent = 'Prompt copied. Paste it into your agent.';
+                playCue('success');
             } catch {
                 if (status) status.textContent = 'Copy failed.';
+                playCue('error');
             }
             clearTimeout(agentTimer);
             agentTimer = setTimeout(() => {
