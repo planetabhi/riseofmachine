@@ -74,7 +74,7 @@ const badges = ["gold", "light", "dark"];
         <div class="ag">
             <nav class="ag-jump" aria-label="On this page">
                 {sections.map((s) => (
-                    <a class="ag-chip" href={`#${s.id}`} data-spy={s.id}><Fragment set:html={agIcon(s.icon)} />{s.label}</a>
+                    <a class="ag-chip" href={`#${s.id}`} data-spy={s.id} data-ruido="select"><Fragment set:html={agIcon(s.icon)} />{s.label}</a>
                 ))}
             </nav>
 

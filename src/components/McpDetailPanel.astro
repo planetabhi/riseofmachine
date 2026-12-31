@@ -41,6 +41,7 @@ import { detailIcon } from './detail-icons';
                     </svg>
                 </button>
             </div>
+            <span class="visually-hidden" id="mcp-detail-copy-status" role="status"></span>
         </section>
 
         <section class="detail-section">
@@ -389,6 +390,7 @@ import { detailIcon } from './detail-icons';
 
 <script>
     import { navigate } from 'astro:transitions/client';
+    import { playCue } from '../utils/sound';
 
     let lastFocus: HTMLElement | null = null;
     let pushed = false;
@@ -575,6 +577,9 @@ import { detailIcon } from './detail-icons';
         if (!currentConfig) return;
         const btn = document.getElementById('mcp-detail-config-copy');
         const ok = await copyText(currentConfig);
+        const status = document.getElementById('mcp-detail-copy-status');
+        if (status) status.textContent = ok ? 'Config copied.' : 'Copy failed.';
+        playCue(ok ? 'success' : 'error');
         if (btn && ok) {
             btn.classList.add('is-copied');
             btn.setAttribute('aria-label', 'Copied');
@@ -634,6 +639,7 @@ import { detailIcon } from './detail-icons';
     }
 
     function requestClose() {
+        playCue('close');
         if (pushed) {
             pushed = false;
             hidePanel();
@@ -680,7 +686,10 @@ import { detailIcon } from './detail-icons';
             }, 100);
             return;
         }
-        if (!push && isOpen()) hidePanel();
+        if (!push && isOpen()) {
+            playCue('close');
+            hidePanel();
+        }
     }
 
     if (!(window as any).__mcpDetailPanelBound) {
@@ -707,6 +716,7 @@ import { detailIcon } from './detail-icons';
                 if (me.button !== 0 || me.metaKey || me.ctrlKey || me.shiftKey || me.altKey) return;
                 e.preventDefault();
                 e.stopPropagation();
+                playCue('open');
                 openPanel(link);
             },
             true,

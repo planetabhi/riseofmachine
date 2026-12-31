@@ -4,6 +4,7 @@ import { parseData, SLUG_RE, snapshotYear, toolsFor, type InsightsData, type Sel
 import { fmtInt, type Chart, type ChartState, type Handlers } from './shared.ts';
 import { createPricing } from './pricing.ts';
 import { createEndings } from './endings.ts';
+import { playCue } from '../../utils/sound.ts';
 
 const FACTORIES: Record<string, (host: HTMLElement, h: Handlers) => Chart> = {
     pricing: createPricing,
@@ -67,6 +68,7 @@ function start(root: HTMLElement, data: InsightsData, signal: AbortSignal, obser
                 return li;
             }));
             dialog.showModal();
+            playCue('open');
         },
     };
 
@@ -75,6 +77,7 @@ function start(root: HTMLElement, data: InsightsData, signal: AbortSignal, obser
         if (e.target === dialog || (e.target as Element).closest('a')) dialog.close();
     }, { signal });
     dialog?.querySelector('#ins-drawer-close')?.addEventListener('click', () => dialog.close(), { signal });
+    dialog?.addEventListener('close', () => playCue('close'), { signal });
 
     const charts = new Map<HTMLElement, Chart>();
     const widths = new WeakMap<HTMLElement, number>();

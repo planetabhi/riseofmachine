@@ -136,7 +136,7 @@ export default function FavoritesView() {
                     const linkUrl = slug ? `/tools/${slug}` : url;
                     return (
                         <li className="link-card" key={slug ?? url}>
-                            <a href={linkUrl}>
+                            <a href={linkUrl} data-ruido="open">
                                 <strong className="nu-c-fs-normal nu-u-mt-1 nu-u-mb-1">{title}</strong>
                                 <p className="nu-c-helper-text nu-u-mt-1 nu-u-mb-1">{body}</p>
                                 <p className="distribution">

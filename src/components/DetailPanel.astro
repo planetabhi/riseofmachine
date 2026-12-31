@@ -96,7 +96,7 @@ import { agIcon } from './agents/icons';
 
         <template id="detail-faq-row">
             <details class="detail-faq-item">
-                <summary>
+                <summary data-ruido="tap">
                     <h3 class="detail-faq-q"></h3>
                     <Fragment set:html={agIcon('chevron-down', 'detail-faq-chevron')} />
                 </summary>
@@ -566,6 +566,7 @@ import { agIcon } from './agents/icons';
 <script>
     import { isBookmarked } from '../utils/bookmarks';
     import { toolAgentPrompt } from '../utils/agentPrompt';
+    import { playCue } from '../utils/sound';
     import { navigate } from 'astro:transitions/client';
 
     type Rec = { s: string; t: string; g: string; c: string; b: string; u: string; d: string };
@@ -997,6 +998,7 @@ import { agIcon } from './agents/icons';
     }
 
     function requestClose() {
+        playCue('close');
         if (pushed) {
             pushed = false;
             hidePanel();
@@ -1021,8 +1023,10 @@ import { agIcon } from './agents/icons';
         try {
             await navigator.clipboard.writeText(prompt);
             label.textContent = 'Prompt copied';
+            playCue('success');
         } catch {
             label.textContent = 'Copy failed';
+            playCue('error');
         }
         window.clearTimeout(agentTimer);
         agentTimer = window.setTimeout(() => {
@@ -1057,6 +1061,7 @@ import { agIcon } from './agents/icons';
                 if (me.button !== 0 || me.metaKey || me.ctrlKey || me.shiftKey || me.altKey) return;
                 e.preventDefault();
                 e.stopPropagation();
+                playCue('open');
                 openPanel(link);
             },
             true,
@@ -1074,7 +1079,10 @@ import { agIcon } from './agents/icons';
                 );
                 if (card) { showPanel(card, { push: false, focus: false }); return; }
             }
-            if (isOpen()) hidePanel();
+            if (isOpen()) {
+                playCue('close');
+                hidePanel();
+            }
         });
 
         document.addEventListener('keydown', (e) => {

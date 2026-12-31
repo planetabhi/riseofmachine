@@ -38,6 +38,7 @@
                     </svg>
                 </button>
             </div>
+            <span class="visually-hidden" id="skills-detail-copy-status" role="status"></span>
         </section>
 
         <section class="detail-section">
@@ -310,6 +311,7 @@
 
 <script>
     import { navigate } from 'astro:transitions/client';
+    import { playCue } from '../utils/sound';
 
     let lastFocus: HTMLElement | null = null;
     let pushed = false;
@@ -346,6 +348,7 @@
 
     function toggleAbout() {
         aboutExpanded = !aboutExpanded;
+        playCue('tap');
         applyAbout();
         document.querySelector<HTMLElement>('.detail-more')?.focus();
     }
@@ -435,6 +438,9 @@
                 okCopy = false;
             }
         }
+        const status = document.getElementById('skills-detail-copy-status');
+        if (status) status.textContent = okCopy ? 'Command copied.' : 'Copy failed.';
+        playCue(okCopy ? 'success' : 'error');
         if (btn && okCopy) {
             btn.classList.add('is-copied');
             btn.setAttribute('aria-label', 'Copied');
@@ -494,6 +500,7 @@
     }
 
     function requestClose() {
+        playCue('close');
         if (pushed) {
             pushed = false;
             hidePanel();
@@ -544,7 +551,10 @@
             }, 100);
             return;
         }
-        if (!push && isOpen()) hidePanel();
+        if (!push && isOpen()) {
+            playCue('close');
+            hidePanel();
+        }
     }
 
     if (!(window as any).__skillsDetailPanelBound) {
@@ -576,6 +586,7 @@
                 if (me.button !== 0 || me.metaKey || me.ctrlKey || me.shiftKey || me.altKey) return;
                 e.preventDefault();
                 e.stopPropagation();
+                playCue('open');
                 openPanel(link);
             },
             true,

@@ -37,6 +37,7 @@ const icon = (name: string, cls: string) => (icons[name] ?? '').replace('class="
                     type="email"
                     id={`${uid}-email`}
                     name="email"
+                    data-ruido="type"
                     class="search-input nl-input"
                     placeholder="you@example.com"
                     autocomplete="email"
@@ -178,6 +179,8 @@ const icon = (name: string, cls: string) => (icons[name] ?? '').replace('class="
 </style>
 
 <script>
+    import { playCue } from '../utils/sound';
+
     type State = 'info' | 'error';
 
     const MESSAGES: Record<'rateLimited' | 'error', [State, string]> = {
@@ -253,6 +256,7 @@ const icon = (name: string, cls: string) => (icons[name] ?? '').replace('class="
         button.disabled = false;
         button.classList.remove('disabled', 'is-loading');
         label.textContent = 'Subscribe';
+        playCue(result === null ? 'success' : result === MESSAGES.rateLimited ? 'warning' : 'error');
         if (result) show(result);
         else showConfirm(form, email);
     });

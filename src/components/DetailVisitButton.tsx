@@ -20,6 +20,7 @@ export default function DetailVisitButton() {
             <a
                 className="detail-action detail-action--primary t-learn"
                 id="detail-visit"
+                data-ruido="tap"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 onMouseEnter={() => setHover(true)}

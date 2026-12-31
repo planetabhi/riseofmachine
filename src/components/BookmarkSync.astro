@@ -5,6 +5,7 @@
 
 <script>
     import { isBookmarked, toggleBookmark } from '../utils/bookmarks';
+    import { playCue } from '../utils/sound';
 
     function applyBookmarkState() {
         document
@@ -35,7 +36,8 @@
             e.preventDefault();
             e.stopPropagation();
             const slug = btn.dataset.slug;
-            if (slug) toggleBookmark(slug); // fires bookmarks:changed
+            if (!slug) return;
+            playCue(toggleBookmark(slug) ? 'success' : 'toggle'); // toggling fires bookmarks:changed
         });
 
         window.addEventListener('bookmarks:changed', applyBookmarkState);
