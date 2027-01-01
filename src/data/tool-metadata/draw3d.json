@@ -7,14 +7,10 @@
   "date-added": "2025-06-01",
   "slug": "draw3d",
   "related": [
+    "fastimage",
     "z-image",
-    "banana-ai-1",
-    "picrafts",
-    "gpt-image-2-2",
-    "makify-ai",
-    "imgstyler",
-    "gpt-image-2-1",
-    "zilivo-ai"
+    "meigen-ai",
+    "makify-ai"
   ],
   "links": {
     "pricing": "https://draw3d.online/pricing",

@@ -7,14 +7,8 @@
   "date-added": "2023-12-28",
   "slug": "open-interpreter",
   "related": [
-    "rybbit",
-    "yylo",
-    "new-ui",
-    "n8n-workflow-builder",
-    "ai-sdk-5-by-vercel",
-    "ollama-desktop-app",
-    "axflow",
-    "rysana"
+    "super-agent",
+    "pieces"
   ],
   "links": {
     "privacy": "https://www.openinterpreter.com/legal/privacy",

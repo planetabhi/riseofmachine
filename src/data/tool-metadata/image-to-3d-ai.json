@@ -7,14 +7,14 @@
   "date-added": "2026-04-30",
   "slug": "image-to-3d-ai",
   "related": [
-    "image-generator-nsfw",
+    "faceto3d",
     "image-to-image-maker",
-    "designer",
+    "makeimg",
+    "image-to-anime",
+    "anyimg",
+    "krea",
     "picture-generator",
-    "ghibli-art-ai",
-    "z-image",
-    "comicsai",
-    "wanai"
+    "image-generator-nsfw"
   ],
   "links": {
     "pricing": "https://image-to-3d.ai/pricing",

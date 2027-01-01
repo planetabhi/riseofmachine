@@ -9,12 +9,11 @@
   "related": [
     "anyscript",
     "voqusa",
-    "fullcastbook",
     "scribvoice",
     "transcribe-video-to-the-text",
-    "remove-audio",
-    "audjust-ai",
-    "cleanaudio-ai"
+    "wellsaid-labs",
+    "mp3-to-text",
+    "audio-transcriber-ai"
   ],
   "links": {
     "pricing": "https://texttranscript.com/pricing",

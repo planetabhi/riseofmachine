@@ -7,14 +7,11 @@
   "date-added": "2026-09-08",
   "slug": "math-ai",
   "related": [
-    "learnfast",
-    "physics-ai",
     "my-math-solver-ai",
-    "summarizai",
-    "essaybot",
-    "miss-formula",
-    "teachany",
-    "lovestudyai"
+    "physics-ai",
+    "mathnow",
+    "learnfast",
+    "miss-formula"
   ],
   "links": {
     "pricing": "https://mathai.chat/pricing",

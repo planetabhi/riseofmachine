@@ -8,12 +8,6 @@
   "slug": "ai-agents-list",
   "related": [
     "ai-agents-live",
-    "deepseekv4dev",
-    "grok",
-    "microsoft-copilot",
-    "qwen",
-    "chat100",
-    "agents-by-athena",
     "flowpoint"
   ]
 }

@@ -7,14 +7,12 @@
   "date-added": "2026-12-04",
   "slug": "mimikflow",
   "related": [
-    "magicblocks",
-    "explee",
-    "unify-ai-sales",
     "naoma-ai",
-    "flowla",
+    "unify-ai-sales",
+    "explee",
+    "magicblocks",
     "salestarget",
-    "evidova",
-    "nametrust"
+    "flowla"
   ],
   "links": {
     "pricing": "https://mimikflow.com/pricing",

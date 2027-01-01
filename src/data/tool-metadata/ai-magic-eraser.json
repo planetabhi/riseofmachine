@@ -8,13 +8,13 @@
   "slug": "ai-magic-eraser",
   "related": [
     "magic-eraser",
-    "remove-background-by-picsart",
-    "pebblely",
     "hama",
-    "photoroom",
-    "fromimage-ai",
-    "ai-image-combiner",
-    "blur-background"
+    "bg-eraser",
+    "pixelfox-objects-remover",
+    "image-editor-ai",
+    "erase-bg",
+    "removebg",
+    "magic-ai-avatars"
   ],
   "links": {
     "pricing": "https://magiceraser.art/pricing",

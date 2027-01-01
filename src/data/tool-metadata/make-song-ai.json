@@ -1,20 +1,20 @@
 {
   "title": "Make Song AI - Make a Song from Lyrics or Prompts",
   "description": "Make Song AI helps you make a song from lyrics, prompts, moods, and styles. Use MakeSong to create full AI songs with vocals, instrumentals, downloads, and commercial-ready output.",
-  "category": "nocode",
+  "category": "music",
   "url": "https://makesong.now?ref=riseofmachine.com",
   "tag": "Freemium",
   "date-added": "2026-06-23",
   "slug": "make-song-ai",
   "related": [
+    "lyrics-to-song",
+    "makeasong",
+    "words-into-music",
+    "tinymusic",
     "song-lyrics-review",
-    "lodol",
-    "pageree",
-    "kleap",
-    "musikso",
-    "unideck-beta",
-    "easysite",
-    "akkio"
+    "musegen",
+    "song-generator",
+    "localsong-ai"
   ],
   "links": {
     "privacy": "https://makesong.now/privacy-policy",

@@ -7,14 +7,14 @@
   "date-added": "2023-12-15",
   "slug": "helicone",
   "related": [
-    "giga-ml",
-    "artificialwatch",
-    "gptgeminigrokai",
+    "langchain",
+    "langfuse",
+    "openrouter",
+    "atlara",
     "coderplan",
-    "chatgpt",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena"
+    "litellm",
+    "giga-ml",
+    "llamaindex"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/helicone",

@@ -7,14 +7,10 @@
   "date-added": "2026-09-09",
   "slug": "yylo",
   "related": [
-    "n8n-workflow-builder",
-    "new-ui",
-    "rybbit",
-    "ai-sdk-5-by-vercel",
-    "ollama-desktop-app",
-    "axflow",
-    "rysana",
-    "tinygrad"
+    "keenable",
+    "zeno",
+    "codebuddy",
+    "agentschat"
   ],
   "links": {
     "privacy": "https://www.yylo.dev/privacy",

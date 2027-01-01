@@ -7,13 +7,13 @@
   "date-added": "2023-12-15",
   "slug": "green-screen-ai",
   "related": [
-    "photoroom",
-    "removebg",
-    "removebackgroundme",
-    "blur-background",
     "background",
-    "imggen-ai",
-    "flux-3",
-    "image-to-image"
+    "bg-eraser",
+    "photoroom",
+    "dressx",
+    "flux-ai",
+    "image-editor-ai",
+    "image-changer-app",
+    "erase-bg"
   ]
 }

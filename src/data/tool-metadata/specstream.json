@@ -8,13 +8,13 @@
   "slug": "specstream",
   "related": [
     "desearch",
-    "keenable",
-    "elva",
-    "curlshot",
-    "cooper-email",
     "firecrawl",
-    "cactal",
-    "director"
+    "keenable",
+    "curlshot",
+    "not-human-search",
+    "director",
+    "poe-api",
+    "cooper-email"
   ],
   "links": {
     "pricing": "https://specstream.ai/pricing"

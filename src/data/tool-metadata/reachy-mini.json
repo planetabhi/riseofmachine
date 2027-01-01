@@ -9,12 +9,11 @@
   "related": [
     "droidrun",
     "lobe-chat",
-    "rybbit",
-    "onenode",
     "smythos",
+    "onenode",
     "ollama-desktop-app",
-    "open-interpreter",
-    "kilowatt"
+    "kilowatt",
+    "rybbit"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/pollen-robotics",

@@ -7,13 +7,13 @@
   "date-added": "2023-12-29",
   "slug": "sync",
   "related": [
-    "scribvoice",
+    "dubbing-30",
+    "phone-app",
     "trint",
+    "audio-transcriber-ai",
     "audjust-ai",
-    "cleanaudio-ai",
-    "audio-muse",
-    "mix-audio",
     "anyscript",
-    "transcribe-video-to-the-text"
+    "speechlab",
+    "voqusa"
   ]
 }

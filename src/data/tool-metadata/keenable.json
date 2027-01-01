@@ -7,14 +7,14 @@
   "date-added": "2026-12-17",
   "slug": "keenable",
   "related": [
-    "firecrawl",
+    "desearch",
+    "specstream",
     "curlshot",
-    "director",
-    "router",
+    "firecrawl",
+    "not-human-search",
     "elva",
-    "poe-api",
-    "cooper-email",
-    "lightning"
+    "agentschat",
+    "yylo"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/keenableai",

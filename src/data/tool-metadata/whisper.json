@@ -7,14 +7,10 @@
   "date-added": "2025-08-24",
   "slug": "whisper",
   "related": [
+    "kyutai-tts",
+    "f5-tts",
     "voicetype",
-    "unreal-speech",
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio"
+    "speechlab"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/openai",

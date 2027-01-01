@@ -7,14 +7,14 @@
   "date-added": "2026-11-08",
   "slug": "burncaps",
   "related": [
+    "transcribe-video-ai",
+    "vmeg-clips-to-videos",
+    "shortshort",
     "videotranslatororg",
-    "mv-creator",
-    "video-grid-ai",
-    "hometourclip",
-    "marly-studio",
-    "wan-ai",
-    "kling-40-ai-video-generator",
-    "video-translator"
+    "video-translator",
+    "voxsail",
+    "clipreap",
+    "marly-studio"
   ],
   "links": {
     "privacy": "https://burncaps.app/privacy",

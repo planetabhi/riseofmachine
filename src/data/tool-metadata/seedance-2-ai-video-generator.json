@@ -7,13 +7,13 @@
   "date-added": "2026-03-05",
   "slug": "seedance-2-ai-video-generator",
   "related": [
-    "seedance-ai-video-generator",
-    "seedclip",
     "seedance",
-    "viralrot",
-    "vivago",
-    "decohere",
-    "video-to-video-ai",
+    "seedclip",
+    "openseedance",
+    "seedance-ai-video-generator",
+    "gemini-omni-ai",
+    "museray",
+    "wan-ai",
     "grok-video-maker"
   ],
   "links": {

@@ -8,13 +8,13 @@
   "slug": "kaedim",
   "related": [
     "ai3dgen",
-    "tripo",
-    "to3dmodel",
     "imgto3d",
-    "recraft-v3-svg",
-    "trellis-2",
+    "mint",
+    "floor-plan-maker",
     "image-to-3d-model",
-    "phototostl"
+    "tripo",
+    "move",
+    "to3dmodel"
   ],
   "links": {
     "privacy": "https://www.kaedim3d.com/privacy"

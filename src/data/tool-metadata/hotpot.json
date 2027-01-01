@@ -7,14 +7,13 @@
   "date-added": "2023-12-12",
   "slug": "hotpot",
   "related": [
+    "designer",
+    "image-to-image-maker",
+    "picture-generator",
+    "getimg-ai",
     "ideogramai",
-    "gpt-image-2-2",
-    "coloring-book-creator",
-    "image2ai",
-    "imgdesk",
-    "image-to-anime",
-    "makeimg",
-    "makify-ai"
+    "zzo-ai",
+    "gpt-image-2-1"
   ],
   "links": {
     "privacy": "https://hotpot.ai/privacy",

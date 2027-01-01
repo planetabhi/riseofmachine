@@ -7,13 +7,11 @@
   "date-added": "2024-10-23",
   "slug": "dreamcut",
   "related": [
-    "mv-creator",
+    "green-screen-remover",
     "genjutsu-ai",
-    "vidmoat",
-    "viralrot",
-    "vivago",
-    "decohere",
-    "video-to-video-ai",
-    "grok-video-maker"
+    "fliki",
+    "mv-creator",
+    "lyric-video-studio",
+    "genjutsu-ai-video-editor"
   ]
 }

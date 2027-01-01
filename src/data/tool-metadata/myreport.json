@@ -8,12 +8,11 @@
   "slug": "myreport",
   "related": [
     "prometai",
-    "corpusiq",
+    "cody",
+    "venturekit",
     "chat-whisperer",
-    "nametrust",
-    "lead-scorer",
-    "naoma-ai",
-    "ellie",
-    "superai"
+    "corpusiq",
+    "gptbotsai",
+    "namelix"
   ]
 }

@@ -7,14 +7,14 @@
   "date-added": "2023-12-15",
   "slug": "bg-eraser",
   "related": [
-    "erase-bg",
-    "magic-eraser",
     "ai-magic-eraser",
-    "image-enlarger",
-    "quitarfondo",
-    "remove-background-by-picsart",
+    "magic-eraser",
     "hama",
-    "photoroom"
+    "erase-bg",
+    "image-editor-ai",
+    "green-screen-ai",
+    "background",
+    "removebg"
   ],
   "links": {
     "privacy": "https://bgeraser.com/privacy-policy",

@@ -6,16 +6,7 @@
   "tag": "Open-source",
   "date-added": "2026-10-10",
   "slug": "orbi",
-  "related": [
-    "continue",
-    "duck",
-    "graphify",
-    "imagera-code",
-    "forge",
-    "blackbox-ai",
-    "builderio",
-    "cody-by-sourcegraph"
-  ],
+  "related": [],
   "links": {
     "privacy": "https://orbi.build/privacy",
     "terms": "https://orbi.build/terms",

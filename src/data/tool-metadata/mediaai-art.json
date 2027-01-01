@@ -7,13 +7,13 @@
   "date-added": "2025-06-19",
   "slug": "mediaai-art",
   "related": [
+    "ghibli-art-ai",
+    "ghibli-app",
     "prisma",
+    "fastimage",
+    "imagefx",
     "anyimg",
-    "nightcafe-creator",
-    "furryai",
     "imgnai",
-    "meigen-ai",
-    "lora",
-    "imagefx"
+    "faceto3d"
   ]
 }

@@ -7,14 +7,14 @@
   "date-added": "2026-07-22",
   "slug": "audio-transcriber-ai",
   "related": [
-    "f5-tts",
-    "sound-tools",
-    "kyutai-tts",
     "voqusa",
-    "sonicker",
-    "nicevoice",
-    "dubbing-ai",
-    "trint"
+    "transcribe-video-to-the-text",
+    "scribvoice",
+    "trint",
+    "mp3-to-text",
+    "sync",
+    "anyscript",
+    "harmonai"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/audio-transcriber-ai",

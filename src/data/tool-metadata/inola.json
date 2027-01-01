@@ -7,14 +7,14 @@
   "date-added": "2026-12-16",
   "slug": "inola",
   "related": [
+    "wiro-ai",
+    "poe-api",
+    "evolink",
+    "hiapi",
+    "elva",
+    "desearch",
     "tensorblock-forge",
-    "create-apidev",
-    "agentschat",
-    "fork",
-    "artigram",
-    "sqlmate",
-    "markitdown",
-    "not-human-search"
+    "great-work-labs"
   ],
   "links": {
     "pricing": "https://inola.ai/pricing",

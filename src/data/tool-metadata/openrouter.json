@@ -7,14 +7,14 @@
   "date-added": "2023-12-29",
   "slug": "openrouter",
   "related": [
+    "hopscotch",
+    "helicone",
+    "uberllm",
     "coderplan",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "chatgpt",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena",
-    "character"
+    "litellm",
+    "giga-ml",
+    "llamaindex",
+    "imagera-llm-api"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/104068329",

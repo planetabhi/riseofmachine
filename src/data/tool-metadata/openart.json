@@ -7,14 +7,9 @@
   "date-added": "2023-12-15",
   "slug": "openart",
   "related": [
-    "gpt-prompts",
-    "webprompts-dev",
-    "prompthero",
-    "prompt-library",
-    "seedance2prompt",
     "eye-for-ai",
-    "goodprompts",
-    "promptlayer"
+    "gpt-prompts",
+    "prompt-generator"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/openart-ai",

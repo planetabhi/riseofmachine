@@ -7,14 +7,14 @@
   "date-added": "2023-12-23",
   "slug": "wordtune",
   "related": [
-    "rytr",
-    "hyperwrite",
-    "writego",
-    "fastwrite",
-    "heynds",
-    "lxiai",
+    "grammarly",
+    "paragraphai",
     "quillbot",
-    "remagine-ai"
+    "heynds",
+    "deep-l-write",
+    "hyperwrite",
+    "rytr",
+    "hypotenuse"
   ],
   "links": {
     "privacy": "https://www.wordtune.com/privacy-policy",

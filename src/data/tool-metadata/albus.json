@@ -7,14 +7,11 @@
   "date-added": "2023-12-15",
   "slug": "albus",
   "related": [
-    "gptbotsai",
     "social-intents",
-    "evidova",
-    "nametrust",
-    "electe",
-    "lead-scorer",
-    "mimikflow",
-    "genaya"
+    "gptbotsai",
+    "cody",
+    "veriff",
+    "lindy"
   ],
   "links": {
     "privacy": "https://www.springworks.in/privacy-policy"

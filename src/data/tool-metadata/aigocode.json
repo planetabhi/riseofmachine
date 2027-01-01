@@ -7,14 +7,14 @@
   "date-added": "2026-11-13",
   "slug": "aigocode",
   "related": [
-    "desearch",
-    "router",
     "poe-api",
+    "router",
+    "fruit-ai-relay",
     "eggapi",
+    "outrun",
     "wiro-ai",
     "tensorblock-forge",
-    "outrun",
-    "fruit-ai-relay"
+    "beiluo-api"
   ],
   "links": {
     "pricing": "https://www.aigocode.net/pricing",

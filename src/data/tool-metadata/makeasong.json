@@ -7,14 +7,14 @@
   "date-added": "2026-11-26",
   "slug": "makeasong",
   "related": [
-    "words-into-music",
-    "tinymusic",
+    "make-song-ai",
+    "vocal-remover",
     "lyrics-to-song",
-    "audiostrip",
-    "lyria-4-music",
-    "no-stairs-please",
-    "tera-studio",
-    "lrc-generator"
+    "song-generator",
+    "tinymusic",
+    "words-into-music",
+    "birthday-song-ai",
+    "audiostrip"
   ],
   "links": {
     "pricing": "https://makeasong.io/pricing",

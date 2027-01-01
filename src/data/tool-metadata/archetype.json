@@ -6,16 +6,7 @@
   "tag": "Early Access",
   "date-added": "2023-12-26",
   "slug": "archetype",
-  "related": [
-    "gptgeminigrokai",
-    "whizi",
-    "droprouter",
-    "hopscotch",
-    "kunavo",
-    "atlara",
-    "imagera-llm-api",
-    "teapot-router"
-  ],
+  "related": [],
   "links": {
     "linkedin": "https://www.linkedin.com/company/archetype-ai",
     "privacy": "https://www.archetypeai.io/privacy-policy",

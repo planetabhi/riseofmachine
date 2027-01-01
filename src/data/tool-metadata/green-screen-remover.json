@@ -8,13 +8,9 @@
   "slug": "green-screen-remover",
   "related": [
     "watermark-remover",
-    "hoox",
-    "supermaker",
-    "genmo",
-    "vidney",
-    "kling-40-ai-video-generator",
-    "dance-ai-generator",
-    "vidmix"
+    "bgchanger",
+    "dreamcut",
+    "stivio"
   ],
   "links": {
     "pricing": "https://zapmatte.com/pricing",

@@ -7,14 +7,8 @@
   "date-added": "2025-06-06",
   "slug": "flowpoint",
   "related": [
-    "agents-by-athena",
-    "potpie-aipotpie",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "coderplan",
-    "chatgpt",
-    "deepseek",
-    "character"
+    "ai-agents-live",
+    "ai-agents-list"
   ],
   "links": {
     "privacy": "https://flowpoint.ai/legal/privacy",

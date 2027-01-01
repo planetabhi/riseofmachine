@@ -7,13 +7,6 @@
   "date-added": "2026-04-07",
   "slug": "forge",
   "related": [
-    "builderio",
-    "blackbox-ai",
-    "cody-by-sourcegraph",
-    "developer-pal",
-    "qodo",
-    "cursor",
-    "cursor-directory",
-    "bito"
+    "builderio"
   ]
 }

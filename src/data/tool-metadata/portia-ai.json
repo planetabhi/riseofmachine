@@ -7,13 +7,9 @@
   "date-added": "2025-07-03",
   "slug": "portia-ai",
   "related": [
-    "smythos",
-    "zen-agents",
     "cekura",
-    "cactal",
-    "elva",
-    "loops",
-    "cooper-email",
-    "atla"
+    "n8n-workflow-builder",
+    "zen-agents",
+    "ai-sdk-5-by-vercel"
   ]
 }

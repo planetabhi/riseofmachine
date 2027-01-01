@@ -8,13 +8,13 @@
   "slug": "llamaindex",
   "related": [
     "langfuse",
-    "litellm",
     "sid",
+    "langchain",
+    "resolveai",
+    "potpie-aipotpie",
+    "giga-ml",
     "openrouter",
-    "uberllm",
-    "coderplan",
-    "hopscotch",
-    "atlara"
+    "litellm"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/91154103",

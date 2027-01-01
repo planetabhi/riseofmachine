@@ -7,14 +7,9 @@
   "date-added": "2023-12-11",
   "slug": "cleanvoice",
   "related": [
+    "cleanaudio-ai",
     "remove-audio",
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "sound-tools",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "yap"
+    "sound-tools"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/cleanvoice",

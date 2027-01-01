@@ -7,14 +7,12 @@
   "date-added": "2026-09-15",
   "slug": "image-to-image",
   "related": [
-    "imagine2",
-    "muapi",
-    "flux-3",
-    "graficai",
+    "picsart",
     "photoleap",
-    "pictcraft",
-    "bulkgen-ai",
-    "magnific"
+    "muapi",
+    "ps-nano-banana",
+    "topaz-labs",
+    "imagine2"
   ],
   "links": {
     "pricing": "https://image-to-image-jp.com/pricing",

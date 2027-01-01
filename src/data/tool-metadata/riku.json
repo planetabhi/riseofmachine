@@ -7,14 +7,9 @@
   "date-added": "2023-12-15",
   "slug": "riku",
   "related": [
-    "grigora",
-    "buildai",
-    "lindo",
     "stack",
-    "brancher-ai",
-    "lodol",
-    "pageree",
-    "kleap"
+    "buildai",
+    "lodol"
   ],
   "links": {
     "pricing": "https://riku.ai/pricing",

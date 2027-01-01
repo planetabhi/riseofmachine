@@ -7,14 +7,14 @@
   "date-added": "2026-10-30",
   "slug": "tera-studio",
   "related": [
-    "song-generator",
+    "birthday-song-ai",
+    "personalized-song",
+    "words-into-music",
+    "vocal-remover",
     "suno",
-    "lyrics-to-song",
-    "lyria-4-music",
-    "tinymusic",
-    "makeasong",
-    "no-stairs-please",
-    "lrc-generator"
+    "make-song-ai",
+    "songburst",
+    "lyria-4-music"
   ],
   "links": {
     "pricing": "https://terastudio.co/pricing",

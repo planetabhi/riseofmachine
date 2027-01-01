@@ -1,20 +1,20 @@
 {
   "title": "Song Lyrics Review - AI-Powered Analysis & Review Tools",
   "description": "Professional AI-powered song lyrics review and analysis tools. Learn to review lyrics, analyze song meaning, and check your reviews with expert guidance.",
-  "category": "nocode",
+  "category": "music",
   "url": "https://song-lyrics-review.com/?ref=riseofmachine.com",
   "tag": "Freemium",
   "date-added": "2026-05-25",
   "slug": "song-lyrics-review",
   "related": [
+    "lyrics-to-song",
+    "words-into-music",
     "make-song-ai",
-    "lodol",
-    "pageree",
-    "kleap",
-    "musikso",
-    "unideck-beta",
-    "easysite",
-    "akkio"
+    "songella",
+    "song-generator",
+    "localsong-ai",
+    "personalized-song",
+    "tomusic"
   ],
   "links": {
     "privacy": "https://song-lyrics-review.com/privacy",

@@ -7,14 +7,14 @@
   "date-added": "2026-12-09",
   "slug": "alphaosint-mcp-servers",
   "related": [
-    "roboto",
-    "scalekit",
-    "teable",
-    "firecrawl",
     "strata",
-    "sitepatent",
     "aident-loadout",
-    "curlshot"
+    "curlshot",
+    "sitepatent",
+    "not-human-search",
+    "firecrawl",
+    "elva",
+    "apidly-cloud"
   ],
   "links": {
     "terms": "https://alphaosint.com/terms"

@@ -7,13 +7,9 @@
   "date-added": "2025-06-24",
   "slug": "zen-agents",
   "related": [
+    "cosine",
+    "n8n-workflow-builder",
     "portia-ai",
-    "smythos",
-    "cactal",
-    "elva",
-    "loops",
-    "cooper-email",
-    "atla",
-    "helix"
+    "pieces"
   ]
 }

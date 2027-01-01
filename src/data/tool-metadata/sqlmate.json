@@ -7,14 +7,13 @@
   "date-added": "2026-06-19",
   "slug": "sqlmate",
   "related": [
+    "ai2sql",
+    "blaze-sql",
     "oss-insight",
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "teable",
+    "cooper-email",
+    "ollama-desktop-app",
+    "keenable"
   ],
   "links": {
     "privacy": "https://sqlmate.io/privacy"

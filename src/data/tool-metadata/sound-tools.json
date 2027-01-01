@@ -7,14 +7,12 @@
   "date-added": "2026-12-02",
   "slug": "sound-tools",
   "related": [
-    "audio-transcriber-ai",
-    "voqusa",
-    "sonicker",
-    "nicevoice",
-    "kyutai-tts",
     "f5-tts",
-    "dubbing-ai",
-    "audjust-ai"
+    "yap",
+    "cleanvoice",
+    "voicetype",
+    "descript",
+    "audio-muse"
   ],
   "links": {
     "privacy": "https://soundtools.app/privacy"

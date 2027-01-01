@@ -7,13 +7,10 @@
   "date-added": "2023-12-11",
   "slug": "kits-ai",
   "related": [
-    "calldock",
-    "voice-cloning-free",
-    "audio-muse",
     "altered",
-    "elevenlabs",
-    "respeecher",
-    "voicemod",
-    "openwispr"
+    "lyricstosong",
+    "aimakesong",
+    "fullcastbook",
+    "nicevoice"
   ]
 }

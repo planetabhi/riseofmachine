@@ -7,13 +7,9 @@
   "date-added": "2025-08-01",
   "slug": "ollama-desktop-app",
   "related": [
-    "yylo",
-    "new-ui",
-    "n8n-workflow-builder",
-    "rybbit",
-    "ai-sdk-5-by-vercel",
-    "axflow",
-    "rysana",
-    "tinygrad"
+    "lobe-chat",
+    "agentschat",
+    "reachy-mini",
+    "sqlmate"
   ]
 }

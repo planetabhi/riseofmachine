@@ -7,14 +7,14 @@
   "date-added": "2025-05-24",
   "slug": "gpt-prompts",
   "related": [
-    "prompt-library",
-    "eye-for-ai",
-    "openart",
-    "webprompts-dev",
     "prompthero",
-    "seedance2prompt",
-    "prompt-generator",
-    "goodprompts"
+    "promptbase",
+    "srefhunter",
+    "xprompts",
+    "openart",
+    "banana-prompts",
+    "goodprompts",
+    "flowgpt"
   ],
   "links": {
     "privacy": "https://gptprompts.ai/privacy",

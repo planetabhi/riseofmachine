@@ -8,13 +8,13 @@
   "slug": "imgto3d",
   "related": [
     "ai3dgen",
-    "tripo",
-    "to3dmodel",
-    "trellis-2",
     "image-to-3d-model",
+    "kaedim",
+    "floor-plan-maker",
+    "to3dmodel",
     "phototostl",
-    "x-design",
-    "t-shirt-design-ai"
+    "tripo",
+    "move"
   ],
   "links": {
     "pricing": "https://www.imgto3d.ai/pricing",

@@ -7,14 +7,14 @@
   "date-added": "2023-12-24",
   "slug": "kommunicate",
   "related": [
-    "brainfish",
     "hoory",
+    "chatclient",
+    "brainfish",
     "ioni",
     "triviat",
-    "chatclient",
     "my-askai",
-    "social-intents",
-    "evidova"
+    "chat-agents",
+    "social-intents"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/kommunicate",

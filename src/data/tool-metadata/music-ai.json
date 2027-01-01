@@ -8,12 +8,12 @@
   "slug": "music-ai",
   "related": [
     "stable-audio",
-    "music-generator",
-    "song-generator",
-    "tinymusic",
+    "mubert",
     "murekaai",
     "wondera",
-    "tomusic",
-    "imagetomusic"
+    "tracksy",
+    "music-generator",
+    "words-into-music",
+    "tomusic"
   ]
 }

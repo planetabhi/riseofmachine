@@ -9,12 +9,10 @@
   "related": [
     "openwispr",
     "monologue",
+    "sound-tools",
     "sonicker",
-    "nicevoice",
-    "calldock",
-    "voice-cloning-free",
-    "dubbing-ai",
-    "altered"
+    "unreal-speech",
+    "nicevoice"
   ],
   "links": {
     "pricing": "https://yapapp.cc/pricing",

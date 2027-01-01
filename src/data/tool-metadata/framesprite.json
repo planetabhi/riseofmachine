@@ -8,13 +8,13 @@
   "slug": "framesprite",
   "related": [
     "sprite-sheet-tool",
-    "game-generator",
     "sprite-maker",
+    "game-generator",
     "soga-ai",
     "ai-game-makers",
+    "rosebud-ai",
     "saga",
-    "scanchess",
-    "rolechar"
+    "combos-ai"
   ],
   "links": {
     "pricing": "https://www.framesprite.com/pricing",

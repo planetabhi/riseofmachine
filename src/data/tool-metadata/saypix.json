@@ -7,14 +7,14 @@
   "date-added": "2026-11-17",
   "slug": "saypix",
   "related": [
+    "image-editor-ai",
+    "image-changer-app",
     "pictcraft",
     "photoed",
-    "image-text-editor",
-    "image-editor-ai",
-    "photify",
+    "ez-img-editor",
+    "bulk-watermark-remover",
     "photoleap",
-    "hama",
-    "imagine2"
+    "freemaker-ai"
   ],
   "links": {
     "pricing": "https://saypix.io/pricing",

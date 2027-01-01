@@ -7,13 +7,12 @@
   "date-added": "2023-12-12",
   "slug": "designer",
   "related": [
-    "image-to-3d-ai",
-    "picture-generator",
-    "ghibli-art-ai",
-    "image-generator-nsfw",
-    "image-to-image-maker",
-    "comicsai",
-    "wanai",
-    "comfy"
+    "hotpot",
+    "anyimg",
+    "seede-ai",
+    "imagefx",
+    "gpt-image-2-1",
+    "unicorn-coloring-pages",
+    "image-to-image-maker"
   ]
 }

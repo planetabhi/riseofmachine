@@ -6,16 +6,7 @@
   "tag": "Free",
   "date-added": "2025-06-06",
   "slug": "magictrips",
-  "related": [
-    "nameideabox",
-    "bankingnewsai",
-    "notebooklm-remover",
-    "dev-jobs",
-    "hero",
-    "meet-ting",
-    "google-translate",
-    "runner-h-ai"
-  ],
+  "related": [],
   "links": {
     "privacy": "https://magictrips.ai/legal/privacy",
     "terms": "https://magictrips.ai/legal/terms"

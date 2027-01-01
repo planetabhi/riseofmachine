@@ -7,13 +7,6 @@
   "date-added": "2023-12-24",
   "slug": "promptlayer",
   "related": [
-    "gpt-prompts",
-    "goodprompts",
-    "flowgpt",
-    "openart",
-    "promptbase",
-    "webprompts-dev",
-    "xprompts",
-    "prompthero"
+    "prompt-generator"
   ]
 }

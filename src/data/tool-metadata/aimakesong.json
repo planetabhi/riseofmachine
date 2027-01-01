@@ -8,13 +8,11 @@
   "slug": "aimakesong",
   "related": [
     "song-maker",
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio",
-    "audjust-ai"
+    "lyricstosong",
+    "lami",
+    "audjust-ai",
+    "audio-muse",
+    "kits-ai"
   ],
   "links": {
     "pricing": "https://www.aimakesong.com/pricing",

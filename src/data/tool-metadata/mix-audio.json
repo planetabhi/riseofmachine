@@ -7,14 +7,8 @@
   "date-added": "2024-03-23",
   "slug": "mix-audio",
   "related": [
-    "audio-muse",
     "audjust-ai",
-    "lami",
-    "cleanaudio-ai",
-    "scribvoice",
-    "remove-audio",
-    "trint",
-    "sync"
+    "audio-muse"
   ],
   "links": {
     "x": "https://x.com/mixaudio_",

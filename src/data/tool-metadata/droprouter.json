@@ -7,13 +7,12 @@
   "date-added": "2026-12-26",
   "slug": "droprouter",
   "related": [
-    "kunavo",
     "uberllm",
-    "imagera-llm-api",
-    "atlara",
-    "hopscotch",
+    "kunavo",
     "coderplan",
+    "imagera-llm-api",
     "teapot-router",
-    "gpt4o"
+    "whizi",
+    "qwen"
   ]
 }

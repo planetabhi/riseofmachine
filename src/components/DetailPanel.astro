@@ -811,42 +811,17 @@ import { agIcon } from './agents/icons';
         });
     }
 
-    // Instant same-category picks from the DOM (may be < 4) while the full index loads.
-    function domSimilar(link: HTMLAnchorElement): Rec[] {
-        const cat = link.dataset.category;
-        if (!cat) return [];
-        return Array.from(
-            document.querySelectorAll<HTMLAnchorElement>(
-                `.link-card[data-category="${CSS.escape(cat)}"] a[data-tool-link]`,
-            ),
-        )
-            .filter((a) => a.dataset.slug && a.dataset.slug !== link.dataset.slug)
-            .slice(0, 4)
-            .map((a) => ({
-                s: a.dataset.slug!,
-                t: a.dataset.title ?? '',
-                b: a.dataset.body ?? '',
-                g: a.dataset.tag ?? '',
-                c: a.dataset.category ?? cat,
-                u: a.dataset.url ?? '',
-                d: a.dataset.date ?? '',
-            }));
-    }
-
     function buildSimilar(link: HTMLAnchorElement) {
         if (!Object.keys(catTitles).length) buildCatMap();
         const slug = link.dataset.slug ?? '';
-        // Instant same-category fallback from the DOM, then upgrade to precomputed related.
-        renderSimilarItems(domSimilar(link));
+        renderSimilarItems([]); // clear the previous tool's picks while loading
         void Promise.all([ensureIndex(), ensureDescMap()]).then(([recs, pmap]) => {
-            if (currentSlug !== slug || !recs.length) return;
-            const related = pmap[slug]?.r;
-            if (!related || !related.length) return; // keep the DOM fallback
+            if (currentSlug !== slug) return;
             const bySlug = new Map(recs.map((r) => [r.s, r]));
-            const items = related
+            const items = (pmap[slug]?.r ?? [])
                 .map((s) => bySlug.get(s))
                 .filter((r): r is Rec => !!r); // drop any dangling slugs
-            if (items.length) renderSimilarItems(items);
+            renderSimilarItems(items);
         });
     }
 

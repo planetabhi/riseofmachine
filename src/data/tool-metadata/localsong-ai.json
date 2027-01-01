@@ -8,13 +8,13 @@
   "slug": "localsong-ai",
   "related": [
     "lyrics-to-song",
+    "words-into-music",
+    "make-song-ai",
+    "song-lyrics-review",
     "personalized-song",
-    "elevenlabssound-effects",
-    "shazam",
-    "raplyrics",
-    "vocal-remover",
-    "songburst",
-    "songella"
+    "songella",
+    "song-generator",
+    "vocal-remover"
   ],
   "links": {
     "privacy": "https://localsongai.com/privacy",

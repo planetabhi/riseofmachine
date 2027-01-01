@@ -7,13 +7,13 @@
   "date-added": "2023-12-22",
   "slug": "plus-docs",
   "related": [
-    "pointer",
     "autoppt",
+    "genppt",
+    "powered-template",
+    "pointer",
+    "slidesai",
+    "decktopus",
     "pitch",
-    "frontrunner-jobs",
-    "replypick",
-    "careerboom",
-    "tivrin",
-    "novastart"
+    "orkas"
   ]
 }

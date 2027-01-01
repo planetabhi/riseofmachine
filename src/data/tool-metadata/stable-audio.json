@@ -8,12 +8,12 @@
   "slug": "stable-audio",
   "related": [
     "music-ai",
-    "music-generator",
-    "song-generator",
-    "tinymusic",
+    "songburst",
+    "words-into-music",
+    "image-to-music-ai",
+    "mubert",
     "murekaai",
-    "wondera",
-    "tomusic",
-    "imagetomusic"
+    "elevenlabssound-effects",
+    "wondera"
   ]
 }

@@ -7,14 +7,12 @@
   "date-added": "2023-12-15",
   "slug": "runpod",
   "related": [
-    "lightning",
     "amazon-sagemaker",
-    "rork-app",
-    "vellum",
     "scade",
-    "teachable-machine",
-    "new-ui",
-    "nora"
+    "lightning",
+    "apidly-cloud",
+    "smythos",
+    "buildship"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/runpod-io",

@@ -7,13 +7,13 @@
   "date-added": "2026-06-30",
   "slug": "voqusa",
   "related": [
-    "texttranscript",
-    "sound-tools",
     "audio-transcriber-ai",
-    "sonicker",
-    "nicevoice",
-    "kyutai-tts",
-    "f5-tts",
-    "dubbing-ai"
+    "anyscript",
+    "texttranscript",
+    "scribvoice",
+    "transcribe-video-to-the-text",
+    "trint",
+    "mp3-to-text",
+    "sync"
   ]
 }

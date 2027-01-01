@@ -9,12 +9,9 @@
   "related": [
     "cody-by-sourcegraph",
     "blackbox-ai",
-    "melty",
-    "askcodebase",
     "developer-pal",
-    "codestream",
-    "duck",
-    "graphify"
+    "graphify",
+    "melty"
   ],
   "links": {
     "pricing": "https://imagera.ai/pricing",

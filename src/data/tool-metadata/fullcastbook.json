@@ -7,14 +7,10 @@
   "date-added": "2026-12-02",
   "slug": "fullcastbook",
   "related": [
-    "audio-muse",
-    "altered",
-    "kits-ai",
-    "anyscript",
-    "texttranscript",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio"
+    "dubbing-ai",
+    "mp3-to-text",
+    "voice-cloning-free",
+    "kits-ai"
   ],
   "links": {
     "pricing": "https://fullcastbook.com/pricing",

@@ -8,13 +8,7 @@
   "slug": "sprite-sheet-tool",
   "related": [
     "framesprite",
-    "sprite-maker",
-    "ai-game-makers",
-    "scanchess",
-    "rolechar",
-    "game-generator",
-    "chub",
-    "meshy"
+    "sprite-maker"
   ],
   "links": {
     "pricing": "https://spritesheettool.com/pricing",

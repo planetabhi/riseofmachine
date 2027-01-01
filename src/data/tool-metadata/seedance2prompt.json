@@ -8,13 +8,8 @@
   "slug": "seedance2prompt",
   "related": [
     "prompt-library",
-    "gpt-prompts",
-    "eye-for-ai",
-    "webprompts-dev",
-    "openart",
-    "prompthero",
-    "prompt-generator",
-    "img2prompt"
+    "flowgpt",
+    "shottoprompt"
   ],
   "links": {
     "pricing": "https://www.seedance2prompt.com/pricing",

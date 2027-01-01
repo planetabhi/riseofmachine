@@ -8,13 +8,13 @@
   "slug": "eggapi",
   "related": [
     "apihot",
-    "evolink",
-    "aigocode",
-    "router",
+    "callmemcp",
+    "curlshot",
+    "loops",
     "poe-api",
-    "wiro-ai",
-    "tensorblock-forge",
-    "outrun"
+    "aigocode",
+    "hiapi",
+    "router"
   ],
   "links": {
     "pricing": "https://eggapi.ai/pricing",

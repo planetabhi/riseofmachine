@@ -1,20 +1,20 @@
 {
   "title": "AI Music Generator & Tools | Generate, Cover, Extend, Remove Vocals with Musik",
   "description": "Use Musik as your AI music generator to create, remix, extend, separate, and clone music. Generate Music, Music Cover, Music Extender, Vocal Remover, and Music Clone tools in one place.",
-  "category": "nocode",
+  "category": "music",
   "url": "https://musik.so?ref=riseofmachine.com",
   "tag": "Freemium",
   "date-added": "2026-06-18",
   "slug": "musikso",
   "related": [
-    "lodol",
-    "pageree",
-    "kleap",
-    "make-song-ai",
-    "song-lyrics-review",
-    "unideck-beta",
-    "easysite",
-    "akkio"
+    "vocal-remover",
+    "song-generator",
+    "tinymusic",
+    "audiostrip",
+    "murekaai",
+    "lyrics-to-song",
+    "wondera",
+    "tracksy"
   ],
   "links": {
     "pricing": "https://musik.so/pricing",

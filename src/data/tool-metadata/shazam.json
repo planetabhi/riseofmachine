@@ -7,13 +7,13 @@
   "date-added": "2025-06-14",
   "slug": "shazam",
   "related": [
-    "songburst",
+    "words-into-music",
+    "lyrics-to-song",
+    "suno",
     "raplyrics",
-    "vocal-remover",
-    "personalized-song",
-    "localsong-ai",
-    "elevenlabssound-effects",
-    "music-generator",
-    "song-generator"
+    "make-song-ai",
+    "tomusic",
+    "song-generator",
+    "tinymusic"
   ]
 }

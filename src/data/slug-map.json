@@ -1766,6 +1766,9 @@
   "lyricsgift": [
     "music"
   ],
+  "make-song-ai": [
+    "music"
+  ],
   "makeasong": [
     "music"
   ],
@@ -1784,6 +1787,9 @@
   "music-generator": [
     "music"
   ],
+  "musikso": [
+    "music"
+  ],
   "no-stairs-please": [
     "music"
   ],
@@ -1800,6 +1806,9 @@
     "music"
   ],
   "song-generator": [
+    "music"
+  ],
+  "song-lyrics-review": [
     "music"
   ],
   "songburst": [
@@ -1886,13 +1895,7 @@
   "lodol": [
     "nocode"
   ],
-  "make-song-ai": [
-    "nocode"
-  ],
   "makeform": [
-    "nocode"
-  ],
-  "musikso": [
     "nocode"
   ],
   "pageai": [
@@ -1905,9 +1908,6 @@
     "nocode"
   ],
   "shader": [
-    "nocode"
-  ],
-  "song-lyrics-review": [
     "nocode"
   ],
   "stack": [

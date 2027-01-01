@@ -7,14 +7,13 @@
   "date-added": "2025-12-14",
   "slug": "evolink",
   "related": [
-    "eggapi",
-    "apihot",
+    "hiapi",
     "fruit-ai-relay",
-    "aigocode",
-    "router",
-    "poe-api",
     "wiro-ai",
-    "hiapi"
+    "inola",
+    "poe-api",
+    "apihot",
+    "outrun"
   ],
   "links": {
     "pricing": "https://evolink.ai/pricing",

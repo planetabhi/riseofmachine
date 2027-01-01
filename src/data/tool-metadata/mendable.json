@@ -8,13 +8,8 @@
   "slug": "mendable",
   "related": [
     "retune",
-    "nametrust",
-    "lead-scorer",
-    "corpusiq",
-    "naoma-ai",
-    "ellie",
-    "superai",
-    "conduit"
+    "chat-agents",
+    "cody"
   ],
   "links": {
     "pricing": "https://www.mendable.ai/pricing",

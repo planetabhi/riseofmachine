@@ -7,14 +7,11 @@
   "date-added": "2024-12-14",
   "slug": "social-intents",
   "related": [
-    "dust",
+    "chat-agents",
+    "albus",
     "chatclient",
     "kommunicate",
-    "albus",
-    "evidova",
-    "nametrust",
-    "electe",
-    "lead-scorer"
+    "chat-whisperer"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/socialintents",

@@ -6,16 +6,7 @@
   "tag": "Freemium",
   "date-added": "2023-12-26",
   "slug": "bito",
-  "related": [
-    "blackbox-ai",
-    "developer-pal",
-    "q-developer",
-    "cody-by-sourcegraph",
-    "forge",
-    "builderio",
-    "qodo",
-    "cursor"
-  ],
+  "related": [],
   "links": {
     "linkedin": "https://www.linkedin.com/company/bitodev",
     "pricing": "https://bito.ai/pricing",

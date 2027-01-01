@@ -8,13 +8,13 @@
   "slug": "hopscotch",
   "related": [
     "atlara",
-    "uberllm",
-    "droprouter",
-    "kunavo",
     "imagera-llm-api",
-    "chatgpt",
+    "uberllm",
+    "litellm",
     "openrouter",
-    "coderplan"
+    "teapot-router",
+    "chatgpt",
+    "kunavo"
   ],
   "links": {
     "privacy": "https://hopscotchlabs.ai/privacy",

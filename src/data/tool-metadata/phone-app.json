@@ -7,14 +7,10 @@
   "date-added": "2025-06-06",
   "slug": "phone-app",
   "related": [
+    "sync",
     "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio",
-    "audjust-ai",
-    "cleanaudio-ai"
+    "ringfoods",
+    "speechlab"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/aiphoneofficial",

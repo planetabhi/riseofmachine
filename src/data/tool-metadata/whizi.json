@@ -8,13 +8,10 @@
   "slug": "whizi",
   "related": [
     "gptgeminigrokai",
-    "archetype",
-    "chat100",
     "droprouter",
-    "hopscotch",
-    "kunavo",
-    "atlara",
-    "imagera-llm-api"
+    "deepseek",
+    "chat100",
+    "uberllm"
   ],
   "links": {
     "pricing": "https://whizi.io/pricing",

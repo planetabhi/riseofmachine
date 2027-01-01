@@ -7,13 +7,11 @@
   "date-added": "2025-06-06",
   "slug": "voicetype",
   "related": [
-    "unreal-speech",
-    "mp3-to-text",
-    "lami",
+    "f5-tts",
     "transcribe-video-to-the-text",
-    "lyricstosong",
-    "whisper",
-    "trint",
-    "wellsaid-labs"
+    "kyutai-tts",
+    "unreal-speech",
+    "sound-tools",
+    "whisper"
   ]
 }

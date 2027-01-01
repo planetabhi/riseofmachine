@@ -8,13 +8,8 @@
   "slug": "ai-agents-live",
   "related": [
     "ai-agents-list",
-    "deepseekv4dev",
-    "grok",
-    "microsoft-copilot",
-    "qwen",
-    "chat100",
-    "agents-by-athena",
-    "flowpoint"
+    "flowpoint",
+    "gpt4o"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/ai-agents-live",

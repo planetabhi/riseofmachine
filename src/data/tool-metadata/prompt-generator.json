@@ -7,14 +7,12 @@
   "date-added": "2025-06-19",
   "slug": "prompt-generator",
   "related": [
-    "shottoprompt",
-    "goodprompts",
-    "xprompts",
     "banana-prompts",
-    "diligence-check",
-    "srefhunter",
-    "gpt-prompts",
-    "img2prompt"
+    "prompthero",
+    "promptlayer",
+    "img2prompt",
+    "openart",
+    "gpt-prompts"
   ],
   "links": {
     "privacy": "https://aipromptgenerator.ai/privacy-policy",

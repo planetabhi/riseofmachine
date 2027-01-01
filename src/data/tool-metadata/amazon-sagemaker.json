@@ -7,14 +7,13 @@
   "date-added": "2025-06-06",
   "slug": "amazon-sagemaker",
   "related": [
-    "smythos",
     "lightning",
-    "router",
-    "poe-api",
-    "helix",
-    "portia-ai",
-    "zen-agents",
-    "buildship"
+    "runpod",
+    "smythos",
+    "liner",
+    "teachable-machine",
+    "roboto",
+    "shaped"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/amazon-web-services",

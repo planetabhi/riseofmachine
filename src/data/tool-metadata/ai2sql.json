@@ -7,14 +7,10 @@
   "date-added": "2025-06-06",
   "slug": "ai2sql",
   "related": [
-    "viseal",
-    "capy",
-    "loops",
-    "firecrawl",
-    "keenable",
-    "super-agent",
-    "alphaosint-mcp-servers",
-    "destiny-by-nandai-jewels"
+    "blaze-sql",
+    "sqlmate",
+    "oss-insight",
+    "buildship"
   ],
   "links": {
     "pricing": "https://ai2sql.io/pricing",

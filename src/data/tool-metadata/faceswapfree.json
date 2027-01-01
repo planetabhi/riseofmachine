@@ -7,14 +7,14 @@
   "date-added": "2026-11-09",
   "slug": "faceswapfree",
   "related": [
-    "facevary",
     "giffaceswap",
-    "ilook",
-    "freemaker-ai",
-    "fast-image-ai-1",
-    "dual-shades",
-    "freeupscaler",
-    "anime-generator"
+    "faceswap",
+    "facevary",
+    "ai-image-combiner",
+    "add-person-to-photo",
+    "clothes-changer",
+    "ezmaker-ai",
+    "bulk-image-generator"
   ],
   "links": {
     "privacy": "https://faceswap.free/privacy"

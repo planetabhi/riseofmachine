@@ -7,14 +7,11 @@
   "date-added": "2025-06-06",
   "slug": "descript",
   "related": [
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
+    "trint",
     "scribvoice",
     "transcribe-video-to-the-text",
-    "remove-audio",
-    "audjust-ai",
-    "cleanaudio-ai"
+    "sound-tools",
+    "audio-transcriber-ai"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/descript",

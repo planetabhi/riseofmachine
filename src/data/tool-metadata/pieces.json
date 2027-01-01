@@ -7,14 +7,11 @@
   "date-added": "2023-12-24",
   "slug": "pieces",
   "related": [
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "sqlmate",
-    "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "vellum",
+    "tabnine",
+    "director",
+    "zen-agents",
+    "open-interpreter"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/getpieces",

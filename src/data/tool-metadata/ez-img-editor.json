@@ -7,14 +7,14 @@
   "date-added": "2026-06-12",
   "slug": "ez-img-editor",
   "related": [
-    "ezmaker-ai",
     "fast-image-ai-1",
-    "imggen-ai",
-    "quitarfondo",
+    "ezmaker-ai",
+    "image-editor-ai",
+    "saypix",
+    "pictcraft",
     "freemaker-ai",
-    "realistic-image-generator",
-    "freeupscaler",
-    "pictcraft"
+    "photo",
+    "image-changer-app"
   ],
   "links": {
     "privacy": "https://ezimgeditor.io/privacy-policy",

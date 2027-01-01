@@ -7,14 +7,14 @@
   "date-added": "2025-06-17",
   "slug": "lyricstosong",
   "related": [
-    "mp3-to-text",
-    "lami",
-    "voicetype",
-    "transcribe-video-to-the-text",
+    "aimakesong",
     "song-maker",
-    "trint",
-    "unreal-speech",
-    "wellsaid-labs"
+    "lami",
+    "kits-ai",
+    "audio-muse",
+    "audjust-ai",
+    "cleanaudio-ai",
+    "f5-tts"
   ],
   "links": {
     "pricing": "https://lyricstosongai.com/pricing",

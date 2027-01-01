@@ -7,14 +7,11 @@
   "date-added": "2026-07-31",
   "slug": "image-describer",
   "related": [
-    "image-text-editor",
-    "image-editor-ai",
-    "flux-3",
-    "image-to-image",
     "graficai",
-    "pictcraft",
-    "bulkgen-ai",
-    "magnific"
+    "image-editor-ai",
+    "realistic-image-generator",
+    "anime-generator",
+    "nanopic"
   ],
   "links": {
     "pricing": "https://imagedescriber.dev/pricing",

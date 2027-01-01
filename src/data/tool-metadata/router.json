@@ -7,13 +7,13 @@
   "date-added": "2026-11-12",
   "slug": "router",
   "related": [
-    "poe-api",
-    "elva",
-    "keenable",
-    "cooper-email",
-    "amazon-sagemaker",
+    "beiluo-api",
+    "hiapi",
     "wiro-ai",
-    "makehub",
-    "curlshot"
+    "poe-api",
+    "tensorblock-forge",
+    "aigocode",
+    "fruit-ai-relay",
+    "eggapi"
   ]
 }

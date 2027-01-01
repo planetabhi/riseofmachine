@@ -7,13 +7,12 @@
   "date-added": "2026-01-22",
   "slug": "sceneyouart",
   "related": [
-    "imggen-ai",
-    "flux-3",
-    "image-to-image",
-    "graficai",
-    "bulk-image-generator",
-    "image-optimizer",
-    "pictcraft",
-    "ezmaker-ai"
+    "realistic-image-generator",
+    "imgai",
+    "anime-generator",
+    "fromimage-ai",
+    "animegenai",
+    "erase-bg",
+    "portraitart"
   ]
 }

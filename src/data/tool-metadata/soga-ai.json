@@ -7,14 +7,14 @@
   "date-added": "2024-04-18",
   "slug": "soga-ai",
   "related": [
+    "combos-ai",
     "game-generator",
-    "ai-game-makers",
-    "rolechar",
     "saga",
+    "rosebud-ai",
     "framesprite",
-    "sprite-sheet-tool",
-    "scanchess",
-    "sprite-maker"
+    "ai-game-makers",
+    "chub",
+    "rolechar"
   ],
   "links": {
     "privacy": "https://soga.gg/privacy",

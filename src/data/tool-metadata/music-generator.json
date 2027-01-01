@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "music-generator",
   "related": [
-    "wondera",
     "song-generator",
-    "tinymusic",
-    "murekaai",
-    "tomusic",
-    "imagetomusic",
-    "music-ai",
-    "tracksy"
+    "lyrics-to-song",
+    "wondera",
+    "words-into-music",
+    "songburst",
+    "raplyrics",
+    "vocal-remover",
+    "snon-lyric"
   ],
   "links": {
     "pricing": "https://musicgeneratorai.com/pricing",

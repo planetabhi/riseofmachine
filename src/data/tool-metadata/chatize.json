@@ -7,14 +7,14 @@
   "date-added": "2024-03-31",
   "slug": "chatize",
   "related": [
+    "pdfconvo",
     "koncile",
-    "sidekick",
-    "lazy-20",
-    "pointer",
-    "orchestra",
     "humata",
-    "frontrunner-jobs",
-    "replypick"
+    "doculator",
+    "context",
+    "pointer",
+    "semantic-email",
+    "google-translate"
   ],
   "links": {
     "pricing": "https://www.chatize.com/pricing",

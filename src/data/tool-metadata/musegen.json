@@ -7,14 +7,14 @@
   "date-added": "2026-01-22",
   "slug": "musegen",
   "related": [
-    "murekaai",
-    "tomusic",
     "words-into-music",
-    "music-generator",
-    "song-generator",
+    "make-song-ai",
+    "lyrics-to-song",
     "tinymusic",
-    "wondera",
-    "imagetomusic"
+    "song-generator",
+    "vocal-remover",
+    "tomusic",
+    "snon-lyric"
   ],
   "links": {
     "pricing": "https://musegen.org/pricing",

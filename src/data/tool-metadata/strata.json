@@ -7,14 +7,14 @@
   "date-added": "2025-09-22",
   "slug": "strata",
   "related": [
-    "aident-loadout",
     "curlshot",
+    "aident-loadout",
+    "alphaosint-mcp-servers",
     "sitepatent",
-    "cactal",
-    "elva",
-    "poe-api",
-    "loops",
-    "scalekit"
+    "not-human-search",
+    "firecrawl",
+    "scalekit",
+    "elva"
   ],
   "links": {
     "privacy": "https://www.strata.com/privacy-policy"

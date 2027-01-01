@@ -7,13 +7,9 @@
   "date-added": "2025-10-22",
   "slug": "meshy",
   "related": [
-    "roleplayr",
     "ai-game-makers",
-    "saga",
-    "scanchess",
-    "framesprite",
-    "sprite-sheet-tool",
-    "sprite-maker",
-    "rolechar"
+    "game-generator",
+    "combos-ai",
+    "rosebud-ai"
   ]
 }

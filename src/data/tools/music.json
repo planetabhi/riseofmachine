@@ -96,6 +96,14 @@
     "slug": "lyricsgift"
   },
   {
+    "title": "Make Song AI",
+    "body": "Make songs from lyrics and prompts",
+    "tag": "Freemium",
+    "url": "https://makesong.now?ref=riseofmachine.com",
+    "date-added": "2026-06-23",
+    "slug": "make-song-ai"
+  },
+  {
     "title": "MakeASong",
     "body": "Generates songs with vocals or instrumentals.",
     "tag": "Freemium",
@@ -144,6 +152,14 @@
     "slug": "music-generator"
   },
   {
+    "title": "Musik.so",
+    "body": "AI music generator and editor",
+    "tag": "Freemium",
+    "url": "https://musik.so?ref=riseofmachine.com",
+    "date-added": "2026-06-18",
+    "slug": "musikso"
+  },
+  {
     "title": "No Stairs Please",
     "body": "Live-music venue and talent-buyer directory for touring bands.",
     "tag": "Freemium",
@@ -190,6 +206,14 @@
     "url": "https://songgenerator.io/?ref=riseofmachine.com",
     "date-added": "2024-10-23",
     "slug": "song-generator"
+  },
+  {
+    "title": "Song Lyrics Review",
+    "body": "AI tool to analyze lyrics",
+    "tag": "Freemium",
+    "url": "https://song-lyrics-review.com/?ref=riseofmachine.com",
+    "date-added": "2026-05-25",
+    "slug": "song-lyrics-review"
   },
   {
     "title": "Songburst",

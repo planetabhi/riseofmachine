@@ -7,14 +7,14 @@
   "date-added": "2023-12-26",
   "slug": "saga",
   "related": [
+    "chub",
+    "rolechar",
     "ai-game-makers",
     "game-generator",
     "soga-ai",
-    "framesprite",
-    "meshy",
-    "sprite-sheet-tool",
-    "scanchess",
-    "sprite-maker"
+    "rosebud-ai",
+    "combos-ai",
+    "framesprite"
   ],
   "links": {
     "x": "https://x.com/saga3rpg"

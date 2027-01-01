@@ -7,14 +7,12 @@
   "date-added": "2025-07-31",
   "slug": "chat-agents",
   "related": [
-    "multimodal",
-    "chat-whisperer",
-    "conduit",
-    "nametrust",
-    "lead-scorer",
-    "corpusiq",
-    "naoma-ai",
-    "ellie"
+    "social-intents",
+    "chatclient",
+    "kommunicate",
+    "mendable",
+    "evidova",
+    "retune"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/chatagents-io",

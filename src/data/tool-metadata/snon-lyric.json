@@ -7,13 +7,13 @@
   "date-added": "2025-06-03",
   "slug": "snon-lyric",
   "related": [
-    "mubert",
     "words-into-music",
-    "tempolor",
-    "music-generator",
-    "song-generator",
-    "tinymusic",
     "lyrics-to-song",
-    "murekaai"
+    "suno",
+    "make-song-ai",
+    "song-generator",
+    "mubert",
+    "tomusic",
+    "tinymusic"
   ]
 }

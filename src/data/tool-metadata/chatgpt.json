@@ -7,13 +7,13 @@
   "date-added": "2025-06-14",
   "slug": "chatgpt",
   "related": [
+    "litellm",
+    "resolveai",
+    "atlara",
+    "hopscotch",
+    "gpt4o",
     "smarter-chatgpt-by-athena",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "coderplan",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena",
-    "character"
+    "imagera-llm-api",
+    "kunavo"
   ]
 }
