@@ -61,6 +61,14 @@
           "slug": "coloring-book-creator"
         },
         {
+          "title": "ColoringBook Forge",
+          "body": "Generates KDP-ready coloring book PDFs.",
+          "tag": "From $12.99",
+          "url": "https://colorforgeai.com/?ref=riseofmachine.com",
+          "date-added": "2027-01-01",
+          "slug": "coloringbook-forge"
+        },
+        {
           "title": "ColorPage.ai",
           "body": "Create coloring pages.",
           "tag": "Freemium",
