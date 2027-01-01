@@ -228,8 +228,7 @@ const wandIcon = agentPrompt
         if ((el as any).__searchBound) return;
         (el as any).__searchBound = true;
 
-        el.addEventListener('input', () => {
-            toggleClear(el);
+        const schedule = () => {
             cancelPending();
             const value = el.value;
             const path = location.pathname;
@@ -238,7 +237,19 @@ const wandIcon = agentPrompt
                 // The page changed since typing; don't search the new one.
                 if (location.pathname === path) dispatch(value);
             }, 300);
+        };
+
+        el.addEventListener('input', (e) => {
+            toggleClear(el);
+            // Navigating would end the composition. In-place search stays live: Android composes ordinary words too.
+            if (el.dataset.searchAction && (e as InputEvent).isComposing) cancelPending();
+            else schedule();
         });
+
+        if (el.dataset.searchAction) {
+            el.addEventListener('compositionstart', cancelPending);
+            el.addEventListener('compositionend', schedule);
+        }
 
         el.addEventListener('keydown', (e) => {
             if (e.key === 'Enter' && !e.isComposing) dispatch(el.value);
