@@ -501,6 +501,14 @@
           "slug": "mycoloringai"
         },
         {
+          "title": "Nano Banana 3",
+          "body": "Generates images from text prompts.",
+          "tag": "Freemium",
+          "url": "https://nanobanana-3.me/?ref=riseofmachine.com",
+          "date-added": "2027-01-01",
+          "slug": "nano-banana-3"
+        },
+        {
           "title": "Nano Banana Pro",
           "body": "Studio-quality image generation tool.",
           "tag": "Premium",
