@@ -10,6 +10,7 @@ export const toolComparators = {
         new Date(b['date-added'] || 0).getTime() - new Date(a['date-added'] || 0).getTime(),
     dateOldest: (a: Tool, b: Tool): number =>
         new Date(a['date-added'] || 0).getTime() - new Date(b['date-added'] || 0).getTime(),
+    latest: (a: Tool, b: Tool): number => toolComparators.dateNewest(a, b) || toolComparators.nameAsc(a, b),
 } as const;
 
 export type SortKey = keyof typeof toolComparators | 'random';

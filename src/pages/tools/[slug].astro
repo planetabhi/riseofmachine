@@ -7,6 +7,7 @@ import SoftwareApplicationSchema from "../../components/schema/SoftwareApplicati
 import BreadcrumbSchema from "../../components/schema/BreadcrumbSchema.astro";
 import categoryIndex from "../../data/category-index.json";
 import { categorySeo, sharedNames, toolPageTitle, truncateDescription } from "../../utils/seo";
+import { sortTools } from "../../utils/sorting";
 import allTools from "../../data/tools.json";
 
 export async function getStaticPaths() {
@@ -43,7 +44,7 @@ const category = categoryName;
 const categoryTitle =
   (categoryIndex as Record<string, { title: string }>)[category]?.title ?? category;
 // Render the tool's category as the backdrop; the panel opens over it for this tool.
-const categoryTools = categoryData.default.map((t: any) => ({ ...t, category }));
+const categoryTools = sortTools(categoryData.default, "latest").map((t: any) => ({ ...t, category }));
 
 const faviconUrl = `/favicons/${slug}.png`;
 // Social scrapers require an absolute URL for og:image / twitter:image.
@@ -128,7 +129,6 @@ const breadcrumbs = [
   twitterDescription={seoDescription}
   twitterImage={socialImageUrl}
   pageFavicon={faviconUrl}
-  showLatestFilter={false}
   showSearch={true}
   searchAction="/"
   showHero={true}

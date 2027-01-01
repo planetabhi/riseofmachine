@@ -35,6 +35,11 @@ describe('toolComparators', () => {
         const sorted = [...tools].sort(toolComparators.dateOldest);
         expect(sorted.map(t => t.title)).toEqual(['Apple', 'Mango', 'Zebra']);
     });
+
+    it('latest sorts newest first, then A-Z within a day', () => {
+        const sorted = [...tools, createTool('Banana', '2024-03-01')].sort(toolComparators.latest);
+        expect(sorted.map(t => t.title)).toEqual(['Banana', 'Zebra', 'Mango', 'Apple']);
+    });
 });
 
 describe('sortTools', () => {

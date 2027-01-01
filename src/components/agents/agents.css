@@ -31,7 +31,7 @@
     box-sizing: border-box;
 }
 
-/* Same as .mcp-chip (McpControls), plus a gap for icons. */
+/* Same as .mcp-chip (Controls.css), plus a gap for icons. */
 .ag-chip {
     display: inline-flex;
     align-items: center;

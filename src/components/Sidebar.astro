@@ -16,7 +16,6 @@ interface Props {
     homeLabel?: string | undefined; // "Home" link label (default 'Home')
     showFavorites?: boolean | undefined; // Saved tools link (default true; false for MCP v1)
     persistKey?: string | undefined; // distinct transition:persist key per vertical
-    showLatestFilter?: boolean | undefined; // forwarded from Layout (currently informational)
 }
 
 const {
@@ -195,7 +194,7 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
     const clamp = (v: number) => Math.min(maxW(), Math.max(MIN, v));
 
     function measure() {
-        MIN = tokenPx('--spacing-16'); // 96px min
+        MIN = tokenPx('--spacing-16') * 2; // 192px min
         STEP = tokenPx('--spacing-04'); // 8px keyboard step
     }
 

@@ -7,7 +7,6 @@ import ContentTopbar from "../components/ContentTopbar.astro";
 import Hero from "../components/Hero.astro";
 import DetailPanel from "../components/DetailPanel.astro";
 import BookmarkSync from "../components/BookmarkSync.astro";
-import toolCategoryIndex from "../data/category-index.json";
 import '@new-ui/foundations/css';
 import '@new-ui/themes/css';
 import "../styles/transitions.css";
@@ -32,7 +31,6 @@ export interface Props {
     twitterImage?: string;
     pageFavicon?: string;
     showSearch?: boolean;
-    showLatestFilter?: boolean;
     showParticles?: boolean;
     showHero?: boolean;
     showMetrics?: boolean;
@@ -41,8 +39,6 @@ export interface Props {
     heroTitleAs?: 'h1' | 'p';
     noindex?: boolean;
     searchPlaceholder?: string;
-    // Copy-to-agent prompt for the hero search's icon button.
-    agentPrompt?: string;
     // Detail pages: listing path the hero search navigates to.
     searchAction?: string;
     // Sidebar vertical config (forwarded to <Sidebar>); undefined = tools defaults.
@@ -74,14 +70,12 @@ const {
     twitterImage,
     pageFavicon,
     showSearch = false,
-    showLatestFilter = true,
     showHero = false,
     showMetrics = false,
     showActionBar = true,
     heroTitleAs,
     noindex = false,
     searchPlaceholder = "Search by name, category, or feature...",
-    agentPrompt,
     searchAction,
     sidebarCategoryIndex,
     sidebarBasePath,
@@ -107,9 +101,6 @@ const path = Astro.url.pathname;
 const resolvedCanonical = canonicalUrl ?? (noindex || path.startsWith("/404")
     ? undefined
     : new URL(path.endsWith("/") ? path : `${path}/`, "https://riseofmachine.com").href);
-
-const categorySlug = path.replace(/^\/|\/$/g, "");
-const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(toolCategoryIndex, categorySlug);
 ---
 
 <!doctype html>
@@ -194,7 +185,6 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
     <body data-ruido-emphasis="subtle">
         <a href="#main-content" class="skip-link">Skip to main content</a>
         <Sidebar
-            showLatestFilter={showLatestFilter}
             categoryIndex={sidebarCategoryIndex}
             basePath={sidebarBasePath}
             homeHref={sidebarHomeHref}
@@ -206,19 +196,6 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
         <div class="app-shell">
             <div class="app-content">
                 <div class="ghost-actions">
-                    {showNewToggle && (
-                        <button
-                            type="button"
-                            class="ghost-btn"
-                            id="new-filter-toggle"
-                            data-ruido="toggle"
-                            aria-label="Show new tools"
-                            aria-pressed="false"
-                        >
-                            <span class="ghost-emoji" aria-hidden="true">✨</span>
-                            <span class="ghost-tip nu-u-bg nu-u-text--secondary nu-u-shadow-dialog nu-u-radius-sm nu-c-fs-small" aria-hidden="true">Show latest</span>
-                        </button>
-                    )}
                     <button
                         type="button"
                         class="ghost-btn theme-toggle"
@@ -252,7 +229,6 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
                         tagline={tagline}
                         showSearch={showSearch}
                         searchPlaceholder={searchPlaceholder}
-                        agentPrompt={agentPrompt}
                         searchAction={searchAction}
                         showMetrics={showMetrics}
                         titleAs={heroTitleAs}
@@ -533,38 +509,6 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
 
     .logo img {
         border-radius: 6px;
-    }
-
-    .new-filter-toggle {
-        padding: var(--spacing-02) var(--spacing-05);
-        border: 0.5px solid var(--border-muted);
-        background-color: var(--background);
-        color: var(--content-secondary);
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
-        border-radius: var(--spacing-05);
-        font-size: var(--desktop-body-sm);
-        line-height: var(--lh-desktop-body-sm);
-        transition: transform 0.2s ease;
-        outline: none;
-    }
-
-    .new-filter-toggle:hover {
-        color: var(--accent);
-    }
-
-    .new-filter-toggle[aria-pressed="true"] {
-        color: var(--accent);
-        border-color: var(--accent);
-    }
-
-    .new-filter-toggle:active {
-        transform: scale(0.97);
-    }
-
-    .new-filter-toggle:focus {
-        outline: 1px solid var(--button-primary);
-        outline-offset: 2px;
     }
 
     .ghost-actions {
@@ -875,58 +819,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
         };
 
         // Core Initialization (Runs on every page load including initial)
-        const NEW_PARAM = "new";
-
-        const readNewFromUrl = () => {
-            try {
-                return new URLSearchParams(window.location.search).get(NEW_PARAM) === "1";
-            } catch (e) {
-                return false;
-            }
-        };
-
-        const writeNewToUrl = (on) => {
-            try {
-                const url = new URL(window.location.href);
-                if (on) url.searchParams.set(NEW_PARAM, "1");
-                else url.searchParams.delete(NEW_PARAM);
-                const next = url.pathname + (url.search ? url.search : "") + url.hash;
-                window.history.replaceState(window.history.state, "", next);
-            } catch (e) {}
-        };
-
         const init = () => {
-            // New Tools Filter Toggle - Idempotent listener
-            const newFilterToggle =
-                document.querySelector("#new-filter-toggle");
-            if (newFilterToggle) {
-                // Sync button visual state from URL on each page load.
-                // Dashboard reads the same URL on mount/page-load, so we
-                // don't dispatch from here (which would race React hydration).
-                const urlOn = readNewFromUrl();
-                newFilterToggle.setAttribute("aria-pressed", String(urlOn));
-
-                if (!newFilterToggle._hasFilterListener) {
-                    newFilterToggle.addEventListener("click", () => {
-                        const isPressed =
-                            newFilterToggle.getAttribute("aria-pressed") ===
-                            "true";
-                        const next = !isPressed;
-                        newFilterToggle.setAttribute(
-                            "aria-pressed",
-                            next,
-                        );
-                        writeNewToUrl(next);
-                        window.dispatchEvent(
-                            new CustomEvent("tools:filter-new", {
-                                detail: { filterNew: next },
-                            }),
-                        );
-                    });
-                    newFilterToggle._hasFilterListener = true;
-                }
-            }
-
             updateFavoritesLink();
         };
 

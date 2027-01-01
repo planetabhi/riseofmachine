@@ -1,0 +1,92 @@
+---
+import './Controls.css';
+import { PRICE_GROUPS, priceGroup } from '../utils/pricing';
+
+// Sort/filter bar for tool category pages. GridEnhancer handles [data-tool-control] clicks.
+interface Props {
+    tools: { tag?: string | undefined }[];
+    agentPrompt: string;
+}
+const { tools, agentPrompt } = Astro.props;
+
+const sorts = [
+    { value: 'latest', label: 'Latest' },
+    { value: 'name', label: 'A–Z' },
+];
+const present = new Set(tools.map((t) => priceGroup(t.tag)));
+const prices = PRICE_GROUPS.filter((g) => present.has(g));
+---
+
+<div class="mcp-controls" role="group" aria-label="Filter and sort tools">
+    <div class="mcp-control-group" role="group" aria-label="Sort">
+        <span class="mcp-control-label">Sort</span>
+        {sorts.map((s, i) => (
+            <button
+                type="button"
+                class="mcp-chip"
+                data-tool-control="sort"
+                data-value={s.value}
+                data-ruido="tap"
+                aria-pressed={i === 0 ? 'true' : 'false'}
+            >
+                {s.label}
+            </button>
+        ))}
+    </div>
+
+    {prices.length > 1 && (
+        <div class="mcp-control-group" role="group" aria-label="Pricing">
+            <span class="mcp-control-label">Pricing</span>
+            {prices.map((p) => (
+                <button
+                    type="button"
+                    class="mcp-chip"
+                    data-tool-control="pricing"
+                    data-value={p}
+                    data-ruido="tap"
+                    aria-pressed="false"
+                    title={p === 'Open-source' ? p : undefined}
+                >
+                    {p === 'Open-source' ? 'OSS' : p}
+                </button>
+            ))}
+        </div>
+    )}
+
+    <div class="mcp-control-group" role="group" aria-label="Agent">
+        <span class="mcp-control-label">Agent</span>
+        <button type="button" class="mcp-chip" data-copy-prompt={agentPrompt}>Copy prompt</button>
+        <span class="visually-hidden" id="tool-controls-status" role="status" aria-live="polite"></span>
+    </div>
+</div>
+
+<script>
+    import { playCue } from '../utils/sound';
+
+    let timer = 0;
+
+    if (!(window as any).__toolControlsBound) {
+        (window as any).__toolControlsBound = true;
+
+        document.addEventListener('click', async (e) => {
+            const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-copy-prompt]');
+            const prompt = btn?.dataset.copyPrompt;
+            if (!btn || !prompt) return;
+            const status = document.getElementById('tool-controls-status');
+            let copied = true;
+            try {
+                await navigator.clipboard.writeText(prompt);
+            } catch {
+                copied = false;
+            }
+            btn.textContent = copied ? 'Prompt copied' : 'Copy failed';
+            if (status) status.textContent = copied ? 'Prompt copied. Paste it into your agent.' : 'Copy failed.';
+            playCue(copied ? 'success' : 'error');
+            window.clearTimeout(timer);
+            timer = window.setTimeout(() => {
+                btn.textContent = 'Copy prompt';
+                if (status) status.textContent = '';
+            }, 2000);
+        });
+    }
+</script>

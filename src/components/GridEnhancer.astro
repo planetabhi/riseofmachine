@@ -1,9 +1,11 @@
 ---
-// Progressive enhancement for the static tool grid: bookmark toggle, the
-// "Latest" filter, and lazy search — all via event delegation, no per-card JS.
+// Progressive enhancement for the static tool grid: sort, pricing filter,
+// and lazy search — all via event delegation, no per-card JS.
 ---
 
 <script>
+    import { PRICE_GROUPS, priceGroup, type PriceGroup } from '../utils/pricing';
+
     type SearchRecord = { s: string; t: string; g: string; c: string; b: string };
 
     const fuseOptions = {
@@ -19,7 +21,8 @@
     };
 
     let query = '';
-    let filterNew = false;
+    let sort: 'latest' | 'name' = 'latest';
+    let pricing = new Set<PriceGroup>();
     let matchSlugs: Set<string> | null = null; // null = no active search
     let fuse: any = null;
     let fusePromise: Promise<any> | null = null;
@@ -36,20 +39,42 @@
         const g = gridEl();
         return g ? Array.from(g.querySelectorAll<HTMLElement>('.link-card')) : [];
     };
+    const cardData = (card: HTMLElement) => card.querySelector<HTMLElement>('a')?.dataset ?? {};
+    const isNarrowed = () => matchSlugs !== null || pricing.size > 0;
+
+    // The server renders newest first; keep that order so A–Z can be undone.
+    let serverOrder: HTMLElement[] = [];
+    let orderedGrid: HTMLElement | null = null;
+
+    function applySort() {
+        const grid = gridEl();
+        const list = grid?.querySelector('.link-card-grid');
+        if (!grid || !list) return;
+        if (grid !== orderedGrid) {
+            orderedGrid = grid;
+            serverOrder = cards();
+        }
+        list.append(
+            ...(sort === 'name'
+                ? serverOrder.toSorted((a, b) => (cardData(a).title ?? '').localeCompare(cardData(b).title ?? ''))
+                : serverOrder),
+        );
+    }
 
     function recompute() {
         if (!gridEl()) return;
         // The reveal cap only applies while plainly browsing — search and the
-        // Latest filter show all their (already narrow) matches.
+        // pricing filter show all their (already narrow) matches.
         const searching = matchSlugs !== null;
-        const capped = !searching && !filterNew;
+        const capped = !isNarrowed();
         let shown = 0;
         let visible = 0;
         for (const card of cards()) {
             const slug = card.dataset.slug ?? '';
             const okSearch = !searching || matchSlugs!.has(slug);
-            const okNew = !filterNew || card.dataset.new === 'true';
-            let show = okSearch && okNew;
+            const price = pricing.size ? priceGroup(cardData(card).tag) : null;
+            const okPrice = !pricing.size || (price !== null && pricing.has(price));
+            let show = okSearch && okPrice;
             if (show && capped && shown >= revealed) show = false;
             if (show && capped) shown += 1;
             card.style.display = show ? '' : 'none';
@@ -68,7 +93,7 @@
         io = new IntersectionObserver(
             (entries) => {
                 if (!entries[0]?.isIntersecting) return;
-                if (matchSlugs !== null || filterNew) return;
+                if (isNarrowed()) return;
                 const total = cards().length;
                 if (revealed >= total) return;
                 const prev = revealed;
@@ -131,19 +156,44 @@
     function readUrlState() {
         try {
             const params = new URLSearchParams(window.location.search);
-            filterNew = params.get('new') === '1';
+            sort = params.get('sort') === 'name' ? 'name' : 'latest';
+            const wanted = (params.get('pricing') ?? '').split(',');
+            pricing = new Set(PRICE_GROUPS.filter((g) => wanted.includes(g)));
+            applySort();
+            syncControls();
             void runSearch(params.get('q') ?? '');
         } catch {
-            filterNew = false;
             void runSearch('');
         }
+    }
+
+    function writeControlState() {
+        try {
+            const url = new URL(window.location.href);
+            if (sort === 'name') url.searchParams.set('sort', sort);
+            else url.searchParams.delete('sort');
+            if (pricing.size) url.searchParams.set('pricing', [...pricing].join(','));
+            else url.searchParams.delete('pricing');
+            history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+        } catch {
+            /* history unavailable */
+        }
+    }
+
+    function syncControls() {
+        document.querySelectorAll<HTMLElement>('[data-tool-control]').forEach((el) => {
+            const value = el.dataset.value ?? '';
+            const on = el.dataset.toolControl === 'sort' ? sort === value : pricing.has(value as PriceGroup);
+            el.setAttribute('aria-pressed', String(on));
+        });
     }
 
     // Per-navigation init (fires on first load and every view transition).
     const init = () => {
         if (!gridEl()) return;
         query = '';
-        filterNew = false;
+        sort = 'latest';
+        pricing = new Set();
         matchSlugs = null;
         revealed = PAGE;
         readUrlState();
@@ -159,12 +209,27 @@
             if (typeof detail.query !== 'undefined') void runSearch(detail.query);
         });
 
-        window.addEventListener('tools:filter-new', (e: Event) => {
-            const detail = (e as CustomEvent<{ filterNew?: boolean }>).detail || {};
-            if (typeof detail.filterNew !== 'undefined') {
-                filterNew = detail.filterNew;
-                recompute();
+        // The detail panel restores the URL it was opened from, which may predate a control change.
+        window.addEventListener('tools:listing-restored', () => {
+            if (gridEl()) writeControlState();
+        });
+
+        document.addEventListener('click', (e) => {
+            const el = (e.target as HTMLElement).closest<HTMLElement>('[data-tool-control]');
+            if (!el || !gridEl()) return;
+            const value = el.dataset.value ?? '';
+            if (el.dataset.toolControl === 'sort') {
+                sort = value === 'name' ? 'name' : 'latest';
+                applySort();
+            } else {
+                const group = value as PriceGroup;
+                if (!pricing.delete(group)) pricing.add(group);
             }
+            revealed = PAGE;
+            syncControls();
+            recompute();
+            setupObserver();
+            writeControlState();
         });
 
         document.addEventListener('astro:page-load', init);
