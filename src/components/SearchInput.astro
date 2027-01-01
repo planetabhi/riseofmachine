@@ -6,9 +6,11 @@ interface Props {
     placeholder?: string;
     // When set, an icon button beside the field copies this prompt for the user's agent.
     agentPrompt?: string | undefined;
+    // Detail pages: listing path that shows the results, instead of filtering in place.
+    searchAction?: string | undefined;
 }
 
-const { placeholder = 'Search by name, category, or feature...', agentPrompt } = Astro.props;
+const { placeholder = 'Search by name, category, or feature...', agentPrompt, searchAction } = Astro.props;
 
 const wandIcon = agentPrompt
     ? loadIcons(
@@ -39,6 +41,7 @@ const wandIcon = agentPrompt
             id="tool-search"
             data-ruido="type"
             class="search-input"
+            data-search-action={searchAction}
             placeholder={placeholder}
             aria-label="Search AI tools"
             autocomplete="off"
@@ -71,6 +74,7 @@ const wandIcon = agentPrompt
 </div>
 
 <script>
+    import { navigate } from 'astro:transitions/client';
     import { playCue } from '../utils/sound';
 
     const QUERY_PARAM = 'q';
@@ -88,11 +92,21 @@ const wandIcon = agentPrompt
             const url = new URL(location.href);
             if (value) url.searchParams.set(QUERY_PARAM, value);
             else url.searchParams.delete(QUERY_PARAM);
-            history.replaceState(null, '', url.pathname + url.search + url.hash);
+            // ClientRouter ignores Back to entries without its state.
+            history.replaceState(history.state, '', url.pathname + url.search + url.hash);
         } catch {}
     };
 
-    const dispatch = (value: string) => {
+    const dispatch = (raw: string) => {
+        clearTimeout(debounce);
+        const value = raw.trim();
+        const action = input()?.dataset.searchAction;
+        if (action) {
+            if (value.length >= 2) void navigate(`${action}?${QUERY_PARAM}=${encodeURIComponent(value)}`);
+            return;
+        }
+        // An open detail panel restores the listing URL before the query is written to it.
+        window.dispatchEvent(new Event('search:start'));
         writeUrl(value);
         window.dispatchEvent(new CustomEvent('tools:search', { detail: { query: value } }));
     };
@@ -209,7 +223,11 @@ const wandIcon = agentPrompt
             toggleClear(el);
             clearTimeout(debounce);
             const value = el.value;
-            debounce = setTimeout(() => dispatch(value), 300);
+            const path = location.pathname;
+            debounce = setTimeout(() => {
+                // A panel opened or the page changed since typing; don't undo that.
+                if (location.pathname === path) dispatch(value);
+            }, 300);
         });
 
         clearBtn()?.addEventListener('click', () => {
@@ -258,9 +276,37 @@ const wandIcon = agentPrompt
             }, 2000);
         });
 
+        // A pending search must not hijack a link click or Back.
+        document.addEventListener('astro:before-preparation', () => clearTimeout(debounce));
+
+        // Keep focus and in-progress typing when a search navigates to its listing.
+        let carried: { value: string; caret: number } | null = null;
+        document.addEventListener('astro:before-swap', (e) => {
+            const el = input();
+            const searching = e.navigationType !== 'traverse' && e.to.searchParams.has(QUERY_PARAM);
+            carried = searching && el && document.activeElement === el
+                ? { value: el.value, caret: el.selectionStart ?? el.value.length }
+                : null;
+        });
+        document.addEventListener('astro:after-swap', () => {
+            const el = input();
+            if (!carried || !el) return;
+            bind();
+            el.value = carried.value;
+            toggleClear(el);
+            el.focus();
+            el.setSelectionRange(carried.caret, carried.caret);
+        });
+
         // Registered once (module runs once); fires on initial load + every
         // view transition. `bind()` immediately covers a missed initial event.
-        document.addEventListener('astro:page-load', bind);
+        document.addEventListener('astro:page-load', () => {
+            const el = input();
+            if (!carried) bind();
+            // The field was edited or cleared while the results page was loading.
+            else if (el && el.value.trim() !== readUrl()) dispatch(el.value);
+            carried = null;
+        });
         bind();
     }
 </script>

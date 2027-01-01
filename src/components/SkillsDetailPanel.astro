@@ -505,7 +505,7 @@
             pushed = false;
             hidePanel();
             try {
-                history.replaceState(null, '', originUrl || (openCategory ? `/skills/${openCategory}` : '/skills'));
+                history.replaceState(history.state, '', originUrl || (openCategory ? `/skills/${openCategory}` : '/skills'));
             } catch {
                 /* history unavailable */
             }
@@ -593,6 +593,13 @@
         );
 
         window.addEventListener('popstate', () => syncFromUrl(false));
+        window.addEventListener('search:start', () => {
+            if (!pushed || !isOpen()) return;
+            pushed = false;
+            lastFocus = null; // focus stays in the search field
+            history.replaceState(history.state, '', originUrl);
+            hidePanel();
+        });
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && isOpen()) {
                 requestClose();

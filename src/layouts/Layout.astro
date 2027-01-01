@@ -43,6 +43,8 @@ export interface Props {
     searchPlaceholder?: string;
     // Copy-to-agent prompt for the hero search's icon button.
     agentPrompt?: string;
+    // Detail pages: listing path the hero search navigates to.
+    searchAction?: string;
     // Sidebar vertical config (forwarded to <Sidebar>); undefined = tools defaults.
     sidebarCategoryIndex?: Record<string, { title: string; count: number }>;
     sidebarBasePath?: string;
@@ -80,6 +82,7 @@ const {
     noindex = false,
     searchPlaceholder = "Search by name, category, or feature...",
     agentPrompt,
+    searchAction,
     sidebarCategoryIndex,
     sidebarBasePath,
     sidebarHomeHref,
@@ -250,6 +253,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
                         showSearch={showSearch}
                         searchPlaceholder={searchPlaceholder}
                         agentPrompt={agentPrompt}
+                        searchAction={searchAction}
                         showMetrics={showMetrics}
                         titleAs={heroTitleAs}
                     />
@@ -887,7 +891,7 @@ const showNewToggle = showLatestFilter && !sidebarBasePath && Object.hasOwn(tool
                 if (on) url.searchParams.set(NEW_PARAM, "1");
                 else url.searchParams.delete(NEW_PARAM);
                 const next = url.pathname + (url.search ? url.search : "") + url.hash;
-                window.history.replaceState(null, "", next);
+                window.history.replaceState(window.history.state, "", next);
             } catch (e) {}
         };
 

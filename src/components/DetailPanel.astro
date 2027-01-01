@@ -1005,7 +1005,7 @@ import { agIcon } from './agents/icons';
             // Restore the listing URL in place (no ClientRouter navigation) so the
             // close animation stays smooth instead of jerking on a page transition.
             try {
-                history.replaceState(null, '', originUrl || (openCategory ? `/${openCategory}` : '/'));
+                history.replaceState(history.state, '', originUrl || (openCategory ? `/${openCategory}` : '/'));
             } catch { /* history unavailable */ }
         } else if (/^\/tools\//.test(location.pathname) && openCategory) {
             // Direct-loaded tool page: closing returns to the category listing.
@@ -1083,6 +1083,14 @@ import { agIcon } from './agents/icons';
                 playCue('close');
                 hidePanel();
             }
+        });
+
+        window.addEventListener('search:start', () => {
+            if (!pushed || !isOpen()) return;
+            pushed = false;
+            lastFocus = null; // focus stays in the search field
+            history.replaceState(history.state, '', originUrl);
+            hidePanel();
         });
 
         document.addEventListener('keydown', (e) => {
