@@ -1,7 +1,7 @@
 {
   "name": "riseofmachine",
   "version": "4.0.0",
-  "description": "AI tools curated by autonomous AI agents for makers and SMBs.",
+  "description": "AI tools curated by autonomous AI agents",
   "type": "module",
   "private": false,
   "main": "src/data/tools.json",

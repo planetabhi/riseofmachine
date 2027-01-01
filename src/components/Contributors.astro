@@ -1,40 +1,19 @@
 ---
+import ContributorAvatars from "./ContributorAvatars.astro";
 import contributors from "../data/contributors.json";
+
+// Enough for two rows on very wide screens; the script trims to exactly two.
+const PREVIEW_COUNT = 120;
 ---
 
 {contributors.length > 0 && (
   <section class="home-section" id="section-contributors">
     <h2 class="home-section-title">Contributors</h2>
-    <div class="contributors-strip" data-contributors>
-      <ul role="list" class="contributors-grid">
-        {contributors.map((c: any) => (
-          <li>
-            <a
-              class="contributor-avatar"
-              href={c.profileUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={c.login}
-              title={c.login}
-            >
-              <img
-                src={c.avatar}
-                alt={c.login}
-                width="40"
-                height="40"
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-          </li>
-        ))}
-      </ul>
-      <button
-        type="button"
-        class="contributors-more nu-c-helper-text"
-        aria-expanded="false"
-        hidden
-      >+0 more</button>
+    <div class="contributors-strip" data-contributors data-total={contributors.length}>
+      <ContributorAvatars contributors={contributors.slice(0, PREVIEW_COUNT)} />
+      <a class="contributors-more nu-c-helper-text" href="/contributors" data-astro-prefetch data-ruido="select">
+        +{Math.max(0, contributors.length - PREVIEW_COUNT)} more
+      </a>
     </div>
   </section>
 )}
@@ -51,141 +30,48 @@ import contributors from "../data/contributors.json";
     color: var(--content-secondary);
   }
 
-  .contributors-strip,
-  .contributors-grid {
+  .contributors-strip {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: var(--spacing-04);
   }
 
-  .contributors-grid {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .contributor-avatar,
-  .contributor-avatar img {
-    display: block;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-  }
-
-  /* Mute avatars so mixed GitHub photos read evenly on the dark/black theme;
-     restore full colour on hover/focus. */
-  .contributor-avatar img {
-    filter: grayscale(1);
-    opacity: 0.72;
-    box-shadow: inset 0 0 0 0.5px var(--border-muted);
-    transition:
-      filter var(--duration-fast) var(--ease-smooth-out),
-      opacity var(--duration-fast) var(--ease-smooth-out);
-  }
-
-  .contributor-avatar:hover img,
-  .contributor-avatar:focus-visible img {
-    filter: none;
-    opacity: 1;
-  }
-
   .contributors-more {
-    background: none;
-    border: 0;
-    padding: 0;
-    cursor: pointer;
     color: var(--accent);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .contributor-avatar img {
-      transition: none;
-    }
   }
 </style>
 
 <script>
-  // Cap the avatar strip to at most three rows at the current column width; any
-  // overflow collapses into a "+N more" button that expands the full list on
-  // click. Measured client-side since the fit depends on layout.
+  const ROWS = 2;
+
   function capStrip(strip: HTMLElement) {
-    const grid = strip.querySelector<HTMLElement>(".contributors-grid");
-    const more = strip.querySelector<HTMLButtonElement>(".contributors-more");
-    if (!grid || !more) return;
+    const more = strip.querySelector<HTMLElement>(".contributors-more");
+    const items = Array.from(strip.querySelectorAll<HTMLElement>("li"));
+    // A zero width means search has hidden the section.
+    if (!more || items.length === 0 || !strip.offsetWidth) return;
 
-    const items = Array.from(grid.children) as HTMLElement[];
-    if (items.length === 0) return;
-
-    // Once expanded, keep every avatar visible.
-    if (strip.dataset.expanded === "true") {
-      items.forEach((item) => (item.hidden = false));
-      more.hidden = true;
-      more.setAttribute("aria-expanded", "true");
-      return;
-    }
-
-    // Reset so measurement reflects the full set.
     items.forEach((item) => (item.hidden = false));
-    more.hidden = true;
+    const top = items[0]!.offsetTop;
+    const wrapAt = items.findIndex((item) => item.offsetTop !== top);
+    const shown = Math.min(items.length, (wrapAt === -1 ? items.length : wrapAt) * ROWS);
+    items.forEach((item, i) => (item.hidden = i >= shown));
 
-    const rowTops: number[] = [];
-    let cutoff = items.length;
-    for (let i = 0; i < items.length; i++) {
-      const top = items[i]!.offsetTop;
-      if (!rowTops.includes(top)) {
-        rowTops.push(top);
-        if (rowTops.length > 3) {
-          cutoff = i;
-          break;
-        }
-      }
-    }
-
-    if (cutoff < items.length) {
-      const hidden = items.length - cutoff;
-      for (let i = cutoff; i < items.length; i++) items[i]!.hidden = true;
-      more.textContent = `+${hidden} more`;
-      more.hidden = false;
-    }
-  }
-
-  function capContributors() {
-    document
-      .querySelectorAll<HTMLElement>("[data-contributors]")
-      .forEach(capStrip);
-  }
-
-  let raf = 0;
-  function scheduleCap() {
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(capContributors);
+    const rest = Number(strip.dataset.total) - shown;
+    more.textContent = `+${rest} more`;
+    more.hidden = rest <= 0;
   }
 
   let observer: ResizeObserver | null = null;
 
   function initContributors() {
+    observer?.disconnect();
+    observer = new ResizeObserver((entries) => {
+      for (const entry of entries) capStrip(entry.target as HTMLElement);
+    });
     document
       .querySelectorAll<HTMLElement>("[data-contributors]")
-      .forEach((strip) => {
-        const more = strip.querySelector<HTMLButtonElement>(".contributors-more");
-        more?.addEventListener("click", () => {
-          strip.dataset.expanded = "true";
-          capStrip(strip);
-          // Button hides itself on expand; move focus to the first revealed avatar.
-          strip
-            .querySelector<HTMLElement>(".contributor-avatar")
-            ?.focus();
-        });
-      });
-
-    capContributors();
-    const content = document.querySelector(".app-content");
-    if (content && "ResizeObserver" in window) {
-      observer?.disconnect();
-      observer = new ResizeObserver(scheduleCap);
-      observer.observe(content);
-    }
+      .forEach((strip) => observer!.observe(strip));
   }
 
   document.addEventListener("astro:page-load", initContributors);

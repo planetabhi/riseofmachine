@@ -84,16 +84,28 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 
         <div class="sidebar-footer">
             {!isMcp && !isSkills && (
-                <a
-                    href="/insights"
-                    data-astro-prefetch
-                    data-ruido="select"
-                    class:list={['sidebar-item', 't-learn', { 'is-active': current === '/insights' }]}
-                >
-                    <Fragment set:html={icon('pie-chart')} />
-                    <span class="sidebar-item-label">Insights</span>
-                    <Fragment set:html={chevron} />
-                </a>
+                <>
+                    <a
+                        href="/insights"
+                        data-astro-prefetch
+                        data-ruido="select"
+                        class:list={['sidebar-item', 't-learn', { 'is-active': current === '/insights' }]}
+                    >
+                        <Fragment set:html={icon('pie-chart')} />
+                        <span class="sidebar-item-label">Insights</span>
+                        <Fragment set:html={chevron} />
+                    </a>
+                    <a
+                        href="/contributors"
+                        data-astro-prefetch
+                        data-ruido="select"
+                        class:list={['sidebar-item', 't-learn', { 'is-active': current === '/contributors' }]}
+                    >
+                        <Fragment set:html={icon('users')} />
+                        <span class="sidebar-item-label">Contributors</span>
+                        <Fragment set:html={chevron} />
+                    </a>
+                </>
             )}
             <a
                 href="/saved"

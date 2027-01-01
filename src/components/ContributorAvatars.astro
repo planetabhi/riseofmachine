@@ -1,0 +1,74 @@
+---
+interface Props {
+    contributors: { login: string; avatar: string; profileUrl: string }[];
+}
+
+const { contributors } = Astro.props;
+---
+
+<ul role="list" class="contributors-grid">
+  {contributors.map((c) => (
+    <li>
+      <a
+        class="contributor-avatar"
+        href={c.profileUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={c.login}
+        title={c.login}
+      >
+        <img
+          src={c.avatar}
+          alt={c.login}
+          width="40"
+          height="40"
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .contributors-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-04);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .contributor-avatar,
+  .contributor-avatar img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  /* Mute avatars so mixed GitHub photos read evenly on the dark/black theme;
+     restore full colour on hover/focus. */
+  .contributor-avatar img {
+    filter: grayscale(1);
+    opacity: 0.72;
+    box-shadow: inset 0 0 0 0.5px var(--border-muted);
+    transition:
+      filter var(--duration-fast) var(--ease-smooth-out),
+      opacity var(--duration-fast) var(--ease-smooth-out);
+  }
+
+  .contributor-avatar:hover img,
+  .contributor-avatar:focus-visible img {
+    filter: none;
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .contributor-avatar img {
+      transition: none;
+    }
+  }
+</style>

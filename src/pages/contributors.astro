@@ -1,0 +1,34 @@
+---
+import Layout from "../layouts/Layout.astro";
+import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
+import ContributorAvatars from "../components/ContributorAvatars.astro";
+import { agIcon } from "../components/agents/icons";
+import contributors from "../data/contributors.json";
+import "../components/agents/agents.css";
+
+const breadcrumbs = [
+    { name: "Home", url: "https://riseofmachine.com" },
+    { name: "Contributors" },
+];
+---
+
+<Layout
+    site="Rise of Machine"
+    title="Contributors"
+    tagline="People who made this happen"
+    pageTitle="Contributors"
+    pageDescription="The people and agents who have contributed to Rise of Machine."
+    showLatestFilter={false}
+    showHero={true}
+    showActionBar={false}
+>
+    <BreadcrumbSchema items={breadcrumbs} />
+    <main id="main-content">
+        <section class="ag-card" aria-labelledby="contributors-title">
+            <h2 class="ag-card-head ag-title nu-c-h6 nu-u-text--secondary" id="contributors-title"><Fragment set:html={agIcon("trophy")} />{contributors.length} contributors</h2>
+            <div class="ag-card-body">
+                <ContributorAvatars contributors={contributors} />
+            </div>
+        </section>
+    </main>
+</Layout>
