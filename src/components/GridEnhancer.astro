@@ -50,15 +50,16 @@
         const grid = gridEl();
         const list = grid?.querySelector('.link-card-grid');
         if (!grid || !list) return;
+        const current = cards();
         if (grid !== orderedGrid) {
             orderedGrid = grid;
-            serverOrder = cards();
+            serverOrder = current;
         }
-        list.append(
-            ...(sort === 'name'
-                ? serverOrder.toSorted((a, b) => (cardData(a).title ?? '').localeCompare(cardData(b).title ?? ''))
-                : serverOrder),
-        );
+        const sorted = sort === 'name'
+            ? serverOrder.toSorted((a, b) => (cardData(a).title ?? '').localeCompare(cardData(b).title ?? ''))
+            : serverOrder;
+        // Re-inserting cards replays their entrance animation, so skip it when nothing moves.
+        if (sorted.some((card, i) => card !== current[i])) list.append(...sorted);
     }
 
     function recompute() {
