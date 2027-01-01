@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import ToolGrid from "../components/ToolGrid.astro";
+import ToolControls from "../components/ToolControls.astro";
 import GridEnhancer from "../components/GridEnhancer.astro";
 import NewsletterSignup from "../components/NewsletterSignup.astro";
 import ItemListSchema from "../components/schema/ItemListSchema.astro";
@@ -8,6 +9,8 @@ import BreadcrumbSchema from "../components/schema/BreadcrumbSchema.astro";
 import data from "../data/tools.json";
 import { categorySeo, datedPageTitle } from "../utils/seo";
 import { categoryAgentPrompt } from "../utils/agentPrompt";
+import { sortTools } from "../utils/sorting";
+import type { Tool } from "../types";
 
 export function getStaticPaths() {
   return data.tools.map((cat: any) => ({
@@ -18,7 +21,7 @@ export function getStaticPaths() {
 const { category } = Astro.params;
 
 const categoryData = data.tools.find((cat: any) => cat.category === category);
-const categoryTools = (categoryData?.content || []).map((tool: any) => ({
+const categoryTools = sortTools((categoryData?.content || []) as Tool[], "latest").map((tool: any) => ({
   ...tool,
   category,
 }));
@@ -28,6 +31,7 @@ const canonicalUrl = `https://riseofmachine.com/${category}/`;
 const seo = categorySeo(category as string, categoryTitle);
 const seoTitle = seo.title;
 const seoDescription = seo.description;
+const agentPrompt = categoryAgentPrompt(seo.h1, category as string);
 
 const breadcrumbs = [
   { name: "Home", url: "https://riseofmachine.com" },
@@ -50,11 +54,11 @@ const breadcrumbs = [
   showSearch={true}
   showHero={true}
   searchPlaceholder={`Search in ${categoryTitle}...`}
-  agentPrompt={categoryAgentPrompt(seo.h1, category as string)}
 >
   <ItemListSchema items={categoryTools} listName={`${categoryTitle} Tools`} />
   <BreadcrumbSchema items={breadcrumbs} />
   <main id="main-content">
+    <ToolControls tools={categoryTools} agentPrompt={agentPrompt} />
     <ToolGrid tools={categoryTools} />
     <GridEnhancer />
     <NewsletterSignup source="category" />

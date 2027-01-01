@@ -1,5 +1,6 @@
 ---
 import './CardsContainer.css';
+import './Controls.css';
 
 // Static sort/filter control bar for the MCP vertical. Servers are all active +
 // stdio-only, so only Sort and Registry remain useful. Behavior is handled by
@@ -47,56 +48,3 @@ const facets: Array<{ kind: string; label: string; options: string[] }> = [
         </div>
     ))}
 </div>
-
-<style>
-    .mcp-controls {
-        display: flex;
-        flex-wrap: wrap;
-        gap: var(--spacing-05);
-        margin-bottom: var(--spacing-06);
-    }
-
-    .mcp-control-group {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: var(--spacing-02);
-    }
-
-    .mcp-control-label {
-        color: var(--content-secondary-alt);
-        font-family: var(--monospace);
-        font-size: var(--desktop-caption);
-        line-height: var(--lh-desktop-caption);
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-        margin-right: var(--spacing-02);
-    }
-
-    .mcp-chip {
-        display: inline-flex;
-        align-items: center;
-        padding: var(--spacing-01) var(--spacing-03);
-        border: 0.5px solid var(--border-muted);
-        background: none;
-        color: var(--content-secondary);
-        font-size: var(--desktop-caption);
-        line-height: var(--lh-desktop-caption);
-    }
-
-    .mcp-chip:hover {
-        background-color: var(--background-hover);
-        color: var(--content-primary);
-    }
-
-    .mcp-chip[aria-pressed='true'] {
-        border-color: var(--border);
-        color: var(--content-primary);
-        background-color: var(--background-hover);
-    }
-
-    .mcp-chip:focus-visible {
-        outline: 1px solid var(--border);
-        outline-offset: 1px;
-    }
-</style>

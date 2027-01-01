@@ -16,7 +16,6 @@ interface Props {
     homeLabel?: string | undefined; // "Home" link label (default 'Home')
     showFavorites?: boolean | undefined; // Saved tools link (default true; false for MCP v1)
     persistKey?: string | undefined; // distinct transition:persist key per vertical
-    showLatestFilter?: boolean | undefined; // forwarded from Layout (currently informational)
 }
 
 const {
@@ -190,12 +189,12 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 
     let MIN = 0;
     let STEP = 0;
-    // Max resize width is viewport-relative (24vw); min/step from spacing tokens.
-    const maxW = () => Math.round(window.innerWidth * 0.24);
+    // Max resize width is 24vw, floored above MIN so narrow desktops can still resize.
+    const maxW = () => Math.round(Math.max(window.innerWidth * 0.24, MIN * 1.25));
     const clamp = (v: number) => Math.min(maxW(), Math.max(MIN, v));
 
     function measure() {
-        MIN = tokenPx('--spacing-16'); // 96px min
+        MIN = tokenPx('--spacing-16') * 2; // 192px min
         STEP = tokenPx('--spacing-04'); // 8px keyboard step
     }
 

@@ -10,10 +10,10 @@
     "prompt-library",
     "gpt-prompts",
     "goodprompts",
-    "promptbox",
     "promptlayer",
     "openart",
     "promptbase",
-    "webprompts-dev"
+    "webprompts-dev",
+    "xprompts"
   ]
 }
