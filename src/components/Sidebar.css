@@ -1,5 +1,6 @@
 .app-sidebar {
     width: 20vw;
+    min-width: calc(var(--spacing-16) * 2); /* Keep equal to MIN in Sidebar.astro. */
     flex-shrink: 0;
     height: 100vh;
     box-sizing: border-box;

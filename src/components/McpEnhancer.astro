@@ -260,7 +260,10 @@
             const s = p.get('sort');
             sort = s === 'updated' || s === 'published' ? s : 'name';
             for (const k of ['transport', 'registry', 'status', 'install'] as const) {
-                filters[k] = new Set((p.get(k) ?? '').split(',').filter(Boolean));
+                // Without a button for it, a filter from the URL couldn't be cleared.
+                const hasButton = (v: string) =>
+                    document.querySelector(`[data-mcp-control="${k}"][data-value="${CSS.escape(v)}"]`) !== null;
+                filters[k] = new Set((p.get(k) ?? '').split(',').filter((v) => v && hasButton(v)));
             }
         } catch {
             /* ignore */
