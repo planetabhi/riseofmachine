@@ -189,8 +189,8 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
 
     let MIN = 0;
     let STEP = 0;
-    // Max resize width is viewport-relative (24vw); min/step from spacing tokens.
-    const maxW = () => Math.round(window.innerWidth * 0.24);
+    // Max resize width is 24vw, floored above MIN so narrow desktops can still resize.
+    const maxW = () => Math.round(Math.max(window.innerWidth * 0.24, MIN * 1.25));
     const clamp = (v: number) => Math.min(maxW(), Math.max(MIN, v));
 
     function measure() {

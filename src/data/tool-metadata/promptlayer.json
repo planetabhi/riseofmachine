@@ -9,11 +9,11 @@
   "related": [
     "gpt-prompts",
     "goodprompts",
-    "promptbox",
     "flowgpt",
     "openart",
     "promptbase",
     "webprompts-dev",
-    "xprompts"
+    "xprompts",
+    "prompthero"
   ]
 }

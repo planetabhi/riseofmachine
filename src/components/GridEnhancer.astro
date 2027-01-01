@@ -158,7 +158,10 @@
             const params = new URLSearchParams(window.location.search);
             sort = params.get('sort') === 'name' ? 'name' : 'latest';
             const wanted = (params.get('pricing') ?? '').split(',');
-            pricing = new Set(PRICE_GROUPS.filter((g) => wanted.includes(g)));
+            // Without a button for it, a filter from the URL couldn't be cleared.
+            const hasButton = (g: PriceGroup) =>
+                document.querySelector(`[data-tool-control="pricing"][data-value="${g}"]`) !== null;
+            pricing = new Set(PRICE_GROUPS.filter((g) => wanted.includes(g) && hasButton(g)));
             applySort();
             syncControls();
             void runSearch(params.get('q') ?? '');

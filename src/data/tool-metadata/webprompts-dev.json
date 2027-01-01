@@ -14,7 +14,7 @@
     "prompt-library",
     "seedance2prompt",
     "goodprompts",
-    "promptbox"
+    "promptlayer"
   ],
   "links": {
     "pricing": "https://webprompts.dev/pricing",
