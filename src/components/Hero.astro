@@ -10,6 +10,7 @@ interface Props {
     showSearch?: boolean;
     searchPlaceholder?: string;
     agentPrompt?: string | undefined;
+    searchAction?: string | undefined;
     showMetrics?: boolean;
     // Detail pages render their own H1 (the item name), so the hero title steps down.
     titleAs?: 'h1' | 'p' | undefined;
@@ -21,6 +22,7 @@ const {
     showSearch = false,
     searchPlaceholder = 'Search by name, category, or feature...',
     agentPrompt,
+    searchAction,
     showMetrics = false,
     titleAs: Title = 'h1',
 } = Astro.props;
@@ -43,7 +45,7 @@ const metrics = [
         <p class="hero-tagline nu-u-text--secondary-alt">{tagline}</p>
         {showSearch && (
             <div class="hero-search">
-                <SearchInput placeholder={searchPlaceholder} agentPrompt={agentPrompt} />
+                <SearchInput placeholder={searchPlaceholder} agentPrompt={agentPrompt} searchAction={searchAction} />
             </div>
         )}
         {showMetrics && (

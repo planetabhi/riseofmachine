@@ -988,6 +988,15 @@ import { agIcon } from './agents/icons';
         showPanel(link, { push: true, focus: true });
     }
 
+    // "Show latest" can be toggled while the panel is open, so originUrl's `new` may be stale.
+    function listingUrl() {
+        const url = new URL(originUrl || (openCategory ? `/${openCategory}` : '/'), location.origin);
+        const toggle = document.getElementById('new-filter-toggle');
+        if (toggle?.getAttribute('aria-pressed') === 'true') url.searchParams.set('new', '1');
+        else if (toggle) url.searchParams.delete('new');
+        return url.pathname + url.search;
+    }
+
     function hidePanel() {
         const panel = panelEl();
         if (!panel) return;
@@ -1005,7 +1014,7 @@ import { agIcon } from './agents/icons';
             // Restore the listing URL in place (no ClientRouter navigation) so the
             // close animation stays smooth instead of jerking on a page transition.
             try {
-                history.replaceState(null, '', originUrl || (openCategory ? `/${openCategory}` : '/'));
+                history.replaceState(history.state, '', listingUrl());
             } catch { /* history unavailable */ }
         } else if (/^\/tools\//.test(location.pathname) && openCategory) {
             // Direct-loaded tool page: closing returns to the category listing.
@@ -1083,6 +1092,14 @@ import { agIcon } from './agents/icons';
                 playCue('close');
                 hidePanel();
             }
+        });
+
+        window.addEventListener('search:start', () => {
+            if (!pushed || !isOpen()) return;
+            pushed = false;
+            lastFocus = null; // focus stays in the search field
+            history.replaceState(history.state, '', listingUrl());
+            hidePanel();
         });
 
         document.addEventListener('keydown', (e) => {

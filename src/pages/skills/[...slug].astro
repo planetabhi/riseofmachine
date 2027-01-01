@@ -57,6 +57,7 @@ const breadcrumbs = [
     twitterTitle={skillTitle}
     twitterDescription={metaDescription}
     showSearch={true}
+    searchAction={category ? `/skills/${category}/` : '/skills/'}
     showHero={true}
     heroTitleAs="p"
     searchPlaceholder={category ? `Search ${categoryTitle} skills...` : 'Search skills...'}

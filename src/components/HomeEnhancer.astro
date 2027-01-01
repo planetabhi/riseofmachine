@@ -164,7 +164,7 @@
         loadingMore = true;
         try {
             const recs = await loadRecords();
-            if (!isHome()) return;
+            if (!grid()) return;
             const next = recs.slice(rendered, rendered + PAGE);
             if (next.length) {
                 renderBatch(next);
@@ -178,7 +178,7 @@
     }
 
     function setSectionsHidden(hidden: boolean) {
-        ['section-latest', 'section-featured', 'section-contributors'].forEach((id) => {
+        ['section-latest', 'section-featured', 'section-contributors', 'newsletter-homepage'].forEach((id) => {
             const el = document.getElementById(id);
             if (el) el.hidden = hidden;
         });
@@ -206,13 +206,14 @@
         searching = true;
         setSectionsHidden(true);
         const recs = await loadRecords();
-        if (seq !== searchSeq || location.pathname !== '/') return;
-        if (!fuse) {
+        // Not a pathname check: an open panel changes the URL while this grid stays.
+        if (seq !== searchSeq || !g.isConnected) return;
+        if (!fuse && recs.length) {
             const { default: Fuse } = await import('fuse.js');
             fuse = new Fuse(recs, fuseOptions);
         }
-        if (seq !== searchSeq) return;
-        const results = fuse.search(q).map((x: { item: Rec }) => x.item);
+        if (seq !== searchSeq || !g.isConnected) return;
+        const results: Rec[] = fuse ? fuse.search(q).map((x: { item: Rec }) => x.item) : [];
         g.replaceChildren();
         renderBatch(results);
         rendered = results.length;

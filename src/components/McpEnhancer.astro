@@ -25,6 +25,7 @@
     let scoped: Rec[] = []; // records for this page's category (or all)
     let view: Rec[] = []; // scoped + search + filters + sort
     let rendered = 0;
+    let ready = false; // false until this page's records have loaded
     let io: IntersectionObserver | null = null;
     let catTitles: Record<string, string> = {};
 
@@ -101,7 +102,7 @@
     function matches(r: Rec): boolean {
         if (query.length >= 2) {
             const hay = `${r.t} ${r.b} ${r.s}`.toLowerCase();
-            if (!hay.includes(query)) return false;
+            if (!query.split(/\s+/).every((word) => hay.includes(word))) return false;
         }
         if (filters.status.size && !filters.status.has(r.st)) return false;
         if (filters.install.size && !filters.install.has(r.k)) return false;
@@ -203,7 +204,7 @@
 
     function recompute() {
         const list = listEl();
-        if (!list) return;
+        if (!list || !ready) return;
         view = sortRecs(scoped.filter(matches));
         list.replaceChildren();
         rendered = 0;
@@ -280,6 +281,7 @@
     }
 
     async function init() {
+        ready = false;
         if (!gridEl()) return;
         query = '';
         sort = 'name';
@@ -287,8 +289,11 @@
         buildCatMap();
         readUrl();
         syncControls();
-        records = await loadRecords(indexUrl());
-        if (!gridEl()) return; // navigated away while loading
+        const url = indexUrl();
+        const loaded = await loadRecords(url);
+        if (!gridEl() || url !== indexUrl()) return; // navigated away while loading
+        records = loaded;
+        ready = true;
         scope();
         setupObserver();
         recompute();
@@ -305,6 +310,11 @@
                 recompute();
                 writeUrl();
             }
+        });
+
+        // Filters may have changed while a panel was open over the listing.
+        window.addEventListener('mcp:listing-restored', () => {
+            if (gridEl()) writeUrl();
         });
 
         // Filter/sort controls delegate through [data-mcp-control].
