@@ -8,13 +8,13 @@
   "slug": "sickleaveemail",
   "related": [
     "carejobs-career-tools",
-    "newsletter-name-generator",
     "headcanon-generator",
     "bexiai",
     "detector-writer",
     "humanize",
     "wordstudio",
-    "cowriter"
+    "cowriter",
+    "passivecraft"
   ],
   "links": {
     "privacy": "https://sickleaveemail.help/privacy",

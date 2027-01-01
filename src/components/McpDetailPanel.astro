@@ -645,6 +645,7 @@ import { detailIcon } from './detail-icons';
             hidePanel();
             try {
                 history.replaceState(history.state, '', originUrl || (openCategory ? `/mcp/${openCategory}` : '/mcp'));
+                window.dispatchEvent(new Event('mcp:listing-restored'));
             } catch {
                 /* history unavailable */
             }

@@ -98,11 +98,16 @@ const wandIcon = agentPrompt
     };
 
     const dispatch = (raw: string) => {
-        clearTimeout(debounce);
+        cancelPending();
         const value = raw.trim();
         const action = input()?.dataset.searchAction;
         if (action) {
-            if (value.length >= 2) void navigate(`${action}?${QUERY_PARAM}=${encodeURIComponent(value)}`);
+            if (value.length < 2) return;
+            const url = new URL(action, location.origin);
+            // Keep any sort and filters already applied on the detail page.
+            url.search = location.search;
+            url.searchParams.set(QUERY_PARAM, value);
+            void navigate(url.href);
             return;
         }
         // An open detail panel restores the listing URL before the query is written to it.
@@ -112,6 +117,10 @@ const wandIcon = agentPrompt
     };
 
     let debounce: ReturnType<typeof setTimeout> | undefined;
+    const cancelPending = () => {
+        clearTimeout(debounce);
+        debounce = undefined;
+    };
 
     const input = () => document.getElementById('tool-search') as HTMLInputElement | null;
     const clearBtn = () => document.getElementById('search-clear') as HTMLButtonElement | null;
@@ -221,13 +230,18 @@ const wandIcon = agentPrompt
 
         el.addEventListener('input', () => {
             toggleClear(el);
-            clearTimeout(debounce);
+            cancelPending();
             const value = el.value;
             const path = location.pathname;
             debounce = setTimeout(() => {
-                // A panel opened or the page changed since typing; don't undo that.
+                debounce = undefined;
+                // The page changed since typing; don't search the new one.
                 if (location.pathname === path) dispatch(value);
             }, 300);
+        });
+
+        el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.isComposing) dispatch(el.value);
         });
 
         clearBtn()?.addEventListener('click', () => {
@@ -277,15 +291,30 @@ const wandIcon = agentPrompt
         });
 
         // A pending search must not hijack a link click or Back.
-        document.addEventListener('astro:before-preparation', () => clearTimeout(debounce));
+        document.addEventListener('astro:before-preparation', cancelPending);
 
-        // Keep focus and in-progress typing when a search navigates to its listing.
-        let carried: { value: string; caret: number } | null = null;
+        // Runs before the panels' document listeners, so the URL they restore on close has the query.
+        window.addEventListener('click', (e) => {
+            const el = input();
+            if (debounce === undefined || !el) return;
+            if (!(e.target as HTMLElement).closest('a[data-tool-link], a[data-mcp-link], a[data-skill-link]')) return;
+            if (el.dataset.searchAction) cancelPending();
+            else dispatch(el.value);
+        }, true);
+
+        // Keep the field's latest text, and focus if it had it, when a search navigates to its listing.
+        let carried: { value: string; selection: [number, number] | null } | null = null;
         document.addEventListener('astro:before-swap', (e) => {
             const el = input();
             const searching = e.navigationType !== 'traverse' && e.to.searchParams.has(QUERY_PARAM);
-            carried = searching && el && document.activeElement === el
-                ? { value: el.value, caret: el.selectionStart ?? el.value.length }
+            const focused = !!el && document.activeElement === el;
+            carried = searching && el
+                ? {
+                    value: el.value,
+                    selection: focused
+                        ? [el.selectionStart ?? el.value.length, el.selectionEnd ?? el.value.length]
+                        : null,
+                }
                 : null;
         });
         document.addEventListener('astro:after-swap', () => {
@@ -294,8 +323,9 @@ const wandIcon = agentPrompt
             bind();
             el.value = carried.value;
             toggleClear(el);
+            if (!carried.selection) return;
             el.focus();
-            el.setSelectionRange(carried.caret, carried.caret);
+            el.setSelectionRange(...carried.selection);
         });
 
         // Registered once (module runs once); fires on initial load + every

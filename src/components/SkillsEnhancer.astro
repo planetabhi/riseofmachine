@@ -17,6 +17,7 @@
     let scoped: Rec[] = []; // records for this page's category (or all)
     let view: Rec[] = []; // scoped + search
     let rendered = 0;
+    let ready = false; // false until this page's records have loaded
     let io: IntersectionObserver | null = null;
     let query = '';
 
@@ -60,7 +61,7 @@
     function matches(r: Rec): boolean {
         if (query.length >= 2) {
             const hay = `${r.s} ${r.b} ${r.src}`.toLowerCase();
-            if (!hay.includes(query)) return false;
+            if (!query.split(/\s+/).every((word) => hay.includes(word))) return false;
         }
         return true;
     }
@@ -114,7 +115,7 @@
 
     function recompute() {
         const list = listEl();
-        if (!list) return;
+        if (!list || !ready) return;
         view = scoped.filter(matches).toSorted((a, b) => a.s.localeCompare(b.s));
         list.replaceChildren();
         rendered = 0;
@@ -164,11 +165,15 @@
     }
 
     async function init() {
+        ready = false;
         if (!gridEl()) return;
         query = '';
         readUrl();
-        records = await loadRecords(indexUrl());
-        if (!gridEl()) return; // navigated away while loading
+        const url = indexUrl();
+        const loaded = await loadRecords(url);
+        if (!gridEl() || url !== indexUrl()) return; // navigated away while loading
+        records = loaded;
+        ready = true;
         scope();
         setupObserver();
         recompute();

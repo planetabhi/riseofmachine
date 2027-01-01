@@ -9,11 +9,11 @@
   "related": [
     "cowriter",
     "sickleaveemail",
-    "newsletter-name-generator",
     "headcanon-generator",
     "bexiai",
     "detector-writer",
     "humanize",
-    "wordstudio"
+    "wordstudio",
+    "fastwrite"
   ]
 }
