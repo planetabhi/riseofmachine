@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "oss-insight",
   "related": [
+    "blaze-sql",
+    "ai2sql",
     "sqlmate",
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "markitdown",
-    "not-human-search",
-    "nat-checker"
+    "teable",
+    "rybbit",
+    "firecrawl",
+    "droidrun",
+    "roboto"
   ],
   "links": {
     "privacy": "https://ossinsight.io/privacy"

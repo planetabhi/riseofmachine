@@ -7,14 +7,14 @@
   "date-added": "2024-10-23",
   "slug": "song-generator",
   "related": [
-    "music-generator",
-    "suno",
-    "tinymusic",
     "lyrics-to-song",
-    "murekaai",
-    "wondera",
+    "words-into-music",
+    "vocal-remover",
+    "music-generator",
     "tomusic",
-    "imagetomusic"
+    "make-song-ai",
+    "tinymusic",
+    "mubert"
   ],
   "links": {
     "pricing": "https://songgenerator.io/pricing",

@@ -7,13 +7,8 @@
   "date-added": "2025-06-03",
   "slug": "summarize",
   "related": [
-    "viralrot",
-    "vivago",
-    "decohere",
-    "video-to-video-ai",
-    "grok-video-maker",
-    "seedance-2-ai-video-generator",
-    "dadan",
-    "freebeat"
+    "getyoutubetranscript",
+    "transcribe-video-ai",
+    "dadan"
   ]
 }

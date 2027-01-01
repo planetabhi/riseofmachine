@@ -6,14 +6,5 @@
   "tag": "From $25",
   "date-added": "2023-12-26",
   "slug": "delphi",
-  "related": [
-    "droprouter",
-    "hopscotch",
-    "kunavo",
-    "atlara",
-    "whizi",
-    "imagera-llm-api",
-    "teapot-router",
-    "uberllm"
-  ]
+  "related": []
 }

@@ -8,13 +8,13 @@
   "slug": "words-into-music",
   "related": [
     "lyrics-to-song",
-    "murekaai",
-    "tomusic",
+    "make-song-ai",
+    "song-generator",
     "musegen",
-    "makeasong",
-    "snon-lyric",
-    "music-generator",
-    "song-generator"
+    "songburst",
+    "tomusic",
+    "song-lyrics-review",
+    "snon-lyric"
   ],
   "links": {
     "pricing": "https://wordsintomusic.com/pricing",

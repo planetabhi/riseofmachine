@@ -8,13 +8,13 @@
   "slug": "f5-tts",
   "related": [
     "kyutai-tts",
-    "audio-transcriber-ai",
-    "voicetype",
-    "sound-tools",
-    "voqusa",
-    "sonicker",
     "nicevoice",
-    "dubbing-ai"
+    "voicetype",
+    "sonicker",
+    "unreal-speech",
+    "sound-tools",
+    "wellsaid-labs",
+    "whisper"
   ],
   "links": {
     "privacy": "https://www.f5tts.net/privacy"

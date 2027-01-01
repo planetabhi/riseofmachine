@@ -8,13 +8,7 @@
   "slug": "fork",
   "related": [
     "agentschat",
-    "inola",
-    "artigram",
-    "sqlmate",
-    "markitdown",
-    "not-human-search",
-    "nat-checker",
-    "tensorblock-forge"
+    "vellum"
   ],
   "links": {
     "privacy": "https://fork.zone/privacy",

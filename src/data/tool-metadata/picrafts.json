@@ -7,14 +7,13 @@
   "date-added": "2026-01-26",
   "slug": "picrafts",
   "related": [
-    "z-image",
-    "banana-ai-1",
+    "imgkits",
     "gpt-image-2-2",
-    "makify-ai",
-    "imgstyler",
-    "gpt-image-2-1",
-    "zilivo-ai",
-    "gpt-image-2"
+    "yix",
+    "faceto3d",
+    "krea",
+    "editaimg",
+    "invoke"
   ],
   "links": {
     "pricing": "https://picrafts.com/pricing",

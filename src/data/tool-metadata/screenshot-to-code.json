@@ -7,14 +7,12 @@
   "date-added": "2026-01-06",
   "slug": "screenshot-to-code",
   "related": [
-    "amazon-codewhisperer",
     "curlshot",
-    "capy",
-    "loops",
-    "firecrawl",
-    "keenable",
-    "super-agent",
-    "alphaosint-mcp-servers"
+    "artigram",
+    "markitdown",
+    "tabnine",
+    "lintrule",
+    "fitten-code"
   ],
   "links": {
     "pricing": "https://screenshottocode.net/pricing",

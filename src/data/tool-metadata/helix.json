@@ -6,14 +6,5 @@
   "tag": "Freemium",
   "date-added": "2023-12-26",
   "slug": "helix",
-  "related": [
-    "text-remover",
-    "portia-ai",
-    "smythos",
-    "zen-agents",
-    "buildship",
-    "amazon-sagemaker",
-    "capy",
-    "loops"
-  ]
+  "related": []
 }

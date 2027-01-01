@@ -7,14 +7,14 @@
   "date-added": "2025-06-02",
   "slug": "chat-whisperer",
   "related": [
+    "cody",
+    "corpusiq",
+    "chatclient",
     "myreport",
     "prometai",
-    "chat-agents",
-    "chatclient",
-    "corpusiq",
-    "nametrust",
-    "lead-scorer",
-    "naoma-ai"
+    "social-intents",
+    "venturekit",
+    "credal-ai"
   ],
   "links": {
     "pricing": "https://chatwhisperer.ai/pricing",

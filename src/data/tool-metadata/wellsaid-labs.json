@@ -8,12 +8,12 @@
   "slug": "wellsaid-labs",
   "related": [
     "unreal-speech",
-    "trint",
-    "mp3-to-text",
-    "audjust-ai",
-    "lami",
-    "voicetype",
+    "elevenlabs",
+    "scribvoice",
+    "transcribe-video-to-the-text",
+    "f5-tts",
+    "nicevoice",
     "cleanaudio-ai",
-    "audio-muse"
+    "texttranscript"
   ]
 }

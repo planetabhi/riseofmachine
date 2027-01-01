@@ -8,13 +8,9 @@
   "slug": "q-developer",
   "related": [
     "developer-pal",
-    "blackbox-ai",
     "builderio",
-    "bito",
-    "cody-by-sourcegraph",
-    "forge",
-    "qodo",
-    "cursor"
+    "codeium",
+    "cody-by-sourcegraph"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/amazon-web-services",

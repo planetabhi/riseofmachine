@@ -9,12 +9,12 @@
   "related": [
     "litellm",
     "llamaindex",
-    "giga-ml",
-    "sid",
     "langchain",
     "helicone",
-    "imagera-llm-api",
-    "droprouter"
+    "atlara",
+    "hopscotch",
+    "openrouter",
+    "imagera-llm-api"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/langfuse",

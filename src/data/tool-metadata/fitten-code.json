@@ -8,12 +8,9 @@
   "slug": "fitten-code",
   "related": [
     "marscode",
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "sqlmate",
-    "markitdown",
-    "not-human-search"
+    "amazon-codewhisperer",
+    "tabnine",
+    "lintrule",
+    "screenshot-to-code"
   ]
 }

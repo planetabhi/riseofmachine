@@ -7,14 +7,14 @@
   "date-added": "2025-06-29",
   "slug": "anyimg",
   "related": [
-    "z-image",
-    "prisma",
     "image-to-anime",
+    "lora",
+    "ghibli-art-ai",
+    "imagefx",
+    "ghibli-app",
     "line-drawing-converter",
-    "mediaai-art",
-    "banana-ai-1",
-    "picrafts",
-    "nightcafe-creator"
+    "faceto3d",
+    "imgnai"
   ],
   "links": {
     "pricing": "https://anyimg.ai/pricing",

@@ -7,14 +7,8 @@
   "date-added": "2024-06-17",
   "slug": "srefhunter",
   "related": [
-    "shottoprompt",
-    "xprompts",
-    "banana-prompts",
-    "diligence-check",
-    "prompt-generator",
-    "goodprompts",
     "prompthero",
-    "seedance2prompt"
+    "gpt-prompts"
   ],
   "links": {
     "privacy": "https://srefhunter.top/privacy",

@@ -7,13 +7,10 @@
   "date-added": "2023-12-15",
   "slug": "teachable-machine",
   "related": [
-    "tensorblock-forge",
-    "not-human-search",
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "sqlmate",
-    "markitdown"
+    "liner",
+    "capy",
+    "amazon-sagemaker",
+    "new-ui",
+    "super-agent"
   ]
 }

@@ -7,14 +7,13 @@
   "date-added": "2026-12-16",
   "slug": "super-agent",
   "related": [
-    "scalekit",
-    "teable",
-    "firecrawl",
-    "nora",
-    "stringcom",
-    "capy",
-    "loops",
-    "keenable"
+    "beiluo-api",
+    "callmemcp",
+    "agentschat",
+    "fruit-ai-relay",
+    "cactal",
+    "open-interpreter",
+    "teachable-machine"
   ],
   "links": {
     "privacy": "https://super-agent.team/privacy-policy",

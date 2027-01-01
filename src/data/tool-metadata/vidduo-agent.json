@@ -7,14 +7,14 @@
   "date-added": "2025-06-29",
   "slug": "vidduo-agent",
   "related": [
-    "step-video-t2v",
-    "lyric-video-studio",
-    "video-translator",
     "video-to-prompt",
-    "airapvideo",
+    "video-to-video-ai",
+    "step-video-t2v",
     "seedance",
-    "viralrot",
-    "hoox"
+    "happyhorse",
+    "vidu-studio",
+    "createnew",
+    "refvid"
   ],
   "links": {
     "pricing": "https://www.vidduo.com/pricing",

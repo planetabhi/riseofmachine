@@ -7,13 +7,13 @@
   "date-added": "2023-12-11",
   "slug": "audiostrip",
   "related": [
+    "vocal-remover",
     "tinymusic",
-    "music-generator",
+    "lyrics-to-song",
     "song-generator",
-    "murekaai",
-    "wondera",
-    "tomusic",
-    "imagetomusic",
-    "music-ai"
+    "makeasong",
+    "words-into-music",
+    "make-song-ai",
+    "musikso"
   ]
 }

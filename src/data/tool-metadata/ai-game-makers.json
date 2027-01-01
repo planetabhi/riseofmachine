@@ -7,14 +7,14 @@
   "date-added": "2026-11-21",
   "slug": "ai-game-makers",
   "related": [
-    "saga",
+    "meshy",
+    "rosebud-ai",
     "game-generator",
-    "sprite-maker",
+    "saga",
+    "combos-ai",
     "soga-ai",
     "framesprite",
-    "meshy",
-    "sprite-sheet-tool",
-    "scanchess"
+    "sprite-maker"
   ],
   "links": {
     "pricing": "https://aigamemakers.com/pricing",

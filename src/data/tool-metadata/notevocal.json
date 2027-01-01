@@ -7,14 +7,7 @@
   "date-added": "2024-06-28",
   "slug": "notevocal",
   "related": [
-    "mp3-to-text",
-    "lami",
-    "voicetype",
-    "f5-tts",
-    "audio-transcriber-ai",
-    "transcribe-video-to-the-text",
-    "lyricstosong",
-    "trint"
+    "speechlab"
   ],
   "links": {
     "privacy": "https://www.notevocal.com/privacy-policy",

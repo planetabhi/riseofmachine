@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import type { ToolsConfig, Category, Tool } from '../src/types/index.ts';
-import { computeRelated } from './lib/related.ts';
+import { computeRelated, readDescriptions } from './lib/related.ts';
 import { readRecord, SLUG_RE, sortedLinks, validateLinks } from './lib/tool-links.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -42,7 +42,7 @@ try {
     const slugMap: Record<string, string[]> = fs.existsSync(slugMapPath)
         ? JSON.parse(fs.readFileSync(slugMapPath, 'utf-8'))
         : {};
-    const relatedMap = computeRelated(toolsData, slugMap);
+    const relatedMap = computeRelated(toolsData, slugMap, readDescriptions(path.dirname(toolsPath)));
 
     let totalFiles = 0;
     let totalSize = 0;

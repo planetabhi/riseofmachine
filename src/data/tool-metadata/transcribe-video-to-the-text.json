@@ -9,12 +9,12 @@
   "related": [
     "scribvoice",
     "trint",
-    "mp3-to-text",
-    "lami",
+    "audio-transcriber-ai",
     "voicetype",
-    "anyscript",
-    "lyricstosong",
-    "unreal-speech"
+    "voqusa",
+    "wellsaid-labs",
+    "descript",
+    "remove-audio"
   ],
   "links": {
     "privacy": "https://video2text.ttt.so/privacy",

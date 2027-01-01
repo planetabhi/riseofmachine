@@ -6,14 +6,5 @@
   "tag": "Freemium",
   "date-added": "2023-12-24",
   "slug": "normal",
-  "related": [
-    "gradient",
-    "multimodal",
-    "conduit",
-    "nametrust",
-    "lead-scorer",
-    "corpusiq",
-    "naoma-ai",
-    "ellie"
-  ]
+  "related": []
 }

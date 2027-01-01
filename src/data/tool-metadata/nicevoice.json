@@ -8,13 +8,13 @@
   "slug": "nicevoice",
   "related": [
     "sonicker",
-    "dubbing-ai",
     "voice-cloning-free",
-    "sound-tools",
-    "audio-transcriber-ai",
-    "voqusa",
-    "kyutai-tts",
-    "f5-tts"
+    "f5-tts",
+    "song-maker",
+    "elevenlabs",
+    "altered",
+    "wellsaid-labs",
+    "kits-ai"
   ],
   "links": {
     "pricing": "https://nicevoice.org/pricing",

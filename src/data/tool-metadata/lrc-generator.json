@@ -7,14 +7,14 @@
   "date-added": "2026-10-26",
   "slug": "lrc-generator",
   "related": [
-    "lyrics-to-song",
-    "music-ai",
-    "stable-audio",
     "words-into-music",
+    "lyrics-to-song",
+    "make-song-ai",
     "snon-lyric",
-    "lyria-4-music",
-    "tinymusic",
-    "makeasong"
+    "song-lyrics-review",
+    "personalized-song",
+    "localsong-ai",
+    "songella"
   ],
   "links": {
     "pricing": "https://ailrcgenerator.online/pricing",

@@ -7,14 +7,12 @@
   "date-added": "2025-06-01",
   "slug": "preset-generator",
   "related": [
+    "anime-generator",
+    "removebg",
+    "hama",
+    "photo",
     "gemini-flash-image",
-    "flux-ai-online",
-    "flux-ai",
-    "image-changer-app",
-    "photoed",
-    "bulk-watermark-remover",
-    "image-editor-ai",
-    "flux-3"
+    "bg-eraser"
   ],
   "links": {
     "x": "https://x.com/Legendaryprese",

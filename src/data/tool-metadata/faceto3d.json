@@ -7,14 +7,14 @@
   "date-added": "2026-01-12",
   "slug": "faceto3d",
   "related": [
-    "image-to-anime",
-    "ghibli-app",
-    "mycoloringai",
-    "prisma",
-    "ghibli-art-ai",
     "line-drawing-converter",
+    "image-to-anime",
+    "image-to-3d-ai",
     "anyimg",
-    "mediaai-art"
+    "picrafts",
+    "makify-ai",
+    "mediaai-art",
+    "imagefx"
   ],
   "links": {
     "pricing": "https://faceto3d.com/pricing",

@@ -7,14 +7,14 @@
   "date-added": "2026-09-03",
   "slug": "seedclip",
   "related": [
+    "openseedance",
+    "seedance",
     "seedance-2-ai-video-generator",
     "seedance-ai-video-generator",
-    "ugcad-ai",
-    "openseedance",
     "wan-22-ai",
     "wan-ai",
-    "bgchanger",
-    "veo-video"
+    "veo-video",
+    "motion-control"
   ],
   "links": {
     "pricing": "https://seedclip.net/pricing",

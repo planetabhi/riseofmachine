@@ -7,14 +7,10 @@
   "date-added": "2024-08-31",
   "slug": "flux-ai-online",
   "related": [
-    "flux-ai",
     "flux-3",
-    "gemini-flash-image",
-    "preset-generator",
-    "image-changer-app",
-    "photoed",
-    "bulk-watermark-remover",
-    "image-editor-ai"
+    "flux-ai",
+    "photoshootsi",
+    "nanopic"
   ],
   "links": {
     "privacy": "https://fluxaiweb.com/privacy-policy"

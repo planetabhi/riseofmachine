@@ -7,14 +7,13 @@
   "date-added": "2023-12-12",
   "slug": "rosebud-ai",
   "related": [
-    "combos-ai",
-    "framesprite",
     "ai-game-makers",
-    "sprite-sheet-tool",
-    "scanchess",
-    "sprite-maker",
-    "rolechar",
-    "game-generator"
+    "game-generator",
+    "combos-ai",
+    "saga",
+    "soga-ai",
+    "framesprite",
+    "meshy"
   ],
   "links": {
     "pricing": "https://rosebud.ai/pricing",

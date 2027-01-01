@@ -7,14 +7,9 @@
   "date-added": "2026-11-03",
   "slug": "sprite-maker",
   "related": [
-    "ai-game-makers",
-    "framesprite",
     "sprite-sheet-tool",
-    "scanchess",
-    "rolechar",
-    "game-generator",
-    "chub",
-    "meshy"
+    "framesprite",
+    "ai-game-makers"
   ],
   "links": {
     "pricing": "https://spritemaker.app/pricing",

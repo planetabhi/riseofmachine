@@ -8,13 +8,13 @@
   "slug": "litellm",
   "related": [
     "langfuse",
-    "llamaindex",
-    "chatgpt",
-    "giga-ml",
-    "langchain",
-    "helicone",
+    "atlara",
+    "imagera-llm-api",
     "hopscotch",
-    "atlara"
+    "chatgpt",
+    "uberllm",
+    "coderplan",
+    "openrouter"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/berri-ai",

@@ -7,14 +7,14 @@
   "date-added": "2026-08-05",
   "slug": "audjust-ai",
   "related": [
-    "cleanaudio-ai",
+    "aimakesong",
+    "song-maker",
+    "sync",
     "audio-muse",
     "mix-audio",
-    "scribvoice",
-    "remove-audio",
-    "trint",
-    "sync",
-    "wellsaid-labs"
+    "lyricstosong",
+    "harmonai",
+    "audio-transcriber-ai"
   ],
   "links": {
     "pricing": "https://audjust.ai/pricing",

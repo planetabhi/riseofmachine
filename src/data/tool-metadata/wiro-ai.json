@@ -8,12 +8,12 @@
   "slug": "wiro-ai",
   "related": [
     "router",
-    "beiluo-api",
-    "aigocode",
-    "poe-api",
-    "eggapi",
     "hiapi",
-    "tensorblock-forge",
-    "outrun"
+    "beiluo-api",
+    "great-work-labs",
+    "poe-api",
+    "inola",
+    "evolink",
+    "tensorblock-forge"
   ]
 }

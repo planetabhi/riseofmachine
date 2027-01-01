@@ -8,13 +8,13 @@
   "slug": "poe-api",
   "related": [
     "router",
-    "elva",
-    "keenable",
-    "cooper-email",
-    "strata",
-    "pythagora-20",
-    "amazon-sagemaker",
-    "tensorblock-forge"
+    "tensorblock-forge",
+    "hiapi",
+    "wiro-ai",
+    "beiluo-api",
+    "great-work-labs",
+    "aigocode",
+    "eggapi"
   ],
   "links": {
     "privacy": "https://poe.com/privacy",

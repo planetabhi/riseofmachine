@@ -7,13 +7,9 @@
   "date-added": "2023-12-15",
   "slug": "flowgpt",
   "related": [
+    "seedance2prompt",
     "prompt-library",
-    "gpt-prompts",
-    "goodprompts",
-    "promptlayer",
-    "openart",
-    "promptbase",
-    "webprompts-dev",
-    "xprompts"
+    "banana-prompts",
+    "gpt-prompts"
   ]
 }

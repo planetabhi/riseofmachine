@@ -7,14 +7,12 @@
   "date-added": "2025-12-14",
   "slug": "viralrot",
   "related": [
-    "vivago",
-    "decohere",
-    "video-to-video-ai",
-    "grok-video-maker",
+    "haiper-ai-video-generator",
     "seedance-2-ai-video-generator",
-    "dadan",
-    "freebeat",
-    "image2video"
+    "img2video",
+    "decohere",
+    "autopilot-shorts",
+    "shorts-generator"
   ],
   "links": {
     "pricing": "https://viralrot.com/pricing",

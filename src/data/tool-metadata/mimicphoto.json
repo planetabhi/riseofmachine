@@ -7,14 +7,8 @@
   "date-added": "2025-06-06",
   "slug": "mimicphoto",
   "related": [
-    "photoed",
-    "bulk-watermark-remover",
-    "image-editor-ai",
-    "flux-3",
-    "pictcraft",
-    "removebackgroundme",
-    "saypix",
-    "age-filter"
+    "beauty-test",
+    "flux-3"
   ],
   "links": {
     "privacy": "https://mimicphoto.com/privacy",

@@ -7,13 +7,11 @@
   "date-added": "2023-12-29",
   "slug": "giga-ml",
   "related": [
+    "llamaindex",
+    "langchain",
+    "openrouter",
     "helicone",
-    "artificialwatch",
-    "gptgeminigrokai",
     "coderplan",
-    "chatgpt",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena"
+    "litellm"
   ]
 }

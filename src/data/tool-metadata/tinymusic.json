@@ -7,14 +7,14 @@
   "date-added": "2026-12-15",
   "slug": "tinymusic",
   "related": [
-    "audiostrip",
-    "music-generator",
+    "make-song-ai",
+    "lyrics-to-song",
+    "vocal-remover",
+    "words-into-music",
+    "musegen",
     "song-generator",
-    "murekaai",
-    "wondera",
-    "tomusic",
-    "imagetomusic",
-    "music-ai"
+    "audiostrip",
+    "makeasong"
   ],
   "links": {
     "pricing": "https://tinymusic.ai/pricing",

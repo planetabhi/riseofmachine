@@ -7,14 +7,10 @@
   "date-added": "2026-10-26",
   "slug": "photo-extender",
   "related": [
+    "blur-background",
     "pebblely",
-    "add-person-to-photo",
-    "photo-style",
-    "photify",
-    "photoleap",
-    "pictcraft",
-    "hama",
-    "photoed"
+    "ilook",
+    "facerate"
   ],
   "links": {
     "privacy": "https://photo-extender.com/privacy",

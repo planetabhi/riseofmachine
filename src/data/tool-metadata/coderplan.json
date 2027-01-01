@@ -7,14 +7,14 @@
   "date-added": "2026-06-06",
   "slug": "coderplan",
   "related": [
-    "openrouter",
+    "imagera-llm-api",
+    "droprouter",
     "uberllm",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "chatgpt",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena"
+    "litellm",
+    "atlara",
+    "openrouter",
+    "hopscotch",
+    "kunavo"
   ],
   "links": {
     "pricing": "https://coderplan.ai/pricing",

@@ -7,14 +7,11 @@
   "date-added": "2025-12-30",
   "slug": "banana-prompts",
   "related": [
-    "xprompts",
-    "goodprompts",
-    "shottoprompt",
     "prompt-generator",
-    "diligence-check",
-    "srefhunter",
-    "gpt-prompts",
-    "promptlayer"
+    "xprompts",
+    "flowgpt",
+    "prompt-library",
+    "gpt-prompts"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/banana-prompts",

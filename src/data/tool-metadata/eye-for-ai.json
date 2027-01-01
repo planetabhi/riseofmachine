@@ -7,13 +7,7 @@
   "date-added": "2023-12-15",
   "slug": "eye-for-ai",
   "related": [
-    "gpt-prompts",
-    "webprompts-dev",
-    "seedance2prompt",
-    "prompt-library",
     "openart",
-    "prompthero",
-    "img2prompt",
-    "prompt-generator"
+    "webprompts-dev"
   ]
 }

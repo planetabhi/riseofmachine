@@ -7,14 +7,13 @@
   "date-added": "2025-06-06",
   "slug": "trint",
   "related": [
-    "scribvoice",
     "transcribe-video-to-the-text",
+    "scribvoice",
+    "audio-transcriber-ai",
     "sync",
-    "wellsaid-labs",
-    "mp3-to-text",
-    "audjust-ai",
-    "lami",
-    "voicetype"
+    "voqusa",
+    "descript",
+    "dubbing-30"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/trint",

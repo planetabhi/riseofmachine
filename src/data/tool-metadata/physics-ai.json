@@ -7,14 +7,12 @@
   "date-added": "2026-10-26",
   "slug": "physics-ai",
   "related": [
-    "my-math-solver-ai",
     "math-ai",
-    "quiz-cabin",
-    "examful-ai",
-    "mathnow",
+    "my-math-solver-ai",
     "learnfast",
-    "adun",
-    "summarizai"
+    "mathnow",
+    "examful-ai",
+    "miss-formula"
   ],
   "links": {
     "pricing": "https://physicsai.chat/pricing",

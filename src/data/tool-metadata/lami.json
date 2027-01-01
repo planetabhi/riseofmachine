@@ -7,14 +7,10 @@
   "date-added": "2025-06-17",
   "slug": "lami",
   "related": [
-    "mp3-to-text",
-    "voicetype",
-    "audio-muse",
-    "mix-audio",
-    "transcribe-video-to-the-text",
     "lyricstosong",
-    "trint",
-    "unreal-speech"
+    "audio-muse",
+    "aimakesong",
+    "song-maker"
   ],
   "links": {
     "pricing": "https://lami.ai/pricing",

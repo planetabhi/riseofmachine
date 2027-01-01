@@ -8,13 +8,13 @@
   "slug": "outrun",
   "related": [
     "apihot",
-    "apidly-cloud",
+    "hiapi",
+    "poe-api",
     "aigocode",
     "router",
-    "poe-api",
-    "eggapi",
     "wiro-ai",
-    "tensorblock-forge"
+    "fruit-ai-relay",
+    "kilowatt"
   ],
   "links": {
     "pricing": "https://outrun.to/pricing",

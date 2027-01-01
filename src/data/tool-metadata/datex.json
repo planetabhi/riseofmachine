@@ -8,13 +8,7 @@
   "slug": "datex",
   "related": [
     "rizz-line-generator",
-    "warmr",
-    "tweenery",
-    "wavegrain",
-    "bulkpublish",
-    "ogimage",
-    "authorscale",
-    "uplodio"
+    "rizz-lines"
   ],
   "links": {
     "pricing": "https://datex.website/pricing",

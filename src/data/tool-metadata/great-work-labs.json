@@ -7,14 +7,14 @@
   "date-added": "2026-11-24",
   "slug": "great-work-labs",
   "related": [
+    "wiro-ai",
     "poe-api",
     "tensorblock-forge",
-    "aigocode",
     "router",
     "eggapi",
-    "wiro-ai",
-    "outrun",
-    "fruit-ai-relay"
+    "inola",
+    "shaped",
+    "apihot"
   ],
   "links": {
     "pricing": "https://labs.greatwork.company/pricing",

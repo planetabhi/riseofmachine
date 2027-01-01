@@ -7,14 +7,14 @@
   "date-added": "2025-11-19",
   "slug": "new-ui",
   "related": [
-    "axflow",
+    "lobe-chat",
+    "frontend",
     "tinygrad",
-    "yylo",
-    "n8n-workflow-builder",
-    "rybbit",
-    "ai-sdk-5-by-vercel",
-    "ollama-desktop-app",
-    "rysana"
+    "rysana",
+    "axflow",
+    "onenode",
+    "stringcom",
+    "cactal"
   ],
   "links": {
     "privacy": "https://new-ui.com/privacy",

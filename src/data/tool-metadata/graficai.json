@@ -7,13 +7,13 @@
   "date-added": "2025-08-30",
   "slug": "graficai",
   "related": [
-    "flux-3",
-    "image-to-image",
-    "pictcraft",
+    "bulk-image-generator",
+    "remove-background-by-picsart",
+    "image-describer",
+    "bulk-watermark-remover",
+    "piximagen",
     "bulkgen-ai",
-    "magnific",
-    "removebackgroundme",
-    "imagine2",
-    "ai-image-combiner"
+    "dressx",
+    "removebackgroundme"
   ]
 }

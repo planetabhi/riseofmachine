@@ -7,14 +7,14 @@
   "date-added": "2025-06-02",
   "slug": "doculator",
   "related": [
+    "google-translate",
+    "pdfconvo",
+    "chatize",
+    "linnkai",
     "context",
-    "frontrunner-jobs",
-    "replypick",
-    "careerboom",
-    "tivrin",
-    "novastart",
-    "neverapply",
-    "screenpipe"
+    "koncile",
+    "pointer",
+    "humata"
   ],
   "links": {
     "pricing": "https://doculator.org/pricing",

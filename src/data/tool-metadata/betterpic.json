@@ -7,14 +7,9 @@
   "date-added": "2025-06-06",
   "slug": "betterpic",
   "related": [
-    "aragon-ai",
-    "photoed",
-    "bulk-watermark-remover",
-    "imgai",
-    "image-editor-ai",
-    "flux-3",
-    "freeupscaler",
-    "holiday-portraits"
+    "headshot-photo",
+    "mypicnow",
+    "aragon-ai"
   ],
   "links": {
     "pricing": "https://www.betterpic.io/pricing",

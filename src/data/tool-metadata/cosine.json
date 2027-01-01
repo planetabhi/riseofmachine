@@ -7,14 +7,9 @@
   "date-added": "2023-12-24",
   "slug": "cosine",
   "related": [
+    "zen-agents",
     "not-human-search",
-    "agentschat",
-    "inola",
-    "fork",
-    "artigram",
-    "sqlmate",
-    "markitdown",
-    "nat-checker"
+    "specstream"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/cosine-ai",

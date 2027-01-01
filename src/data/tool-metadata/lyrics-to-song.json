@@ -8,12 +8,12 @@
   "slug": "lyrics-to-song",
   "related": [
     "words-into-music",
+    "make-song-ai",
     "song-generator",
-    "suno",
-    "makeasong",
-    "lrc-generator",
-    "snon-lyric",
-    "tera-studio",
+    "song-lyrics-review",
+    "tomusic",
+    "tinymusic",
+    "vocal-remover",
     "localsong-ai"
   ],
   "links": {

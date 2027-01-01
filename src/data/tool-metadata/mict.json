@@ -7,14 +7,14 @@
   "date-added": "2026-12-09",
   "slug": "mict",
   "related": [
+    "wan-ai",
+    "snapgen-ai",
+    "grok-video-generator",
+    "grok-video-maker",
     "vidney",
+    "video-grid-ai",
     "towan-ai",
-    "kling-40-ai-video-generator",
-    "video-to-prompt",
-    "img2video",
-    "tryrapvideo",
-    "picloft",
-    "tryveo3"
+    "kling-40-ai-video-generator"
   ],
   "links": {
     "privacy": "https://mict.io/privacy-policy",

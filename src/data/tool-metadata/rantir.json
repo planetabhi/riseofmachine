@@ -7,13 +7,12 @@
   "date-added": "2025-06-02",
   "slug": "rantir",
   "related": [
-    "synthetic",
-    "poe-api",
-    "roboto",
+    "synexa",
+    "capmonster-cloud",
     "scalekit",
-    "teable",
-    "tensorblock-forge",
-    "firecrawl",
-    "strata"
+    "n8n-workflow-builder",
+    "loops",
+    "smythos",
+    "chef"
   ]
 }

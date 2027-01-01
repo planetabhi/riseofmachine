@@ -8,12 +8,6 @@
   "slug": "promptbase",
   "related": [
     "gpt-prompts",
-    "goodprompts",
-    "promptlayer",
-    "flowgpt",
-    "openart",
-    "webprompts-dev",
-    "xprompts",
     "prompthero"
   ]
 }

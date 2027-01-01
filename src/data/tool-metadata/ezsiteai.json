@@ -7,14 +7,10 @@
   "date-added": "2025-06-01",
   "slug": "ezsiteai",
   "related": [
-    "kleap",
     "easysite",
-    "droxy",
-    "makeform",
-    "lodol",
-    "pageree",
-    "make-song-ai",
-    "musikso"
+    "kleap",
+    "pageai",
+    "makeform"
   ],
   "links": {
     "pricing": "https://ezsite.ai/pricing"

@@ -7,14 +7,14 @@
   "date-added": "2026-08-20",
   "slug": "imagine2",
   "related": [
-    "image-to-image",
-    "pictcraft",
-    "image-text-editor",
-    "muapi",
     "image-editor-ai",
-    "flux-3",
-    "graficai",
-    "bulkgen-ai"
+    "imgai",
+    "photoed",
+    "pictcraft",
+    "freemaker-ai",
+    "ezmaker-ai",
+    "image-text-editor",
+    "flux-ai"
   ],
   "links": {
     "pricing": "https://imagine2.net/pricing",

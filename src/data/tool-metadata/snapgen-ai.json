@@ -7,14 +7,14 @@
   "date-added": "2026-12-11",
   "slug": "snapgen-ai",
   "related": [
-    "video-to-video-ai",
-    "ugcad-ai",
-    "seedclip",
-    "openseedance",
-    "wan-22-ai",
     "wan-ai",
-    "bgchanger",
-    "video-to-prompt"
+    "mict",
+    "veo-video",
+    "gemini-omni-ai",
+    "ombak",
+    "video-grid-ai",
+    "grok-video-maker",
+    "vidney"
   ],
   "links": {
     "pricing": "https://snapgenai.lol/pricing",

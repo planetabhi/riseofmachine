@@ -8,13 +8,13 @@
   "slug": "sonicker",
   "related": [
     "nicevoice",
-    "dubbing-ai",
     "voice-cloning-free",
-    "sound-tools",
-    "audio-transcriber-ai",
-    "voqusa",
-    "kyutai-tts",
-    "f5-tts"
+    "f5-tts",
+    "mp3-to-text",
+    "yap",
+    "respeecher",
+    "elevenlabs",
+    "unreal-speech"
   ],
   "links": {
     "pricing": "https://www.sonicker.com/pricing",

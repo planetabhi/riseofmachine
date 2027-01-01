@@ -7,14 +7,10 @@
   "date-added": "2024-10-30",
   "slug": "replicate",
   "related": [
-    "modal",
     "potpie-aipotpie",
-    "artificialwatch",
-    "sarvam",
-    "gptgeminigrokai",
-    "coderplan",
-    "chatgpt",
-    "deepseek"
+    "modal",
+    "langchain",
+    "atlara"
   ],
   "links": {
     "pricing": "https://replicate.com/pricing",

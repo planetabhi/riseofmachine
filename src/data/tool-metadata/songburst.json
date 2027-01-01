@@ -7,14 +7,14 @@
   "date-added": "2023-12-28",
   "slug": "songburst",
   "related": [
-    "raplyrics",
-    "shazam",
-    "vocal-remover",
-    "personalized-song",
-    "localsong-ai",
-    "elevenlabssound-effects",
+    "words-into-music",
+    "suno",
     "music-generator",
-    "song-generator"
+    "image-to-music-ai",
+    "stable-audio",
+    "vocal-remover",
+    "song-generator",
+    "lyrics-to-song"
   ],
   "links": {
     "x": "https://x.com/brettunhandled"

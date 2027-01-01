@@ -9,12 +9,10 @@
   "related": [
     "aimakesong",
     "lyricstosong",
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio"
+    "audio-muse",
+    "nicevoice",
+    "audjust-ai",
+    "lami"
   ],
   "links": {
     "pricing": "https://www.aisongmaker.io/pricing",

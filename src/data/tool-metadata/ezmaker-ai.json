@@ -8,13 +8,13 @@
   "slug": "ezmaker-ai",
   "related": [
     "ez-img-editor",
-    "imggen-ai",
-    "quitarfondo",
-    "freemaker-ai",
+    "image-editor-ai",
     "fast-image-ai-1",
-    "realistic-image-generator",
-    "freeupscaler",
-    "pictcraft"
+    "erase-bg",
+    "bulk-watermark-remover",
+    "photoed",
+    "blur-background",
+    "freemaker-ai"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/ezmaker-ai",

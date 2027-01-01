@@ -7,13 +7,10 @@
   "date-added": "2025-07-11",
   "slug": "semantic-email",
   "related": [
-    "blocks",
     "dashform",
-    "pointer",
-    "frontrunner-jobs",
-    "replypick",
-    "careerboom",
-    "tivrin",
-    "novastart"
+    "thinkfill",
+    "blocks",
+    "chatize",
+    "google-translate"
   ]
 }

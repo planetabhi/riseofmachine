@@ -7,14 +7,14 @@
   "date-added": "2025-06-02",
   "slug": "audio-muse",
   "related": [
-    "mix-audio",
-    "audjust-ai",
-    "lami",
     "cleanaudio-ai",
-    "kits-ai",
-    "scribvoice",
+    "song-maker",
+    "lami",
+    "aimakesong",
+    "lyricstosong",
     "remove-audio",
-    "trint"
+    "audjust-ai",
+    "mix-audio"
   ],
   "links": {
     "pricing": "https://audiomuse.ai/pricing",

@@ -8,13 +8,13 @@
   "slug": "fruit-ai-relay",
   "related": [
     "beiluo-api",
-    "hiapi",
-    "callmemcp",
-    "capmonster-cloud",
-    "blaze-sql",
+    "evolink",
+    "super-agent",
     "aigocode",
+    "poe-api",
     "router",
-    "poe-api"
+    "outrun",
+    "inola"
   ],
   "links": {
     "pricing": "https://www.cscxigua.com/pricing"

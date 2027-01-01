@@ -8,13 +8,13 @@
   "slug": "ghibli-app",
   "related": [
     "ghibli-art-ai",
-    "comicsai",
-    "image-to-3d-ai",
-    "image-to-image-maker",
-    "picture-generator",
-    "wanai",
-    "comfy",
-    "image-generator-nsfw"
+    "fastimage",
+    "image-to-anime",
+    "oc-maker-1",
+    "anyimg",
+    "imagefx",
+    "mediaai-art",
+    "exactly"
   ],
   "links": {
     "pricing": "https://aighibli.app/pricing",

@@ -7,14 +7,14 @@
   "date-added": "2025-12-24",
   "slug": "mp3-to-text",
   "related": [
-    "lami",
-    "voicetype",
+    "audio-transcriber-ai",
+    "cleanaudio-ai",
+    "fullcastbook",
+    "voqusa",
+    "sonicker",
     "transcribe-video-to-the-text",
-    "lyricstosong",
-    "trint",
-    "unreal-speech",
-    "wellsaid-labs",
-    "anyscript"
+    "texttranscript",
+    "scribvoice"
   ],
   "links": {
     "pricing": "https://mp3totext.net/pricing",

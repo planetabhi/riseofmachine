@@ -7,14 +7,13 @@
   "date-added": "2026-12-26",
   "slug": "kilowatt",
   "related": [
-    "aigocode",
-    "router",
-    "poe-api",
-    "eggapi",
-    "wiro-ai",
-    "tensorblock-forge",
+    "reachy-mini",
     "outrun",
-    "fruit-ai-relay"
+    "onenode",
+    "hiapi",
+    "poe-api",
+    "router",
+    "codebuddy"
   ],
   "links": {
     "pricing": "https://kilowatt.sh/pricing",

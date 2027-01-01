@@ -7,14 +7,11 @@
   "date-added": "2026-05-23",
   "slug": "igly-ai",
   "related": [
-    "z-image",
-    "mirrorize",
-    "image-to-3d-ai",
     "banana-ai-1",
-    "picrafts",
-    "image-to-image-maker",
-    "krea",
-    "gpt-image-2-2"
+    "mirrorize",
+    "flux-context-ai",
+    "zzo-ai",
+    "comfy"
   ],
   "links": {
     "pricing": "https://igly.ai/pricing",

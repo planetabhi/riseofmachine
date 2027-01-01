@@ -7,14 +7,7 @@
   "date-added": "2025-07-31",
   "slug": "muapi",
   "related": [
-    "flux-3",
-    "image-to-image",
-    "imagine2",
-    "graficai",
-    "pictcraft",
-    "bulkgen-ai",
-    "magnific",
-    "removebackgroundme"
+    "image-to-image"
   ],
   "links": {
     "pricing": "https://muapi.ai/pricing",

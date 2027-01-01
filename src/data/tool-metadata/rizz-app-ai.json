@@ -8,13 +8,7 @@
   "slug": "rizz-app-ai",
   "related": [
     "rizz-lines",
-    "rizz-line-generator",
-    "warmr",
-    "datex",
-    "tweenery",
-    "wavegrain",
-    "bulkpublish",
-    "ogimage"
+    "rizz-line-generator"
   ],
   "links": {
     "privacy": "https://rizzappai.com/privacy-policy",

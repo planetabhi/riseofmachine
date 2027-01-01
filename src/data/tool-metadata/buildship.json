@@ -7,14 +7,12 @@
   "date-added": "2023-12-29",
   "slug": "buildship",
   "related": [
-    "helix",
-    "portia-ai",
-    "smythos",
-    "zen-agents",
-    "amazon-sagemaker",
-    "capy",
-    "loops",
-    "firecrawl"
+    "n8n-workflow-builder",
+    "ai2sql",
+    "scade",
+    "wiro-ai",
+    "runpod",
+    "specstream"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/buildship",

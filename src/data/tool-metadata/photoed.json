@@ -7,14 +7,14 @@
   "date-added": "2026-12-31",
   "slug": "photoed",
   "related": [
-    "image-text-editor",
     "image-editor-ai",
+    "freemaker-ai",
+    "image-text-editor",
     "pictcraft",
-    "saypix",
-    "photify",
-    "photoleap",
-    "hama",
-    "imagine2"
+    "fromimage-ai",
+    "ezmaker-ai",
+    "image-changer-app",
+    "saypix"
   ],
   "links": {
     "pricing": "https://photoed.io/pricing",

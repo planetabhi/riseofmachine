@@ -7,14 +7,9 @@
   "date-added": "2025-06-14",
   "slug": "potpie-aipotpie",
   "related": [
-    "agents-by-athena",
-    "flowpoint",
+    "llamaindex",
     "replicate",
-    "artificialwatch",
-    "gptgeminigrokai",
-    "coderplan",
-    "chatgpt",
-    "deepseek"
+    "langchain"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/potpieai",

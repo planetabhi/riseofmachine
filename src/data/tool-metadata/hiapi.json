@@ -7,14 +7,14 @@
   "date-added": "2026-10-20",
   "slug": "hiapi",
   "related": [
-    "beiluo-api",
-    "fruit-ai-relay",
-    "callmemcp",
-    "capmonster-cloud",
-    "blaze-sql",
     "router",
     "wiro-ai",
-    "aigocode"
+    "beiluo-api",
+    "evolink",
+    "poe-api",
+    "outrun",
+    "tensorblock-forge",
+    "eggapi"
   ],
   "links": {
     "x": "https://x.com/hiapi_ai"

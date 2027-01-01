@@ -8,12 +8,8 @@
   "slug": "xprompts",
   "related": [
     "goodprompts",
-    "banana-prompts",
-    "shottoprompt",
-    "prompt-generator",
-    "diligence-check",
-    "srefhunter",
     "prompt-library",
+    "banana-prompts",
     "gpt-prompts"
   ]
 }

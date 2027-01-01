@@ -8,13 +8,10 @@
   "slug": "prompthero",
   "related": [
     "gpt-prompts",
-    "openart",
-    "webprompts-dev",
-    "prompt-library",
-    "seedance2prompt",
-    "eye-for-ai",
-    "goodprompts",
-    "srefhunter"
+    "img2prompt",
+    "srefhunter",
+    "promptbase",
+    "prompt-generator"
   ],
   "links": {
     "privacy": "https://prompthero.com/privacy-policy",

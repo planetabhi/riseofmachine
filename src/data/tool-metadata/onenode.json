@@ -7,14 +7,14 @@
   "date-added": "2025-07-11",
   "slug": "onenode",
   "related": [
+    "lobe-chat",
     "droidrun",
+    "new-ui",
     "smythos",
+    "reachy-mini",
     "codebuddy",
-    "nora",
-    "capy",
-    "loops",
-    "firecrawl",
-    "keenable"
+    "rybbit",
+    "kilowatt"
   ],
   "links": {
     "pricing": "https://www.onenode.ai/pricing",

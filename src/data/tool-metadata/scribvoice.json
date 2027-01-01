@@ -9,12 +9,12 @@
   "related": [
     "transcribe-video-to-the-text",
     "remove-audio",
+    "voqusa",
+    "audio-transcriber-ai",
     "trint",
-    "sync",
-    "audjust-ai",
-    "cleanaudio-ai",
-    "audio-muse",
-    "mix-audio"
+    "texttranscript",
+    "anyscript",
+    "wellsaid-labs"
   ],
   "links": {
     "pricing": "https://scribvoice.com/pricing",

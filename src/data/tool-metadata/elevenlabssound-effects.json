@@ -7,13 +7,7 @@
   "date-added": "2025-06-14",
   "slug": "elevenlabssound-effects",
   "related": [
-    "personalized-song",
-    "localsong-ai",
-    "shazam",
-    "raplyrics",
-    "vocal-remover",
-    "songburst",
-    "lyria-4-music",
-    "songella"
+    "stable-audio",
+    "song-generator"
   ]
 }

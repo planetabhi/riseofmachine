@@ -7,13 +7,9 @@
   "date-added": "2025-06-24",
   "slug": "dubbing-30",
   "related": [
+    "sync",
+    "dubbing-ai",
     "speechlab",
-    "trint",
-    "anyscript",
-    "texttranscript",
-    "fullcastbook",
-    "scribvoice",
-    "transcribe-video-to-the-text",
-    "remove-audio"
+    "trint"
   ]
 }

@@ -7,14 +7,11 @@
   "date-added": "2025-08-30",
   "slug": "ocrmd",
   "related": [
+    "koncile",
     "replypick",
-    "mindmap-extension",
-    "frontrunner-jobs",
-    "careerboom",
-    "tivrin",
-    "novastart",
-    "neverapply",
-    "screenpipe"
+    "pdfconvo",
+    "doculator",
+    "chatize"
   ],
   "links": {
     "pricing": "https://ocrmd.com/pricing",

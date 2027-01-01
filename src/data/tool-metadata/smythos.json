@@ -8,12 +8,12 @@
   "slug": "smythos",
   "related": [
     "droidrun",
-    "onenode",
-    "portia-ai",
-    "zen-agents",
     "amazon-sagemaker",
-    "cactal",
-    "elva",
-    "loops"
+    "shaped",
+    "liner",
+    "lobe-chat",
+    "onenode",
+    "reachy-mini",
+    "n8n-workflow-builder"
   ]
 }

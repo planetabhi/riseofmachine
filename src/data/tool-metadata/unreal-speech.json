@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "unreal-speech",
   "related": [
-    "voicetype",
     "wellsaid-labs",
-    "mp3-to-text",
-    "lami",
-    "transcribe-video-to-the-text",
-    "lyricstosong",
     "elevenlabs",
-    "whisper"
+    "f5-tts",
+    "voicetype",
+    "kyutai-tts",
+    "yap",
+    "scribvoice",
+    "sonicker"
   ],
   "links": {
     "pricing": "https://unrealspeech.com/pricing"

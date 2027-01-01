@@ -66,10 +66,11 @@ const seoTitle = toolPageTitle(titleName, tool.body);
 const rawDescription = [meta.description, tool.body]
   .filter((d): d is string => typeof d === "string" && d.trim().length > 0)
   .sort((a, b) => b.length - a.length)[0] ?? "";
+const listed = meta.related?.length ? "pricing, links, and alternatives" : "pricing and links";
 const seoDescription = truncateDescription(
   rawDescription.length >= 70
     ? rawDescription
-    : `${rawDescription.replace(/[.\s]+$/, "")}${rawDescription ? ". " : ""}${tool.title} is listed in ${seo.h1} on Rise of Machine, with pricing, links, and alternatives.`
+    : `${rawDescription.replace(/[.\s]+$/, "")}${rawDescription ? ". " : ""}${tool.title} is listed in ${seo.h1} on Rise of Machine, with ${listed}.`
 );
 
 // Gate-checked at build by scripts/generate-tool-links.ts; labels are ours, never the page's text.

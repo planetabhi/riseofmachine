@@ -7,14 +7,13 @@
   "date-added": "2025-10-22",
   "slug": "cody-by-sourcegraph",
   "related": [
-    "blackbox-ai",
     "developer-pal",
-    "bito",
-    "q-developer",
-    "qodo",
-    "forge",
-    "builderio",
-    "cursor"
+    "blackbox-ai",
+    "graphify",
+    "imagera-code",
+    "codestream",
+    "codeium",
+    "q-developer"
   ],
   "links": {
     "pricing": "https://sourcegraph.com/pricing",

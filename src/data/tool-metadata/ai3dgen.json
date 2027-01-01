@@ -8,13 +8,13 @@
   "slug": "ai3dgen",
   "related": [
     "imgto3d",
-    "tripo",
     "to3dmodel",
-    "image-to-3d-model",
+    "kaedim",
     "phototostl",
-    "trellis-2",
-    "x-design",
-    "luma-ai"
+    "image-to-3d-model",
+    "floor-plan-maker",
+    "luma-ai",
+    "mint"
   ],
   "links": {
     "pricing": "https://www.ai3dgen.com/pricing",

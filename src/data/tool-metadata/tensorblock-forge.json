@@ -7,13 +7,13 @@
   "date-added": "2025-07-07",
   "slug": "tensorblock-forge",
   "related": [
-    "inola",
-    "teachable-machine",
-    "create-apidev",
     "poe-api",
-    "agentschat",
-    "fork",
-    "artigram",
-    "sqlmate"
+    "router",
+    "hiapi",
+    "wiro-ai",
+    "beiluo-api",
+    "great-work-labs",
+    "aigocode",
+    "inola"
   ]
 }

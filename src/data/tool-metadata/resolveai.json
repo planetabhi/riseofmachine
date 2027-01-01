@@ -7,14 +7,9 @@
   "date-added": "2025-06-06",
   "slug": "resolveai",
   "related": [
-    "artificialwatch",
-    "gptgeminigrokai",
-    "coderplan",
+    "sid",
     "chatgpt",
-    "deepseek",
-    "potpie-aipotpie",
-    "agents-by-athena",
-    "character"
+    "llamaindex"
   ],
   "links": {
     "pricing": "https://resolveai.co/pricing",

@@ -7,14 +7,9 @@
   "date-added": "2026-01-22",
   "slug": "bulkgen-ai",
   "related": [
-    "flux-3",
-    "image-to-image",
-    "graficai",
-    "pictcraft",
-    "magnific",
-    "removebackgroundme",
-    "imagine2",
-    "ai-image-combiner"
+    "bulk-image-generator",
+    "bulk-watermark-remover",
+    "graficai"
   ],
   "links": {
     "pricing": "https://bulkgen.co/pricing",

@@ -1039,11 +1039,6 @@
     "title": "Free AI Writer - Text Generator & AI Copywriting Assistant",
     "description": "Simplified AI Writer is a free ai copywriting assistant that generates high-quality content for blogs, articles, product descriptions, websites & social media."
   },
-  "newsletter-name-generator": {
-    "slug": "newsletter-name-generator",
-    "title": "AI Newsletter Name Generator (Substack, Beehiiv) – Free",
-    "description": "Your newsletter name matters. Generate newsletter names with AI to build a profitable email list for Beehiiv, Substack, Or Kit."
-  },
   "strut": {
     "slug": "strut",
     "title": "Strut – The complete writing workspace",
@@ -2051,12 +2046,6 @@
     "slug": "thesify",
     "title": "Thesify - Ethical AI Tools That Improve Your Academic Writing",
     "description": "Thesify: Review your academic writing with real-time feedback. Thesify helps you improve papers, theses, essays, and grant proposals. Developed with educators and universities for academic integrity."
-  },
-  "toeflhub": {
-    "slug": "toeflhub",
-    "title": "ToeflHub 新托福模考：2026 新版托福 iBT 在线模考与 AI 评分",
-    "description": "新托福模考平台：按 2026 新版托福 iBT 结构 1:1 还原机考界面，阅读、听力、写作、口语四科题型全覆盖，口语写作 AI 评分，考完出 1–6 分带成绩报告。68 套全真模考、5000+ 题目，注册即送 1 套模考，关注公众号再领 2 套。",
-    "ogImage": "https://toeflhub.com/og-image.png"
   },
   "albus": {
     "slug": "albus",
@@ -4231,10 +4220,6 @@
     "slug": "promptbase",
     "title": "AI Prompts | PromptBase: The #1 Marketplace for AI Prompts",
     "description": "The #1 marketplace for AI prompts. Find 240,000+ prompts for ChatGPT, Gemini, Midjourney and more. Start creating better AI content, instantly."
-  },
-  "promptbox": {
-    "slug": "promptbox",
-    "title": "PromptBox"
   },
   "prompthero": {
     "slug": "prompthero",

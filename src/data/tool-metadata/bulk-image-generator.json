@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "bulk-image-generator",
   "related": [
-    "image-optimizer",
     "bulkgen-ai",
-    "gemini-flash-image",
-    "image-enlarger",
-    "realistic-image-generator",
-    "image-changer-app",
-    "photo",
-    "flux-ai-online"
+    "bulk-watermark-remover",
+    "graficai",
+    "facevary",
+    "faceswap",
+    "remove-background-by-picsart",
+    "dressx",
+    "piximagen"
   ],
   "links": {
     "pricing": "https://bulkimagegeneration.com/pricing",

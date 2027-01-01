@@ -7,14 +7,9 @@
   "date-added": "2023-12-24",
   "slug": "scade",
   "related": [
-    "synthetic",
-    "starter-best",
     "runpod",
-    "outrun",
-    "apihot",
-    "eggapi",
-    "agentschat",
-    "capy"
+    "buildship",
+    "tinq"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/scade-pro",

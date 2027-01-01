@@ -7,14 +7,12 @@
   "date-added": "2026-12-25",
   "slug": "apidly-cloud",
   "related": [
-    "outrun",
-    "apihot",
-    "stackgen",
-    "capy",
-    "capmonster-cloud",
+    "runpod",
     "alphaosint-mcp-servers",
-    "not-human-search",
-    "eggapi"
+    "outrun",
+    "curlshot",
+    "capy",
+    "strata"
   ],
   "links": {
     "pricing": "https://apidly.com/pricing",

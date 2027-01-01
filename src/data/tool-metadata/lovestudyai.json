@@ -7,14 +7,12 @@
   "date-added": "2025-06-06",
   "slug": "lovestudyai",
   "related": [
-    "thea",
     "study-fetch",
+    "mindgrasp",
+    "thea",
     "summarizai",
-    "math-ai",
-    "essaybot",
-    "miss-formula",
-    "teachany",
-    "thesify"
+    "adun",
+    "learnfast"
   ],
   "links": {
     "pricing": "https://lovestudy.ai/pricing",

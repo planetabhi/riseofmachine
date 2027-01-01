@@ -8,13 +8,13 @@
   "slug": "videotranslatororg",
   "related": [
     "video-translator",
+    "voxsail",
     "studios-by-deepbrain-ai",
     "d-id",
-    "viralrot",
-    "vivago",
-    "decohere",
     "burncaps",
-    "video-to-video-ai"
+    "transcribe-video-ai",
+    "rask-ai",
+    "dubbah"
   ],
   "links": {
     "privacy": "https://videotranslator.org/privacy-policy",

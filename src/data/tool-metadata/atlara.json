@@ -8,13 +8,13 @@
   "slug": "atlara",
   "related": [
     "hopscotch",
-    "uberllm",
-    "droprouter",
+    "litellm",
     "imagera-llm-api",
-    "kunavo",
-    "coderplan",
+    "uberllm",
     "chatgpt",
-    "openrouter"
+    "kunavo",
+    "langfuse",
+    "coderplan"
   ],
   "links": {
     "pricing": "https://atlara.ai/pricing",

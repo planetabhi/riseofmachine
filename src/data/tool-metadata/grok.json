@@ -6,14 +6,5 @@
   "tag": "Free",
   "date-added": "2025-06-14",
   "slug": "grok",
-  "related": [
-    "microsoft-copilot",
-    "qwen",
-    "deepseekv4dev",
-    "ai-agents-live",
-    "ai-agents-list",
-    "chat100",
-    "deepseek",
-    "droprouter"
-  ]
+  "related": []
 }

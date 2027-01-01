@@ -7,14 +7,14 @@
   "date-added": "2025-06-06",
   "slug": "prisma",
   "related": [
-    "anyimg",
-    "mediaai-art",
-    "nightcafe-creator",
-    "furryai",
-    "imgnai",
-    "lora",
     "imagefx",
-    "mycoloringai"
+    "mediaai-art",
+    "ghibli-art-ai",
+    "imgnai",
+    "anyimg",
+    "ghibli-app",
+    "fastimage",
+    "lora"
   ],
   "links": {
     "x": "https://x.com/PrismaAI"

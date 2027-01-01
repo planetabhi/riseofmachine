@@ -8,13 +8,13 @@
   "slug": "desearch",
   "related": [
     "specstream",
-    "aigocode",
     "keenable",
-    "elva",
-    "curlshot",
-    "cooper-email",
     "firecrawl",
-    "cactal"
+    "curlshot",
+    "elva",
+    "poe-api",
+    "cooper-email",
+    "not-human-search"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/desearch-ai",

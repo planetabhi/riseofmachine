@@ -7,14 +7,14 @@
   "date-added": "2026-04-07",
   "slug": "kling-30",
   "related": [
-    "openseedance",
-    "kling-ai",
     "seedance",
-    "viralrot",
-    "vivago",
-    "decohere",
-    "video-to-video-ai",
-    "grok-video-maker"
+    "kling-40-ai-video-generator",
+    "motion-control",
+    "kling-ai",
+    "grok-video-maker",
+    "gemini-omni-ai",
+    "openseedance",
+    "refvid"
   ],
   "links": {
     "pricing": "https://kling-3.net/pricing",

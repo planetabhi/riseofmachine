@@ -7,13 +7,13 @@
   "date-added": "2023-12-22",
   "slug": "suno",
   "related": [
-    "song-generator",
+    "words-into-music",
+    "songburst",
+    "snon-lyric",
     "lyrics-to-song",
-    "tera-studio",
-    "lyria-4-music",
-    "tinymusic",
-    "makeasong",
-    "no-stairs-please",
-    "lrc-generator"
+    "song-generator",
+    "vocal-remover",
+    "shazam",
+    "make-song-ai"
   ]
 }

@@ -7,14 +7,11 @@
   "date-added": "2023-12-15",
   "slug": "getimg-ai",
   "related": [
-    "image2ai",
-    "imgdesk",
+    "rundiffusion",
+    "hotpot",
+    "zzo-ai",
     "meigen-ai",
-    "nanobanana-pro",
-    "mirrorize",
-    "stockimg",
-    "image-to-3d-ai",
-    "astria"
+    "imgdesk"
   ],
   "links": {
     "pricing": "https://getimg.ai/pricing",

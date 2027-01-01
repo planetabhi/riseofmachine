@@ -8,13 +8,12 @@
   "slug": "undetect",
   "related": [
     "detector-writer",
+    "pptdetector",
+    "ryter-pro",
     "originality",
-    "rightblogger",
-    "botowski",
-    "copyai",
-    "easy-peasy",
-    "lek",
-    "pptdetector"
+    "bypassgpt",
+    "justdone-ai",
+    "humanize"
   ],
   "links": {
     "privacy": "https://aiundetect.com/privacy",

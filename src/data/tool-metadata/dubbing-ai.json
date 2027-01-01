@@ -7,14 +7,12 @@
   "date-added": "2023-12-22",
   "slug": "dubbing-ai",
   "related": [
-    "sonicker",
-    "nicevoice",
-    "sound-tools",
-    "audio-transcriber-ai",
-    "voqusa",
-    "kyutai-tts",
-    "f5-tts",
-    "voicemod"
+    "voicemod",
+    "dubbing-30",
+    "fullcastbook",
+    "speechlab",
+    "voice-cloning-free",
+    "sync"
   ],
   "links": {
     "privacy": "https://dubbingai.io/privacy-policy",

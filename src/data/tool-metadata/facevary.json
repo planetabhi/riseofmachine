@@ -7,13 +7,11 @@
   "date-added": "2025-07-19",
   "slug": "facevary",
   "related": [
+    "faceswap",
     "faceswapfree",
     "giffaceswap",
-    "ilook",
-    "freeupscaler",
-    "freemaker-ai",
-    "anime-generator",
-    "interior-design-planner",
-    "realistic-image-generator"
+    "bulk-image-generator",
+    "facerate",
+    "ilook"
   ]
 }

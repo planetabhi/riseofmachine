@@ -8,12 +8,10 @@
   "slug": "kyutai-tts",
   "related": [
     "f5-tts",
-    "audio-transcriber-ai",
-    "sound-tools",
-    "voqusa",
-    "sonicker",
-    "nicevoice",
-    "dubbing-ai",
-    "voicetype"
+    "openwispr",
+    "voicetype",
+    "voicemod",
+    "whisper",
+    "unreal-speech"
   ]
 }

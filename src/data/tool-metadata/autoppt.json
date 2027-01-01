@@ -7,14 +7,12 @@
   "date-added": "2025-06-02",
   "slug": "autoppt",
   "related": [
-    "pitch",
-    "plus-docs",
     "genppt",
-    "frontrunner-jobs",
-    "replypick",
-    "careerboom",
-    "tivrin",
-    "novastart"
+    "plus-docs",
+    "powered-template",
+    "decktopus",
+    "slidesai",
+    "pitch"
   ],
   "links": {
     "pricing": "https://app.autoppt.com/pricing"

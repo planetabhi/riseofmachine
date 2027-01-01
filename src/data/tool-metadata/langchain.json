@@ -7,14 +7,14 @@
   "date-added": "2023-12-25",
   "slug": "langchain",
   "related": [
-    "giga-ml",
-    "helicone",
     "langfuse",
-    "litellm",
-    "imagera-llm-api",
-    "droprouter",
-    "hopscotch",
-    "kunavo"
+    "llamaindex",
+    "helicone",
+    "giga-ml",
+    "potpie-aipotpie",
+    "openrouter",
+    "replicate",
+    "litellm"
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/company/langchain",
