@@ -9,12 +9,12 @@
   "related": [
     "apihot",
     "hiapi",
-    "poe-api",
     "aigocode",
+    "poe-api",
     "router",
     "wiro-ai",
     "fruit-ai-relay",
-    "kilowatt"
+    "eggapi"
   ],
   "links": {
     "pricing": "https://outrun.to/pricing",

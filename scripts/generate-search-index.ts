@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import type { ToolsConfig, Category, Tool } from '../src/types/index.ts';
 import { computeRelated, readDescriptions } from './lib/related.ts';
+import { alternativesErrors, enrichmentErrors, isStale, type Enrichment } from '../src/utils/alternatives.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,11 +23,12 @@ interface SearchRecord {
 }
 
 // Panel-open payload, keyed by slug: fuller description (d) + related slugs (r)
-// + FAQs (f) as [question, answer] pairs.
+// + FAQs (f) as [question, answer] pairs + whether an /alternatives page exists (a).
 interface PanelEntry {
     d?: string;
     r?: string[];
     f?: [string, string][];
+    a?: 1;
 }
 
 interface ToolDetails {
@@ -39,6 +41,7 @@ const metadataPath = path.join(__dirname, '../src/data/metadata.json');
 const slugMapPath = path.join(__dirname, '../src/data/slug-map.json');
 // Hand-reviewed About text and FAQs, one file per tool (written by the enrich-tool-detail skill).
 const toolDetailsDir = path.join(__dirname, '../src/data/tool-details');
+const alternativesDir = path.join(__dirname, '../src/data/alternatives');
 const outputPath = path.join(__dirname, '../public/search-index.json');
 // Fuller descriptions + related slugs live in a separate file, fetched only when
 // a tool panel opens — keeps the search index (loaded on search) lean.
@@ -59,6 +62,21 @@ try {
             if (!file.endsWith('.json')) continue;
             details[file.slice(0, -5)] = JSON.parse(fs.readFileSync(path.join(toolDetailsDir, file), 'utf-8'));
         }
+    }
+
+    const listed = new Set(data.tools.flatMap((c) => c.content.flatMap((t) => t.slug ?? [])));
+    const alternatives: Record<string, string[]> = JSON.parse(fs.readFileSync(`${alternativesDir}.json`, 'utf-8'));
+    for (const [slug, picks] of Object.entries(alternatives)) {
+        const errors = alternativesErrors(slug, picks, listed);
+        if (errors.length) throw new Error(`alternatives.json, ${slug}: ${errors.join('; ')}`);
+    }
+    for (const file of fs.readdirSync(alternativesDir)) {
+        if (!file.endsWith('.json')) continue;
+        const slug = file.slice(0, -5);
+        const page: Enrichment = JSON.parse(fs.readFileSync(path.join(alternativesDir, file), 'utf-8'));
+        const errors = enrichmentErrors(page, slug, alternatives[slug]);
+        if (errors.length) throw new Error(`alternatives/${file}: ${errors.join('; ')}`);
+        if (isStale(page.checked)) console.warn(`⚠️ alternatives/${file}: prices last checked ${page.checked}`);
     }
 
     const records: SearchRecord[] = [];
@@ -86,7 +104,8 @@ try {
             if (desc && desc !== body) entry.d = desc;
             if (related && related.length) entry.r = related;
             if (faqs.length) entry.f = faqs;
-            if (entry.d || entry.r || entry.f) panel[tool.slug] = entry;
+            if (alternatives[tool.slug]) entry.a = 1;
+            if (Object.keys(entry).length) panel[tool.slug] = entry;
         });
     });
 

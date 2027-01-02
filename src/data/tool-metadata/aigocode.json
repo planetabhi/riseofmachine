@@ -3,15 +3,15 @@
   "description": "AIGoCode 是订阅制的 AI 模型 API 平台，一个账号即可调用 Claude、GPT、Gemini、Grok 等全球主流模型，兼容官方协议，可直接接入 Claude Code、Codex 等 AI 编程工具。",
   "category": "developer",
   "url": "https://www.aigocode.net/?utm_source=riseofmachine.com&utm_medium=directory&utm_campaign=2026q4-backlink&utm_content=20261114-aigocode&ref=riseofmachine.com",
-  "tag": "Pay as you go",
+  "tag": "Pay-as-you-go",
   "date-added": "2026-11-13",
   "slug": "aigocode",
   "related": [
     "poe-api",
     "router",
     "fruit-ai-relay",
-    "eggapi",
     "outrun",
+    "eggapi",
     "wiro-ai",
     "tensorblock-forge",
     "beiluo-api"

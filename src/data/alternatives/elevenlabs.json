@@ -1,0 +1,61 @@
+{
+  "slug": "elevenlabs",
+  "checked": "2027-01-02",
+  "answer": "For voice cloning in a browser, start with Sonicker or NiceVoice. Developers who need a speech API can look at Unreal Speech. Kyutai TTS is open source and runs on a personal computer. Fliki and DupDub combine voiceover with video tools.",
+  "target": {
+    "freePlan": "10,000 credits a month",
+    "paidFrom": "$6/mo",
+    "sources": ["https://elevenlabs.io/pricing"]
+  },
+  "picks": [
+    {
+      "slug": "unreal-speech",
+      "why": "A text-to-speech API for developers, with 48 voices and timestamps for each word. It suits apps that read long text aloud. It doesn't offer voice cloning.",
+      "freePlan": "250,000 characters a month",
+      "paidFrom": "$4.99/mo for 6 months, then $49/mo",
+      "sources": ["https://unrealspeech.com/pricing", "https://unrealspeech.com/"]
+    },
+    {
+      "slug": "sonicker",
+      "why": "Clones a voice from 3 seconds of audio and speaks 10 languages. It can also design a new voice. It suits short narration and character voices.",
+      "freePlan": "55 credits a month, 120 characters at a time",
+      "paidFrom": "$4.90/mo, billed yearly",
+      "sources": ["https://www.sonicker.com/pricing", "https://www.sonicker.com/"]
+    },
+    {
+      "slug": "nicevoice",
+      "why": "Clones a voice from a few seconds of audio, or reads a script in a ready-made voice. It can be tried without an account.",
+      "freePlan": "20 conversions a day, 200 characters each",
+      "paidFrom": "$9.90/mo",
+      "sources": ["https://nicevoice.org/pricing", "https://nicevoice.org/"]
+    },
+    {
+      "slug": "voice-cloning-free",
+      "why": "A voice cloning tool, also called MixVoice, with text to speech and dubbing. Paid plans share one monthly allowance between the website and the API. It suits long scripts, with up to 10,000 characters at a time.",
+      "freePlan": "Previews of up to 200 letters",
+      "paidFrom": "$2.45/mo, billed yearly",
+      "sources": ["https://aiclonevoicefree.com/pricing"]
+    },
+    {
+      "slug": "kyutai-tts",
+      "why": "Two open-source speech models. The smaller one, Pocket TTS, clones voices and runs on an ordinary processor. It suits developers who want to run speech on their own machine.",
+      "freePlan": "Open source",
+      "paidFrom": "Not listed",
+      "sources": ["https://kyutai.org/next/tts"]
+    },
+    {
+      "slug": "fliki",
+      "why": "Turns scripts, blog posts, and slides into narrated videos in more than 80 languages. It can also export audio only. It suits people who need the video as well as the voice.",
+      "freePlan": "Up to 12 minutes of voiceover a month",
+      "paidFrom": "$28/mo",
+      "sources": ["https://fliki.ai/pricing"]
+    },
+    {
+      "slug": "dupdub",
+      "why": "Combines voiceover, voice cloning, talking avatars, and video translation. It suits creators who want those tools in one subscription.",
+      "freePlan": "3-day trial with 5 credits",
+      "paidFrom": "$11/mo, billed yearly",
+      "sources": ["https://www.dupdub.com/pricing"]
+    }
+  ]
+}

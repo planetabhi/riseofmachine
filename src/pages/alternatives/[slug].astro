@@ -1,0 +1,262 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import ItemListSchema from "../../components/schema/ItemListSchema.astro";
+import Inline from "../../components/agents/Inline.astro";
+import { REPO_URL, SITE_URL } from "../../components/agents/data";
+import { comparisons, enrichmentFor, hasComparison, hasIcon, moreComparisons, toolFacts, type Comparison } from "../../components/alternatives/data";
+import { checkedDate, checkedMonth, linkTools } from "../../utils/alternatives";
+import { MAX_PAGE_TITLE } from "../../utils/seo";
+import "../../components/agents/agents.css";
+
+export function getStaticPaths() {
+  return comparisons.map((comparison) => ({ params: { slug: comparison.tool.slug }, props: { comparison } }));
+}
+
+const { comparison } = Astro.props as { comparison: Comparison };
+const { tool } = comparison;
+const name = tool.title;
+const count = comparison.picks.length;
+const enriched = enrichmentFor(tool.slug);
+
+const row = async (t: typeof tool) => {
+  const { summary, pricingUrl } = await toolFacts(t);
+  const pick = enriched?.picks.find((p) => p.slug === t.slug);
+  const plan = t.slug === tool.slug ? enriched?.target : pick;
+  return {
+    tool: t,
+    text: pick?.why ?? summary,
+    freePlan: plan?.freePlan,
+    price: plan?.paidFrom ?? t.tag ?? "Not provided",
+    priceUrl: pricingUrl ?? plan?.sources[0],
+  };
+};
+
+const groups = [
+  { id: "replacing", title: "What you're replacing", rows: [await row(tool)] },
+  { id: "alternatives", title: `${count} alternatives`, rows: await Promise.all(comparison.picks.map(row)) },
+];
+
+const more = moreComparisons(tool, 8);
+
+const pageTitle = enriched ? `${name} Alternatives in ${checkedMonth(enriched.checked)}` : `${name} Alternatives`;
+const names = comparison.picks.slice(0, 3).map((p) => p.title).join(", ");
+const description = enriched
+  ? `Compare ${count} ${name} alternatives by free plan and starting price, including ${names}. Checked ${checkedDate(enriched.checked)}.`
+  : `Compare ${count} ${name} alternatives, including ${names}: what each tool does and how it's priced.`;
+const canonicalUrl = `${SITE_URL}/alternatives/${tool.slug}/`;
+const reportUrl = `${REPO_URL}/issues/new?title=${encodeURIComponent(`Error on ${name} alternatives`)}`;
+
+const breadcrumbs = [
+  { name: "Alternatives", url: `${SITE_URL}/alternatives/` },
+  { name },
+];
+---
+
+<Layout
+  site={`Rise of Machine - ${name} alternatives`}
+  title={`${name} alternatives`}
+  tagline={enriched ? "What each one does, what's free, and what it costs" : "What each one does and how it's priced"}
+  pageTitle={pageTitle}
+  pageTitleSuffix={pageTitle.length <= MAX_PAGE_TITLE}
+  pageDescription={description}
+  canonicalUrl={canonicalUrl}
+  ogTitle={pageTitle}
+  ogDescription={description}
+  ogUrl={canonicalUrl}
+  ogType="website"
+  showHero={true}
+  showActionBar={false}
+>
+  <ItemListSchema items={comparison.picks} listName={`${name} alternatives`} />
+  <main id="main-content">
+    <Breadcrumb items={breadcrumbs} />
+    <div class="ag">
+      <div class="ag-sections alt-groups">
+        {enriched && <p class="alt-answer"><Inline text={linkTools(enriched.answer, comparison.picks)} /></p>}
+
+        {groups.map((g) => (
+          <section aria-labelledby={`alt-${g.id}-title`}>
+            <h2 class="ag-title nu-c-h6 nu-u-text--secondary alt-title" id={`alt-${g.id}-title`}>{g.title}</h2>
+            <ul role="list" class="alt-list">
+              {g.rows.map((r) => (
+                <li class="alt-row">
+                  {hasIcon(r.tool.slug) && <img src={`/favicons/${r.tool.slug}.png`} width="20" height="20" alt="" loading="lazy" />}
+                  <div class="alt-main">
+                    <h3 class="alt-name"><a href={`/tools/${r.tool.slug}`}>{r.tool.title}</a></h3>
+                    <p class="alt-text">{r.text}</p>
+                    {r.tool.slug !== tool.slug && hasComparison(r.tool.slug) && (
+                      <a class="alt-link alt-next" href={`/alternatives/${r.tool.slug}`}>{r.tool.title} alternatives</a>
+                    )}
+                  </div>
+                  <dl class="alt-price">
+                    {r.freePlan && <div><dt>Free plan</dt><dd>{r.freePlan}</dd></div>}
+                    <div>
+                      <dt>{r.freePlan ? "Paid from" : "Pricing"}</dt>
+                      <dd>
+                        {r.priceUrl
+                          ? <a class="alt-link" href={r.priceUrl} target="_blank" rel="noopener noreferrer nofollow">{r.price}<span class="ag-sr-only">, {r.tool.title} pricing (opens in a new tab)</span></a>
+                          : r.price}
+                      </dd>
+                    </div>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        <p class="alt-note">
+          {enriched && `Prices checked on ${checkedDate(enriched.checked)}, in US dollars before tax. `}
+          <a class="alt-link" href={reportUrl} target="_blank" rel="noopener noreferrer">Report an error<span class="ag-sr-only"> (opens in a new tab)</span></a>
+        </p>
+      </div>
+
+      <nav class="ag-jump" aria-labelledby="alt-more-title">
+        <p class="alt-more" id="alt-more-title">Alternatives to</p>
+        {more.map((c) => <a class="ag-chip" href={`/alternatives/${c.tool.slug}`} data-ruido="select">{c.tool.title}</a>)}
+      </nav>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .alt-groups {
+    gap: var(--spacing-00);
+  }
+
+  .alt-answer {
+    max-width: 65ch;
+    margin: 0 0 var(--spacing-05);
+    color: var(--content-secondary);
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body);
+  }
+
+  .alt-title {
+    padding-block-end: var(--spacing-03);
+    border-bottom: 0.5px solid var(--border-muted);
+  }
+
+  .alt-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .alt-row {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) minmax(0, 14rem);
+    column-gap: var(--spacing-04);
+    padding-block: var(--spacing-05);
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body-sm);
+  }
+
+  .alt-row + .alt-row {
+    border-top: 0.5px solid var(--border-muted);
+  }
+
+  .alt-row img {
+    border-radius: var(--spacing-16);
+  }
+
+  /* Fixed columns keep rows without an icon aligned. */
+  .alt-main {
+    grid-column: 2;
+    max-width: 60ch;
+  }
+
+  .alt-price {
+    grid-column: 3;
+    display: grid;
+    align-content: start;
+    gap: var(--spacing-03);
+    margin: 0;
+    padding-inline-start: var(--spacing-05);
+  }
+
+  .alt-name {
+    margin: 0;
+    font: inherit;
+  }
+
+  .alt-name a {
+    color: var(--content-primary);
+    text-decoration: none;
+    font-weight: 700;
+    font-family: "ROM-Bold", var(--system-ui);
+  }
+
+  .alt-text {
+    margin: var(--spacing-01) 0 0;
+    color: var(--content-secondary-alt);
+    text-wrap: pretty;
+  }
+
+  .alt-next {
+    display: inline-block;
+    margin-top: var(--spacing-02);
+    font-size: var(--desktop-caption);
+    line-height: var(--lh-desktop-caption);
+  }
+
+  .alt-price dt,
+  .alt-more,
+  .alt-note {
+    color: var(--content-secondary-alt);
+    font-size: var(--desktop-caption);
+    line-height: var(--lh-desktop-caption);
+  }
+
+  .alt-price dd {
+    margin: 0;
+    color: var(--content-secondary);
+  }
+
+  .alt-link {
+    color: var(--content-secondary);
+    text-decoration: underline;
+    text-decoration-color: var(--border-muted);
+    text-underline-offset: 0.2em;
+  }
+
+  .alt-name a:hover,
+  .alt-link:hover {
+    color: var(--accent);
+  }
+
+  .alt-name a:focus-visible,
+  .alt-link:focus-visible {
+    outline: 1px solid var(--button-primary);
+    outline-offset: 2px;
+  }
+
+  .alt-note {
+    margin: var(--spacing-05) 0 0;
+  }
+
+  .alt-more {
+    margin: 0;
+  }
+
+  @media (max-width: 64rem) {
+    .alt-more {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 48rem) {
+    .alt-row {
+      grid-template-columns: 20px minmax(0, 1fr);
+      row-gap: var(--spacing-03);
+    }
+
+    .alt-price {
+      grid-column: 2;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(0, 1fr);
+      padding-inline-start: 0;
+    }
+  }
+</style>

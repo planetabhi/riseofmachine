@@ -1,0 +1,66 @@
+---
+import BreadcrumbSchema from "./schema/BreadcrumbSchema.astro";
+
+// Visible trail plus its structured data. The last item is the current page.
+interface Props {
+  items: { name: string; url?: string }[];
+}
+
+const { items } = Astro.props;
+---
+
+<BreadcrumbSchema items={items} />
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol role="list">
+    {items.map((item, i) => (
+      <li>
+        {item.url && i < items.length - 1
+          ? <a href={new URL(item.url).pathname.replace(/(.)\/$/, "$1")}>{item.name}</a>
+          : <span aria-current="page">{item.name}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+
+<style>
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-02);
+    margin: 0 0 var(--spacing-05);
+    padding: 0;
+    list-style: none;
+    color: var(--content-secondary-alt);
+    font-size: var(--desktop-caption);
+    line-height: var(--lh-desktop-caption);
+  }
+
+  .breadcrumb li {
+    display: inline-flex;
+    gap: var(--spacing-02);
+  }
+
+  /* The empty alt text keeps screen readers from announcing the slash. */
+  .breadcrumb li + li::before {
+    content: "/";
+    content: "/" / "";
+  }
+
+  .breadcrumb a {
+    color: var(--content-secondary);
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover {
+    color: var(--accent);
+  }
+
+  .breadcrumb a:focus-visible {
+    outline: 1px solid var(--button-primary);
+    outline-offset: 2px;
+  }
+
+  .breadcrumb [aria-current] {
+    color: var(--content-primary);
+  }
+</style>

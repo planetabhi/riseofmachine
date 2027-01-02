@@ -9,7 +9,8 @@
   "related": [
     "bulk-image-generator",
     "bulk-watermark-remover",
-    "graficai"
+    "graficai",
+    "preset-generator"
   ],
   "links": {
     "pricing": "https://bulkgen.co/pricing",
