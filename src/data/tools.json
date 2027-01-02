@@ -6789,6 +6789,14 @@
           "slug": "riley-parenting"
         },
         {
+          "title": "RoadReply",
+          "body": "Guest messaging automation for Turo hosts.",
+          "tag": "From $16.99/mo",
+          "url": "https://roadreply.io/?ref=riseofmachine.com",
+          "date-added": "2027-01-02",
+          "slug": "roadreply"
+        },
+        {
           "title": "Runbear",
           "body": "Custom ChatGPT for Slack, Teams, HubSpot. Build AI teammates.",
           "tag": "Freemium",
