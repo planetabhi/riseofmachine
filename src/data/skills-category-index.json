@@ -1,7 +1,7 @@
 {
   "marketing": {
     "title": "Marketing",
-    "count": 57
+    "count": 58
   },
   "design": {
     "title": "Design",
@@ -11,17 +11,17 @@
     "title": "Agent workflows",
     "count": 41
   },
-  "databases": {
-    "title": "Databases",
-    "count": 16
-  },
   "testing": {
     "title": "Testing",
-    "count": 16
+    "count": 15
+  },
+  "databases": {
+    "title": "Databases",
+    "count": 11
   },
   "react": {
     "title": "React",
-    "count": 13
+    "count": 10
   },
   "mobile": {
     "title": "Mobile",

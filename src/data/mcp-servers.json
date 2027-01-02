@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:51:53.962Z",
+  "generatedAt": "2027-01-02T14:13:56.174Z",
   "servers": [
     {
       "slug": "academy-pokerayou-cobblemon-data",
@@ -92,12 +92,13 @@
             }
           ],
           "runtimeArguments": [
-            "agami-core[model,{database}]"
+            "--with",
+            "agami-core[model,postgres]"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "AGAMI_PROFILE=<value> AGAMI_ARTIFACTS_DIR=<value> uvx agami-core@0.10.1 agami-core[model,{database}]",
+      "installCommand": "AGAMI_PROFILE=<value> AGAMI_ARTIFACTS_DIR=<value> uvx --with agami-core[model,postgres] agami-core@0.10.1",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -727,13 +728,14 @@
           "version": "0.52.0",
           "runtimeHint": "npx",
           "runtimeArguments": [
+            "--package",
             "@clize/clize",
             "clize-mcp"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @clize/clize@0.52.0 @clize/clize clize-mcp",
+      "installCommand": "npx --package @clize/clize clize-mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -820,15 +822,17 @@
           "version": "0.2.6",
           "runtimeHint": "uvx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "<repository>"
           ],
           "runtimeArguments": [
+            "--with",
             "codenib[graph,mcp]==0.2.6"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx codenib@0.2.6 codenib[graph,mcp]==0.2.6 mcp",
+      "installCommand": "uvx --with codenib[graph,mcp]==0.2.6 codenib@0.2.6 mcp <repository>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -1200,8 +1204,8 @@
       "slug": "ai-dinglebear-cortex",
       "name": "ai.dinglebear/cortex",
       "title": "Cortex RMCP",
-      "description": "Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.",
-      "version": "3.13.2",
+      "description": "Find out what went wrong on your machines: one place for all their logs, for you and your AI app.",
+      "version": "3.19.1",
       "url": "https://github.com/dinglebear-ai/cortex",
       "remotes": [],
       "packages": [
@@ -1209,7 +1213,7 @@
           "registryType": "npm",
           "identifier": "@dinglebear/cortex",
           "transport": "stdio",
-          "version": "3.13.2",
+          "version": "3.19.1",
           "runtimeHint": "npx",
           "environmentVariables": [
             {
@@ -1247,15 +1251,15 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "CORTEX_HOME=<value> CORTEX_TOKEN=<value> CORTEX_API_TOKEN=<value> CORTEX_RMCP_VERSION=<value> CORTEX_RMCP_REPO=<value> CORTEX_RMCP_RELEASE_BASE_URL=<value> RUST_LOG=<value> npx @dinglebear/cortex@3.13.2 mcp",
+      "installCommand": "CORTEX_HOME=<value> CORTEX_TOKEN=<value> CORTEX_API_TOKEN=<value> CORTEX_RMCP_VERSION=<value> CORTEX_RMCP_REPO=<value> CORTEX_RMCP_RELEASE_BASE_URL=<value> RUST_LOG=<value> npx @dinglebear/cortex@3.19.1 mcp",
       "installKind": "package",
-      "category": "databases",
+      "category": "other",
       "categories": [
-        "databases"
+        "other"
       ],
       "status": "active",
-      "publishedAt": "2026-08-10T01:53:24.068345Z",
-      "updatedAt": "2026-08-10T01:53:24.068345Z",
+      "publishedAt": "2027-01-02T13:52:36.25333Z",
+      "updatedAt": "2027-01-02T13:52:36.25333Z",
       "websiteUrl": "https://github.com/dinglebear-ai/cortex",
       "repository": {
         "url": "https://github.com/dinglebear-ai/cortex",
@@ -1263,9 +1267,10 @@
         "id": "1194132851"
       },
       "icons": [
-        "https://avatars.githubusercontent.com/u/38927646?v=4"
+        "https://raw.githubusercontent.com/dinglebear-ai/cortex/main/assets/brand/icon-512.png",
+        "https://raw.githubusercontent.com/dinglebear-ai/cortex/main/assets/brand/icon.svg"
       ],
-      "iconUrl": "https://avatars.githubusercontent.com/u/38927646?v=4"
+      "iconUrl": "https://raw.githubusercontent.com/dinglebear-ai/cortex/main/assets/brand/icon-512.png"
     },
     {
       "slug": "ai-dinglebear-labby",
@@ -1774,12 +1779,13 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "gateco[mcp]",
             "gateco-mcp"
           ]
         }
       ],
-      "installCommand": "GATECO_API_KEY=<value> GATECO_BASE_URL=<value> uvx gateco@1.15.1 gateco[mcp] gateco-mcp",
+      "installCommand": "GATECO_API_KEY=<value> GATECO_BASE_URL=<value> uvx --from gateco[mcp] gateco-mcp",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -1918,12 +1924,13 @@
           ],
           "packageArguments": [
             "mcp",
+            "--transport",
             "stdio"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "TARESD_URL=<value> TARES_AUTH_TOKEN=<value> uvx tares@2.2.1 mcp stdio",
+      "installCommand": "TARESD_URL=<value> TARES_AUTH_TOKEN=<value> uvx tares@2.2.1 mcp --transport stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -2122,10 +2129,13 @@
           "identifier": "@kaiva/postgres-mcp",
           "transport": "stdio",
           "version": "0.1.3",
+          "packageArguments": [
+            "<database_url>"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx -y @kaiva/postgres-mcp@0.1.3",
+      "installCommand": "npx -y @kaiva/postgres-mcp@0.1.3 <database_url>",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -2734,7 +2744,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "OPENAI_API_KEY=<value> GEMINI_API_KEY=<value> ANTHROPIC_API_KEY=<value> npx @monkeytestai/monkeytester@0.7.2-beta.12 -y mcp",
+      "installCommand": "OPENAI_API_KEY=<value> GEMINI_API_KEY=<value> ANTHROPIC_API_KEY=<value> npx -y @monkeytestai/monkeytester@0.7.2-beta.12 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -3098,12 +3108,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "onesesh"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx onesesh@0.1.5 onesesh mcp",
+      "installCommand": "uvx --from onesesh onesesh mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -3218,11 +3229,12 @@
             }
           ],
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "<folder>"
           ]
         }
       ],
-      "installCommand": "PICSHA_API_KEY=<value> npx -y @picsha-ai/mcp-ingest-folder@0.1.2 mcp",
+      "installCommand": "PICSHA_API_KEY=<value> npx -y @picsha-ai/mcp-ingest-folder@0.1.2 mcp <folder>",
       "installKind": "package",
       "category": "storage",
       "categories": [
@@ -3614,15 +3626,17 @@
           ],
           "packageArguments": [
             "serve",
+            "--transport",
             "stdio"
           ],
           "runtimeArguments": [
+            "--with",
             "xbrlkit[mcp]"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "SEC_GOV_USER_AGENT=<value> uvx xbrlkit@0.36.1 xbrlkit[mcp] serve stdio",
+      "installCommand": "SEC_GOV_USER_AGENT=<value> uvx --with xbrlkit[mcp] xbrlkit@0.36.1 serve --transport stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -3985,12 +3999,13 @@
           "version": "0.3.3",
           "runtimeHint": "uvx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "<corpus_dir>"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx specself-local@0.3.3 mcp",
+      "installCommand": "uvx specself-local@0.3.3 mcp <corpus_dir>",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -4298,11 +4313,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.12"
           ]
         }
       ],
-      "installCommand": "uvx mirobody@1.6.7 3.12 mcp",
+      "installCommand": "uvx --python 3.12 mirobody@1.6.7 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -4726,10 +4742,13 @@
               "name": "CONNECTOR_ACCOUNTS",
               "description": "Optional. JSON that limits a connector whose tools act on one of several accounts (Pages, ad accounts, channels) to the ones you choose, keyed by the account keys --list prints, such as {\"pages\":[\"123\"]}."
             }
+          ],
+          "packageArguments": [
+            "<connector>"
           ]
         }
       ],
-      "installCommand": "CONNECTOR_ACCOUNTS=<value> npx -y @wiro-ai/wiro-agent-connectors@0.2.4",
+      "installCommand": "CONNECTOR_ACCOUNTS=<value> npx -y @wiro-ai/wiro-agent-connectors@0.2.4 <connector>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -5618,8 +5637,10 @@
             }
           ],
           "runtimeArguments": [
-            "type=bind,src={key_file},dst=/run/secrets/garmin_api_key,readonly",
-            "type=volume,src={volume},dst=/data"
+            "--mount",
+            "type=bind,src=<key_file>,dst=/run/secrets/garmin_api_key,readonly",
+            "--mount",
+            "type=volume,src=garmin-mcp-data,dst=/data"
           ]
         }
       ],
@@ -5798,12 +5819,14 @@
           "runtimeArguments": [
             "-i",
             "--rm",
+            "--env",
             "HEALTHSAVE_URL",
+            "--env",
             "HEALTHSAVE_API_KEY"
           ]
         }
       ],
-      "installCommand": "HEALTHSAVE_URL=<value> HEALTHSAVE_API_KEY=<value> docker run -i --rm -e HEALTHSAVE_URL -e HEALTHSAVE_API_KEY ghcr.io/umutkeltek/healthsave-observatory:v1.11.0 -i --rm HEALTHSAVE_URL HEALTHSAVE_API_KEY /opt/healthsave-mcp/bin/healthsave-mcp",
+      "installCommand": "HEALTHSAVE_URL=<value> HEALTHSAVE_API_KEY=<value> docker run -i --rm -e HEALTHSAVE_URL -e HEALTHSAVE_API_KEY ghcr.io/umutkeltek/healthsave-observatory:v1.11.0 /opt/healthsave-mcp/bin/healthsave-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -6097,7 +6120,8 @@
           ],
           "packageArguments": [
             "serve",
-            "--config"
+            "--config",
+            "<config_file>"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         },
@@ -6123,7 +6147,8 @@
             "--cap-drop=ALL",
             "--security-opt=no-new-privileges:true",
             "--pids-limit=64",
-            "type=bind,source={config_file},target=/configuration/guildcontrol.json,readonly"
+            "--mount",
+            "type=bind,source=<config_file>,target=/configuration/guildcontrol.json,readonly"
           ]
         },
         {
@@ -6132,7 +6157,7 @@
           "transport": "stdio"
         }
       ],
-      "installCommand": "DISCORD_BOT_TOKEN=<value> npx guildctl@3.0.6 serve --config",
+      "installCommand": "DISCORD_BOT_TOKEN=<value> npx guildctl@3.0.6 serve --config <config_file>",
       "installKind": "package",
       "category": "communication",
       "categories": [
@@ -6492,14 +6517,14 @@
       "slug": "app-postsail-postsail",
       "name": "app.postsail/postsail",
       "title": "PostSail",
-      "description": "Draft, check and publish posts to X and Bluesky via PostSail. Dry runs by default.",
-      "version": "0.1.2",
+      "description": "Videos to X, Bluesky, YouTube Shorts and Reels; text and images to X and Bluesky. Dry runs first.",
+      "version": "0.2.1",
       "url": "https://postsail.app/?ref=mcp-registry",
       "remotes": [],
       "packages": [
         {
           "registryType": "mcpb",
-          "identifier": "https://github.com/turgutsonmez/postsail-examples/releases/download/v0.1.2/postsail-mcp.mcpb",
+          "identifier": "https://github.com/turgutsonmez/postsail-examples/releases/download/v0.2.1/postsail-mcp.mcpb",
           "transport": "stdio",
           "environmentVariables": [
             {
@@ -6510,19 +6535,23 @@
             {
               "name": "POSTSAIL_MCP_ALLOW_PUBLISH",
               "description": "1 lets the server publish after a dry run. Default: dry runs only."
+            },
+            {
+              "name": "POSTSAIL_MCP_FILE_ROOT",
+              "description": "Optional folder the server may upload videos and images from. Not set: local files off."
             }
           ]
         }
       ],
-      "installCommand": "POSTSAIL_API_KEY=<value> POSTSAIL_MCP_ALLOW_PUBLISH=<value> mcpb install https://github.com/turgutsonmez/postsail-examples/releases/download/v0.1.2/postsail-mcp.mcpb",
+      "installCommand": "POSTSAIL_API_KEY=<value> POSTSAIL_MCP_ALLOW_PUBLISH=<value> POSTSAIL_MCP_FILE_ROOT=<value> mcpb install https://github.com/turgutsonmez/postsail-examples/releases/download/v0.2.1/postsail-mcp.mcpb",
       "installKind": "package",
       "category": "other",
       "categories": [
         "other"
       ],
       "status": "active",
-      "publishedAt": "2026-11-22T19:27:02.863413Z",
-      "updatedAt": "2026-11-22T19:27:02.863413Z",
+      "publishedAt": "2027-01-02T14:00:51.791687Z",
+      "updatedAt": "2027-01-02T14:00:51.791687Z",
       "websiteUrl": "https://postsail.app/?ref=mcp-registry",
       "repository": {
         "url": "https://github.com/turgutsonmez/postsail-examples",
@@ -7232,7 +7261,7 @@
       "name": "at.hearthis/hearthis-mcp",
       "title": "hearthis.at",
       "description": "Acts on hearthis.at as your account: browse, search, upload, edit, message. Premium members only.",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "url": "https://hearthis.at/api/#mcp",
       "remotes": [],
       "packages": [
@@ -7240,7 +7269,7 @@
           "registryType": "npm",
           "identifier": "hearthis-mcp",
           "transport": "stdio",
-          "version": "0.9.0",
+          "version": "0.10.0",
           "environmentVariables": [
             {
               "name": "HEARTHIS_API_KEY",
@@ -7261,7 +7290,7 @@
           ]
         }
       ],
-      "installCommand": "HEARTHIS_API_KEY=<value> HEARTHIS_KEY=<value> HEARTHIS_SECRET=<value> HEARTHIS_UPLOAD_DIR=<value> npx -y hearthis-mcp@0.9.0",
+      "installCommand": "HEARTHIS_API_KEY=<value> HEARTHIS_KEY=<value> HEARTHIS_SECRET=<value> HEARTHIS_UPLOAD_DIR=<value> npx -y hearthis-mcp@0.10.0",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -7269,8 +7298,8 @@
         "storage"
       ],
       "status": "active",
-      "publishedAt": "2026-12-26T20:48:47.421106Z",
-      "updatedAt": "2026-12-26T20:48:47.421106Z",
+      "publishedAt": "2027-01-02T13:20:40.830671Z",
+      "updatedAt": "2027-01-02T13:20:40.830671Z",
       "websiteUrl": "https://hearthis.at/api/#mcp",
       "repository": {
         "url": "https://github.com/HearthisAt/hearthis-mcp",
@@ -9999,12 +10028,14 @@
             "mcp"
           ],
           "runtimeArguments": [
-            "type=bind,src={project_dir},dst=/work,readonly",
+            "--mount",
+            "type=bind,src=<project_dir>,dst=/work,readonly",
+            "--mount",
             "type=volume,src=ashrigg-inspect-cache,dst=/root/.cache/ashrigg-inspect"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm docker.io/ashrigg/inspect:1.0.3 type=bind,src={project_dir},dst=/work,readonly type=volume,src=ashrigg-inspect-cache,dst=/root/.cache/ashrigg-inspect mcp",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<project_dir>,dst=/work,readonly --mount type=volume,src=ashrigg-inspect-cache,dst=/root/.cache/ashrigg-inspect docker.io/ashrigg/inspect:1.0.3 mcp",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -10264,10 +10295,14 @@
           "identifier": "@attentionform/astra-mcp-server",
           "transport": "stdio",
           "version": "0.4.1",
-          "runtimeHint": "npx"
+          "runtimeHint": "npx",
+          "packageArguments": [
+            "--allowed-dir",
+            "<allowed-dir>"
+          ]
         }
       ],
-      "installCommand": "npx @attentionform/astra-mcp-server@0.4.1",
+      "installCommand": "npx @attentionform/astra-mcp-server@0.4.1 --allowed-dir <allowed-dir>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -10391,7 +10426,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @auth0/auth0-mcp-server@0.1.0-beta.19 -y run",
+      "installCommand": "npx -y @auth0/auth0-mcp-server@0.1.0-beta.19 run",
       "installKind": "package",
       "category": "security",
       "categories": [
@@ -10447,11 +10482,12 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "authyouragent[mcp]"
           ]
         }
       ],
-      "installCommand": "AYA_AGENT_ID=<value> AYA_KEY_FILE=<value> AYA_VAULT_URL=<value> AYA_VAULT_TOKEN_FILE=<value> uvx authyouragent@0.3.46 authyouragent[mcp]",
+      "installCommand": "AYA_AGENT_ID=<value> AYA_KEY_FILE=<value> AYA_VAULT_URL=<value> AYA_VAULT_TOKEN_FILE=<value> uvx --from authyouragent[mcp] authyouragent",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -10604,13 +10640,14 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "banditdb-python",
             "banditdb-mcp"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "BANDITDB_URL=<value> BANDITDB_API_KEY=<value> uvx banditdb-python@0.3.1 banditdb-python banditdb-mcp",
+      "installCommand": "BANDITDB_URL=<value> BANDITDB_API_KEY=<value> uvx --from banditdb-python banditdb-mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -11400,11 +11437,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=1.2"
           ]
         }
       ],
-      "installCommand": "TREND4H_TOKEN=<value> TREND4H_URL=<value> uvx free-crypto-trading-bot@1.0.6 mcp>=1.2 mcp",
+      "installCommand": "TREND4H_TOKEN=<value> TREND4H_URL=<value> uvx --with mcp>=1.2 free-crypto-trading-bot@1.0.6 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -12664,7 +12702,11 @@
           "registryType": "oci",
           "identifier": "docker.io/slotix/stream-mcp:2.16.0",
           "transport": "stdio",
-          "runtimeHint": "docker"
+          "runtimeHint": "docker",
+          "runtimeArguments": [
+            "--rm",
+            "-i"
+          ]
         },
         {
           "registryType": "npm",
@@ -12775,12 +12817,18 @@
             }
           ],
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--mode",
+            "<mode>",
+            "--profile",
+            "<profile>",
+            "--upstream",
+            "<upstream>"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "DECIONIS_API_KEY_FILE=<value> DECIONIS_API_KEY=<value> DECIONIS_TENANT_ID=<value> AGENTSAFE_PRESENCE_MANAGED=<value> AGENTSAFE_EVIDENCE_FILE=<value> npx @decionis/agentsafe@1.11.0 mcp",
+      "installCommand": "DECIONIS_API_KEY_FILE=<value> DECIONIS_API_KEY=<value> DECIONIS_TENANT_ID=<value> AGENTSAFE_PRESENCE_MANAGED=<value> AGENTSAFE_EVIDENCE_FILE=<value> npx @decionis/agentsafe@1.11.0 mcp --mode <mode> --profile <profile> --upstream <upstream>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -13471,13 +13519,14 @@
           "version": "1.1.28",
           "runtimeHint": "uvx",
           "runtimeArguments": [
+            "--from",
             "emode[mcp]==1.1.28",
             "emode-mcp"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx emode@1.1.28 emode[mcp]==1.1.28 emode-mcp",
+      "installCommand": "uvx --from emode[mcp]==1.1.28 emode-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -16072,11 +16121,12 @@
           "version": "0.1.1",
           "runtimeHint": "uvx",
           "packageArguments": [
+            "--role",
             "read"
           ]
         }
       ],
-      "installCommand": "uvx invoice-intake-mcp@0.1.1 read",
+      "installCommand": "uvx invoice-intake-mcp@0.1.1 --role read",
       "installKind": "package",
       "category": "payments-finance",
       "categories": [
@@ -17359,6 +17409,7 @@
             "start"
           ],
           "runtimeArguments": [
+            "--from",
             "msmcp-azure==3.0.0",
             "azmcp"
           ]
@@ -17454,10 +17505,13 @@
           "registryType": "npm",
           "identifier": "@microsoft/powerbi-modeling-mcp",
           "transport": "stdio",
-          "version": "1.0.2"
+          "version": "1.0.2",
+          "packageArguments": [
+            "--start"
+          ]
         }
       ],
-      "installCommand": "npx -y @microsoft/powerbi-modeling-mcp@1.0.2",
+      "installCommand": "npx -y @microsoft/powerbi-modeling-mcp@1.0.2 --start",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -17509,7 +17563,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "MNEMOPAY_API_KEY=<value> MNEMOPAY_PERSIST_DIR=<value> npx @mnemopay/sdk@2.0.1 -y --package=@mnemopay/sdk mnemopay-mcp",
+      "installCommand": "MNEMOPAY_API_KEY=<value> MNEMOPAY_PERSIST_DIR=<value> npx -y --package=@mnemopay/sdk mnemopay-mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -18712,10 +18766,14 @@
           "identifier": "pcbkit-kicad",
           "transport": "stdio",
           "version": "0.1.3",
-          "runtimeHint": "uvx"
+          "runtimeHint": "uvx",
+          "packageArguments": [
+            "--root",
+            "<root>"
+          ]
         }
       ],
-      "installCommand": "uvx pcbkit-kicad@0.1.3",
+      "installCommand": "uvx pcbkit-kicad@0.1.3 --root <root>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -19015,7 +19073,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @playbykey/theory-mcp@1.6.0 -y",
+      "installCommand": "npx -y @playbykey/theory-mcp@1.6.0",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -21150,6 +21208,38 @@
       }
     },
     {
+      "slug": "com-shiftlinetools-vector-prep",
+      "name": "com.shiftlinetools/vector-prep",
+      "title": "Vector Prep",
+      "description": "Prepare and validate stock-ready SVG vectors, icon sheets, and metadata.",
+      "version": "0.1.1",
+      "url": "https://github.com/ShiftlineTools/shiftline-agent-plugins",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@shiftline/vector-prep",
+          "transport": "stdio",
+          "version": "0.1.1",
+          "runtimeHint": "npx",
+          "registryBaseUrl": "https://registry.npmjs.org"
+        }
+      ],
+      "installCommand": "npx @shiftline/vector-prep@0.1.1",
+      "installKind": "package",
+      "category": "search",
+      "categories": [
+        "search"
+      ],
+      "status": "active",
+      "publishedAt": "2027-01-02T12:54:31.696335Z",
+      "updatedAt": "2027-01-02T12:54:31.696335Z",
+      "repository": {
+        "url": "https://github.com/ShiftlineTools/shiftline-agent-plugins",
+        "source": "github"
+      }
+    },
+    {
       "slug": "com-shortcron-shortcron",
       "name": "com.shortcron/shortcron",
       "title": "Shortcron",
@@ -22321,13 +22411,14 @@
             "serve"
           ],
           "runtimeArguments": [
+            "--prefix",
             "~/",
             "-y"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @tday-com/mcp@0.4.56 ~/ -y serve",
+      "installCommand": "npx --prefix ~/ -y @tday-com/mcp@0.4.56 serve",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -22750,12 +22841,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=1.10,<2"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx base64-lite@1.1.0 mcp>=1.10,<2 mcp",
+      "installCommand": "uvx --with mcp>=1.10,<2 base64-lite@1.1.0 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -22793,12 +22885,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=1.10,<2"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx doc2md-lite@1.3.2 mcp>=1.10,<2 mcp",
+      "installCommand": "uvx --with mcp>=1.10,<2 doc2md-lite@1.3.2 mcp",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -23259,12 +23352,14 @@
             }
           ],
           "runtimeArguments": [
+            "--network",
             "host",
-            "{volume}:/app/data"
+            "-v",
+            "mddb-data:/app/data"
           ]
         }
       ],
-      "installCommand": "MDDB_MCP_STDIO=<value> MDDB_MCP_TOOLSETS=<value> docker run -i --rm -e MDDB_MCP_STDIO -e MDDB_MCP_TOOLSETS docker.io/tradik/mddb:2.19.16 host {volume}:/app/data",
+      "installCommand": "MDDB_MCP_STDIO=<value> MDDB_MCP_TOOLSETS=<value> docker run -i --rm -e MDDB_MCP_STDIO -e MDDB_MCP_TOOLSETS --network host -v mddb-data:/app/data docker.io/tradik/mddb:2.19.16",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -23369,10 +23464,13 @@
           "identifier": "@trestlescan/mcp",
           "transport": "stdio",
           "version": "1.4.1",
-          "runtimeHint": "npx"
+          "runtimeHint": "npx",
+          "packageArguments": [
+            "."
+          ]
         }
       ],
-      "installCommand": "npx @trestlescan/mcp@1.4.1",
+      "installCommand": "npx @trestlescan/mcp@1.4.1 .",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -24090,10 +24188,13 @@
           "registryType": "npm",
           "identifier": "@utilitly/mcp",
           "transport": "stdio",
-          "version": "0.1.1"
+          "version": "0.1.1",
+          "packageArguments": [
+            "<folder>"
+          ]
         }
       ],
-      "installCommand": "npx -y @utilitly/mcp@0.1.1",
+      "installCommand": "npx -y @utilitly/mcp@0.1.1 <folder>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -24220,12 +24321,14 @@
             "/run/secrets/db.url"
           ],
           "runtimeArguments": [
-            "{uid_gid}",
-            "{db_url_file}:/run/secrets/db.url:ro"
+            "--user",
+            "<uid_gid>",
+            "-v",
+            "<db_url_file>:/run/secrets/db.url:ro"
           ]
         }
       ],
-      "installCommand": "VERICTO_API_KEY=<value> VERICTO_DATABASE_ID=<value> docker run -i --rm -e VERICTO_API_KEY -e VERICTO_DATABASE_ID docker.io/vericto/vericto-proxy:5.2.0@sha256:0fa68edbf196818ed43cca4c2c381e1913c39c9cc84fa63f7321b7358d4dded1 {uid_gid} {db_url_file}:/run/secrets/db.url:ro /usr/local/bin/vericto-proxy mcp --database-url-file /run/secrets/db.url",
+      "installCommand": "VERICTO_API_KEY=<value> VERICTO_DATABASE_ID=<value> docker run -i --rm -e VERICTO_API_KEY -e VERICTO_DATABASE_ID --user <uid_gid> -v <db_url_file>:/run/secrets/db.url:ro docker.io/vericto/vericto-proxy:5.2.0@sha256:0fa68edbf196818ed43cca4c2c381e1913c39c9cc84fa63f7321b7358d4dded1 /usr/local/bin/vericto-proxy mcp --database-url-file /run/secrets/db.url",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -24730,11 +24833,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=2.3,<3"
           ]
         }
       ],
-      "installCommand": "WEIRKEY_API_URL=<value> WEIRKEY_TOKEN=<value> uvx weirkey@0.4.0 mcp>=2.3,<3 mcp",
+      "installCommand": "WEIRKEY_API_URL=<value> WEIRKEY_TOKEN=<value> uvx --with mcp>=2.3,<3 weirkey@0.4.0 mcp",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -26272,10 +26376,16 @@
               "required": true
             }
           ],
+          "packageArguments": [
+            "--db",
+            "<db>",
+            "--embedder",
+            "<embedder>"
+          ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "CITADEL_KEY=<value> uvx citadeldb-mcp@3.4.0",
+      "installCommand": "CITADEL_KEY=<value> uvx citadeldb-mcp@3.4.0 --db <db> --embedder <embedder>",
       "installKind": "package",
       "category": "ai-llm",
       "categories": [
@@ -26379,10 +26489,16 @@
           "registryType": "pypi",
           "identifier": "digline-mcp",
           "transport": "stdio",
-          "version": "0.14.1"
+          "version": "0.14.1",
+          "packageArguments": [
+            "--root",
+            "<root>",
+            "--names",
+            "<names>"
+          ]
         }
       ],
-      "installCommand": "uvx digline-mcp@0.14.1",
+      "installCommand": "uvx digline-mcp@0.14.1 --root <root> --names <names>",
       "installKind": "package",
       "category": "ai-llm",
       "categories": [
@@ -26945,7 +27061,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "FORESTRIE_BASE_URL=<value> FORESTRIE_ROOT_LOG_ID=<value> FORESTRIE_GRANT=<value> FORESTRIE_AUTHORITY_GRANT=<value> FORESTRIE_COORDINATOR_URL=<value> FORESTRIE_KNOWN_SEALER_KEY=<value> MCP_REGISTER_HOME=<value> MCP_REGISTER_KEY_FILE=<value> MCP_REGISTER_AUTHORITY_KEY_FILE=<value> MCP_REGISTER_PAYER_KEY_FILE=<value> MCP_REGISTER_PAY_MAX_PER_CALL=<value> MCP_REGISTER_PAY_MAX_PER_DAY=<value> MCP_REGISTER_PAY_NETWORK=<value> MCP_REGISTER_PAY_ASSET=<value> MCP_REGISTER_PAY_TO=<value> MCP_REGISTER_PAY_ALLOW_MAINNET=<value> npx @forestrie/mcp-register@0.4.0 -y",
+      "installCommand": "FORESTRIE_BASE_URL=<value> FORESTRIE_ROOT_LOG_ID=<value> FORESTRIE_GRANT=<value> FORESTRIE_AUTHORITY_GRANT=<value> FORESTRIE_COORDINATOR_URL=<value> FORESTRIE_KNOWN_SEALER_KEY=<value> MCP_REGISTER_HOME=<value> MCP_REGISTER_KEY_FILE=<value> MCP_REGISTER_AUTHORITY_KEY_FILE=<value> MCP_REGISTER_PAYER_KEY_FILE=<value> MCP_REGISTER_PAY_MAX_PER_CALL=<value> MCP_REGISTER_PAY_MAX_PER_DAY=<value> MCP_REGISTER_PAY_NETWORK=<value> MCP_REGISTER_PAY_ASSET=<value> MCP_REGISTER_PAY_TO=<value> MCP_REGISTER_PAY_ALLOW_MAINNET=<value> npx -y @forestrie/mcp-register@0.4.0",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -26991,7 +27107,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "FORESTRIE_BASE_URL=<value> FORESTRIE_RPC_URL=<value> npx @forestrie/mcp-resolve@0.6.0 -y",
+      "installCommand": "FORESTRIE_BASE_URL=<value> FORESTRIE_RPC_URL=<value> npx -y @forestrie/mcp-resolve@0.6.0",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -27027,7 +27143,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @forestrie/mcp-verify@0.10.0 -y",
+      "installCommand": "npx -y @forestrie/mcp-verify@0.10.0",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -27334,6 +27450,8 @@
           "version": "2.9.0",
           "runtimeHint": "npx",
           "runtimeArguments": [
+            "--yes",
+            "--package",
             "svipall",
             "svipall-mcp"
           ],
@@ -27345,11 +27463,14 @@
           "transport": "stdio",
           "runtimeHint": "docker",
           "runtimeArguments": [
+            "--rm",
+            "--interactive",
+            "--volume",
             "svipall:/data"
           ]
         }
       ],
-      "installCommand": "npx svipall@2.9.0 svipall svipall-mcp",
+      "installCommand": "npx --yes --package svipall svipall-mcp",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -27929,10 +28050,14 @@
           "registryType": "npm",
           "identifier": "@markpin/mcp",
           "transport": "stdio",
-          "version": "0.12.0"
+          "version": "0.12.0",
+          "packageArguments": [
+            "--dir",
+            "<dir>"
+          ]
         }
       ],
-      "installCommand": "npx -y @markpin/mcp@0.12.0",
+      "installCommand": "npx -y @markpin/mcp@0.12.0 --dir <dir>",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -28055,11 +28180,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.12"
           ]
         }
       ],
-      "installCommand": "uvx mobster-cli@0.4.3 3.12 mcp",
+      "installCommand": "uvx --python 3.12 mobster-cli@0.4.3 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -28414,7 +28540,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "OPENAEO_API_KEY=<value> npx openaeo-audit@1.6.4 -y mcp",
+      "installCommand": "OPENAEO_API_KEY=<value> npx -y openaeo-audit@1.6.4 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -28847,11 +28973,13 @@
             }
           ],
           "packageArguments": [
-            "ramen__shield_core_it"
+            "--bundle-ids",
+            "ramen__shield_core_it",
+            "<target_command>"
           ]
         }
       ],
-      "installCommand": "RAMEN_API_KEY=<value> OPENAI_API_KEY=<value> ANTHROPIC_API_KEY=<value> RAMEN_PROVIDER=<value> RAMEN_BASE_URL=<value> npx @ramen-ai/mcp-shield-proxy@0.2.0 ramen__shield_core_it",
+      "installCommand": "RAMEN_API_KEY=<value> OPENAI_API_KEY=<value> ANTHROPIC_API_KEY=<value> RAMEN_PROVIDER=<value> RAMEN_BASE_URL=<value> npx @ramen-ai/mcp-shield-proxy@0.2.0 --bundle-ids ramen__shield_core_it <target_command>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -29166,11 +29294,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "semlayer[warehouses]"
           ]
         }
       ],
-      "installCommand": "ANTHROPIC_API_KEY=<value> uvx semlayer@0.7.0b8 semlayer[warehouses] mcp",
+      "installCommand": "ANTHROPIC_API_KEY=<value> uvx --with semlayer[warehouses] semlayer@0.7.0b8 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -29211,12 +29340,13 @@
             "--mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "servonaut[mcp]"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx servonaut@2.39.0 servonaut[mcp] --mcp",
+      "installCommand": "uvx --from servonaut[mcp] servonaut --mcp",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -30379,11 +30509,13 @@
           "runtimeHint": "npx",
           "packageArguments": [
             "mcp",
-            "serve"
+            "serve",
+            "--profiles",
+            "<profiles>"
           ]
         }
       ],
-      "installCommand": "npx @wirecat/amo-cli@0.10.0 mcp serve",
+      "installCommand": "npx @wirecat/amo-cli@0.10.0 mcp serve --profiles <profiles>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -30416,11 +30548,13 @@
           "runtimeHint": "npx",
           "packageArguments": [
             "mcp",
-            "serve"
+            "serve",
+            "--profiles",
+            "<profiles>"
           ]
         }
       ],
-      "installCommand": "npx @wirecat/asterisk-cli@0.21.1 mcp serve",
+      "installCommand": "npx @wirecat/asterisk-cli@0.21.1 mcp serve --profiles <profiles>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -30453,11 +30587,12 @@
           "packageArguments": [
             "mcp",
             "serve",
+            "--profiles",
             "all"
           ]
         }
       ],
-      "installCommand": "npx @wirecat/attio-cli@0.13.0 mcp serve all",
+      "installCommand": "npx @wirecat/attio-cli@0.13.0 mcp serve --profiles all",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -30489,11 +30624,12 @@
             "mcp"
           ],
           "runtimeArguments": [
-            "type=bind,src={repo_path},dst=/scan"
+            "--mount",
+            "type=bind,src=<repo_path>,dst=/scan"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/blagawuga/agentscan:0.2.0 type=bind,src={repo_path},dst=/scan mcp",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<repo_path>,dst=/scan ghcr.io/blagawuga/agentscan:0.2.0 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -31234,12 +31370,14 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.12",
+            "--from",
             "sports-skills[mcp]==0.42.0"
           ]
         }
       ],
-      "installCommand": "uvx sports-skills@0.42.0 3.12 sports-skills[mcp]==0.42.0 mcp",
+      "installCommand": "uvx --python 3.12 --from sports-skills[mcp]==0.42.0 sports-skills mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -31414,12 +31552,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "terminologia[mcp]==0.2.0"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "TERMINOLOGIA_KEY=<value> TERMINOLOGIA_URL=<value> uvx terminologia@0.2.0 terminologia[mcp]==0.2.0 mcp",
+      "installCommand": "TERMINOLOGIA_KEY=<value> TERMINOLOGIA_URL=<value> uvx --with terminologia[mcp]==0.2.0 terminologia@0.2.0 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -31716,12 +31855,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=2.0.0,<3"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "ARCAEON_KEY=<value> uvx arcaeon@0.11.1 mcp>=2.0.0,<3 mcp",
+      "installCommand": "ARCAEON_KEY=<value> uvx --with mcp>=2.0.0,<3 arcaeon@0.11.1 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -33001,12 +33141,13 @@
           "transport": "stdio",
           "version": "0.3.0",
           "packageArguments": [
-            "--root"
+            "--root",
+            "<project_root>"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx -y ads-mcp@0.3.0 --root",
+      "installCommand": "npx -y ads-mcp@0.3.0 --root <project_root>",
       "installKind": "package",
       "category": "design",
       "categories": [
@@ -33196,8 +33337,11 @@
             }
           ],
           "runtimeArguments": [
-            "type=bind,src={media},dst=/media,readonly",
-            "type=bind,src={output},dst=/output"
+            "--init",
+            "--mount",
+            "type=bind,src=<media>,dst=/media,readonly",
+            "--mount",
+            "type=bind,src=<output>,dst=/output"
           ]
         }
       ],
@@ -33495,11 +33639,15 @@
             }
           ],
           "runtimeArguments": [
+            "-i",
+            "--rm",
+            "--init",
+            "--env",
             "AGEND_API_TOKEN"
           ]
         }
       ],
-      "installCommand": "AGEND_API_TOKEN=<value> docker run -i --rm -e AGEND_API_TOKEN ghcr.io/agend-sh/agend-mcp@sha256:77c2b18e2bb500320244605c0685e9d644b4bbbfefc8b93023014b41feb003c9 AGEND_API_TOKEN",
+      "installCommand": "AGEND_API_TOKEN=<value> docker run -i --rm -e AGEND_API_TOKEN --init ghcr.io/agend-sh/agend-mcp@sha256:77c2b18e2bb500320244605c0685e9d644b4bbbfefc8b93023014b41feb003c9",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -33723,7 +33871,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "AGENTBODEGA_BASE_URL=<value> npx @agentbodega/mcp@0.1.7 -y",
+      "installCommand": "AGENTBODEGA_BASE_URL=<value> npx -y @agentbodega/mcp@0.1.7",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -33888,10 +34036,17 @@
           ],
           "runtimeArguments": [
             "run",
+            "-i",
+            "--rm",
+            "-v",
             "/tmp/rigol-data:/tmp/rigol",
+            "-e",
             "RIGOL_RESOURCE",
+            "-e",
             "VISA_TIMEOUT",
+            "-e",
             "RIGOL_BEEPER_ENABLED",
+            "-e",
             "RIGOL_TEMP_DIR",
             "ghcr.io/aimoda/rigol-dho824-mcp"
           ]
@@ -33961,12 +34116,14 @@
             }
           ],
           "packageArguments": [
-            "serve"
+            "serve",
+            "--api",
+            "<api>"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "INSTANT_MCP_TOKEN=<value> npx instant-mcp@0.25.0 serve",
+      "installCommand": "INSTANT_MCP_TOKEN=<value> npx instant-mcp@0.25.0 serve --api <api>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -34671,10 +34828,18 @@
           "transport": "stdio",
           "version": "0.4.6",
           "runtimeHint": "uvx",
+          "packageArguments": [
+            "--project",
+            "<project>",
+            "--operator-policy",
+            "<operator-policy>",
+            "--plugins-dir",
+            "<plugins-dir>"
+          ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx outerspace-apizr-mcp@0.4.6",
+      "installCommand": "uvx outerspace-apizr-mcp@0.4.6 --project <project> --operator-policy <operator-policy> --plugins-dir <plugins-dir>",
       "installKind": "package",
       "category": "dev-tools",
       "categories": [
@@ -34844,7 +35009,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "OVERLEAF_SESSION=<value> OVERLEAF_BASE_URL=<value> OVERLEAF_COOKIE_NAME=<value> npx @aloth/olcli@1.4.0 -y --package olcli-mcp",
+      "installCommand": "OVERLEAF_SESSION=<value> OVERLEAF_BASE_URL=<value> OVERLEAF_COOKIE_NAME=<value> npx -y --package @aloth/olcli@1.4.0 olcli-mcp",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -34890,12 +35055,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "roguegpt[mcp]"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "ROGUEGPT_MONGO_URI=<value> uvx roguegpt@2.0.0 roguegpt[mcp] mcp",
+      "installCommand": "ROGUEGPT_MONGO_URI=<value> uvx --from roguegpt[mcp] roguegpt mcp",
       "installKind": "package",
       "category": "ecommerce",
       "categories": [
@@ -35089,12 +35255,13 @@
             "serve"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=1.29,<3"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx talamus@1.1.3 mcp>=1.29,<3 mcp serve",
+      "installCommand": "uvx --with mcp>=1.29,<3 talamus@1.1.3 mcp serve",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -35702,11 +35869,12 @@
           "transport": "stdio",
           "runtimeHint": "docker",
           "runtimeArguments": [
+            "-v",
             "kotlin-lib-mcp-cache:/home/mcp/.cache"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/aoreshkov/kotlin-lib-mcp:0.11.0 kotlin-lib-mcp-cache:/home/mcp/.cache",
+      "installCommand": "docker run -i --rm -v kotlin-lib-mcp-cache:/home/mcp/.cache ghcr.io/aoreshkov/kotlin-lib-mcp:0.11.0",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -35753,6 +35921,7 @@
             }
           ],
           "packageArguments": [
+            "--forms-dir",
             "/forms"
           ]
         },
@@ -35763,7 +35932,7 @@
           "version": "0.21.0"
         }
       ],
-      "installCommand": "OFMCP_CONVERTED_DIR=<value> OFMCP_CONVERT_COMMAND=<value> OFMCP_COMPILE_COMMAND=<value> docker run -i --rm -e OFMCP_CONVERTED_DIR -e OFMCP_CONVERT_COMMAND -e OFMCP_COMPILE_COMMAND ghcr.io/aoreshkov/oracle-forms-mcp:0.21.0 /forms",
+      "installCommand": "OFMCP_CONVERTED_DIR=<value> OFMCP_CONVERT_COMMAND=<value> OFMCP_COMPILE_COMMAND=<value> docker run -i --rm -e OFMCP_CONVERTED_DIR -e OFMCP_CONVERT_COMMAND -e OFMCP_COMPILE_COMMAND ghcr.io/aoreshkov/oracle-forms-mcp:0.21.0 --forms-dir /forms",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -35871,13 +36040,16 @@
             "/config.yaml"
           ],
           "runtimeArguments": [
-            "type=bind,src={config_path},dst=/config.yaml,readonly",
-            "type=bind,src={data_path},dst=/data",
+            "--mount",
+            "type=bind,src=<config_path>,dst=/config.yaml,readonly",
+            "--mount",
+            "type=bind,src=<data_path>,dst=/data",
+            "-p",
             "8000:8000"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/apollographql/apollo-mcp-server:v2.5.0 type=bind,src={config_path},dst=/config.yaml,readonly type=bind,src={data_path},dst=/data 8000:8000 /config.yaml",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<config_path>,dst=/config.yaml,readonly --mount type=bind,src=<data_path>,dst=/data -p 8000:8000 ghcr.io/apollographql/apollo-mcp-server:v2.5.0 /config.yaml",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -36060,7 +36232,7 @@
           ]
         }
       ],
-      "installCommand": "npx @applitools/mcp@0.14.0 -y @applitools/mcp --ide=public-registry",
+      "installCommand": "npx -y @applitools/mcp@0.14.0 --ide=public-registry",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -36361,13 +36533,15 @@
           ],
           "packageArguments": [
             "serve",
+            "--url-env",
             "DATABASE_URL",
-            "{store_path}"
+            "--store-path",
+            "./schemabrain.db"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "DATABASE_URL=<value> uvx schemabrain@0.6.0 serve DATABASE_URL {store_path}",
+      "installCommand": "DATABASE_URL=<value> uvx schemabrain@0.6.0 serve --url-env DATABASE_URL --store-path ./schemabrain.db",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -36702,14 +36876,16 @@
           "transport": "stdio",
           "runtimeHint": "docker",
           "packageArguments": [
+            "--store",
             "/data/memory.store"
           ],
           "runtimeArguments": [
-            "type=volume,src={volume_name},dst=/data"
+            "--mount",
+            "type=volume,src=augmem-data,dst=/data"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/augmentation-ai/augmem:0.5.4 type=volume,src={volume_name},dst=/data /data/memory.store",
+      "installCommand": "docker run -i --rm --mount type=volume,src=augmem-data,dst=/data ghcr.io/augmentation-ai/augmem:0.5.4 --store /data/memory.store",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -36866,7 +37042,9 @@
           "version": "5.2.5",
           "runtimeHint": "npx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--root",
+            "<root>"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         },
@@ -36877,12 +37055,14 @@
           "version": "5.2.5",
           "runtimeHint": "dnx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--root",
+            "<root>"
           ],
           "registryBaseUrl": "https://api.nuget.org/v3/index.json"
         }
       ],
-      "installCommand": "npx devprojex@5.2.5 mcp",
+      "installCommand": "npx devprojex@5.2.5 mcp --root <root>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -36952,15 +37132,18 @@
           ],
           "packageArguments": [
             "python",
+            "-m",
             "fetchaller.main"
           ],
           "runtimeArguments": [
+            "--platform",
             "linux/amd64",
+            "-v",
             "fetchaller-data:/app/data"
           ]
         }
       ],
-      "installCommand": "SHOPPING_COUNTRY=<value> SHOPPING_CURRENCY=<value> SHOPPING_POSTAL_CODE=<value> MOUSER_API_KEY=<value> DIGIKEY_CLIENT_ID=<value> DIGIKEY_CLIENT_SECRET=<value> EBAY_CLIENT_ID=<value> EBAY_CLIENT_SECRET=<value> docker run -i --rm -e SHOPPING_COUNTRY -e SHOPPING_CURRENCY -e SHOPPING_POSTAL_CODE -e MOUSER_API_KEY -e DIGIKEY_CLIENT_ID -e DIGIKEY_CLIENT_SECRET -e EBAY_CLIENT_ID -e EBAY_CLIENT_SECRET ghcr.io/averyy/fetchaller-mcp:3.9.8 linux/amd64 fetchaller-data:/app/data python fetchaller.main",
+      "installCommand": "SHOPPING_COUNTRY=<value> SHOPPING_CURRENCY=<value> SHOPPING_POSTAL_CODE=<value> MOUSER_API_KEY=<value> DIGIKEY_CLIENT_ID=<value> DIGIKEY_CLIENT_SECRET=<value> EBAY_CLIENT_ID=<value> EBAY_CLIENT_SECRET=<value> docker run -i --rm -e SHOPPING_COUNTRY -e SHOPPING_CURRENCY -e SHOPPING_POSTAL_CODE -e MOUSER_API_KEY -e DIGIKEY_CLIENT_ID -e DIGIKEY_CLIENT_SECRET -e EBAY_CLIENT_ID -e EBAY_CLIENT_SECRET --platform linux/amd64 -v fetchaller-data:/app/data ghcr.io/averyy/fetchaller-mcp:3.9.8 python -m fetchaller.main",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -36985,7 +37168,7 @@
       "name": "io.github.AVIDS2/memorix",
       "title": "Memorix",
       "description": "Local-first project memory with legacy MCP and 2026 discovery compatibility.",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "url": "https://mem.rglens.com",
       "remotes": [],
       "packages": [
@@ -36993,22 +37176,22 @@
           "registryType": "npm",
           "identifier": "memorix",
           "transport": "stdio",
-          "version": "2.7.1",
+          "version": "2.7.2",
           "runtimeHint": "npx",
           "packageArguments": [
             "serve"
           ]
         }
       ],
-      "installCommand": "npx memorix@2.7.1 serve",
+      "installCommand": "npx memorix@2.7.2 serve",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
         "ai-agents"
       ],
       "status": "active",
-      "publishedAt": "2026-12-30T11:30:43.095264Z",
-      "updatedAt": "2026-12-30T11:30:43.095264Z",
+      "publishedAt": "2027-01-02T13:35:51.230768Z",
+      "updatedAt": "2027-01-02T13:35:51.230768Z",
       "websiteUrl": "https://mem.rglens.com",
       "repository": {
         "url": "https://github.com/AVIDS2/memorix",
@@ -37475,14 +37658,16 @@
           "runtimeHint": "docker",
           "packageArguments": [
             "serve",
+            "--kb",
             "/kb"
           ],
           "runtimeArguments": [
-            "type=bind,src={kb_path},dst=/kb"
+            "--mount",
+            "type=bind,src=<kb_path>,dst=/kb"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/beppetemp/cartographer:v0.33.1 type=bind,src={kb_path},dst=/kb serve /kb",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<kb_path>,dst=/kb ghcr.io/beppetemp/cartographer:v0.33.1 serve --kb /kb",
       "installKind": "package",
       "category": "dev-tools",
       "categories": [
@@ -37811,11 +37996,12 @@
             "stdio"
           ],
           "runtimeArguments": [
-            "type=bind,src={vault},dst=/vault"
+            "--mount",
+            "type=bind,src=<vault>,dst=/vault"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/borjaouterelo/wikianywhere:0.2.1 type=bind,src={vault},dst=/vault stdio",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<vault>,dst=/vault ghcr.io/borjaouterelo/wikianywhere:0.2.1 stdio",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -37851,14 +38037,16 @@
           "version": "0.2.2",
           "runtimeHint": "uvx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "<gateway_config>"
           ],
           "runtimeArguments": [
+            "--with",
             "brapai[mcp]==0.2.2"
           ]
         }
       ],
-      "installCommand": "uvx brapai@0.2.2 brapai[mcp]==0.2.2 mcp",
+      "installCommand": "uvx --with brapai[mcp]==0.2.2 brapai@0.2.2 mcp <gateway_config>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -37896,11 +38084,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "backlot[mcp]==0.1.3"
           ]
         }
       ],
-      "installCommand": "uvx backlot@0.1.3 backlot[mcp]==0.1.3 mcp",
+      "installCommand": "uvx --with backlot[mcp]==0.1.3 backlot@0.1.3 mcp",
       "installKind": "package",
       "category": "dev-tools",
       "categories": [
@@ -38005,12 +38194,16 @@
           "identifier": "ghcr.io/btsouth/toolport-gateway:v2.5.1",
           "transport": "stdio",
           "runtimeArguments": [
+            "-i",
+            "--rm",
+            "--entrypoint",
             "toolport-gateway",
+            "-v",
             "toolport-gateway-data:/data"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/btsouth/toolport-gateway:v2.5.1 toolport-gateway toolport-gateway-data:/data",
+      "installCommand": "docker run -i --rm --entrypoint toolport-gateway -v toolport-gateway-data:/data ghcr.io/btsouth/toolport-gateway:v2.5.1",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -38127,11 +38320,12 @@
             "afterpaths-mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "afterpaths[mcp]"
           ]
         }
       ],
-      "installCommand": "ANTHROPIC_API_KEY=<value> OPENAI_API_KEY=<value> uvx afterpaths@0.2.5 afterpaths[mcp] afterpaths-mcp",
+      "installCommand": "ANTHROPIC_API_KEY=<value> OPENAI_API_KEY=<value> uvx --from afterpaths[mcp] afterpaths-mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -38309,10 +38503,12 @@
           ],
           "packageArguments": [
             "--mcp-server",
+            "--mcp-root",
             "/data"
           ],
           "runtimeArguments": [
-            "{folder}:/data"
+            "-v",
+            "<folder>:/data"
           ]
         }
       ],
@@ -38901,7 +39097,7 @@
           ]
         }
       ],
-      "installCommand": "npx mcpbrowser@1.10.113 --allow-remote=all",
+      "installCommand": "npx --allow-remote=all mcpbrowser@1.10.113",
       "installKind": "package",
       "category": "web-scraping",
       "categories": [
@@ -39260,7 +39456,7 @@
       "name": "io.github.cmoniq/rattorney",
       "title": "rattorney (Cmoniq)",
       "description": "Request contracts, tasks, memories, and worktree landing",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "url": "https://cmoniq.eu/#tool-rattorney",
       "remotes": [],
       "packages": [
@@ -39268,21 +39464,21 @@
           "registryType": "npm",
           "identifier": "@cmoniq/cmoniq-rattorney",
           "transport": "stdio",
-          "version": "0.20.0",
+          "version": "0.21.0",
           "packageArguments": [
             "mcp"
           ]
         }
       ],
-      "installCommand": "npx -y @cmoniq/cmoniq-rattorney@0.20.0 mcp",
+      "installCommand": "npx -y @cmoniq/cmoniq-rattorney@0.21.0 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
         "other"
       ],
       "status": "active",
-      "publishedAt": "2026-12-31T21:40:58.860645Z",
-      "updatedAt": "2026-12-31T21:40:58.860645Z",
+      "publishedAt": "2027-01-02T13:32:39.409993Z",
+      "updatedAt": "2027-01-02T13:32:39.409993Z",
       "websiteUrl": "https://cmoniq.eu/#tool-rattorney",
       "repository": {
         "url": "https://github.com/cmoniq/cmoniq-rattorney",
@@ -39659,12 +39855,14 @@
           "runtimeHint": "docker",
           "packageArguments": [
             "mcp",
+            "--folder",
             "/documents"
           ],
           "runtimeArguments": [
             "--rm",
             "-i",
-            "{documents}:/documents:ro"
+            "-v",
+            "<documents>:/documents:ro"
           ]
         }
       ],
@@ -39741,10 +39939,13 @@
           "packageArguments": [
             "mcp"
           ],
+          "runtimeArguments": [
+            "--yes"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx kith-coord@0.6.0 mcp",
+      "installCommand": "npx --yes kith-coord@0.6.0 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -40053,11 +40254,12 @@
           "version": "0.5.14",
           "runtimeHint": "uvx",
           "runtimeArguments": [
+            "--with",
             "mettle-verifier[mcp]==0.5.14"
           ]
         }
       ],
-      "installCommand": "uvx mettle-verifier@0.5.14 mettle-verifier[mcp]==0.5.14",
+      "installCommand": "uvx --with mettle-verifier[mcp]==0.5.14 mettle-verifier@0.5.14",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -40751,11 +40953,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "inspeximus[mcp]"
           ]
         }
       ],
-      "installCommand": "INSPEXIMUS_PATH=<value> INSPEXIMUS_ECHO_GUARD=<value> INSPEXIMUS_EMBED_URL=<value> INSPEXIMUS_EMBED_MODEL=<value> uvx inspeximus@3.27.0 inspeximus[mcp] mcp",
+      "installCommand": "INSPEXIMUS_PATH=<value> INSPEXIMUS_ECHO_GUARD=<value> INSPEXIMUS_EMBED_URL=<value> INSPEXIMUS_EMBED_MODEL=<value> uvx --from inspeximus[mcp] inspeximus mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -41368,7 +41571,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "BROWSER_CDP_ENDPOINT=<value> DEMBRANDT_MCP_ALLOW_COOKIE_FILE=<value> npx dembrandt@0.50.0 -y mcp",
+      "installCommand": "BROWSER_CDP_ENDPOINT=<value> DEMBRANDT_MCP_ALLOW_COOKIE_FILE=<value> npx -y dembrandt@0.50.0 mcp",
       "installKind": "package",
       "category": "design",
       "categories": [
@@ -41664,7 +41867,8 @@
             }
           ],
           "runtimeArguments": [
-            "127.0.0.1:{inspect_port}:9222"
+            "-p",
+            "127.0.0.1:9222:9222"
           ]
         }
       ],
@@ -41729,7 +41933,7 @@
       "name": "io.github.Djain912/pkgsniff",
       "title": "pkgsniff",
       "description": "Blocks bad npm, PyPI, crates.io, Maven, RubyGems and Go packages before an AI agent installs them.",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "url": "https://djain912.github.io/pkgsniff/mcp-server/",
       "remotes": [],
       "packages": [
@@ -41737,22 +41941,22 @@
           "registryType": "npm",
           "identifier": "pkgsniff",
           "transport": "stdio",
-          "version": "0.5.0",
+          "version": "0.5.1",
           "runtimeHint": "npx",
           "packageArguments": [
             "mcp"
           ]
         }
       ],
-      "installCommand": "npx pkgsniff@0.5.0 mcp",
+      "installCommand": "npx pkgsniff@0.5.1 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
         "ai-agents"
       ],
       "status": "active",
-      "publishedAt": "2026-12-31T20:53:38.075174Z",
-      "updatedAt": "2026-12-31T20:53:38.075174Z",
+      "publishedAt": "2027-01-02T13:04:16.973284Z",
+      "updatedAt": "2027-01-02T13:04:16.973284Z",
       "websiteUrl": "https://djain912.github.io/pkgsniff/mcp-server/",
       "repository": {
         "url": "https://github.com/Djain912/pkgsniff",
@@ -41905,13 +42109,14 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "docslicer[mcp]==0.2.5",
             "docslicer-mcp"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "DOCSLICER_MCP_ROOT=<value> DOCSLICER_MCP_ALLOW_CLAUDE_DIR=<value> DOCSLICER_MCP_ALLOW_URLS=<value> uvx docslicer@0.2.5 docslicer[mcp]==0.2.5 docslicer-mcp",
+      "installCommand": "DOCSLICER_MCP_ROOT=<value> DOCSLICER_MCP_ALLOW_CLAUDE_DIR=<value> DOCSLICER_MCP_ALLOW_URLS=<value> uvx --from docslicer[mcp]==0.2.5 docslicer-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -42364,14 +42569,18 @@
           "runtimeArguments": [
             "-i",
             "--rm",
-            "{documents_dir}:/documents:ro",
-            "DOCS_MCP_OCR_LANG={ocr_language}",
-            "DOCS_MCP_DISABLE_URL={disable_url}",
-            "DOCS_MCP_CACHE_MB={cache_mb}"
+            "-v",
+            "<documents_dir>:/documents:ro",
+            "-e",
+            "DOCS_MCP_OCR_LANG=eng",
+            "-e",
+            "DOCS_MCP_DISABLE_URL=<disable_url>",
+            "-e",
+            "DOCS_MCP_CACHE_MB=256"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/drolosoft/go-docs-mcp:1.5.1 -i --rm {documents_dir}:/documents:ro DOCS_MCP_OCR_LANG={ocr_language} DOCS_MCP_DISABLE_URL={disable_url} DOCS_MCP_CACHE_MB={cache_mb}",
+      "installCommand": "docker run -i --rm -v <documents_dir>:/documents:ro -e DOCS_MCP_OCR_LANG=eng -e DOCS_MCP_DISABLE_URL=<disable_url> -e DOCS_MCP_CACHE_MB=256 ghcr.io/drolosoft/go-docs-mcp:1.5.1",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -42639,10 +42848,14 @@
               "required": true
             }
           ],
+          "packageArguments": [
+            "--config",
+            "<config>"
+          ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "ODOO_MCP_ODOO_URL=<value> ODOO_MCP_ODOO_DATABASE=<value> ODOO_MCP_ODOO_USERNAME=<value> ODOO_MCP_ODOO_API_KEY=<value> ODOO_MCP_ALLOWED_COMPANY_IDS=<value> ODOO_MCP_DEFAULT_COMPANY_ID=<value> uvx odoo-erp-mcp@0.3.0",
+      "installCommand": "ODOO_MCP_ODOO_URL=<value> ODOO_MCP_ODOO_DATABASE=<value> ODOO_MCP_ODOO_USERNAME=<value> ODOO_MCP_ODOO_API_KEY=<value> ODOO_MCP_ALLOWED_COMPANY_IDS=<value> ODOO_MCP_DEFAULT_COMPANY_ID=<value> uvx odoo-erp-mcp@0.3.0 --config <config>",
       "installKind": "package",
       "category": "automation",
       "categories": [
@@ -43104,25 +43317,25 @@
       "name": "io.github.eltociear/secrets-audit-mcp",
       "title": "Secrets Audit — Leaked API Key & Secret Detector",
       "description": "Finds leaked API keys and private keys in files without printing them. 124 rules, zero deps.",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "url": "https://github.com/eltociear/secrets-audit-mcp",
       "remotes": [],
       "packages": [
         {
           "registryType": "oci",
-          "identifier": "ghcr.io/eltociear/secrets-audit-mcp:1.3.0",
+          "identifier": "ghcr.io/eltociear/secrets-audit-mcp:1.3.1",
           "transport": "stdio"
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/eltociear/secrets-audit-mcp:1.3.0",
+      "installCommand": "docker run -i --rm ghcr.io/eltociear/secrets-audit-mcp:1.3.1",
       "installKind": "package",
       "category": "security",
       "categories": [
         "security"
       ],
       "status": "active",
-      "publishedAt": "2027-01-02T08:49:13.071942Z",
-      "updatedAt": "2027-01-02T08:49:13.071942Z",
+      "publishedAt": "2027-01-02T13:16:32.562918Z",
+      "updatedAt": "2027-01-02T13:16:32.562918Z",
       "websiteUrl": "https://github.com/eltociear/secrets-audit-mcp",
       "repository": {
         "url": "https://github.com/eltociear/secrets-audit-mcp",
@@ -44883,13 +45096,14 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "qikly[mcp]==0.7.3",
             "qikly-mcp"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "QIKLY_PROJECT_ROOT=<value> uvx qikly@0.7.3 qikly[mcp]==0.7.3 qikly-mcp",
+      "installCommand": "QIKLY_PROJECT_ROOT=<value> uvx --from qikly[mcp]==0.7.3 qikly-mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -44936,12 +45150,13 @@
           "packageArguments": [
             "mcp",
             "serve",
+            "--toolset",
             "readonly"
           ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "CLOUDEVAL_ACCESS_KEY=<value> npx @ganakailabs/cloudeval-cli@0.38.5 mcp serve readonly",
+      "installCommand": "CLOUDEVAL_ACCESS_KEY=<value> npx @ganakailabs/cloudeval-cli@0.38.5 mcp serve --toolset readonly",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -45149,6 +45364,10 @@
               "name": "CASHPILOT_READ_ONLY",
               "description": "Set to true (or 1) to register only the five read tools the read-only key allows; nothing that changes the fleet"
             }
+          ],
+          "runtimeArguments": [
+            "--network",
+            "<cashpilot_cashpilot_owned>"
           ]
         }
       ],
@@ -45415,7 +45634,8 @@
           "version": "1.0.2",
           "runtimeHint": "npx",
           "packageArguments": [
-            "serve"
+            "serve",
+            "<registry_dir>"
           ]
         },
         {
@@ -45424,7 +45644,7 @@
           "transport": "stdio"
         }
       ],
-      "installCommand": "npx configskiff-mcp@1.0.2 serve",
+      "installCommand": "npx configskiff-mcp@1.0.2 serve <registry_dir>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -47662,11 +47882,12 @@
           "packageArguments": [
             "mcp",
             "serve",
+            "--transport",
             "stdio"
           ]
         }
       ],
-      "installCommand": "uvx any2heliosdb@1.7.1 mcp serve stdio",
+      "installCommand": "uvx any2heliosdb@1.7.1 mcp serve --transport stdio",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -47702,6 +47923,7 @@
           "runtimeHint": "npx",
           "packageArguments": [
             "serve",
+            "--source",
             "."
           ]
         },
@@ -47711,7 +47933,7 @@
           "transport": "stdio"
         }
       ],
-      "installCommand": "npx @heliosdb/codekb-mcp@0.5.0 serve .",
+      "installCommand": "npx @heliosdb/codekb-mcp@0.5.0 serve --source .",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -47738,7 +47960,7 @@
       "name": "io.github.henfrydls/actual-budget-mcp",
       "title": "Actual Budget",
       "description": "Personal finance with Actual Budget: stdio or HTTP, read-only mode, and deletes that preview first.",
-      "version": "0.14.0",
+      "version": "0.14.1",
       "url": "https://actual-mcp.henfrydls.com",
       "remotes": [],
       "packages": [
@@ -47746,7 +47968,7 @@
           "registryType": "npm",
           "identifier": "actual-budget-mcp",
           "transport": "stdio",
-          "version": "0.14.0",
+          "version": "0.14.1",
           "runtimeHint": "npx",
           "environmentVariables": [
             {
@@ -47797,7 +48019,7 @@
             },
             {
               "name": "ACTUAL_TOOLSET",
-              "description": "Set to chat to offer the 18 everyday tools instead of all 45, which is 18.9 KiB of tool descriptions instead of 42.4 KiB on every connection. Defaults to full"
+              "description": "Set to chat to offer the 18 everyday tools instead of all 45, which is 18.9 KiB of tool descriptions instead of 42.5 KiB on every connection. Defaults to full"
             },
             {
               "name": "ACTUAL_DATA_DIR",
@@ -47835,7 +48057,7 @@
         },
         {
           "registryType": "oci",
-          "identifier": "ghcr.io/henfrydls/actual-budget-mcp:0.14.0",
+          "identifier": "ghcr.io/henfrydls/actual-budget-mcp:0.14.1",
           "transport": "stdio",
           "environmentVariables": [
             {
@@ -47882,7 +48104,7 @@
             },
             {
               "name": "ACTUAL_TOOLSET",
-              "description": "Set to chat to offer the 18 everyday tools instead of all 45, which is 18.9 KiB of tool descriptions instead of 42.4 KiB on every connection. Defaults to full"
+              "description": "Set to chat to offer the 18 everyday tools instead of all 45, which is 18.9 KiB of tool descriptions instead of 42.5 KiB on every connection. Defaults to full"
             },
             {
               "name": "ACTUAL_HTTP_TIMEOUT_MS",
@@ -47915,15 +48137,15 @@
           ]
         }
       ],
-      "installCommand": "ACTUAL_SERVER_URL=<value> ACTUAL_PASSWORD=<value> ACTUAL_SESSION_TOKEN=<value> ACTUAL_BUDGET_ID=<value> ACTUAL_ENCRYPTION_PASSWORD=<value> ACTUAL_BUDGET_IDS=<value> ACTUAL_ENCRYPTION_PASSWORDS=<value> ACTUAL_BUDGET_WORKERS=<value> ACTUAL_WORKER_IDLE_MINUTES=<value> ACTUAL_WORKER_READY_SECONDS=<value> ACTUAL_READ_ONLY=<value> ACTUAL_TOOLSET=<value> ACTUAL_DATA_DIR=<value> ACTUAL_HTTP_TIMEOUT_MS=<value> ACTUAL_HTTP_PORT=<value> ACTUAL_HTTP_TOKEN=<value> ACTUAL_HTTP_WRITE_TOKEN=<value> ACTUAL_HTTP_HOST=<value> ACTUAL_HTTP_ALLOW_REMOTE=<value> ACTUAL_HTTP_ALLOWED_HOSTS=<value> npx actual-budget-mcp@0.14.0",
+      "installCommand": "ACTUAL_SERVER_URL=<value> ACTUAL_PASSWORD=<value> ACTUAL_SESSION_TOKEN=<value> ACTUAL_BUDGET_ID=<value> ACTUAL_ENCRYPTION_PASSWORD=<value> ACTUAL_BUDGET_IDS=<value> ACTUAL_ENCRYPTION_PASSWORDS=<value> ACTUAL_BUDGET_WORKERS=<value> ACTUAL_WORKER_IDLE_MINUTES=<value> ACTUAL_WORKER_READY_SECONDS=<value> ACTUAL_READ_ONLY=<value> ACTUAL_TOOLSET=<value> ACTUAL_DATA_DIR=<value> ACTUAL_HTTP_TIMEOUT_MS=<value> ACTUAL_HTTP_PORT=<value> ACTUAL_HTTP_TOKEN=<value> ACTUAL_HTTP_WRITE_TOKEN=<value> ACTUAL_HTTP_HOST=<value> ACTUAL_HTTP_ALLOW_REMOTE=<value> ACTUAL_HTTP_ALLOWED_HOSTS=<value> npx actual-budget-mcp@0.14.1",
       "installKind": "package",
       "category": "payments-finance",
       "categories": [
         "payments-finance"
       ],
       "status": "active",
-      "publishedAt": "2026-12-26T14:16:14.561289Z",
-      "updatedAt": "2026-12-26T14:16:14.561289Z",
+      "publishedAt": "2027-01-02T13:23:52.672647Z",
+      "updatedAt": "2027-01-02T13:23:52.672647Z",
       "websiteUrl": "https://actual-mcp.henfrydls.com",
       "repository": {
         "url": "https://github.com/henfrydls/actual-budget-mcp.git",
@@ -48520,11 +48742,12 @@
             "mcp"
           ],
           "runtimeArguments": [
-            "{project_dir}:/project"
+            "--volume",
+            "<project_dir>:/project"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/hussainshirazi/droidmap:0.5.0 {project_dir}:/project mcp",
+      "installCommand": "docker run -i --rm --volume <project_dir>:/project ghcr.io/hussainshirazi/droidmap:0.5.0 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -49418,11 +49641,12 @@
           "transport": "stdio",
           "runtimeHint": "docker",
           "runtimeArguments": [
+            "-v",
             "quipu-data:/data"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/intigraph/quipu:0.19.27 quipu-data:/data",
+      "installCommand": "docker run -i --rm -v quipu-data:/data ghcr.io/intigraph/quipu:0.19.27",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -49783,8 +50007,8 @@
       "slug": "io-github-isagoge-labs-leanwarp",
       "name": "io.github.Isagoge-Labs/leanwarp",
       "title": "LeanWarp",
-      "description": "Check and verify Lean 4 proofs, try tactics, with Mathlib or your own Lake project, on hosted Lean.",
-      "version": "0.2.24",
+      "description": "Check and verify Lean 4 proofs on Mathlib or your Lake project. Benchmarked on real agent sessions.",
+      "version": "0.2.25",
       "url": "https://isagoge.in/leanwarp",
       "remotes": [],
       "packages": [
@@ -49792,7 +50016,7 @@
           "registryType": "pypi",
           "identifier": "leanwarp",
           "transport": "stdio",
-          "version": "0.2.24",
+          "version": "0.2.25",
           "runtimeHint": "uvx",
           "environmentVariables": [
             {
@@ -49802,20 +50026,22 @@
             }
           ],
           "packageArguments": [
+            "--project",
+            "<project>",
             "mcp"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "LEANWARP_API_KEY=<value> uvx leanwarp@0.2.24 mcp",
+      "installCommand": "LEANWARP_API_KEY=<value> uvx leanwarp@0.2.25 --project <project> mcp",
       "installKind": "package",
-      "category": "other",
+      "category": "ai-agents",
       "categories": [
-        "other"
+        "ai-agents"
       ],
       "status": "active",
-      "publishedAt": "2026-12-30T21:00:35.681253Z",
-      "updatedAt": "2026-12-30T21:00:35.681253Z",
+      "publishedAt": "2027-01-02T13:49:09.011602Z",
+      "updatedAt": "2027-01-02T13:49:09.011602Z",
       "websiteUrl": "https://isagoge.in/leanwarp",
       "repository": {
         "url": "https://github.com/Isagoge-Labs/LeanWarp-SDK",
@@ -50029,15 +50255,15 @@
             "--rm",
             "--interactive",
             "--user",
-            "{host_user}",
+            "<host_user>",
             "--mount",
-            "type=bind,src={repository},dst=/workspace",
+            "type=bind,src=<repository>,dst=/workspace",
             "--workdir",
             "/workspace"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/janpuc/koment:1.1.0 run --rm --interactive --user {host_user} --mount type=bind,src={repository},dst=/workspace --workdir /workspace mcp --write",
+      "installCommand": "docker run -i --rm --user <host_user> --mount type=bind,src=<repository>,dst=/workspace --workdir /workspace ghcr.io/janpuc/koment:1.1.0 mcp --write",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -50293,12 +50519,14 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             ">=3.11",
+            "--with",
             "fitatu-api[mcp]"
           ]
         }
       ],
-      "installCommand": "FITATU_SESSION=<value> uvx fitatu-api@0.6.2 >=3.11 fitatu-api[mcp] mcp",
+      "installCommand": "FITATU_SESSION=<value> uvx --python >=3.11 --with fitatu-api[mcp] fitatu-api@0.6.2 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -51273,6 +51501,67 @@
       "iconUrl": "https://raw.githubusercontent.com/jstevoh/sendreel/v0.1.3/assets/icon.png"
     },
     {
+      "slug": "io-github-jubstaaa-standup-mr",
+      "name": "io.github.Jubstaaa/standup-mr",
+      "title": "Standup Mr",
+      "description": "Standup notes from merge request state, with the failed job's error lines.",
+      "version": "2.1.5",
+      "url": "https://github.com/Jubstaaa/standup-mr",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "standup-mr",
+          "transport": "stdio",
+          "version": "2.1.5",
+          "environmentVariables": [
+            {
+              "name": "STANDUP_PROVIDER",
+              "description": "Which provider to read: github or gitlab. Omit to auto-detect."
+            },
+            {
+              "name": "GITHUB_HOST",
+              "description": "GitHub host. Defaults to github.com; set it for GitHub Enterprise."
+            },
+            {
+              "name": "GITHUB_TOKEN",
+              "description": "GitHub token. Falls back to the gh CLI session when unset."
+            },
+            {
+              "name": "GITLAB_HOST",
+              "description": "GitLab host. Required for GitLab, which has no default host."
+            },
+            {
+              "name": "GITLAB_TOKEN",
+              "description": "GitLab token. Falls back to the glab CLI session when unset."
+            }
+          ],
+          "packageArguments": [
+            "mcp"
+          ]
+        }
+      ],
+      "installCommand": "STANDUP_PROVIDER=<value> GITHUB_HOST=<value> GITHUB_TOKEN=<value> GITLAB_HOST=<value> GITLAB_TOKEN=<value> npx -y standup-mr@2.1.5 mcp",
+      "installKind": "package",
+      "category": "other",
+      "categories": [
+        "other"
+      ],
+      "status": "active",
+      "publishedAt": "2027-01-02T13:10:20.355776Z",
+      "updatedAt": "2027-01-02T13:10:20.355776Z",
+      "websiteUrl": "https://github.com/Jubstaaa/standup-mr",
+      "repository": {
+        "url": "https://github.com/Jubstaaa/standup-mr",
+        "source": "github"
+      },
+      "icons": [
+        "https://raw.githubusercontent.com/Jubstaaa/standup-mr/main/assets/icon.svg",
+        "https://raw.githubusercontent.com/Jubstaaa/standup-mr/main/assets/icon-512.png"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/Jubstaaa/standup-mr/main/assets/icon.svg"
+    },
+    {
       "slug": "io-github-junnnnnw00-obsidian-everywhere",
       "name": "io.github.junnnnnw00/obsidian-everywhere",
       "title": "Obsidian Everywhere",
@@ -51287,12 +51576,15 @@
           "transport": "stdio",
           "version": "0.9.2",
           "runtimeHint": "npx",
+          "packageArguments": [
+            "<vault_path>"
+          ],
           "runtimeArguments": [
             "-y"
           ]
         }
       ],
-      "installCommand": "npx obsidian-everywhere@0.9.2 -y",
+      "installCommand": "npx -y obsidian-everywhere@0.9.2 <vault_path>",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -51445,11 +51737,12 @@
           "runtimeHint": "uvx",
           "packageArguments": [
             "gateway",
+            "--runtime",
             "generic"
           ]
         }
       ],
-      "installCommand": "uvx firekeep-client@1.11.2 gateway generic",
+      "installCommand": "uvx firekeep-client@1.11.2 gateway --runtime generic",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -52273,7 +52566,7 @@
       "name": "io.github.khodossss/incognito-sql",
       "title": "Incognito SQL",
       "description": "Let AI agents query your database. Columns you mark as personal come back as tokens or stay hidden.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "url": "https://github.com/khodossss/incognito-sql",
       "remotes": [],
       "packages": [
@@ -52281,17 +52574,14 @@
           "registryType": "pypi",
           "identifier": "incognito-sql",
           "transport": "stdio",
-          "version": "0.2.1",
+          "version": "0.2.2",
           "runtimeHint": "uvx",
           "packageArguments": [
             "project"
-          ],
-          "runtimeArguments": [
-            "incognito-sql[mcp]"
           ]
         }
       ],
-      "installCommand": "uvx incognito-sql@0.2.1 incognito-sql[mcp] project",
+      "installCommand": "uvx incognito-sql@0.2.2 project",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -52299,8 +52589,8 @@
         "ai-agents"
       ],
       "status": "active",
-      "publishedAt": "2027-01-01T17:26:11.462359Z",
-      "updatedAt": "2027-01-01T17:26:11.462359Z",
+      "publishedAt": "2027-01-02T13:26:08.563212Z",
+      "updatedAt": "2027-01-02T13:26:08.563212Z",
       "websiteUrl": "https://github.com/khodossss/incognito-sql",
       "repository": {
         "url": "https://github.com/khodossss/incognito-sql",
@@ -52316,7 +52606,7 @@
       "name": "io.github.khodossss/open-ui-mcp",
       "title": "Open UI MCP (unofficial)",
       "description": "Unofficial. Give your AI agent better design taste: search 2,400+ recorded UI interactions.",
-      "version": "0.2.3",
+      "version": "0.3.0",
       "url": "https://khodossss.github.io/open-ui-mcp/",
       "remotes": [],
       "packages": [
@@ -52324,7 +52614,7 @@
           "registryType": "npm",
           "identifier": "open-ui-mcp",
           "transport": "stdio",
-          "version": "0.2.3",
+          "version": "0.3.0",
           "environmentVariables": [
             {
               "name": "OPEN_UI_SOURCE",
@@ -52341,7 +52631,7 @@
           ]
         }
       ],
-      "installCommand": "OPEN_UI_SOURCE=<value> OPEN_UI_CACHE_DIR=<value> OPEN_UI_TTL_HOURS=<value> npx -y open-ui-mcp@0.2.3",
+      "installCommand": "OPEN_UI_SOURCE=<value> OPEN_UI_CACHE_DIR=<value> OPEN_UI_TTL_HOURS=<value> npx -y open-ui-mcp@0.3.0",
       "installKind": "package",
       "category": "design",
       "categories": [
@@ -52350,8 +52640,8 @@
         "search"
       ],
       "status": "active",
-      "publishedAt": "2026-12-30T20:24:39.958709Z",
-      "updatedAt": "2026-12-30T20:24:39.958709Z",
+      "publishedAt": "2027-01-02T13:48:02.306743Z",
+      "updatedAt": "2027-01-02T13:48:02.306743Z",
       "websiteUrl": "https://khodossss.github.io/open-ui-mcp/",
       "repository": {
         "url": "https://github.com/khodossss/open-ui-mcp",
@@ -52388,11 +52678,12 @@
             "serve"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=2.2,<3"
           ]
         }
       ],
-      "installCommand": "STEMLAB_CODEX_WORKSPACE=<value> uvx danceflow-stemlab@1.18.2 mcp>=2.2,<3 serve",
+      "installCommand": "STEMLAB_CODEX_WORKSPACE=<value> uvx --with mcp>=2.2,<3 danceflow-stemlab@1.18.2 serve",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -52429,11 +52720,14 @@
             "mcp"
           ],
           "runtimeArguments": [
-            "type=bind,src={project_dir},dst=/work"
+            "--mount",
+            "type=bind,src=<project_dir>,dst=/work",
+            "--network",
+            "host"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/kikutano/tinyprobe:0.26.1 type=bind,src={project_dir},dst=/work mcp",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<project_dir>,dst=/work --network host ghcr.io/kikutano/tinyprobe:0.26.1 mcp",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -52563,12 +52857,13 @@
             "sentinel-dv-server"
           ],
           "runtimeArguments": [
+            "--from",
             "sentinel-dv"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "SENTINEL_DV_CONFIG=<value> uvx sentinel-dv@2.3.2 sentinel-dv sentinel-dv-server",
+      "installCommand": "SENTINEL_DV_CONFIG=<value> uvx --from sentinel-dv sentinel-dv-server",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -52770,14 +53065,17 @@
           "version": "0.4.2",
           "runtimeHint": "uvx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--root",
+            "<root>"
           ],
           "runtimeArguments": [
+            "--with",
             "mcp>=2.2,<3"
           ]
         }
       ],
-      "installCommand": "uvx 3d-visualizer@0.4.2 mcp>=2.2,<3 mcp",
+      "installCommand": "uvx --with mcp>=2.2,<3 3d-visualizer@0.4.2 mcp --root <root>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -52815,11 +53113,12 @@
             "tapirscan-barcode-mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "tapirscan[mcp]==2.0.0"
           ]
         }
       ],
-      "installCommand": "uvx tapirscan@2.0.0 tapirscan[mcp]==2.0.0 tapirscan-barcode-mcp",
+      "installCommand": "uvx --from tapirscan[mcp]==2.0.0 tapirscan-barcode-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -52843,7 +53142,7 @@
       "name": "io.github.kodee-systems/shrinkee-mcp",
       "title": "Shrinkee",
       "description": "Optimize, convert and resize the images on your computer with the Shrinkee API.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "url": "https://github.com/kodee-systems/shrinkee-mcp",
       "remotes": [],
       "packages": [
@@ -52851,7 +53150,7 @@
           "registryType": "npm",
           "identifier": "@shrinkee/mcp",
           "transport": "stdio",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "environmentVariables": [
             {
               "name": "SHRINKEE_API_KEY",
@@ -52861,15 +53160,15 @@
           ]
         }
       ],
-      "installCommand": "SHRINKEE_API_KEY=<value> npx -y @shrinkee/mcp@0.1.1",
+      "installCommand": "SHRINKEE_API_KEY=<value> npx -y @shrinkee/mcp@0.1.2",
       "installKind": "package",
       "category": "other",
       "categories": [
         "other"
       ],
       "status": "active",
-      "publishedAt": "2027-01-01T17:18:29.578134Z",
-      "updatedAt": "2027-01-01T17:18:29.578134Z",
+      "publishedAt": "2027-01-02T13:58:35.30864Z",
+      "updatedAt": "2027-01-02T13:58:35.30864Z",
       "repository": {
         "url": "https://github.com/kodee-systems/shrinkee-mcp",
         "source": "github"
@@ -53248,11 +53547,12 @@
             }
           ],
           "runtimeArguments": [
+            "--mount",
             "type=volume,src=tenable-docs-mcp,dst=/data"
           ]
         }
       ],
-      "installCommand": "TDM_SITES=<value> TDM_INDEX_URL=<value> docker run -i --rm -e TDM_SITES -e TDM_INDEX_URL ghcr.io/lanz/tenable-docs-mcp:1.0.1 type=volume,src=tenable-docs-mcp,dst=/data",
+      "installCommand": "TDM_SITES=<value> TDM_INDEX_URL=<value> docker run -i --rm -e TDM_SITES -e TDM_INDEX_URL --mount type=volume,src=tenable-docs-mcp,dst=/data ghcr.io/lanz/tenable-docs-mcp:1.0.1",
       "installKind": "package",
       "category": "docs-knowledge",
       "categories": [
@@ -53675,11 +53975,14 @@
           "packageArguments": [
             "proxy",
             "run",
+            "--config",
+            "<config>",
+            "--transport",
             "stdio"
           ]
         }
       ],
-      "installCommand": "uvx lightnow-proxy@2.1.0 proxy run stdio",
+      "installCommand": "uvx lightnow-proxy@2.1.0 proxy run --config <config> --transport stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -54582,11 +54885,16 @@
           "transport": "stdio",
           "packageArguments": [
             "mcp",
+            "--transport",
             "stdio"
+          ],
+          "runtimeArguments": [
+            "--rm",
+            "-i"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/marcomq/mq-bridge-app:2.2.0 mcp stdio",
+      "installCommand": "docker run -i --rm ghcr.io/marcomq/mq-bridge-app:2.2.0 mcp --transport stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -54626,10 +54934,13 @@
               "description": "Path to a JSON file the studio project is persisted to. Omit to keep the project in memory."
             }
           ],
+          "packageArguments": [
+            "--stdio"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "MCP_AUDIO_STUDIO_DATA=<value> npx -y mcp-audio-studio@0.2.2",
+      "installCommand": "MCP_AUDIO_STUDIO_DATA=<value> npx -y mcp-audio-studio@0.2.2 --stdio",
       "installKind": "package",
       "category": "media",
       "categories": [
@@ -54662,10 +54973,13 @@
           "identifier": "mcp-cad-studio",
           "transport": "stdio",
           "version": "0.2.2",
+          "packageArguments": [
+            "--stdio"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx -y mcp-cad-studio@0.2.2",
+      "installCommand": "npx -y mcp-cad-studio@0.2.2 --stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -54716,10 +55030,13 @@
               "description": "Unsafe container-only escape hatch: set to 1 to launch streaming Chromium without its process sandbox."
             }
           ],
+          "packageArguments": [
+            "--stdio"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "MCP_VSCODE_WORKSPACE=<value> MCP_VSCODE_RENDER_MODE=<value> MCP_VSCODE_STREAM_BROWSER=<value> MCP_VSCODE_STREAM_NO_SANDBOX=<value> npx -y @mario.andreschak/mcp-vscode@0.2.2",
+      "installCommand": "MCP_VSCODE_WORKSPACE=<value> MCP_VSCODE_RENDER_MODE=<value> MCP_VSCODE_STREAM_BROWSER=<value> MCP_VSCODE_STREAM_NO_SANDBOX=<value> npx -y @mario.andreschak/mcp-vscode@0.2.2 --stdio",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -55037,11 +55354,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "massnaijaz-fehrist[mcp]"
           ]
         }
       ],
-      "installCommand": "uvx massnaijaz-fehrist@0.1.1 massnaijaz-fehrist[mcp] mcp",
+      "installCommand": "uvx --with massnaijaz-fehrist[mcp] massnaijaz-fehrist@0.1.1 mcp",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -55639,7 +55957,7 @@
           ]
         }
       ],
-      "installCommand": "MEMPHORA_API_KEY=<value> MEMPHORA_USER_ID=<value> uvx memphora-mcp@0.1.3 -m memphora_mcp.server",
+      "installCommand": "",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -55676,10 +55994,13 @@
           "packageArguments": [
             "mcp"
           ],
+          "runtimeArguments": [
+            "-y"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx agentsurf@0.8.0 mcp",
+      "installCommand": "npx -y agentsurf@0.8.0 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -56186,7 +56507,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx ninfenz@1.1.2 -y serve",
+      "installCommand": "npx -y ninfenz@1.1.2 serve",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -56605,11 +56926,13 @@
           "version": "0.12.0",
           "runtimeHint": "npx",
           "packageArguments": [
-            "serve"
+            "serve",
+            "--brain",
+            "<brain>"
           ]
         }
       ],
-      "installCommand": "npx neuroplex@0.12.0 serve",
+      "installCommand": "npx neuroplex@0.12.0 serve --brain <brain>",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -56653,12 +56976,14 @@
           ],
           "packageArguments": [
             "mcp",
+            "--connector",
+            "mcp-app",
             "--init"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "OPENMYMEMO_HOME=<value> uvx openmymemo@0.5.1 mcp --init",
+      "installCommand": "OPENMYMEMO_HOME=<value> uvx openmymemo@0.5.1 mcp --connector mcp-app --init",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -56702,12 +57027,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.14"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "PUBCHEM_FINDER_HOME=<value> uvx pubchem-finder@2.2.3 3.14 mcp",
+      "installCommand": "PUBCHEM_FINDER_HOME=<value> uvx --python 3.14 pubchem-finder@2.2.3 mcp",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -56915,7 +57241,7 @@
       "name": "io.github.Naveen-Boddepalli/hushscribe",
       "title": "Hushscribe",
       "description": "Transcribe local audio, label speakers, export SRT subtitles and burn captions into video.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "url": "https://hushscribe.vercel.app/mcp/",
       "remotes": [],
       "packages": [
@@ -56923,7 +57249,7 @@
           "registryType": "npm",
           "identifier": "hushscribe-mcp",
           "transport": "stdio",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "environmentVariables": [
             {
               "name": "HUSHSCRIBE_CACHE",
@@ -56936,15 +57262,15 @@
           ]
         }
       ],
-      "installCommand": "HUSHSCRIBE_CACHE=<value> HUSHSCRIBE_FFMPEG=<value> npx -y hushscribe-mcp@0.1.1",
+      "installCommand": "HUSHSCRIBE_CACHE=<value> HUSHSCRIBE_FFMPEG=<value> npx -y hushscribe-mcp@0.1.2",
       "installKind": "package",
       "category": "media",
       "categories": [
         "media"
       ],
       "status": "active",
-      "publishedAt": "2026-12-17T19:51:10.695993Z",
-      "updatedAt": "2026-12-17T19:51:10.695993Z",
+      "publishedAt": "2027-01-02T14:03:05.792193Z",
+      "updatedAt": "2027-01-02T14:03:05.792193Z",
       "websiteUrl": "https://hushscribe.vercel.app/mcp/",
       "repository": {
         "url": "https://github.com/Naveen-Boddepalli/hushscribe",
@@ -56982,11 +57308,13 @@
             }
           ],
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--tenant",
+            "<tenant>"
           ]
         }
       ],
-      "installCommand": "COGVAULT_MODEL=<value> COGVAULT_LOG=<value> uvx cogvault@0.12.2 mcp",
+      "installCommand": "COGVAULT_MODEL=<value> COGVAULT_LOG=<value> uvx cogvault@0.12.2 mcp --tenant <tenant>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -57022,10 +57350,14 @@
           "identifier": "plaiiinlight-mcp",
           "transport": "stdio",
           "version": "0.4.1",
-          "runtimeHint": "npx"
+          "runtimeHint": "npx",
+          "packageArguments": [
+            "--profile",
+            "<profile>"
+          ]
         }
       ],
-      "installCommand": "npx plaiiinlight-mcp@0.4.1",
+      "installCommand": "npx plaiiinlight-mcp@0.4.1 --profile <profile>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -57146,10 +57478,13 @@
           "transport": "stdio",
           "version": "0.36.0",
           "runtimeHint": "npx",
+          "runtimeArguments": [
+            "--yes"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @nexusfox88/iso-topology@0.36.0",
+      "installCommand": "npx --yes @nexusfox88/iso-topology@0.36.0",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -57375,7 +57710,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @nyx5/nyx5@0.9.8 -y mcp",
+      "installCommand": "npx -y @nyx5/nyx5@0.9.8 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -57867,10 +58202,12 @@
           "runtimeHint": "docker",
           "packageArguments": [
             "mcp-serve",
+            "--workspace",
             "/workspace"
           ],
           "runtimeArguments": [
-            "type=bind,src={workspace_dir},dst=/workspace,readonly"
+            "--mount",
+            "type=bind,src=<workspace_dir>,dst=/workspace,readonly"
           ]
         }
       ],
@@ -58078,6 +58415,7 @@
           "transport": "stdio",
           "runtimeHint": "docker",
           "packageArguments": [
+            "ghcr.io/oaslananka/kicad-mcp-pro:4.44.0",
             "--transport",
             "stdio"
           ],
@@ -58088,7 +58426,7 @@
           ]
         }
       ],
-      "installCommand": "KICAD_MCP_PRO_PYPI_VERSION=<value> npx kicad-mcp-pro@4.44.0 -y",
+      "installCommand": "KICAD_MCP_PRO_PYPI_VERSION=<value> npx -y kicad-mcp-pro@4.44.0",
       "installKind": "package",
       "category": "design",
       "categories": [
@@ -58108,6 +58446,48 @@
         "https://oaslananka.github.io/kicad-mcp-pro/assets/icon.svg"
       ],
       "iconUrl": "https://oaslananka.github.io/kicad-mcp-pro/assets/icon-512.png"
+    },
+    {
+      "slug": "io-github-octasoft-ltd-scredf-mcp",
+      "name": "io.github.octasoft-ltd/scredf-mcp",
+      "title": "ScreDF",
+      "description": "Create PDFs, capture screenshots, list templates and check usage with your ScreDF API key.",
+      "version": "0.1.0",
+      "url": "https://www.scredf.com",
+      "remotes": [],
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "scredf-mcp",
+          "transport": "stdio",
+          "version": "0.1.0",
+          "environmentVariables": [
+            {
+              "name": "SCREDF_API_KEY",
+              "description": "Create a dedicated key at https://www.scredf.com/dashboard#api-keys",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "installCommand": "SCREDF_API_KEY=<value> npx -y scredf-mcp@0.1.0",
+      "installKind": "package",
+      "category": "other",
+      "categories": [
+        "other"
+      ],
+      "status": "active",
+      "publishedAt": "2027-01-02T13:48:44.013536Z",
+      "updatedAt": "2027-01-02T13:48:44.013536Z",
+      "websiteUrl": "https://www.scredf.com",
+      "repository": {
+        "url": "https://github.com/octasoft-ltd/scredf-mcp",
+        "source": "github"
+      },
+      "icons": [
+        "https://www.scredf.com/icon.svg"
+      ],
+      "iconUrl": "https://www.scredf.com/icon.svg"
     },
     {
       "slug": "io-github-odingard-guardian-mcp",
@@ -58305,7 +58685,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx albert-heijn-mcp@1.13.0 -y",
+      "installCommand": "npx -y albert-heijn-mcp@1.13.0",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -58787,11 +59167,14 @@
           "transport": "stdio",
           "version": "0.18.0",
           "packageArguments": [
-            "--"
+            "--config",
+            "<config>",
+            "--",
+            "<server_command>"
           ]
         }
       ],
-      "installCommand": "npx -y overmydeadbot@0.18.0 --",
+      "installCommand": "npx -y overmydeadbot@0.18.0 --config <config> -- <server_command>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -58896,10 +59279,14 @@
               "description": "The password of dash_ro: DASH_DB_PASSWORD in the stack's .env.",
               "required": true
             }
+          ],
+          "runtimeArguments": [
+            "--network",
+            "life-dashboard_default"
           ]
         }
       ],
-      "installCommand": "MCP_TRANSPORT=<value> PGHOST=<value> PGDATABASE=<value> PGUSER=<value> PGPASSWORD=<value> docker run -i --rm -e MCP_TRANSPORT -e PGHOST -e PGDATABASE -e PGUSER -e PGPASSWORD ghcr.io/owen282000/life-dashboard-mcp:1.3.1",
+      "installCommand": "MCP_TRANSPORT=<value> PGHOST=<value> PGDATABASE=<value> PGUSER=<value> PGPASSWORD=<value> docker run -i --rm -e MCP_TRANSPORT -e PGHOST -e PGDATABASE -e PGUSER -e PGPASSWORD --network life-dashboard_default ghcr.io/owen282000/life-dashboard-mcp:1.3.1",
       "installKind": "package",
       "category": "data-analytics",
       "categories": [
@@ -59331,12 +59718,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "terravision[mcp]"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx terravision@0.61.0 terravision[mcp] mcp",
+      "installCommand": "uvx --from terravision[mcp] terravision mcp",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -59392,7 +59780,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "GRAIN_CONNECTIONS=<value> GRAIN_MCP_SAFE_MODE=<value> GRAIN_MAX_ROWS=<value> npx grain-tools@1.0.1 -y",
+      "installCommand": "GRAIN_CONNECTIONS=<value> GRAIN_MCP_SAFE_MODE=<value> GRAIN_MAX_ROWS=<value> npx -y grain-tools@1.0.1",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -59477,11 +59865,13 @@
             "dugganusa-mcp"
           ],
           "runtimeArguments": [
+            "-y",
+            "-p",
             "dugganusa-cli"
           ]
         }
       ],
-      "installCommand": "DUGGANUSA_API_KEY=<value> npx dugganusa-cli@1.3.4 dugganusa-cli dugganusa-mcp",
+      "installCommand": "DUGGANUSA_API_KEY=<value> npx -y -p dugganusa-cli dugganusa-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -59567,11 +59957,12 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--with",
             "pictograph[mcp]"
           ]
         }
       ],
-      "installCommand": "PICTOGRAPH_API_KEY=<value> PICTOGRAPH_MCP_BUDGET=<value> uvx pictograph@1.70.60 pictograph[mcp] mcp",
+      "installCommand": "PICTOGRAPH_API_KEY=<value> PICTOGRAPH_MCP_BUDGET=<value> uvx --with pictograph[mcp] pictograph@1.70.60 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -59652,12 +60043,13 @@
           "runtimeHint": "uvx",
           "packageArguments": [
             "mcp",
+            "--client",
             "external"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx cairnmind@1.0.1 mcp external",
+      "installCommand": "uvx cairnmind@1.0.1 mcp --client external",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -60345,7 +60737,10 @@
           "identifier": "@hookmetry/mcp",
           "transport": "stdio",
           "version": "0.1.6",
-          "runtimeHint": "npx"
+          "runtimeHint": "npx",
+          "runtimeArguments": [
+            "--yes"
+          ]
         },
         {
           "registryType": "mcpb",
@@ -60353,7 +60748,7 @@
           "transport": "stdio"
         }
       ],
-      "installCommand": "npx @hookmetry/mcp@0.1.6",
+      "installCommand": "npx --yes @hookmetry/mcp@0.1.6",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -60826,10 +61221,14 @@
           "identifier": "@qordia/mcp-server",
           "transport": "stdio",
           "version": "0.1.0",
-          "runtimeHint": "npx"
+          "runtimeHint": "npx",
+          "packageArguments": [
+            "--app",
+            "<app>"
+          ]
         }
       ],
-      "installCommand": "npx @qordia/mcp-server@0.1.0",
+      "installCommand": "npx @qordia/mcp-server@0.1.0 --app <app>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -61124,7 +61523,9 @@
           "version": "1.2.1",
           "runtimeHint": "npx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--root",
+            "<root>"
           ]
         },
         {
@@ -61134,16 +61535,19 @@
           "runtimeHint": "docker",
           "packageArguments": [
             "mcp",
+            "--root",
             "/scan"
           ],
           "runtimeArguments": [
+            "--network",
             "none",
             "--read-only",
-            "type=bind,src={folder},dst=/scan,readonly"
+            "--mount",
+            "type=bind,src=<folder>,dst=/scan,readonly"
           ]
         }
       ],
-      "installCommand": "npx qnsqy-cbom@1.2.1 mcp",
+      "installCommand": "npx qnsqy-cbom@1.2.1 mcp --root <root>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -61194,10 +61598,13 @@
           "packageArguments": [
             "mcp"
           ],
+          "runtimeArguments": [
+            "-y"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "QUOTEMEM_URL=<value> QUOTEMEM_TOKEN_FILE=<value> QUOTEMEM_USER_ID=<value> npx quotemem@0.8.3 mcp",
+      "installCommand": "QUOTEMEM_URL=<value> QUOTEMEM_TOKEN_FILE=<value> QUOTEMEM_USER_ID=<value> npx -y quotemem@0.8.3 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -61381,15 +61788,18 @@
           "runtimeHint": "uvx",
           "packageArguments": [
             "serve",
+            "--profile",
             "sqlite",
+            "--principal-id",
             "local-agent"
           ],
           "runtimeArguments": [
+            "--python",
             "3.14"
           ]
         }
       ],
-      "installCommand": "uvx aipcs@0.2.8 3.14 serve sqlite local-agent",
+      "installCommand": "uvx --python 3.14 aipcs@0.2.8 serve --profile sqlite --principal-id local-agent",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -61544,7 +61954,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @reclaimprotocol/agent@0.2.17 -y",
+      "installCommand": "npx -y @reclaimprotocol/agent@0.2.17",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -61862,13 +62272,14 @@
             }
           ],
           "runtimeArguments": [
+            "--from",
             "memory-os-ai[ops,brief]==4.5.0",
             "memory-os-relay"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "MEMORY_V4_TOKEN_FILE=<value> MEMORY_V4_URL=<value> uvx memory-os-ai@4.5.0 memory-os-ai[ops,brief]==4.5.0 memory-os-relay",
+      "installCommand": "MEMORY_V4_TOKEN_FILE=<value> MEMORY_V4_URL=<value> uvx --from memory-os-ai[ops,brief]==4.5.0 memory-os-relay",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -62338,13 +62749,18 @@
           "runtimeHint": "docker",
           "packageArguments": [
             "-s",
+            "-l",
             "/tmp/vet-mcp.log",
             "server",
             "mcp"
+          ],
+          "runtimeArguments": [
+            "--rm",
+            "-i"
           ]
         }
       ],
-      "installCommand": "docker run -i --rm ghcr.io/safedep/vet:v1.20.0 -s /tmp/vet-mcp.log server mcp",
+      "installCommand": "docker run -i --rm ghcr.io/safedep/vet:v1.20.0 -s -l /tmp/vet-mcp.log server mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -62861,15 +63277,18 @@
           "runtimeHint": "uvx",
           "packageArguments": [
             "mcp",
-            "serve"
+            "serve",
+            "--allow-dir",
+            "<allow-dir>"
           ],
           "runtimeArguments": [
+            "--with",
             "truthound[mcp]==3.3.4"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx truthound@3.3.4 truthound[mcp]==3.3.4 mcp serve",
+      "installCommand": "uvx --with truthound[mcp]==3.3.4 truthound@3.3.4 mcp serve --allow-dir <allow-dir>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -63053,12 +63472,13 @@
             }
           ],
           "runtimeArguments": [
+            "--python",
             "3.13"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "REEL_LENS_WHISPER_MODEL=<value> REEL_LENS_WHISPER_DEVICE=<value> REEL_LENS_WHISPER_COMPUTE=<value> REEL_LENS_COOKIES_FROM_BROWSER=<value> REEL_LENS_COOKIES_FILE=<value> REEL_LENS_LOCAL_SERVERS=<value> REEL_LENS_KEEP_HOURS=<value> REEL_LENS_UPDATE_HOURS=<value> REEL_LENS_MAX_MINUTES=<value> REEL_LENS_MAX_FILESIZE_MB=<value> REEL_LENS_FRAME_MAX_SIDE=<value> REEL_LENS_REPLY_SECONDS=<value> REEL_LENS_CACHE=<value> uvx reel-lens-mcp@0.6.0 3.13",
+      "installCommand": "REEL_LENS_WHISPER_MODEL=<value> REEL_LENS_WHISPER_DEVICE=<value> REEL_LENS_WHISPER_COMPUTE=<value> REEL_LENS_COOKIES_FROM_BROWSER=<value> REEL_LENS_COOKIES_FILE=<value> REEL_LENS_LOCAL_SERVERS=<value> REEL_LENS_KEEP_HOURS=<value> REEL_LENS_UPDATE_HOURS=<value> REEL_LENS_MAX_MINUTES=<value> REEL_LENS_MAX_FILESIZE_MB=<value> REEL_LENS_FRAME_MAX_SIDE=<value> REEL_LENS_REPLY_SECONDS=<value> REEL_LENS_CACHE=<value> uvx --python 3.13 reel-lens-mcp@0.6.0",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -63444,7 +63864,7 @@
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx @s-gw/s-gw@0.2.1 -y mcp",
+      "installCommand": "npx -y @s-gw/s-gw@0.2.1 mcp",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -63589,12 +64009,16 @@
               "description": "Optional NVD API key for higher rate limits when enriching CVE details. Free to request at https://nvd.nist.gov/developers/request-an-api-key."
             }
           ],
+          "packageArguments": [
+            "--repo-path",
+            "<repo-path>"
+          ],
           "runtimeArguments": [
             "-y"
           ]
         }
       ],
-      "installCommand": "GHOSTFREE_DIR=<value> GHOSTFREE_MIN_SEVERITY=<value> NVD_API_KEY=<value> npx ghostfree@0.2.0 -y",
+      "installCommand": "GHOSTFREE_DIR=<value> GHOSTFREE_MIN_SEVERITY=<value> NVD_API_KEY=<value> npx -y ghostfree@0.2.0 --repo-path <repo-path>",
       "installKind": "package",
       "category": "security",
       "categories": [
@@ -63726,7 +64150,8 @@
           "runtimeArguments": [
             "-i",
             "--rm",
-            "type=bind,src={project},dst=/project,readonly"
+            "--mount",
+            "type=bind,src=<project>,dst=/project,readonly"
           ]
         }
       ],
@@ -63768,12 +64193,13 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.12"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx eitri-hardware@0.9.3 3.12 mcp",
+      "installCommand": "uvx --python 3.12 eitri-hardware@0.9.3 mcp",
       "installKind": "package",
       "category": "design",
       "categories": [
@@ -64095,10 +64521,14 @@
           "identifier": "skforecast-ai-mcp",
           "transport": "stdio",
           "version": "0.6.0",
-          "runtimeHint": "uvx"
+          "runtimeHint": "uvx",
+          "packageArguments": [
+            "--allow-dir",
+            "<allow-dir>"
+          ]
         }
       ],
-      "installCommand": "uvx skforecast-ai-mcp@0.6.0",
+      "installCommand": "uvx skforecast-ai-mcp@0.6.0 --allow-dir <allow-dir>",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -64133,10 +64563,14 @@
           "transport": "stdio",
           "version": "0.3.0",
           "runtimeHint": "npx",
+          "packageArguments": [
+            "--dir",
+            "<dir>"
+          ],
           "registryBaseUrl": "https://registry.npmjs.org"
         }
       ],
-      "installCommand": "npx threadkeep-mcp@0.3.0",
+      "installCommand": "npx threadkeep-mcp@0.3.0 --dir <dir>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -64172,11 +64606,13 @@
           "version": "0.2.0",
           "runtimeHint": "npx",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--job",
+            "<job_json>"
           ]
         }
       ],
-      "installCommand": "npx @skrapeit/cli@0.2.0 mcp",
+      "installCommand": "npx @skrapeit/cli@0.2.0 mcp --job <job_json>",
       "installKind": "package",
       "category": "web-scraping",
       "categories": [
@@ -65471,13 +65907,15 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             "3.13",
+            "--with",
             "biomathkit[mcp],tzdata"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "BIOMATHKIT_DATA_DIR=<value> uvx biomathkit@3.1.0 3.13 biomathkit[mcp],tzdata mcp",
+      "installCommand": "BIOMATHKIT_DATA_DIR=<value> uvx --python 3.13 --with biomathkit[mcp],tzdata biomathkit@3.1.0 mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -68043,12 +68481,13 @@
             }
           ],
           "runtimeArguments": [
+            "--with",
             "midas-memory[mcp,local]==1.5.0"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "MIDAS_MCP_DB=<value> MIDAS_MCP_EMBEDDER=<value> MIDAS_MCP_MAX_RECORDS=<value> MIDAS_MCP_MIN_IMPORTANCE=<value> uvx midas-memory-mcp@0.0.1 midas-memory[mcp,local]==1.5.0",
+      "installCommand": "MIDAS_MCP_DB=<value> MIDAS_MCP_EMBEDDER=<value> MIDAS_MCP_MAX_RECORDS=<value> MIDAS_MCP_MIN_IMPORTANCE=<value> uvx --with midas-memory[mcp,local]==1.5.0 midas-memory-mcp@0.0.1",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -69319,12 +69758,14 @@
             "mcp"
           ],
           "runtimeArguments": [
+            "--python",
             ">=3.10",
+            "--from",
             "mergetrain[mcp]==3.9.0"
           ]
         }
       ],
-      "installCommand": "uvx mergetrain@3.9.0 >=3.10 mergetrain[mcp]==3.9.0 mcp",
+      "installCommand": "uvx --python >=3.10 --from mergetrain[mcp]==3.9.0 mergetrain mcp",
       "installKind": "package",
       "category": "dev-tools",
       "categories": [
@@ -69722,10 +70163,14 @@
           "registryType": "npm",
           "identifier": "zemdomu-mcp",
           "transport": "stdio",
-          "version": "0.3.0"
+          "version": "0.3.0",
+          "packageArguments": [
+            "--root",
+            "<root>"
+          ]
         }
       ],
-      "installCommand": "npx -y zemdomu-mcp@0.3.0",
+      "installCommand": "npx -y zemdomu-mcp@0.3.0 --root <root>",
       "installKind": "package",
       "category": "search",
       "categories": [
@@ -70325,12 +70770,13 @@
             }
           ],
           "runtimeArguments": [
+            "--python",
             "3.12"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "PSEUDOGATE_SOURCE=<value> PGPASSWORD=<value> MYSQL_PWD=<value> GOOGLE_APPLICATION_CREDENTIALS=<value> PSEUDOGATE_TOKEN_KEY=<value> uvx pseudogate@0.9.0 3.12",
+      "installCommand": "PSEUDOGATE_SOURCE=<value> PGPASSWORD=<value> MYSQL_PWD=<value> GOOGLE_APPLICATION_CREDENTIALS=<value> PSEUDOGATE_TOKEN_KEY=<value> uvx --python 3.12 pseudogate@0.9.0",
       "installKind": "package",
       "category": "databases",
       "categories": [
@@ -70715,6 +71161,7 @@
             }
           ],
           "packageArguments": [
+            "--transport",
             "stdio"
           ]
         }
@@ -70768,6 +71215,7 @@
           "identifier": "docker.io/kubed/mcp-kb:v0.6.0",
           "transport": "stdio",
           "packageArguments": [
+            "--transport",
             "stdio"
           ]
         }
@@ -70823,6 +71271,7 @@
             }
           ],
           "packageArguments": [
+            "--transport",
             "stdio"
           ]
         }
@@ -71263,14 +71712,25 @@
             }
           ],
           "runtimeArguments": [
+            "--rm",
+            "-i",
+            "-e",
             "NOETIVE_KEY_SECRET",
+            "-e",
             "NOETIVE_RIFFLE_BIN",
+            "-e",
             "NOETIVE_BUD_BASE_URL",
+            "-e",
             "NOETIVE_NAMESPACE",
+            "-e",
             "NOETIVE_MODEL",
+            "-e",
             "NOETIVE_DIMENSIONS",
+            "-e",
             "NOETIVE_DISABLE_GLOBAL_NS",
+            "-e",
             "NOETIVE_EMBEDDINGS_URL",
+            "-e",
             "NOETIVE_EMBEDDINGS_KEY_SECRET"
           ]
         }
@@ -72486,11 +72946,12 @@
             "serve"
           ],
           "runtimeArguments": [
+            "--from",
             "decisis[mcp]"
           ]
         }
       ],
-      "installCommand": "uvx decisis@0.6.1 decisis[mcp] serve",
+      "installCommand": "uvx --from decisis[mcp] decisis serve",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -74453,11 +74914,12 @@
           "version": "0.2.10",
           "runtimeHint": "uvx",
           "runtimeArguments": [
+            "--python",
             "3.13"
           ]
         }
       ],
-      "installCommand": "uvx latentrace-financial-osint-mcp@0.2.10 3.13",
+      "installCommand": "uvx --python 3.13 latentrace-financial-osint-mcp@0.2.10",
       "installKind": "package",
       "category": "monitoring",
       "categories": [
@@ -74511,13 +74973,14 @@
             "serve"
           ],
           "runtimeArguments": [
+            "--from",
             "linkedparticles",
             "particles"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "ANTHROPIC_API_KEY=<value> DATABASE_URL=<value> PARTICLES_CONFIG=<value> uvx linkedparticles@1.303.36 linkedparticles particles mcp serve",
+      "installCommand": "ANTHROPIC_API_KEY=<value> DATABASE_URL=<value> PARTICLES_CONFIG=<value> uvx --from linkedparticles particles mcp serve",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -74721,16 +75184,20 @@
           "version": "0.18.0",
           "runtimeHint": "uvx",
           "packageArguments": [
-            "serve"
+            "serve",
+            "--root",
+            "<root>"
           ],
           "runtimeArguments": [
+            "--python",
             "3.13",
+            "--with",
             "medmlx[all,mcp]==0.18.0"
           ],
           "registryBaseUrl": "https://pypi.org"
         }
       ],
-      "installCommand": "uvx medmlx@0.18.0 3.13 medmlx[all,mcp]==0.18.0 serve",
+      "installCommand": "uvx --python 3.13 --with medmlx[all,mcp]==0.18.0 medmlx@0.18.0 serve --root <root>",
       "installKind": "package",
       "category": "web-scraping",
       "categories": [
@@ -75721,11 +76188,12 @@
           "version": "1.2.2",
           "runtimeHint": "npx",
           "packageArguments": [
+            "--app-url",
             "https://app.tasktime.pro"
           ]
         }
       ],
-      "installCommand": "npx @tasktimepro/agent-bridge@1.2.2 https://app.tasktime.pro",
+      "installCommand": "npx @tasktimepro/agent-bridge@1.2.2 --app-url https://app.tasktime.pro",
       "installKind": "package",
       "category": "productivity",
       "categories": [
@@ -75809,11 +76277,12 @@
           "version": "0.1.0",
           "packageArguments": [
             "mcp",
-            "--root"
+            "--root",
+            "<bot_folder>"
           ]
         }
       ],
-      "installCommand": "npx -y botdepo@0.1.0 mcp --root",
+      "installCommand": "npx -y botdepo@0.1.0 mcp --root <bot_folder>",
       "installKind": "package",
       "category": "communication",
       "categories": [
@@ -77090,11 +77559,12 @@
             "openvaluation-mcp"
           ],
           "runtimeArguments": [
+            "--from",
             "openvaluation[mcp]"
           ]
         }
       ],
-      "installCommand": "uvx openvaluation@0.1.2 openvaluation[mcp] openvaluation-mcp",
+      "installCommand": "uvx --from openvaluation[mcp] openvaluation-mcp",
       "installKind": "package",
       "category": "other",
       "categories": [
@@ -78827,11 +79297,13 @@
           "transport": "stdio",
           "version": "0.32.0",
           "packageArguments": [
-            "mcp"
+            "mcp",
+            "--root",
+            "<root>"
           ]
         }
       ],
-      "installCommand": "npx -y @stetdev/stet@0.32.0 mcp",
+      "installCommand": "npx -y @stetdev/stet@0.32.0 mcp --root <root>",
       "installKind": "package",
       "category": "ai-agents",
       "categories": [
@@ -78960,8 +79432,8 @@
   ],
   "meta": {
     "fromCache": false,
-    "count": 1779,
+    "count": 1782,
     "complete": true,
-    "otherRatio": 0.2861
+    "otherRatio": 0.2868
   }
 }

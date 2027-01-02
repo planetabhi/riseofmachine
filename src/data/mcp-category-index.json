@@ -1,7 +1,7 @@
 {
   "databases": {
     "title": "Databases",
-    "count": 75
+    "count": 74
   },
   "dev-tools": {
     "title": "Dev Tools",
@@ -17,11 +17,11 @@
   },
   "ai-agents": {
     "title": "AI Agents",
-    "count": 560
+    "count": 561
   },
   "search": {
     "title": "Search",
-    "count": 99
+    "count": 100
   },
   "payments-finance": {
     "title": "Payments & Finance",
@@ -89,6 +89,6 @@
   },
   "other": {
     "title": "Other",
-    "count": 509
+    "count": 511
   }
 }

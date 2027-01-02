@@ -9,7 +9,7 @@ import type {
     McpRegistryType,
     McpStatus,
 } from '../../types/mcp';
-import { buildInstallCommand } from './install';
+import { buildInstallCommand, FLAG_OPTIONS } from './install';
 
 // ---- Raw registry shapes (subset we consume) -----------------------------
 
@@ -27,6 +27,16 @@ export interface RawRemote {
 export interface RawTransport {
     type?: string;
 }
+export interface RawArgument {
+    name?: string;
+    value?: string;
+    default?: string;
+    valueHint?: string;
+    format?: string;
+    isRequired?: boolean;
+    isSecret?: boolean;
+    variables?: Record<string, { value?: string; default?: string; isSecret?: boolean }>;
+}
 export interface RawPackage {
     registryType?: string;
     identifier?: string;
@@ -34,8 +44,8 @@ export interface RawPackage {
     transport?: RawTransport;
     runtimeHint?: string;
     environmentVariables?: RawKeyValue[];
-    packageArguments?: Array<{ value?: string } | string>;
-    runtimeArguments?: Array<{ value?: string } | string>;
+    packageArguments?: Array<RawArgument | string>;
+    runtimeArguments?: Array<RawArgument | string>;
     registryBaseUrl?: string;
     fileSha256?: string;
 }
@@ -132,11 +142,27 @@ function mapKeyValues(items: RawKeyValue[] | undefined): McpKeyValue[] | undefin
     return out.length ? out : undefined;
 }
 
-function mapArgs(items: RawPackage['packageArguments']): string[] | undefined {
-    if (!items || items.length === 0) return undefined;
-    const out = items
-        .map((a) => (typeof a === 'string' ? a : a.value))
-        .filter((v): v is string => typeof v === 'string' && v.length > 0);
+const placeholder = (text: string) => `<${text.replace(/^-+/, '').replace(/[^\w-]+/g, '_') || 'value'}>`;
+
+// Command-line tokens for one argument. Anything the user must fill in becomes a <placeholder>.
+function argTokens(a: RawArgument | string, runtime: boolean): string[] {
+    if (typeof a === 'string') return a ? [a] : [];
+    const fixed = a.isSecret
+        ? undefined
+        : a.value?.replace(/\{([\w-]+)\}/g, (_, key: string) => {
+              const v = a.variables?.[key];
+              return (!v?.isSecret && (v?.value || v?.default)) || placeholder(key);
+          });
+    const fallback = (a.isSecret ? undefined : a.default) || placeholder(a.valueHint || a.name || '');
+    if (!a.name) return fixed ? [fixed] : a.isRequired ? [fallback] : [];
+    if (fixed) return [a.name, fixed];
+    if (FLAG_OPTIONS.has(a.name) || a.format === 'boolean') return runtime || a.isRequired ? [a.name] : [];
+    if (a.isRequired || (runtime && a.default)) return [a.name, fallback];
+    return runtime ? [a.name] : [];
+}
+
+function mapArgs(items: RawPackage['packageArguments'], runtime: boolean): string[] | undefined {
+    const out = (items ?? []).flatMap((a) => argTokens(a, runtime));
     return out.length ? out : undefined;
 }
 
@@ -167,9 +193,9 @@ function mapPackages(packages: RawPackage[] | undefined): McpPackage[] {
         if (p.runtimeHint) pkg.runtimeHint = p.runtimeHint;
         const env = mapKeyValues(p.environmentVariables);
         if (env) pkg.environmentVariables = env;
-        const pArgs = mapArgs(p.packageArguments);
+        const pArgs = mapArgs(p.packageArguments, false);
         if (pArgs) pkg.packageArguments = pArgs;
-        const rArgs = mapArgs(p.runtimeArguments);
+        const rArgs = mapArgs(p.runtimeArguments, true);
         if (rArgs) pkg.runtimeArguments = rArgs;
         if (p.registryBaseUrl) pkg.registryBaseUrl = p.registryBaseUrl;
         out.push(pkg);

@@ -63,6 +63,26 @@ describe('mapServer', () => {
         expect(Object.keys(env[0]!)).not.toContain('value');
     });
 
+    it('keeps option names and turns user input into placeholders', () => {
+        const s = mapServer(
+            entry({
+                packages: [{
+                    registryType: 'pypi', identifier: 'x', runtimeHint: 'uvx',
+                    runtimeArguments: [{ name: '--python', value: '3.13' }, { name: '--with', value: 'x[{db}]', variables: { db: {} } }],
+                    packageArguments: [
+                        { value: 'serve' },
+                        { name: '--root', isRequired: true },
+                        { name: '--token', value: 'hunter2', isSecret: true, isRequired: true },
+                        { name: '--config' },
+                        { name: '--stdio', isRequired: true },
+                        { valueHint: 'vault path', isRequired: true },
+                    ],
+                }],
+            }),
+        )!;
+        expect(s.installCommand).toBe('uvx --python 3.13 --with x[<db>] x serve --root <root> --token <token> --stdio <vault_path>');
+    });
+
     it('resolves first HTTPS icon as iconUrl', () => {
         const s = mapServer(entry({ icons: ['http://insecure/a.png', 'https://safe/b.png'] }))!;
         expect(s.iconUrl).toBe('https://safe/b.png');

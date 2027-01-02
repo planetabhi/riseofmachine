@@ -48,6 +48,7 @@ import { detailIcon } from './detail-icons';
                 </button>
             </div>
             <span class="visually-hidden" id="mcp-detail-copy-status" role="status"></span>
+            <p class="detail-note" id="mcp-detail-config-note" hidden></p>
         </section>
 
         <div class="detail-snapshot">
@@ -287,6 +288,13 @@ import { detailIcon } from './detail-icons';
         word-break: break-all;
     }
 
+    .detail-note {
+        margin: 0;
+        color: var(--content-secondary-alt);
+        font-size: var(--desktop-caption);
+        line-height: var(--lh-desktop-caption);
+    }
+
     .detail-cmd-wrap {
         position: relative;
     }
@@ -462,6 +470,7 @@ import { detailIcon } from './detail-icons';
     let openCategory = '';
     let originUrl = '';
     let currentConfig = '';
+    let currentCommand = '';
 
     const panelEl = () => document.getElementById('mcp-detail-panel');
     const isOpen = () => !!panelEl()?.classList.contains('is-open');
@@ -531,7 +540,7 @@ import { detailIcon } from './detail-icons';
         return JSON.stringify({ mcpServers: { [key]: entry } }, null, 2);
     }
 
-    type Env = [name: string, required: 0 | 1, description: string];
+    type Env = [name: string, required: 0 | 1, description: string, requiredFor?: string];
     type Detail = { n: string; p: [type: string, label: string, url: string][]; e?: Env[]; c?: [slug: string, title: string][] };
     const ENV_LIMIT = 8;
     const detailShards = new Map<string, Promise<Record<string, Detail>>>();
@@ -555,12 +564,13 @@ import { detailIcon } from './detail-icons';
         return shard;
     }
 
-    function envRow([name, required, description]: Env): HTMLLIElement {
+    function envRow([name, required, description, requiredFor]: Env): HTMLLIElement {
         const li = document.createElement('li');
         const code = document.createElement('code');
         code.textContent = name;
         li.append(code);
         if (required) li.append(' (required)');
+        else if (requiredFor) li.append(` (required for ${requiredFor})`);
         if (description) {
             const p = document.createElement('p');
             p.textContent = description;
@@ -579,6 +589,12 @@ import { detailIcon } from './detail-icons';
         setText('mcp-detail-envs-summary', `Show ${rest.length} more`);
         more.hidden = rest.length === 0;
         section.hidden = envs.length === 0;
+
+        const note = document.getElementById('mcp-detail-config-note');
+        if (!note) return;
+        const extra = envs.filter(([name]) => !` ${currentCommand}`.includes(` ${name}=<value> `)).length;
+        note.textContent = `This server also accepts ${extra} optional ${extra === 1 ? 'variable' : 'variables'}, listed below.`;
+        note.hidden = !currentConfig || extra === 0;
     }
 
     function renderDetail(detail: Detail | undefined) {
@@ -592,7 +608,7 @@ import { detailIcon } from './detail-icons';
                 const a = document.createElement('a');
                 a.href = `/mcp/${slug}`;
                 a.textContent = title;
-                return i ? [', ', a] : ['· Also in ', a];
+                return i ? [', ', a] : ['· Related categories: ', a];
             }),
         );
         if (!detail) return;
@@ -657,6 +673,7 @@ import { detailIcon } from './detail-icons';
         setText('mcp-detail-version', d.version || 'Not provided');
 
         // Client config block (mcpServers JSON) derived from the install command.
+        currentCommand = d.installCommand ?? '';
         currentConfig = buildClientConfig(d);
         const configSection = document.getElementById('mcp-detail-config-section');
         const configEl = document.getElementById('mcp-detail-config');

@@ -7,7 +7,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import type { McpData, McpServer } from '../src/types/mcp.ts';
-import { catalogInstallCommand, packagePageUrl } from '../src/utils/mcp/install.ts';
+import { catalogInstallCommand, envNeeds, packagePageUrl } from '../src/utils/mcp/install.ts';
 import { TAXONOMY } from '../src/utils/mcp/taxonomy.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -21,7 +21,8 @@ const DETAIL_DIR = path.join(__dirname, '../public/mcp-details');
 interface DetailRecord {
     n: string; // registry name
     p: [type: string, label: string, url: string][]; // packages
-    e?: [name: string, required: 0 | 1, description: string][]; // env vars, required first; never values
+    // env vars, required first; never values. requiredFor lists package types when only some need it.
+    e?: [name: string, required: 0 | 1, description: string, requiredFor?: string][];
     c?: [slug: string, title: string][]; // other matching categories
 }
 
@@ -54,19 +55,10 @@ function registriesOf(s: McpServer): string[] {
     return [...new Set(s.packages.map((p) => p.registryType))].filter(Boolean);
 }
 
-// Env-var names across all packages (names only — never values). Required names
-// get a trailing '*' so the panel can flag them.
+// Env-var names across all packages (names only — never values). Names every
+// package requires get a trailing '*' so the panel can flag them.
 function envVarsOf(s: McpServer): string[] {
-    const seen = new Set<string>();
-    const out: string[] = [];
-    for (const p of s.packages) {
-        for (const e of p.environmentVariables ?? []) {
-            if (!e.name || seen.has(e.name)) continue;
-            seen.add(e.name);
-            out.push(e.required ? `${e.name}*` : e.name);
-        }
-    }
-    return out;
+    return envNeeds(s.packages).map((e) => (e.required ? `${e.name}*` : e.name));
 }
 
 // Clamp descriptions for the listing payload (§13.6). The full text lives on the
@@ -99,23 +91,22 @@ function toLite(s: McpServer): LiteRecord {
 
 function toDetail(s: McpServer, titles: Map<string, string>): DetailRecord {
     const packages = new Map<string, [string, string, string]>();
-    const envs = new Map<string, [string, 0 | 1, string]>();
     for (const p of s.packages) {
         const label = p.registryType === 'mcpb' ? (p.identifier.split('/').pop() || p.identifier) : p.identifier;
         packages.set(`${p.registryType} ${p.identifier}`, [p.registryType, label, packagePageUrl(p)]);
-        for (const e of p.environmentVariables ?? []) {
-            if (!e.name) continue;
-            const seen = envs.get(e.name);
-            envs.set(e.name, [e.name, seen?.[1] || e.required ? 1 : 0, seen?.[2] || clamp((e.description ?? '').replace(/\s+/g, ' '))]);
-        }
     }
+    const envs = envNeeds(s.packages).map((e): NonNullable<DetailRecord['e']>[number] => {
+        const description = e.description.replace(/\s+/g, ' ').trim();
+        const required = e.required ? 1 : 0;
+        return e.requiredFor.length ? [e.name, required, description, e.requiredFor.join(', ')] : [e.name, required, description];
+    });
     const categories = s.categories
         .filter((c) => c !== s.category && titles.has(c))
         .map((c): [string, string] => [c, titles.get(c)!]);
     return {
         n: s.name,
         p: [...packages.values()],
-        ...(envs.size ? { e: [...envs.values()].sort((a, b) => b[1] - a[1]) } : {}),
+        ...(envs.length ? { e: envs } : {}),
         ...(categories.length ? { c: categories } : {}),
     };
 }

@@ -6,6 +6,7 @@ export interface SkillCategoryRule {
     slug: string;
     title: string;
     keywords: string[]; // single tokens or multi-word phrases (ordered subsequence)
+    ambiguous?: string[]; // words with other meanings; count only alongside a keyword above
 }
 
 export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
@@ -32,7 +33,8 @@ export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
         title: 'Databases',
         keywords: [
             'database',
-            'sql',
+            'sql query',
+            'sql queries',
             'postgres',
             'postgresql',
             'mysql',
@@ -42,11 +44,10 @@ export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
             'prisma',
             'drizzle',
             'orm',
-            'query',
-            'schema',
-            'migration',
             'supabase',
         ],
+        // "SQL" is also a sales-qualified lead; "schema" is also website structured data.
+        ambiguous: ['sql', 'query', 'schema', 'migration'],
     },
     {
         slug: 'design',
@@ -72,7 +73,6 @@ export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
         keywords: [
             'marketing',
             'seo',
-            'ad',
             'ads',
             'copywriting',
             'campaign',
@@ -83,11 +83,13 @@ export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
             'conversion',
             'analytics',
         ],
+        ambiguous: ['ad'], // "ad-hoc"
     },
     {
         slug: 'react',
         title: 'React',
-        keywords: ['react', 'hook', 'hooks', 'jsx', 'redux', 'context'],
+        keywords: ['react', 'jsx', 'redux'],
+        ambiguous: ['hook', 'hooks', 'context'],
     },
     {
         slug: 'nextjs',
@@ -97,7 +99,8 @@ export const SKILLS_TAXONOMY: SkillCategoryRule[] = [
     {
         slug: 'testing',
         title: 'Testing',
-        keywords: ['test', 'testing', 'vitest', 'jest', 'playwright', 'cypress', 'unit test', 'e2e', 'coverage', 'mock'],
+        keywords: ['test', 'testing', 'vitest', 'jest', 'playwright', 'cypress', 'unit test', 'e2e', 'mock'],
+        ambiguous: ['coverage'], // press coverage
     },
     {
         slug: 'mobile',

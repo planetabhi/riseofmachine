@@ -13,7 +13,8 @@
   },
   {
     "repo": "noemuch/skills",
-    "categories": ["design"]
+    "categories": ["design"],
+    "overrides": { "grounded-design-system": ["design", "agent-workflows"] }
   },
   {
     "repo": "emilkowalski/skills",
@@ -26,7 +27,8 @@
   },
   {
     "repo": "coreyhaines31/marketingskills",
-    "categories": ["marketing"]
+    "always": ["marketing"],
+    "overrides": { "revops": ["marketing", "agent-workflows"] }
   },
   {
     "repo": "addyosmani/web-quality-skills",

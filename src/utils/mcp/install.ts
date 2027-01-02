@@ -19,20 +19,121 @@ export function selectPrimaryPackage(packages: McpPackage[]): McpPackage | undef
     return ranked[0];
 }
 
+export interface EnvNeed {
+    name: string;
+    description: string;
+    required: boolean; // every package requires it
+    requiredFor: McpRegistryType[]; // the packages that do, when only some require it
+}
+
+// Variables across a server's packages, required ones first. The primary package's description wins.
+export function envNeeds(packages: McpPackage[]): EnvNeed[] {
+    const primary = selectPrimaryPackage(packages);
+    const ordered = primary ? [primary, ...packages.filter((p) => p !== primary)] : [];
+    const vars = ordered.flatMap((p) => p.environmentVariables ?? []).filter((e) => e.name);
+    const needs = [...new Set(vars.map((e) => e.name))].map((name): EnvNeed => {
+        const requiring = ordered.filter((p) => p.environmentVariables?.some((e) => e.name === name && e.required));
+        const required = requiring.length === ordered.length;
+        return {
+            name,
+            description: vars.find((e) => e.name === name && e.description)?.description ?? '',
+            required,
+            requiredFor: required ? [] : [...new Set(requiring.map((p) => p.registryType))],
+        };
+    });
+    const rank = (n: EnvNeed) => (n.required ? 0 : n.requiredFor.length ? 1 : 2);
+    return needs.sort((a, b) => rank(a) - rank(b));
+}
+
+// The registry treats a variable as optional unless it is marked required.
+const requiredEnv = (pkg: McpPackage) => (pkg.environmentVariables ?? []).filter((e) => e.required).map((e) => e.name);
+
 // Env-var names rendered as `KEY=<value>` placeholders — never real secrets.
 function envPrefix(pkg: McpPackage): string {
-    const required = (pkg.environmentVariables ?? []).filter((e) => e.required !== false);
-    if (required.length === 0) return '';
-    return required.map((e) => `${e.name}=<value>`).join(' ') + ' ';
+    return requiredEnv(pkg).map((name) => `${name}=<value> `).join('');
 }
 
 function versionSuffix(pkg: McpPackage): string {
     return pkg.version ? `@${pkg.version}` : '';
 }
 
-function args(pkg: McpPackage): string {
-    const all = [...(pkg.runtimeArguments ?? []), ...(pkg.packageArguments ?? [])].filter(Boolean);
-    return all.length ? ' ' + all.join(' ') : '';
+// Options that take no value, so the next token isn't theirs.
+export const FLAG_OPTIONS = new Set([
+    '--stdio',
+    '-y', '--yes', '-q', '--quiet', '--offline', '--prefer-offline', '--isolated', '--no-cache', '--refresh',
+    '-i', '--interactive', '-t', '--tty', '-it', '--rm', '--init', '--read-only',
+]);
+
+// Split runtime arguments into runner options and the positionals that follow them.
+function splitRuntime(tokens: string[]): { options: string[][]; rest: string[] } {
+    const options: string[][] = [];
+    let i = 0;
+    while (i < tokens.length && tokens[i]!.startsWith('-')) {
+        const option = tokens[i++]!;
+        const next = tokens[i];
+        const takesNext = !option.includes('=') && !FLAG_OPTIONS.has(option) && next !== undefined && !next.startsWith('-');
+        options.push(takesNext ? [option, tokens[i++]!] : [option]);
+    }
+    return { options, rest: tokens.slice(i) };
+}
+
+// `npx|uvx [options] package [args]`, or `[options] command [args]` when an option names the package.
+function runnerCommand(pkg: McpPackage, runner: string): string {
+    const { options, rest } = splitRuntime(pkg.runtimeArguments ?? []);
+    const own = pkg.packageArguments ?? [];
+    const id = pkg.identifier;
+    const isPypi = pkg.registryType === 'pypi';
+    // `-m module` is for python itself; uvx can't run it.
+    if (isPypi && options.some(([o]) => o === '-m')) return '';
+    const selects = isPypi ? /^--from(=|$)/ : /^(--package|-p)(=|$)/;
+    const selected = options.some(([o, value]) => selects.test(o!) && (o!.includes('=') || value));
+
+    let tail: string[];
+    if (selected) {
+        // Hyphenated names are executables ("foo-mcp"); single words are subcommands ("serve").
+        const named = rest.length > 0 || /^\w+(-\w+)+$/.test(own[0] ?? '');
+        tail = [...(named ? [] : [id.split('/').pop()!]), ...rest, ...own];
+    } else {
+        tail = [`${id}${versionSuffix(pkg)}`, ...(rest[0] === id ? rest.slice(1) : rest), ...own];
+    }
+    return joinTokens([runner, ...options.flat(), ...tail]);
+}
+
+// The panel splits commands on spaces, so an argument containing one can't be represented.
+function joinTokens([runner, ...tokens]: string[]): string {
+    return tokens.some((t) => /\s/.test(t)) ? '' : [runner, ...tokens].join(' ');
+}
+
+const withEnv = (pkg: McpPackage, command: string) => (command ? `${envPrefix(pkg)}${command}` : '');
+
+const imageName = (ref: string) => ref.replace(/@sha256:.*$/, '').replace(/:[\w.-]+$/, '');
+
+// Publisher-supplied options that would give the container control of the host.
+const UNSAFE_DOCKER = /^--(privileged|cap-add|device|pid)\b|docker\.sock/;
+
+function dockerCommand(pkg: McpPackage): string {
+    const required = requiredEnv(pkg);
+    // Docker receives these names as CLI arguments; reject invalid names
+    // instead of allowing them to become additional Docker options.
+    if (required.some((name) => !/^[A-Za-z_][A-Za-z0-9_]*$/.test(name))) return '';
+    const runtime = pkg.runtimeArguments ?? [];
+    if (runtime.some((t) => UNSAFE_DOCKER.test(t))) return '';
+
+    const { options, rest } = splitRuntime(runtime[0] === 'run' ? runtime.slice(1) : runtime);
+    const extra = options.filter(
+        ([o, value]) => !['-i', '--interactive', '--rm'].includes(o!) && !(/^(-e|--env)$/.test(o!) && required.includes(value ?? '')),
+    );
+    // Some publishers repeat the image in their arguments.
+    const isImage = (t: string | undefined) => !!t && imageName(t) === imageName(pkg.identifier);
+    const own = pkg.packageArguments ?? [];
+    return joinTokens([
+        'docker', 'run', '-i', '--rm',
+        ...required.flatMap((name) => ['-e', name]),
+        ...extra.flat(),
+        `${pkg.identifier}${pkg.version ? `:${pkg.version}` : ''}`,
+        ...(isImage(rest[0]) ? rest.slice(1) : rest),
+        ...(isImage(own[0]) ? own.slice(1) : own),
+    ]);
 }
 
 // Public page for a package, or '' when there isn't one we can build safely.
@@ -60,44 +161,25 @@ export function packagePageUrl(pkg: Pick<McpPackage, 'registryType' | 'identifie
 
 // Build the copyable command for a single package method (used on the detail page).
 export function commandForPackage(pkg: McpPackage): string {
-    const env = envPrefix(pkg);
-    const id = pkg.identifier;
-    const v = versionSuffix(pkg);
-    const extra = args(pkg);
     switch (pkg.registryType) {
-        case 'npm': {
-            const runner = pkg.runtimeHint || 'npx -y';
-            return `${env}${runner} ${id}${v}${extra}`.trim();
-        }
-        case 'pypi': {
-            const runner = pkg.runtimeHint || 'uvx';
-            return `${env}${runner} ${id}${v}${extra}`.trim();
-        }
-        case 'oci': {
-            const required = (pkg.environmentVariables ?? []).filter((e) => e.required !== false);
-            // Docker receives these names as CLI arguments; reject invalid names
-            // instead of allowing them to become additional Docker options.
-            if (required.some((e) => !/^[A-Za-z_][A-Za-z0-9_]*$/.test(e.name))) return '';
-            const envArgs = required.map((e) => ` -e ${e.name}`).join('');
-            const ver = pkg.version ? `:${pkg.version}` : '';
-            return `${env}docker run -i --rm${envArgs} ${id}${ver}${extra}`.trim();
-        }
-        case 'nuget': {
-            const runner = pkg.runtimeHint || 'dnx';
-            return `${env}${runner} ${id}${v}${extra}`.trim();
-        }
+        case 'npm':
+            return withEnv(pkg, runnerCommand(pkg, pkg.runtimeHint || 'npx -y'));
+        case 'pypi':
+            return withEnv(pkg, runnerCommand(pkg, pkg.runtimeHint || 'uvx'));
+        case 'oci':
+            return withEnv(pkg, dockerCommand(pkg));
+        case 'nuget':
+            return withEnv(pkg, runnerCommand(pkg, pkg.runtimeHint || 'dnx'));
         case 'mcpb':
-            return `${env}mcpb install ${id}`.trim();
-        default:
-            return `${env}${id}${v}${extra}`.trim();
+            return withEnv(pkg, `mcpb install ${pkg.identifier}`);
     }
 }
 
-// Regenerate OCI commands for catalog entries made by older crawler versions.
+// Rebuild from package data, so command fixes apply without a new crawl.
 export function catalogInstallCommand(server: Pick<McpServer, 'installCommand' | 'installKind' | 'packages'>): string {
     if (server.installKind !== 'package') return server.installCommand;
     const pkg = selectPrimaryPackage(server.packages);
-    return pkg?.registryType === 'oci' ? commandForPackage(pkg) : server.installCommand;
+    return pkg ? commandForPackage(pkg) : server.installCommand;
 }
 
 export interface InstallResult {
