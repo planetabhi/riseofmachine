@@ -83,6 +83,7 @@
         a.dataset.slug = r.s;
         a.dataset.source = r.src;
         a.dataset.category = primary;
+        a.dataset.categories = r.cs.join(',');
         a.dataset.installCommand = r.ic;
 
         const strong = document.createElement('strong');
@@ -97,6 +98,18 @@
 
         li.appendChild(a);
         return li;
+    }
+
+    type CardRequest = { source: string; slug: string; open: (link: HTMLAnchorElement) => void };
+    let cardRequest: CardRequest | null = null;
+
+    function answerCardRequest() {
+        if (!ready || !cardRequest) return;
+        const { source, slug, open } = cardRequest;
+        const rec = records.find((r) => r.src === source && r.s === slug);
+        if (!rec) return;
+        cardRequest = null;
+        open(cardEl(rec).querySelector('a')!);
     }
 
     function renderMore() {
@@ -177,6 +190,7 @@
         scope();
         setupObserver();
         recompute();
+        answerCardRequest();
     }
 
     if (!(window as any).__skillsEnhancerBound) {
@@ -190,6 +204,11 @@
                 recompute();
                 writeUrl();
             }
+        });
+
+        window.addEventListener('skills:card-request', (e: Event) => {
+            cardRequest = (e as CustomEvent<CardRequest>).detail;
+            answerCardRequest();
         });
 
         document.addEventListener('astro:page-load', () => void init());

@@ -49,7 +49,7 @@
     "crawl-mcp": "bun run scripts/crawl-mcp.ts",
     "crawl-skills": "bun run scripts/crawl-skills.ts",
     "contributors": "bun run scripts/generate-contributors.ts",
-    "clean": "rm -rf dist .astro src/data/slug-map.json src/data/tool-metadata src/data/category-index.json src/data/mcp-category-index.json src/data/skills-category-index.json public/search-index.json public/tool-descriptions.json public/tool-links public/mcp-index.json public/mcp-cat public/mcp-details public/skills-index.json public/skills-cat",
+    "clean": "rm -rf dist .astro src/data/slug-map.json src/data/tool-metadata src/data/category-index.json src/data/mcp-category-index.json src/data/skills-category-index.json public/search-index.json public/tool-descriptions.json public/tool-links public/mcp-index.json public/mcp-cat public/mcp-details public/skills-index.json public/skills-cat public/skills-repos.json",
     "test": "bun run prepare-data && vitest",
     "test:run": "bun run prepare-data && vitest run",
     "check-data": "bun run scripts/check-data.ts",

@@ -190,6 +190,18 @@
         return li;
     }
 
+    type CardRequest = { slug: string; open: (link: HTMLAnchorElement) => void };
+    let cardRequest: CardRequest | null = null;
+
+    function answerCardRequest() {
+        if (!ready || !cardRequest) return;
+        const { slug, open } = cardRequest;
+        const rec = records.find((r) => r.s === slug);
+        if (!rec) return;
+        cardRequest = null;
+        open(cardEl(rec).querySelector('a')!);
+    }
+
     function renderMore() {
         const list = listEl();
         if (!list) return;
@@ -302,6 +314,7 @@
         scope();
         setupObserver();
         recompute();
+        answerCardRequest();
     }
 
     if (!(window as any).__mcpEnhancerBound) {
@@ -315,6 +328,11 @@
                 recompute();
                 writeUrl();
             }
+        });
+
+        window.addEventListener('mcp:card-request', (e: Event) => {
+            cardRequest = (e as CustomEvent<CardRequest>).detail;
+            answerCardRequest();
         });
 
         // Filters may have changed while a panel was open over the listing.

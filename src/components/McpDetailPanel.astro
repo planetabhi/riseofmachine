@@ -462,7 +462,6 @@ import { detailIcon } from './detail-icons';
     let openCategory = '';
     let originUrl = '';
     let currentConfig = '';
-    let retryTimer = 0;
 
     const panelEl = () => document.getElementById('mcp-detail-panel');
     const isOpen = () => !!panelEl()?.classList.contains('is-open');
@@ -825,7 +824,6 @@ import { detailIcon } from './detail-icons';
 
     function syncFromUrl(push: boolean) {
         pushed = false;
-        if (retryTimer) { window.clearInterval(retryTimer); retryTimer = 0; }
         const m = location.pathname.match(/^\/mcp\/servers\/([^/]+)\/?$/);
         if (m && m[1]) {
             const slug = safeDecode(m[1]);
@@ -834,20 +832,12 @@ import { detailIcon } from './detail-icons';
                 showPanel(card, { push: false, focus: false });
                 return;
             }
-            // Card not yet rendered (client grid still loading): retry shortly.
-            let tries = 0;
-            retryTimer = window.setInterval(() => {
-                tries += 1;
-                const c = cardForSlug(slug);
-                if (c) {
-                    window.clearInterval(retryTimer);
-                    retryTimer = 0;
-                    showPanel(c, { push: false, focus: false });
-                } else if (tries > 40) {
-                    window.clearInterval(retryTimer);
-                    retryTimer = 0;
-                }
-            }, 100);
+            // The card may be past the rendered ones; McpEnhancer builds it once its data loads.
+            const path = location.pathname;
+            const open = (link: HTMLAnchorElement) => {
+                if (location.pathname === path) showPanel(link, { push: false, focus: false });
+            };
+            window.dispatchEvent(new CustomEvent('mcp:card-request', { detail: { slug, open } }));
             return;
         }
         if (!push && isOpen()) {

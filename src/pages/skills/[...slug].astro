@@ -8,6 +8,7 @@ import BreadcrumbSchema from '../../components/schema/BreadcrumbSchema.astro';
 import skillsData from '../../data/skills.json';
 import skillsIndex from '../../data/skills-category-index.json';
 import type { SkillsData, Skill, SkillsCategoryIndex } from '../../types/skills';
+import { repoSiblings } from '../../utils/skills/siblings';
 
 export function getStaticPaths() {
     const data = skillsData as SkillsData;
@@ -28,6 +29,11 @@ const index = skillsIndex as SkillsCategoryIndex;
 const category = skill.categories[0] ?? '';
 const categoryTitle = index[category]?.title ?? category;
 const canonicalUrl = `https://riseofmachine.com/skills/${skill.source}/${skill.slug}/`;
+const topics = skill.categories.filter((c) => index[c]);
+const siblings = repoSiblings(
+    (skillsData as SkillsData).skills.filter((s) => s.source === skill.source).map((s) => s.slug),
+    skill.slug,
+);
 
 // Meta descriptions cap ~160 chars; the panel still renders the full text.
 const metaDescription =
@@ -82,8 +88,16 @@ const breadcrumbs = [
             <pre class="skills-fallback-cmd">{skill.installCommand}</pre>
             <ul>
                 <li><a href={`https://github.com/${skill.source}`} target="_blank" rel="noopener nofollow">Source ↗</a></li>
-                {category && <li><a href={`/skills/${category}`}>All {categoryTitle} skills</a></li>}
+                {topics.map((c) => <li><a href={`/skills/${c}`}>All {index[c]!.title} skills</a></li>)}
             </ul>
+            {siblings.length > 0 && (
+                <>
+                    <h2>More from this repo</h2>
+                    <ul>
+                        {siblings.map((slug) => <li><a href={`/skills/${skill.source}/${slug}`}>{slug}</a></li>)}
+                    </ul>
+                </>
+            )}
         </section>
         <SkillsGrid category={category} />
         <SkillsEnhancer />
