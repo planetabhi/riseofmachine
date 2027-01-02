@@ -8226,6 +8226,14 @@
           "slug": "genmo"
         },
         {
+          "title": "GenPlenty",
+          "body": "Generates videos and images from prompts.",
+          "tag": "Freemium",
+          "url": "https://genplenty.com/?ref=riseofmachine.com",
+          "date-added": "2027-01-02",
+          "slug": "genplenty"
+        },
+        {
           "title": "GetYouTubeTranscript",
           "body": "YouTube transcripts with AI summaries and chat.",
           "tag": "Freemium",
