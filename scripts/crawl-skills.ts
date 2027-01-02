@@ -20,8 +20,7 @@ import { fileURLToPath } from 'url';
 import { execFile } from 'child_process';
 import { parse } from 'node-html-parser';
 import type { SkillsData, Skill } from '../src/types/skills.ts';
-import { classifySkill } from '../src/utils/skills/classify.ts';
-import { DEFAULT_SKILL_CATEGORY } from '../src/utils/skills/taxonomy.ts';
+import { seedCategories, type SeedCategories } from '../src/utils/skills/classify.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -45,11 +44,10 @@ const SEG = /^[A-Za-z0-9._-]+$/;
 const ALLOWED_HOSTS = new Set(['www.skills.sh', 'skills.sh']);
 
 // Extra GitHub repos to include beyond skills.sh discovery. These have no topic,
-// so their skills are categorized by the offline classifier (with the seed's
-// `categories` as a fallback). Shape: { repo, categories?, include?, exclude? }.
-interface Seed {
+// so their skills are categorized by the offline classifier, adjusted by the seed's
+// `categories`, `always` and `overrides` (see SeedCategories).
+interface Seed extends SeedCategories {
     repo: string;
-    categories?: string[];
     include?: string[]; // only these slugs
     exclude?: string[]; // never these slugs
 }
@@ -86,11 +84,20 @@ function readSeeds(): Seed[] {
         if (typeof seed.repo !== 'string' || !REPO_RE.test(seed.repo))
             throw new Error(`${SEEDS_PATH}[${i}].repo must match owner/repo`);
         const categories = strings(seed.categories, 'categories', i);
+        const always = strings(seed.always, 'always', i);
+        const rawOverrides = seed.overrides ?? {};
+        if (typeof rawOverrides !== 'object' || Array.isArray(rawOverrides))
+            throw new Error(`${SEEDS_PATH}[${i}].overrides must be an object`);
+        const overrides = Object.fromEntries(
+            Object.entries(rawOverrides).map(([slug, v]) => [slug, strings(v, `overrides.${slug}`, i)!]),
+        );
         const include = strings(seed.include, 'include', i);
         const exclude = strings(seed.exclude, 'exclude', i);
         return {
             repo: seed.repo,
             ...(categories && { categories }),
+            ...(always && { always }),
+            overrides,
             ...(include && { include }),
             ...(exclude && { exclude }),
         };
@@ -249,15 +256,6 @@ function makeSkill(source: string, slug: string, description: string, categories
         installCommand: `npx skills add https://github.com/${source} --skill ${slug}`,
         categories,
     };
-}
-
-// Categories for a seed-repo skill: classifier match, else the seed's declared
-// categories, else the global default.
-function seedCategories(slug: string, description: string, seed: Seed): string[] {
-    const matched = classifySkill(slug, description);
-    if (matched.length) return matched;
-    if (seed.categories && seed.categories.length) return seed.categories;
-    return [DEFAULT_SKILL_CATEGORY];
 }
 
 function build(

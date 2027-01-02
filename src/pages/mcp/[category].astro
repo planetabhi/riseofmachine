@@ -24,7 +24,9 @@ const data = mcpData as McpData;
 const index = mcpIndex as McpCategoryIndex;
 
 const categoryTitle = index[category as string]?.title ?? category;
-const servers = data.servers.filter((s) => s.category === category);
+const servers = data.servers
+    .filter((s) => s.category === category)
+    .sort((a, b) => (b.updatedAt || b.publishedAt).localeCompare(a.updatedAt || a.publishedAt));
 
 const schemaItems = servers.slice(0, 50).map((s) => ({ title: s.title, body: s.description, url: s.url, slug: s.slug }));
 const breadcrumbs = [
@@ -54,7 +56,7 @@ const breadcrumbs = [
     <ItemListSchema items={schemaItems} listName={`${categoryTitle} MCP Servers`} urlBase="/mcp/servers" />
     <BreadcrumbSchema items={breadcrumbs} />
     <main id="main-content">
-        <McpControls />
+        <McpControls updatedFirst />
         <McpGrid category={category} />
         <McpEnhancer />
     </main>

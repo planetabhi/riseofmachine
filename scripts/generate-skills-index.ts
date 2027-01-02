@@ -4,7 +4,7 @@
 // from this file (48 at a time) so the listing HTML stays tiny. Per-category
 // shards let category pages fetch only their slice. This is the ONLY public
 // payload generator — SkillsEnhancer runs client search over it (no separate
-// search index). No-ops (exit 0) when the source is absent (build-safe).
+// search index). Also writes public/skills-repos.json for the detail panel. No-ops (exit 0) when the source is absent (build-safe).
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -15,6 +15,7 @@ const __dirname = path.dirname(__filename);
 const SRC_PATH = path.join(__dirname, '../src/data/skills.json');
 const OUT_PATH = path.join(__dirname, '../public/skills-index.json');
 const SHARD_DIR = path.join(__dirname, '../public/skills-cat');
+const REPOS_PATH = path.join(__dirname, '../public/skills-repos.json');
 
 // Compact record — short keys keep the payload small. Consumed by SkillsEnhancer
 // (grid) and SkillsDetailPanel (RHS panel).
@@ -53,6 +54,13 @@ try {
     fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
     fs.writeFileSync(OUT_PATH, JSON.stringify(records) + '\n');
     console.log(`✅ Wrote ${records.length} records → public/skills-index.json`);
+
+    // Repos with several skills, for the panel's "More from this repo".
+    const byRepo = new Map<string, string[]>();
+    for (const s of skills) byRepo.set(s.source, [...(byRepo.get(s.source) ?? []), s.slug]);
+    const repos = Object.fromEntries([...byRepo].filter(([, slugs]) => slugs.length > 1));
+    fs.writeFileSync(REPOS_PATH, JSON.stringify(repos) + '\n');
+    console.log(`✅ Wrote ${Object.keys(repos).length} repos → public/skills-repos.json`);
 
     // Per-category shards so category pages fetch only their slice. A skill in
     // multiple topics appears in each of its categories' shards.

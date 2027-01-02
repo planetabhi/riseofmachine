@@ -10,7 +10,7 @@ import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import mcpData from '../../data/mcp-servers.json';
 import mcpIndex from '../../data/mcp-category-index.json';
 import type { McpData, McpServer, McpCategoryIndex } from '../../types/mcp';
-import { catalogInstallCommand } from '../../utils/mcp/install';
+import { catalogInstallCommand, envNeeds } from '../../utils/mcp/install';
 
 const data = mcpData as McpData;
 const index = mcpIndex as McpCategoryIndex;
@@ -23,11 +23,7 @@ const recent = [...data.servers]
 
 // Compact data-* payload the MCP panel reads (zero fetch) for the SSR strip cards.
 function extraData(s: McpServer): Record<string, string | undefined> {
-    const envs = [
-        ...new Set(
-            s.packages.flatMap((p) => (p.environmentVariables ?? []).map((e) => (e.required ? `${e.name}*` : e.name))),
-        ),
-    ].filter(Boolean);
+    const envs = envNeeds(s.packages).map((e) => (e.required ? `${e.name}*` : e.name));
     return {
         'data-install-command': catalogInstallCommand(s) || undefined,
         'data-install-kind': s.installKind,

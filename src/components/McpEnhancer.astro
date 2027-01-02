@@ -43,6 +43,8 @@
     const sentinelEl = () => gridEl()?.querySelector<HTMLElement>('.grid-sentinel') ?? null;
     const emptyEl = () => gridEl()?.querySelector<HTMLElement>('.grid-empty') ?? null;
     const pageCategory = () => gridEl()?.dataset.category || '';
+    // The landing page stays A–Z because it already has a "Recently updated" strip.
+    const defaultSort = (): SortKey => (pageCategory() ? 'updated' : 'name');
 
     const installLabel = (k: Rec['k']) => (k === 'package' ? 'installable' : k === 'remote' ? 'remote' : 'no install');
 
@@ -188,6 +190,18 @@
         return li;
     }
 
+    type CardRequest = { slug: string; open: (link: HTMLAnchorElement) => void };
+    let cardRequest: CardRequest | null = null;
+
+    function answerCardRequest() {
+        if (!ready || !cardRequest) return;
+        const { slug, open } = cardRequest;
+        const rec = records.find((r) => r.s === slug);
+        if (!rec) return;
+        cardRequest = null;
+        open(cardEl(rec).querySelector('a')!);
+    }
+
     function renderMore() {
         const list = listEl();
         if (!list) return;
@@ -213,7 +227,7 @@
         if (empty) empty.hidden = view.length !== 0;
         // Hide the "Recently updated" strip whenever a query/filter/sort is active.
         const strip = document.getElementById('mcp-recent');
-        if (strip) strip.hidden = isFiltering() || sort !== 'name';
+        if (strip) strip.hidden = isFiltering() || sort !== defaultSort();
     }
 
     function scope() {
@@ -242,7 +256,7 @@
         try {
             const p = new URLSearchParams();
             if (query) p.set('q', query);
-            if (sort !== 'name') p.set('sort', sort);
+            if (sort !== defaultSort()) p.set('sort', sort);
             for (const [k, set] of Object.entries(filters)) {
                 if (set.size) p.set(k, [...set].join(','));
             }
@@ -258,7 +272,7 @@
             const p = new URLSearchParams(location.search);
             query = (p.get('q') ?? '').trim().toLowerCase();
             const s = p.get('sort');
-            sort = s === 'updated' || s === 'published' ? s : 'name';
+            sort = s === 'name' || s === 'updated' || s === 'published' ? s : defaultSort();
             for (const k of ['transport', 'registry', 'status', 'install'] as const) {
                 // Without a button for it, a filter from the URL couldn't be cleared.
                 const hasButton = (v: string) =>
@@ -287,7 +301,7 @@
         ready = false;
         if (!gridEl()) return;
         query = '';
-        sort = 'name';
+        sort = defaultSort();
         (['transport', 'registry', 'status', 'install'] as const).forEach((k) => filters[k].clear());
         buildCatMap();
         readUrl();
@@ -300,6 +314,7 @@
         scope();
         setupObserver();
         recompute();
+        answerCardRequest();
     }
 
     if (!(window as any).__mcpEnhancerBound) {
@@ -313,6 +328,11 @@
                 recompute();
                 writeUrl();
             }
+        });
+
+        window.addEventListener('mcp:card-request', (e: Event) => {
+            cardRequest = (e as CustomEvent<CardRequest>).detail;
+            answerCardRequest();
         });
 
         // Filters may have changed while a panel was open over the listing.

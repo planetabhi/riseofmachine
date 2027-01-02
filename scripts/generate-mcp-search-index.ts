@@ -7,13 +7,24 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import type { McpData, McpServer } from '../src/types/mcp.ts';
-import { catalogInstallCommand } from '../src/utils/mcp/install.ts';
+import { catalogInstallCommand, envNeeds, packagePageUrl } from '../src/utils/mcp/install.ts';
+import { TAXONOMY } from '../src/utils/mcp/taxonomy.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const SRC_PATH = path.join(__dirname, '../src/data/mcp-servers.json');
 const OUT_PATH = path.join(__dirname, '../public/mcp-index.json');
 const SHARD_DIR = path.join(__dirname, '../public/mcp-cat');
+const DETAIL_DIR = path.join(__dirname, '../public/mcp-details');
+
+// Panel-only extras, fetched when a panel opens so the grid payload stays small.
+interface DetailRecord {
+    n: string; // registry name
+    p: [type: string, label: string, url: string][]; // packages
+    // env vars, required first; never values. requiredFor lists package types when only some need it.
+    e?: [name: string, required: 0 | 1, description: string, requiredFor?: string][];
+    c?: [slug: string, title: string][]; // other matching categories
+}
 
 // Compact record — short keys keep the payload small. Consumed by McpEnhancer
 // (grid) and McpDetailPanel (RHS panel), so it carries everything both need.
@@ -44,19 +55,10 @@ function registriesOf(s: McpServer): string[] {
     return [...new Set(s.packages.map((p) => p.registryType))].filter(Boolean);
 }
 
-// Env-var names across all packages (names only — never values). Required names
-// get a trailing '*' so the panel can flag them.
+// Env-var names across all packages (names only — never values). Names every
+// package requires get a trailing '*' so the panel can flag them.
 function envVarsOf(s: McpServer): string[] {
-    const seen = new Set<string>();
-    const out: string[] = [];
-    for (const p of s.packages) {
-        for (const e of p.environmentVariables ?? []) {
-            if (!e.name || seen.has(e.name)) continue;
-            seen.add(e.name);
-            out.push(e.required ? `${e.name}*` : e.name);
-        }
-    }
-    return out;
+    return envNeeds(s.packages).map((e) => (e.required ? `${e.name}*` : e.name));
 }
 
 // Clamp descriptions for the listing payload (§13.6). The full text lives on the
@@ -84,6 +86,28 @@ function toLite(s: McpServer): LiteRecord {
         u: s.url,
         up: s.updatedAt || '',
         pb: s.publishedAt || '',
+    };
+}
+
+function toDetail(s: McpServer, titles: Map<string, string>): DetailRecord {
+    const packages = new Map<string, [string, string, string]>();
+    for (const p of s.packages) {
+        const label = p.registryType === 'mcpb' ? (p.identifier.split('/').pop() || p.identifier) : p.identifier;
+        packages.set(`${p.registryType} ${p.identifier}`, [p.registryType, label, packagePageUrl(p)]);
+    }
+    const envs = envNeeds(s.packages).map((e): NonNullable<DetailRecord['e']>[number] => {
+        const description = e.description.replace(/\s+/g, ' ').trim();
+        const required = e.required ? 1 : 0;
+        return e.requiredFor.length ? [e.name, required, description, e.requiredFor.join(', ')] : [e.name, required, description];
+    });
+    const categories = s.categories
+        .filter((c) => c !== s.category && titles.has(c))
+        .map((c): [string, string] => [c, titles.get(c)!]);
+    return {
+        n: s.name,
+        p: [...packages.values()],
+        ...(envs.length ? { e: envs } : {}),
+        ...(categories.length ? { c: categories } : {}),
     };
 }
 
@@ -116,6 +140,21 @@ try {
         fs.writeFileSync(path.join(SHARD_DIR, `${category}.json`), JSON.stringify(recs) + '\n');
     }
     console.log(`✅ Wrote ${byCategory.size} category shards → public/mcp-cat/`);
+
+    // Only categories with a page of their own can be linked.
+    const titles = new Map(TAXONOMY.filter((t) => byCategory.has(t.slug)).map((t) => [t.slug, t.title]));
+    const details = new Map<string, Record<string, DetailRecord>>();
+    for (const s of data.servers) {
+        const shard = details.get(s.category) ?? {};
+        shard[s.slug] = toDetail(s, titles);
+        details.set(s.category, shard);
+    }
+    fs.rmSync(DETAIL_DIR, { recursive: true, force: true });
+    fs.mkdirSync(DETAIL_DIR, { recursive: true });
+    for (const [category, shard] of details) {
+        fs.writeFileSync(path.join(DETAIL_DIR, `${category}.json`), JSON.stringify(shard) + '\n');
+    }
+    console.log(`✅ Wrote ${details.size} detail shards → public/mcp-details/`);
 } catch (error: any) {
     console.error('❌ Error generating MCP client index:', error.message);
     process.exit(1);

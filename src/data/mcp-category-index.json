@@ -1,83 +1,83 @@
 {
   "databases": {
     "title": "Databases",
-    "count": 30
+    "count": 74
   },
   "dev-tools": {
     "title": "Dev Tools",
-    "count": 22
+    "count": 36
   },
   "cloud-devops": {
     "title": "Cloud & DevOps",
-    "count": 24
+    "count": 54
   },
   "ai-llm": {
     "title": "AI & LLM",
-    "count": 25
+    "count": 48
   },
   "ai-agents": {
     "title": "AI Agents",
-    "count": 260
+    "count": 561
   },
   "search": {
     "title": "Search",
-    "count": 38
+    "count": 100
   },
   "payments-finance": {
     "title": "Payments & Finance",
-    "count": 14
+    "count": 28
   },
   "communication": {
     "title": "Communication",
-    "count": 19
+    "count": 39
   },
   "crm-sales": {
     "title": "CRM & Sales",
-    "count": 8
+    "count": 14
   },
   "productivity": {
     "title": "Productivity",
-    "count": 13
+    "count": 19
   },
   "data-analytics": {
     "title": "Data & Analytics",
-    "count": 14
+    "count": 20
   },
   "monitoring": {
     "title": "Monitoring",
-    "count": 2
+    "count": 4
   },
   "security": {
     "title": "Security",
-    "count": 9
+    "count": 25
   },
   "storage": {
     "title": "Storage",
-    "count": 9
+    "count": 21
   },
   "ecommerce": {
     "title": "E-commerce",
-    "count": 9
+    "count": 22
   },
   "marketing": {
     "title": "Marketing",
-    "count": 7
+    "count": 18
   },
   "design": {
     "title": "Design",
-    "count": 15
+    "count": 35
   },
   "maps-location": {
     "title": "Maps & Location",
-    "count": 3
+    "count": 7
   },
   "media": {
     "title": "Media",
-    "count": 32
+    "count": 61
   },
   "web-scraping": {
     "title": "Web Scraping",
-    "count": 18
+    "count": 39
   },
   "automation": {
     "title": "Automation",
@@ -85,10 +85,10 @@
   },
   "docs-knowledge": {
     "title": "Docs & Knowledge",
-    "count": 16
+    "count": 37
   },
   "other": {
     "title": "Other",
-    "count": 200
+    "count": 511
   }
 }

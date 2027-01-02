@@ -1,7 +1,7 @@
 ---
 // Inline (non-modal) Skill detail panel — the Skills analogue of McpDetailPanel.
-// Slides in as a flex sibling of .app-content, populated entirely from the
-// clicked card's data-* (zero fetch). Opening updates the URL to
+// Slides in as a flex sibling of .app-content, populated from the clicked card's
+// data-*, plus /skills-repos.json for the repo's other skills. Opening updates the URL to
 // /skills/{source}/{slug} (Back closes). Keyed off a[data-skill-link] so it
 // never conflicts with the tools or MCP panels. Text-first: no icons.
 ---
@@ -24,6 +24,11 @@
             <span class="detail-added" id="skills-detail-source"></span>
         </div>
 
+        <section class="detail-section">
+            <p class="detail-label">About</p>
+            <p class="detail-body nu-u-text--secondary" id="skills-detail-body"></p>
+        </section>
+
         <section class="detail-section" id="skills-detail-cmd-section" hidden>
             <p class="detail-label">Install command</p>
             <div class="detail-cmd-wrap">
@@ -41,9 +46,18 @@
             <span class="visually-hidden" id="skills-detail-copy-status" role="status"></span>
         </section>
 
-        <section class="detail-section">
-            <p class="detail-label">About</p>
-            <p class="detail-body nu-u-text--secondary" id="skills-detail-body"></p>
+        <section class="detail-section" id="skills-detail-topics-section" hidden>
+            <p class="detail-label">Topics</p>
+            <p class="detail-value detail-links" id="skills-detail-topics"></p>
+        </section>
+
+        <section class="detail-section" id="skills-detail-siblings-section" hidden>
+            <p class="detail-label">More from this repo</p>
+            <ul class="detail-value detail-links detail-siblings" id="skills-detail-siblings"></ul>
+            <details class="detail-siblings-more" id="skills-detail-siblings-more" hidden>
+                <summary id="skills-detail-siblings-summary"></summary>
+                <ul class="detail-value detail-links detail-siblings" id="skills-detail-siblings-rest"></ul>
+            </details>
         </section>
 
         <section class="detail-section" id="skills-detail-links-section" hidden>
@@ -146,6 +160,11 @@
         flex-direction: column;
         gap: var(--spacing-02);
         margin-block-end: var(--spacing-06);
+    }
+
+    /* `display: flex` above outranks the UA [hidden] rule, so restore it. */
+    .detail-section[hidden] {
+        display: none;
     }
 
     .detail-label {
@@ -281,6 +300,46 @@
         text-decoration: underline;
     }
 
+    .detail-siblings {
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: var(--spacing-02);
+    }
+
+    /* Links are created in JS, so they miss Astro's scope attribute. */
+    .detail-links :global(a) {
+        color: var(--accent);
+        text-decoration: none;
+    }
+
+    .detail-links :global(a:hover) {
+        text-decoration: underline;
+    }
+
+    .detail-siblings-more summary {
+        width: fit-content;
+        cursor: pointer;
+        color: var(--content-secondary);
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
+    }
+
+    .detail-siblings-more summary:hover {
+        color: var(--content-primary);
+    }
+
+    .detail-siblings-more[open] summary {
+        margin-block-end: var(--spacing-02);
+    }
+
+    .detail-links :global(a:focus-visible),
+    .detail-siblings-more summary:focus-visible {
+        outline: 1px solid var(--button-primary);
+        outline-offset: 2px;
+    }
+
     @media (max-width: 48rem) {
         .detail-panel {
             position: fixed;
@@ -312,13 +371,69 @@
 <script>
     import { navigate } from 'astro:transitions/client';
     import { playCue } from '../utils/sound';
+    import { repoSiblings } from '../utils/skills/siblings';
+    import topicIndex from '../data/skills-category-index.json';
 
     let lastFocus: HTMLElement | null = null;
     let pushed = false;
     let openCategory = '';
     let originUrl = '';
     let currentCommand = '';
-    let retryTimer = 0;
+    let currentKey = '';
+
+    const SIBLING_LIMIT = 8;
+    let repos: Promise<Record<string, string[]>> | null = null;
+
+    function loadRepos(): Promise<Record<string, string[]>> {
+        repos ??= fetch('/skills-repos.json')
+            .then((r) => {
+                if (!r.ok) throw new Error(`skills repos ${r.status}`);
+                return r.json();
+            })
+            .catch(() => {
+                repos = null; // allow a retry on the next open
+                return {};
+            });
+        return repos;
+    }
+
+    function linkTo(href: string, text: string): HTMLAnchorElement {
+        const a = document.createElement('a');
+        a.href = href;
+        a.textContent = text;
+        return a;
+    }
+
+    function renderTopics(categories: string[]) {
+        const titles = topicIndex as Record<string, { title: string }>;
+        const known = categories.filter((c) => titles[c]);
+        document.getElementById('skills-detail-topics')?.replaceChildren(
+            ...known.flatMap((c, i) => {
+                const a = linkTo(`/skills/${c}`, titles[c]!.title);
+                return i ? [', ', a] : [a];
+            }),
+        );
+        const section = document.getElementById('skills-detail-topics-section');
+        if (section) section.hidden = known.length === 0;
+    }
+
+    function renderSiblings(source: string, slugs: string[]) {
+        const section = document.getElementById('skills-detail-siblings-section');
+        const more = document.getElementById('skills-detail-siblings-more') as HTMLDetailsElement | null;
+        if (!section || !more) return;
+        const row = (slug: string) => {
+            const li = document.createElement('li');
+            li.append(linkTo(`/skills/${source}/${slug}`, slug));
+            return li;
+        };
+        const rest = slugs.slice(SIBLING_LIMIT);
+        document.getElementById('skills-detail-siblings')?.replaceChildren(...slugs.slice(0, SIBLING_LIMIT).map(row));
+        document.getElementById('skills-detail-siblings-rest')?.replaceChildren(...rest.map(row));
+        setText('skills-detail-siblings-summary', `Show ${rest.length} more`);
+        more.open = false;
+        more.hidden = rest.length === 0;
+        section.hidden = slugs.length === 0;
+    }
 
     // About truncation state (word based, with a show more/less toggle).
     const ABOUT_WORD_LIMIT = 45;
@@ -396,6 +511,16 @@
             cmdSection.hidden = !currentCommand;
         }
         if (copyBtn) copyBtn.classList.remove('is-copied');
+
+        renderTopics((d.categories ?? '').split(',').filter(Boolean));
+        const source = d.source ?? '';
+        const slug = d.slug ?? '';
+        const key = `${source}/${slug}`;
+        currentKey = key;
+        renderSiblings(source, []);
+        void loadRepos().then((all) => {
+            if (currentKey === key) renderSiblings(source, repoSiblings(all[source] ?? [], slug));
+        });
 
         // Links — source repository on GitHub.
         const repo = document.getElementById('skills-detail-repo') as HTMLAnchorElement | null;
@@ -524,7 +649,6 @@
 
     function syncFromUrl(push: boolean) {
         pushed = false;
-        if (retryTimer) { window.clearInterval(retryTimer); retryTimer = 0; }
         // Detail URLs are /skills/{owner}/{repo}/{slug} — source always has a slash.
         const m = location.pathname.match(/^\/skills\/(.+)\/([^/]+)\/?$/);
         if (m && m[1] && m[2] && m[1].includes('/')) {
@@ -535,20 +659,12 @@
                 showPanel(card, { push: false, focus: false });
                 return;
             }
-            // Card not yet rendered (client grid still loading): retry shortly.
-            let tries = 0;
-            retryTimer = window.setInterval(() => {
-                tries += 1;
-                const c = cardFor(source, slug);
-                if (c) {
-                    window.clearInterval(retryTimer);
-                    retryTimer = 0;
-                    showPanel(c, { push: false, focus: false });
-                } else if (tries > 40) {
-                    window.clearInterval(retryTimer);
-                    retryTimer = 0;
-                }
-            }, 100);
+            // The card may be past the rendered ones; SkillsEnhancer builds it once its data loads.
+            const path = location.pathname;
+            const open = (link: HTMLAnchorElement) => {
+                if (location.pathname === path) showPanel(link, { push: false, focus: false });
+            };
+            window.dispatchEvent(new CustomEvent('skills:card-request', { detail: { source, slug, open } }));
             return;
         }
         if (!push && isOpen()) {

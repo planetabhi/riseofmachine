@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { buildInstallCommand, catalogInstallCommand, selectPrimaryPackage } from './install';
+import { buildInstallCommand, catalogInstallCommand, envNeeds, packagePageUrl, selectPrimaryPackage } from './install';
 import type { McpPackage, McpRemote } from '../../types/mcp';
 
 const pkg = (over: Partial<McpPackage>): McpPackage => ({
@@ -7,6 +7,60 @@ const pkg = (over: Partial<McpPackage>): McpPackage => ({
     identifier: 'demo',
     transport: 'stdio',
     ...over,
+});
+
+describe('packagePageUrl', () => {
+    it.each([
+        ['npm', '@scope/mcp', 'https://www.npmjs.com/package/@scope/mcp'],
+        ['pypi', 'agami-core', 'https://pypi.org/project/agami-core/'],
+        ['nuget', 'Devart.Mcp', 'https://www.nuget.org/packages/Devart.Mcp'],
+        ['oci', 'docker.io/acme/server:0.1.1', 'https://hub.docker.com/r/acme/server'],
+        ['oci', 'ghcr.io/acme/server:1.0', 'https://ghcr.io/acme/server'],
+        ['mcpb', 'https://github.com/a/b/releases/download/v1/b.mcpb', 'https://github.com/a/b/releases/download/v1/b.mcpb'],
+    ] as const)('links %s %s', (registryType, identifier, url) => {
+        expect(packagePageUrl(pkg({ registryType, identifier }))).toBe(url);
+    });
+
+    it.each([
+        ['npm', '../../evil'],
+        ['npm', 'a b?x=1'],
+        ['oci', 'registry.example.com/acme/server:1.0'],
+        ['mcpb', 'javascript:alert(1)'],
+    ] as const)('returns nothing for %s %s', (registryType, identifier) => {
+        expect(packagePageUrl(pkg({ registryType, identifier }))).toBe('');
+    });
+});
+
+describe('envNeeds', () => {
+    it('marks a variable required only when every package requires it', () => {
+        const needs = envNeeds([
+            pkg({
+                registryType: 'oci',
+                environmentVariables: [
+                    { name: 'TZ', description: 'Set it.', required: true },
+                    { name: 'KEY', required: true },
+                    { name: 'IMAGE_ONLY', required: true },
+                ],
+            }),
+            pkg({
+                environmentVariables: [
+                    { name: 'DEBUG', required: false },
+                    { name: 'TZ', description: 'Defaults to yours.' },
+                    { name: 'KEY', required: true },
+                ],
+            }),
+        ]);
+        expect(needs).toEqual([
+            { name: 'KEY', description: '', required: true, requiredFor: [] },
+            { name: 'TZ', description: 'Defaults to yours.', required: false, requiredFor: ['oci'] },
+            { name: 'IMAGE_ONLY', description: '', required: false, requiredFor: ['oci'] },
+            { name: 'DEBUG', description: '', required: false, requiredFor: [] },
+        ]);
+    });
+
+    it('returns nothing without packages', () => {
+        expect(envNeeds([])).toEqual([]);
+    });
 });
 
 describe('selectPrimaryPackage', () => {
@@ -49,7 +103,7 @@ describe('buildInstallCommand', () => {
         expect(r.installCommand).toBe('docker run -i --rm img:2');
     });
 
-    it('forwards required OCI environment variables to the container by name', () => {
+    it('forwards every declared OCI environment variable to the container by name', () => {
         const p = pkg({
             registryType: 'oci', identifier: 'img', version: '2',
             environmentVariables: [
@@ -60,8 +114,54 @@ describe('buildInstallCommand', () => {
             packageArguments: ['serve'],
         });
         const result = buildInstallCommand({ packages: [p], remotes: [] });
-        expect(result.installCommand).toBe('API_KEY=<value> CONFIG=<value> docker run -i --rm -e API_KEY -e CONFIG img:2 serve');
+        expect(result.installCommand).toBe('API_KEY=<value> CONFIG=<value> docker run -i --rm -e API_KEY -e CONFIG -e OPTIONAL img:2 serve');
         expect(catalogInstallCommand({ ...result, installCommand: 'old', packages: [p] })).toBe(result.installCommand);
+    });
+
+    it.each([
+        [['--volume', '/:/host']],
+        [['--volume=/:/host']],
+        [['-v', '/var/run/docker.sock:/var/run/docker.sock']],
+        [['-v/:/host']],
+        [['-v', '~/.ssh:/keys:ro']],
+        [['-v', '../..:/host']],
+        [['-v', '$HOME:/host']],
+        [['-v', 'C:\\Users:/host']],
+        [['--mount', 'type=bind,src=/,dst=/host']],
+        [['--mount', 'type=bind,src=<dir>,src=/etc,dst=/host']],
+        [['--mount', 'type=volume,src=x,dst=/host,volume-opt=type=none,volume-opt=o=bind,volume-opt=device=/']],
+        [['--mount']],
+        [['--privileged']],
+        [['--privileged=true']],
+        [['--cap-add', 'SYS_ADMIN']],
+        [['--device', '/dev/sda']],
+        [['--pid', 'host']],
+        [['--network', 'container:db']],
+        [['--security-opt', 'seccomp=unconfined']],
+        [['--volumes-from', 'db']],
+        [['--env-file', '/etc/environment']],
+    ])('rejects unsafe Docker options %j', (runtimeArguments) => {
+        const p = pkg({ registryType: 'oci', identifier: 'demo/image', runtimeArguments });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
+    });
+
+    it.each([
+        [['-v', 'app-data:/data']],
+        [['--volume', '<project_dir>:/project:ro']],
+        [['--mount', 'type=volume,src=app-data,dst=/data']],
+        [['--mount', 'type=bind,source=<dir>,target=/work,readonly']],
+        [['--cap-drop=ALL', '--read-only', '--security-opt=no-new-privileges:true']],
+        [['-p', '127.0.0.1:9222:9222', '--network', 'none', '--user', '<uid_gid>']],
+    ])('keeps safe Docker options %j', (runtimeArguments) => {
+        const p = pkg({ registryType: 'oci', identifier: 'demo/image', runtimeArguments });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe(
+            `docker run -i --rm ${runtimeArguments.join(' ')} demo/image`,
+        );
+    });
+
+    it('rejects a Docker image name that would be read as an option', () => {
+        const p = pkg({ registryType: 'oci', identifier: '--privileged', packageArguments: ['demo/image'] });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
     });
 
     it('does not turn invalid OCI environment names into Docker arguments', () => {
@@ -69,14 +169,34 @@ describe('buildInstallCommand', () => {
         expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
     });
 
-    it('does not refresh other cached package or remote commands', () => {
-        expect(catalogInstallCommand({ installKind: 'package', installCommand: 'custom', packages: [pkg({})] })).toBe('custom');
+    it('includes one sign-in option for servers that accept several', () => {
+        const packages = [pkg({ environmentVariables: [{ name: 'JSM_CLOUD_ID', required: true }, { name: 'JSM_EMAIL' }, { name: 'JSM_API_TOKEN' }, { name: 'JSM_OAUTH_TOKEN' }] })];
+        const server = { installKind: 'package' as const, installCommand: 'old', packages };
+        expect(catalogInstallCommand({ ...server, name: 'io.github.rrvrs/jira-alerts-mcp' })).toBe(
+            'JSM_CLOUD_ID=<value> JSM_EMAIL=<value> JSM_API_TOKEN=<value> npx -y demo',
+        );
+        expect(catalogInstallCommand({ ...server, name: 'io.example/other' })).toBe('JSM_CLOUD_ID=<value> npx -y demo');
+    });
+
+    it('rebuilds cached package commands but leaves remote ones alone', () => {
+        expect(catalogInstallCommand({ installKind: 'package', installCommand: 'old', packages: [pkg({})] })).toBe('npx -y demo');
         expect(catalogInstallCommand({ installKind: 'remote', installCommand: 'https://example.test', packages: [pkg({ registryType: 'oci' })] })).toBe('https://example.test');
     });
 
     it('nuget → dnx, mcpb → mcpb install', () => {
         expect(buildInstallCommand({ packages: [pkg({ registryType: 'nuget', identifier: 'n' })], remotes: [] }).installCommand).toBe('dnx n');
         expect(buildInstallCommand({ packages: [pkg({ registryType: 'mcpb', identifier: 'm' })], remotes: [] }).installCommand).toBe('mcpb install m');
+    });
+
+    it.each([
+        ['npm', 'KEY=<value> npx -y foo'],
+        ['oci', 'KEY=<value> docker run -i --rm -e KEY -e UNMARKED -e OPTIONAL foo'],
+    ] as const)('%s commands ask only for variables marked required', (registryType, command) => {
+        const p = pkg({
+            registryType, identifier: 'foo',
+            environmentVariables: [{ name: 'KEY', required: true }, { name: 'UNMARKED' }, { name: 'OPTIONAL', required: false }],
+        });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe(command);
     });
 
     it('env vars appear as KEY=<value> placeholders, never values', () => {
@@ -88,12 +208,35 @@ describe('buildInstallCommand', () => {
         expect(r.installCommand).not.toContain('secret');
     });
 
-    it('appends runtime + package arguments', () => {
+    it('puts runtime arguments before the package and package arguments after it', () => {
         const r = buildInstallCommand({
             packages: [pkg({ identifier: 'foo', runtimeArguments: ['--flag'], packageArguments: ['--port', '3000'] })],
             remotes: [],
         });
-        expect(r.installCommand).toBe('npx -y foo --flag --port 3000');
+        expect(r.installCommand).toBe('npx -y --flag foo --port 3000');
+    });
+
+    it.each([
+        ['a python version', 'pypi', ['--python', '3.12'], ['mcp'], 'uvx --python 3.12 foo@1.0 mcp'],
+        ['an extra requirement', 'pypi', ['--with', 'mcp>=1.10,<2'], ['mcp'], 'uvx --with mcp>=1.10,<2 foo@1.0 mcp'],
+        ['--from with a command', 'pypi', ['--from', 'foo[mcp]', 'foo-mcp'], [], 'uvx --from foo[mcp] foo-mcp'],
+        ['--from with a subcommand', 'pypi', ['--from', 'foo[mcp]'], ['serve'], 'uvx --from foo[mcp] foo serve'],
+        ['--from with the command in package arguments', 'pypi', ['--from', 'foo[mcp]'], ['foo-mcp'], 'uvx --from foo[mcp] foo-mcp'],
+        ['python -m, which uvx cannot run', 'pypi', ['-m', 'foo.server'], [], ''],
+        ['an npm option', 'npm', ['--allow-remote=all'], [], 'npx -y --allow-remote=all foo@1.0'],
+        ['--package with a command', 'npm', ['--yes', '--package', 'foo', 'foo-mcp'], [], 'npx -y --yes --package foo foo-mcp'],
+        ['--package without a value', 'npm', ['--package'], ['foo-mcp'], 'npx -y --package foo@1.0 foo-mcp'],
+        ['a subcommand listed as a runtime argument', 'npm', ['mcp'], [], 'npx -y foo@1.0 mcp'],
+        ['the package repeated', 'npm', ['-y', 'foo', '--ide=x'], [], 'npx -y -y foo@1.0 --ide=x'],
+        ['an argument with a space', 'npm', [], ['a b'], ''],
+        ['docker options', 'oci', ['run', '-i', '--rm', '--mount', 'type=bind,src=<dir>,dst=/work', 'foo'], ['mcp'], 'docker run -i --rm --mount type=bind,src=<dir>,dst=/work foo:1.0 mcp'],
+        ['privileged docker options', 'oci', ['--privileged'], [], ''],
+    ] as const)('handles %s', (_, registryType, runtimeArguments, packageArguments, command) => {
+        const p = pkg({
+            registryType, identifier: 'foo', version: '1.0',
+            runtimeArguments: [...runtimeArguments], packageArguments: [...packageArguments],
+        });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe(command);
     });
 
     it('falls back to remote endpoint when no packages', () => {

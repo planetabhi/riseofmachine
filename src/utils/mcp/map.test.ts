@@ -63,6 +63,55 @@ describe('mapServer', () => {
         expect(Object.keys(env[0]!)).not.toContain('value');
     });
 
+    it('keeps option names and turns user input into placeholders', () => {
+        const s = mapServer(
+            entry({
+                packages: [{
+                    registryType: 'pypi', identifier: 'x', runtimeHint: 'uvx',
+                    runtimeArguments: [{ name: '--python', value: '3.13' }, { name: '--with', value: 'x[{db}]', variables: { db: {} } }],
+                    packageArguments: [
+                        { value: 'serve' },
+                        { name: '--root', isRequired: true },
+                        { name: '--token', value: 'hunter2', isSecret: true, isRequired: true },
+                        { name: '--config' },
+                        { name: '--stdio', isRequired: true },
+                        { valueHint: 'vault path', isRequired: true },
+                    ],
+                }],
+            }),
+        )!;
+        expect(s.installCommand).toBe('uvx --python 3.13 --with x[<db>] x serve --root <root> --token <token> --stdio <vault_path>');
+    });
+
+    it('adds a missing Docker mount, unless the publisher sets their own options', () => {
+        const command = (runtimeArguments?: { name: string; value: string }[]) =>
+            mapServer(
+                entry({
+                    name: 'io.github.bimwarp/bimwarp-mcp',
+                    packages: [{
+                        registryType: 'oci', identifier: 'bwarp:1',
+                        packageArguments: [{ value: 'mcp-serve' }, { value: '/workspace' }],
+                        ...(runtimeArguments && { runtimeArguments }),
+                    }],
+                }),
+            )!.installCommand;
+        expect(command()).toBe('docker run -i --rm --mount type=bind,src=<workspace_dir>,dst=/workspace bwarp:1 mcp-serve /workspace');
+        expect(command([{ name: '-v', value: 'models:/workspace' }])).toBe('docker run -i --rm -v models:/workspace bwarp:1 mcp-serve /workspace');
+    });
+
+    it.each([
+        ['omits an optional option without a value', 'pypi', [{ name: '--python', format: 'string', isRequired: false }], 'uvx demo@1.0'],
+        ['omits it before a command too', 'pypi', [{ name: '--from', value: 'demo[mcp]' }, { name: '--python' }, { value: 'demo-mcp' }], 'uvx --from demo[mcp] demo-mcp'],
+        ['uses the default', 'pypi', [{ name: '--python', default: '3.12' }], 'uvx --python 3.12 demo@1.0'],
+        ['asks for a required value', 'pypi', [{ name: '--python', isRequired: true }], 'uvx --python <python> demo@1.0'],
+        ['keeps options that take no value', 'npm', [{ name: '--yes' }, { name: '--verbose', format: 'boolean' }], 'npx -y --yes --verbose demo@1.0'],
+        ['keeps a Docker option listed apart from its value', 'oci', [{ name: '-e' }, { value: 'TOKEN' }], 'docker run -i --rm -e TOKEN demo:1.0'],
+        ['omits a Docker option without a value', 'oci', [{ name: '--network' }, { name: '--init' }], 'docker run -i --rm --init demo:1.0'],
+    ])('%s', (_, registryType, runtimeArguments, command) => {
+        const s = mapServer(entry({ packages: [{ registryType, identifier: 'demo', version: '1.0', runtimeArguments }] }))!;
+        expect(s.installCommand).toBe(command);
+    });
+
     it('resolves first HTTPS icon as iconUrl', () => {
         const s = mapServer(entry({ icons: ['http://insecure/a.png', 'https://safe/b.png'] }))!;
         expect(s.iconUrl).toBe('https://safe/b.png');

@@ -2,7 +2,7 @@
 // against the taxonomy — used by the crawl to categorize seed-repo skills that
 // have no skills.sh topic. Returns matched category slugs, best score first,
 // capped at MAX_CATEGORIES; empty when nothing matches.
-import { SKILLS_TAXONOMY } from './taxonomy';
+import { DEFAULT_SKILL_CATEGORY, SKILLS_TAXONOMY } from './taxonomy';
 
 const MAX_CATEGORIES = 3;
 
@@ -36,21 +36,32 @@ export function classifySkill(slug: string, description: string): string[] {
     const tokens = [...tokenize(slug), ...tokenize(description)];
     if (tokens.length === 0) return [];
     const tokenSet = new Set(tokens);
+    const count = (keywords: string[]) =>
+        keywords.filter((keyword) => {
+            const parts = keyword.toLowerCase().split(/\s+/).filter(Boolean);
+            return parts.length === 1 ? tokenSet.has(parts[0]!) : containsSequence(tokens, parts);
+        }).length;
 
     const scored: { slug: string; score: number }[] = [];
     for (const rule of SKILLS_TAXONOMY) {
-        let score = 0;
-        for (const keyword of rule.keywords) {
-            const parts = keyword.toLowerCase().split(/\s+/).filter(Boolean);
-            if (parts.length === 1) {
-                if (tokenSet.has(parts[0]!)) score += 1;
-            } else if (containsSequence(tokens, parts)) {
-                score += 1;
-            }
-        }
-        if (score > 0) scored.push({ slug: rule.slug, score });
+        const score = count(rule.keywords);
+        if (score > 0) scored.push({ slug: rule.slug, score: score + count(rule.ambiguous ?? []) });
     }
 
     scored.sort((a, b) => b.score - a.score || a.slug.localeCompare(b.slug));
     return scored.slice(0, MAX_CATEGORIES).map((s) => s.slug);
+}
+
+export interface SeedCategories {
+    categories?: string[]; // used when the classifier finds nothing
+    always?: string[]; // on every skill, ahead of classifier matches
+    overrides?: Record<string, string[]>; // slug -> exact categories
+}
+
+export function seedCategories(slug: string, description: string, seed: SeedCategories): string[] {
+    const override = seed.overrides?.[slug];
+    if (override) return override;
+    const cats = [...new Set([...(seed.always ?? []), ...classifySkill(slug, description)])].slice(0, MAX_CATEGORIES);
+    if (cats.length) return cats;
+    return seed.categories?.length ? seed.categories : [DEFAULT_SKILL_CATEGORY];
 }

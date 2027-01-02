@@ -1,10 +1,68 @@
 [
   {
     "repo": "planetabhi/skills",
-    "categories": ["agent-workflows"]
+    "categories": ["agent-workflows"],
+    "overrides": { "responsive-design": ["design", "mobile"] }
   },
   {
     "repo": "planetabhi/riseofmachine",
     "categories": ["agent-workflows"]
+  },
+  {
+    "repo": "planetabhi/figma-mcp-server",
+    "categories": ["design"]
+  },
+  {
+    "repo": "noemuch/skills",
+    "categories": ["design"],
+    "overrides": { "grounded-design-system": ["design", "agent-workflows"] }
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "categories": ["design"],
+    "exclude": ["emil-design-eng"],
+    "overrides": {
+      "animation-vocabulary": ["design"],
+      "pick-ui-library": ["design"],
+      "ui-research": ["design"],
+      "write-swift": ["mobile"]
+    }
+  },
+  {
+    "repo": "Jakubantalik/transitions.dev",
+    "categories": ["design"],
+    "overrides": {
+      "transitions-dev": ["design"],
+      "transitions-ui-generation": ["design"]
+    }
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "always": ["marketing"],
+    "overrides": {
+      "ad-creative": ["marketing"],
+      "ai-seo": ["marketing"],
+      "analytics": ["marketing"],
+      "conversion-tracking": ["marketing"],
+      "cro": ["marketing"],
+      "directory-submissions": ["marketing"],
+      "events": ["marketing"],
+      "marketing-loops": ["marketing", "agent-workflows"],
+      "offers": ["marketing"],
+      "programmatic-seo": ["marketing"],
+      "revops": ["marketing", "agent-workflows"]
+    }
+  },
+  {
+    "repo": "addyosmani/web-quality-skills",
+    "categories": ["testing"],
+    "overrides": {
+      "core-web-vitals": ["testing"],
+      "web-quality-audit": ["design", "marketing"]
+    }
+  },
+  {
+    "repo": "cloudflare/security-audit-skill",
+    "categories": ["testing"]
   }
 ]
