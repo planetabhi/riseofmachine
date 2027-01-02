@@ -37802,10 +37802,14 @@
           "packageArguments": [
             "mcp-serve",
             "/workspace"
+          ],
+          "runtimeArguments": [
+            "--mount",
+            "type=bind,src=<workspace_dir>,dst=/workspace"
           ]
         }
       ],
-      "installCommand": "BIMWARP_LICENSE_PATH=<value> docker run -i --rm -e BIMWARP_LICENSE_PATH ghcr.io/bimwarp/bwarp:1.2.3 mcp-serve /workspace",
+      "installCommand": "docker run -i --rm --mount type=bind,src=<workspace_dir>,dst=/workspace ghcr.io/bimwarp/bwarp:1.2.3 mcp-serve /workspace",
       "installKind": "package",
       "category": "cloud-devops",
       "categories": [
@@ -52307,10 +52311,14 @@
           ],
           "packageArguments": [
             "--stdio"
+          ],
+          "runtimeArguments": [
+            "-v",
+            "vaultra-data:/app/data"
           ]
         }
       ],
-      "installCommand": "Vaultra__Storage__Provider=<value> Vaultra__Embedding__Provider=<value> docker run -i --rm -e Vaultra__Storage__Provider -e Vaultra__Embedding__Provider ghcr.io/kevinap29/vaultra:1.0.5 --stdio",
+      "installCommand": "docker run -i --rm -v vaultra-data:/app/data ghcr.io/kevinap29/vaultra:1.0.5 --stdio",
       "installKind": "package",
       "category": "databases",
       "categories": [

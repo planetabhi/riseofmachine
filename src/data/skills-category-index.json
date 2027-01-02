@@ -1,22 +1,22 @@
 {
   "marketing": {
     "title": "Marketing",
-    "count": 58
+    "count": 57
   },
   "design": {
     "title": "Design",
-    "count": 42
+    "count": 39
   },
   "agent-workflows": {
     "title": "Agent workflows",
-    "count": 41
-  },
-  "testing": {
-    "title": "Testing",
-    "count": 15
+    "count": 30
   },
   "databases": {
     "title": "Databases",
+    "count": 11
+  },
+  "testing": {
+    "title": "Testing",
     "count": 11
   },
   "react": {

@@ -593,7 +593,10 @@ import { detailIcon } from './detail-icons';
         const note = document.getElementById('mcp-detail-config-note');
         if (!note) return;
         const extra = envs.filter(([name]) => !` ${currentCommand}`.includes(` ${name}=<value> `)).length;
-        note.textContent = `This server also accepts ${extra} optional ${extra === 1 ? 'variable' : 'variables'}, listed below.`;
+        note.textContent =
+            extra === 1
+                ? 'This server also accepts 1 more variable, listed below. Your setup may need it.'
+                : `This server also accepts ${extra} more variables, listed below. Your setup may need some of them.`;
         note.hidden = !currentConfig || extra === 0;
     }
 

@@ -103,7 +103,7 @@ describe('buildInstallCommand', () => {
         expect(r.installCommand).toBe('docker run -i --rm img:2');
     });
 
-    it('forwards required OCI environment variables to the container by name', () => {
+    it('forwards every declared OCI environment variable to the container by name', () => {
         const p = pkg({
             registryType: 'oci', identifier: 'img', version: '2',
             environmentVariables: [
@@ -114,13 +114,68 @@ describe('buildInstallCommand', () => {
             packageArguments: ['serve'],
         });
         const result = buildInstallCommand({ packages: [p], remotes: [] });
-        expect(result.installCommand).toBe('API_KEY=<value> CONFIG=<value> docker run -i --rm -e API_KEY -e CONFIG img:2 serve');
+        expect(result.installCommand).toBe('API_KEY=<value> CONFIG=<value> docker run -i --rm -e API_KEY -e CONFIG -e OPTIONAL img:2 serve');
         expect(catalogInstallCommand({ ...result, installCommand: 'old', packages: [p] })).toBe(result.installCommand);
     });
 
-    it('does not turn invalid OCI environment names into Docker arguments', () => {
-        const p = pkg({ registryType: 'oci', environmentVariables: [{ name: 'TOKEN --privileged', required: true }] });
+    it.each([
+        [['--volume', '/:/host']],
+        [['--volume=/:/host']],
+        [['-v', '/var/run/docker.sock:/var/run/docker.sock']],
+        [['-v/:/host']],
+        [['-v', '~/.ssh:/keys:ro']],
+        [['-v', '../..:/host']],
+        [['-v', '$HOME:/host']],
+        [['-v', 'C:\\Users:/host']],
+        [['--mount', 'type=bind,src=/,dst=/host']],
+        [['--mount', 'type=bind,src=<dir>,src=/etc,dst=/host']],
+        [['--mount', 'type=volume,src=x,dst=/host,volume-opt=type=none,volume-opt=o=bind,volume-opt=device=/']],
+        [['--mount']],
+        [['--privileged']],
+        [['--privileged=true']],
+        [['--cap-add', 'SYS_ADMIN']],
+        [['--device', '/dev/sda']],
+        [['--pid', 'host']],
+        [['--network', 'container:db']],
+        [['--security-opt', 'seccomp=unconfined']],
+        [['--volumes-from', 'db']],
+        [['--env-file', '/etc/environment']],
+    ])('rejects unsafe Docker options %j', (runtimeArguments) => {
+        const p = pkg({ registryType: 'oci', identifier: 'demo/image', runtimeArguments });
         expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
+    });
+
+    it.each([
+        [['-v', 'app-data:/data']],
+        [['--volume', '<project_dir>:/project:ro']],
+        [['--mount', 'type=volume,src=app-data,dst=/data']],
+        [['--mount', 'type=bind,source=<dir>,target=/work,readonly']],
+        [['--cap-drop=ALL', '--read-only', '--security-opt=no-new-privileges:true']],
+        [['-p', '127.0.0.1:9222:9222', '--network', 'none', '--user', '<uid_gid>']],
+    ])('keeps safe Docker options %j', (runtimeArguments) => {
+        const p = pkg({ registryType: 'oci', identifier: 'demo/image', runtimeArguments });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe(
+            `docker run -i --rm ${runtimeArguments.join(' ')} demo/image`,
+        );
+    });
+
+    it('rejects a Docker image name that would be read as an option', () => {
+        const p = pkg({ registryType: 'oci', identifier: '--privileged', packageArguments: ['demo/image'] });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
+    });
+
+    it('does not turn invalid OCI environment names into Docker arguments', () => {
+        const p = pkg({ registryType: 'oci', environmentVariables: [{ name: 'TOKEN --privileged' }] });
+        expect(buildInstallCommand({ packages: [p], remotes: [] }).installCommand).toBe('');
+    });
+
+    it('includes one sign-in option for servers that accept several', () => {
+        const packages = [pkg({ environmentVariables: [{ name: 'JSM_CLOUD_ID', required: true }, { name: 'JSM_EMAIL' }, { name: 'JSM_API_TOKEN' }, { name: 'JSM_OAUTH_TOKEN' }] })];
+        const server = { installKind: 'package' as const, installCommand: 'old', packages };
+        expect(catalogInstallCommand({ ...server, name: 'io.github.rrvrs/jira-alerts-mcp' })).toBe(
+            'JSM_CLOUD_ID=<value> JSM_EMAIL=<value> JSM_API_TOKEN=<value> npx -y demo',
+        );
+        expect(catalogInstallCommand({ ...server, name: 'io.example/other' })).toBe('JSM_CLOUD_ID=<value> npx -y demo');
     });
 
     it('rebuilds cached package commands but leaves remote ones alone', () => {
@@ -135,7 +190,7 @@ describe('buildInstallCommand', () => {
 
     it.each([
         ['npm', 'KEY=<value> npx -y foo'],
-        ['oci', 'KEY=<value> docker run -i --rm -e KEY foo'],
+        ['oci', 'KEY=<value> docker run -i --rm -e KEY -e UNMARKED -e OPTIONAL foo'],
     ] as const)('%s commands ask only for variables marked required', (registryType, command) => {
         const p = pkg({
             registryType, identifier: 'foo',

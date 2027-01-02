@@ -145,7 +145,7 @@ function mapKeyValues(items: RawKeyValue[] | undefined): McpKeyValue[] | undefin
 const placeholder = (text: string) => `<${text.replace(/^-+/, '').replace(/[^\w-]+/g, '_') || 'value'}>`;
 
 // Command-line tokens for one argument. Anything the user must fill in becomes a <placeholder>.
-function argTokens(a: RawArgument | string, runtime: boolean): string[] {
+function argTokens(a: RawArgument | string, runtime: boolean, valueFollows: boolean): string[] {
     if (typeof a === 'string') return a ? [a] : [];
     const fixed = a.isSecret
         ? undefined
@@ -158,11 +158,18 @@ function argTokens(a: RawArgument | string, runtime: boolean): string[] {
     if (fixed) return [a.name, fixed];
     if (FLAG_OPTIONS.has(a.name) || a.format === 'boolean') return runtime || a.isRequired ? [a.name] : [];
     if (a.isRequired || (runtime && a.default)) return [a.name, fallback];
-    return runtime ? [a.name] : [];
+    // Without its value, an unknown option would take the package name as one.
+    return runtime && (valueFollows || a.name.includes('=')) ? [a.name] : [];
 }
 
-function mapArgs(items: RawPackage['packageArguments'], runtime: boolean): string[] | undefined {
-    const out = (items ?? []).flatMap((a) => argTokens(a, runtime));
+const isPlainValue = (a: RawArgument | string | undefined) => {
+    const value = typeof a === 'string' ? a : a?.name ? undefined : a?.value;
+    return !!value && !value.startsWith('-');
+};
+
+// Docker entries may list an option and its value as two arguments.
+function mapArgs(items: RawPackage['packageArguments'], runtime: boolean, isDocker = false): string[] | undefined {
+    const out = (items ?? []).flatMap((a, i) => argTokens(a, runtime, isDocker && isPlainValue(items![i + 1])));
     return out.length ? out : undefined;
 }
 
@@ -178,7 +185,13 @@ function mapRemotes(remotes: RawRemote[] | undefined): McpRemote[] {
         });
 }
 
-function mapPackages(packages: RawPackage[] | undefined): McpPackage[] {
+// Docker options missing from a server's registry entry; ignored once the publisher adds their own.
+const DOCKER_OPTIONS: Record<string, string[]> = {
+    'io.github.bimwarp/bimwarp-mcp': ['--mount', 'type=bind,src=<workspace_dir>,dst=/workspace'],
+    'io.github.kevinap29/vaultra': ['-v', 'vaultra-data:/app/data'],
+};
+
+function mapPackages(packages: RawPackage[] | undefined, serverName: string): McpPackage[] {
     if (!packages) return [];
     const out: McpPackage[] = [];
     for (const p of packages) {
@@ -195,7 +208,8 @@ function mapPackages(packages: RawPackage[] | undefined): McpPackage[] {
         if (env) pkg.environmentVariables = env;
         const pArgs = mapArgs(p.packageArguments, false);
         if (pArgs) pkg.packageArguments = pArgs;
-        const rArgs = mapArgs(p.runtimeArguments, true);
+        const isDocker = registryType === 'oci';
+        const rArgs = mapArgs(p.runtimeArguments, true, isDocker) ?? (isDocker ? DOCKER_OPTIONS[serverName] : undefined);
         if (rArgs) pkg.runtimeArguments = rArgs;
         if (p.registryBaseUrl) pkg.registryBaseUrl = p.registryBaseUrl;
         out.push(pkg);
@@ -262,7 +276,7 @@ export function mapServer(entry: RawEntry): McpServer | null {
     const websiteUrl = httpUrl(s.websiteUrl);
     const repository = mapRepository(s.repository);
     const remotes = mapRemotes(s.remotes);
-    const packages = mapPackages(s.packages);
+    const packages = mapPackages(s.packages, name);
     const { icons, iconUrl } = resolveIcons(s.icons);
 
     const url = websiteUrl || repository?.url || httpUrl(remotes[0]?.url) || `/mcp/servers/${slug}`;

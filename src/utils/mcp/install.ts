@@ -108,27 +108,61 @@ const withEnv = (pkg: McpPackage, command: string) => (command ? `${envPrefix(pk
 
 const imageName = (ref: string) => ref.replace(/@sha256:.*$/, '').replace(/:[\w.-]+$/, '');
 
-// Publisher-supplied options that would give the container control of the host.
-const UNSAFE_DOCKER = /^--(privileged|cap-add|device|pid)\b|docker\.sock/;
+// Publishers control these options, so only known-safe ones and values are allowed.
+const DOCKER_FLAGS = new Set(['-i', '--interactive', '-t', '--tty', '-it', '--rm', '--init', '--read-only']);
+
+// A named volume or a <placeholder> the user fills in, never a host path chosen by the publisher.
+const SOURCE = '(<[\\w-]+>|[A-Za-z0-9][\\w.-]*)';
+const CONTAINER_PATH = '/[\\w./-]*';
+const MOUNT_FIELD = new RegExp(
+    `^(type=(bind|volume)|(src|source)=${SOURCE}|(dst|destination|target)=${CONTAINER_PATH}|readonly|ro)$`,
+);
+
+const DOCKER_VALUES: Record<string, (value: string) => boolean> = {
+    '--volume': (v) => new RegExp(`^${SOURCE}:${CONTAINER_PATH}(:(ro|rw))?$`).test(v),
+    '--mount': (v) => v.split(',').every((field) => MOUNT_FIELD.test(field)),
+    '--env': (v) => /^[A-Za-z_]\w*(=.*)?$/.test(v),
+    '--network': (v) => new RegExp(`^${SOURCE}$`).test(v),
+    '--user': (v) => /^(<[\w-]+>|\w+(:\w+)?)$/.test(v),
+    '--publish': (v) => /^([\d.]+:)?\d+:\d+$/.test(v),
+    '--platform': (v) => /^[\w/]+$/.test(v),
+    '--entrypoint': (v) => /^[\w./-]+$/.test(v),
+    '--workdir': (v) => new RegExp(`^${CONTAINER_PATH}$`).test(v),
+    '--cap-drop': (v) => /^\w+$/.test(v),
+    '--security-opt': (v) => /^no-new-privileges(:true)?$/.test(v),
+    '--pids-limit': (v) => /^\d+$/.test(v),
+};
+const DOCKER_SHORT: Record<string, string> = { '-v': '--volume', '-e': '--env', '-u': '--user', '-p': '--publish', '-w': '--workdir' };
+
+function isSafeDockerOption([option, next]: string[]): boolean {
+    const [, name, inline] = option!.match(/^([^=]+)(?:=(.*))?$/) ?? [];
+    const value = inline ?? next;
+    if (!name) return false;
+    if (value === undefined) return DOCKER_FLAGS.has(name);
+    return DOCKER_VALUES[DOCKER_SHORT[name] ?? name]?.(value) ?? false;
+}
 
 function dockerCommand(pkg: McpPackage): string {
-    const required = requiredEnv(pkg);
+    // Forward optional names too; Docker skips a bare `-e NAME` when it's unset.
+    const names = [...new Set((pkg.environmentVariables ?? []).map((e) => e.name))];
     // Docker receives these names as CLI arguments; reject invalid names
     // instead of allowing them to become additional Docker options.
-    if (required.some((name) => !/^[A-Za-z_][A-Za-z0-9_]*$/.test(name))) return '';
+    if (names.some((name) => !/^[A-Za-z_][A-Za-z0-9_]*$/.test(name))) return '';
+    // An image name starting with "-" would be read as another option.
+    if (!/^[A-Za-z0-9]/.test(pkg.identifier)) return '';
     const runtime = pkg.runtimeArguments ?? [];
-    if (runtime.some((t) => UNSAFE_DOCKER.test(t))) return '';
 
     const { options, rest } = splitRuntime(runtime[0] === 'run' ? runtime.slice(1) : runtime);
+    if (!options.every(isSafeDockerOption)) return '';
     const extra = options.filter(
-        ([o, value]) => !['-i', '--interactive', '--rm'].includes(o!) && !(/^(-e|--env)$/.test(o!) && required.includes(value ?? '')),
+        ([o, value]) => !['-i', '--interactive', '--rm'].includes(o!) && !(/^(-e|--env)$/.test(o!) && names.includes(value ?? '')),
     );
     // Some publishers repeat the image in their arguments.
     const isImage = (t: string | undefined) => !!t && imageName(t) === imageName(pkg.identifier);
     const own = pkg.packageArguments ?? [];
     return joinTokens([
         'docker', 'run', '-i', '--rm',
-        ...required.flatMap((name) => ['-e', name]),
+        ...names.flatMap((name) => ['-e', name]),
         ...extra.flat(),
         `${pkg.identifier}${pkg.version ? `:${pkg.version}` : ''}`,
         ...(isImage(rest[0]) ? rest.slice(1) : rest),
@@ -175,11 +209,29 @@ export function commandForPackage(pkg: McpPackage): string {
     }
 }
 
+// One working sign-in option for servers that need "one of" several, which the registry can't express.
+const SIGN_IN_ENV: Record<string, string[]> = {
+    'ai.monkeytest/monkeytester': ['OPENAI_API_KEY'],
+    'com.getmcpads/apple-ads': ['APPLE_ADS_PRIVATE_KEY_PATH'],
+    'com.nuverlabs/image-gen': ['GEMINI_API_KEY'],
+    'io.github.adamVass/pylos-mcp': ['EMAIL_PASSWORD'],
+    'io.github.rrvrs/jira-alerts-mcp': ['JSM_EMAIL', 'JSM_API_TOKEN'],
+    'io.github.vitaliemiron/cookidoo-mcp': ['COOKIDOO_EMAIL', 'COOKIDOO_PASSWORD'],
+    'io.github.zereight/gitlab-mcp': ['GITLAB_PERSONAL_ACCESS_TOKEN'],
+    'xyz.dontaskagain/dontaskagain-mcp': ['DAA_TOKEN'],
+};
+
 // Rebuild from package data, so command fixes apply without a new crawl.
-export function catalogInstallCommand(server: Pick<McpServer, 'installCommand' | 'installKind' | 'packages'>): string {
+export function catalogInstallCommand(
+    server: Pick<McpServer, 'installCommand' | 'installKind' | 'packages'> & Partial<Pick<McpServer, 'name'>>,
+): string {
     if (server.installKind !== 'package') return server.installCommand;
     const pkg = selectPrimaryPackage(server.packages);
-    return pkg ? commandForPackage(pkg) : server.installCommand;
+    if (!pkg) return server.installCommand;
+    const signIn = SIGN_IN_ENV[server.name ?? ''];
+    if (!signIn || !pkg.environmentVariables) return commandForPackage(pkg);
+    const environmentVariables = pkg.environmentVariables.map((e) => (signIn.includes(e.name) ? { ...e, required: true } : e));
+    return commandForPackage({ ...pkg, environmentVariables });
 }
 
 export interface InstallResult {

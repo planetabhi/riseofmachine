@@ -29,8 +29,7 @@
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/ad-creative",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ad-creative",
       "categories": [
-        "marketing",
-        "testing"
+        "marketing"
       ]
     },
     {
@@ -70,8 +69,7 @@
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/ai-seo",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ai-seo",
       "categories": [
-        "marketing",
-        "agent-workflows"
+        "marketing"
       ]
     },
     {
@@ -81,8 +79,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill analytics",
       "categories": [
-        "marketing",
-        "testing"
+        "marketing"
       ]
     },
     {
@@ -104,7 +101,6 @@
       "url": "https://github.com/emilkowalski/skills",
       "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill animation-vocabulary",
       "categories": [
-        "agent-workflows",
         "design"
       ]
     },
@@ -297,8 +293,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill conversion-tracking",
       "categories": [
-        "marketing",
-        "testing"
+        "marketing"
       ]
     },
     {
@@ -328,7 +323,7 @@
       "url": "https://github.com/addyosmani/web-quality-skills",
       "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill core-web-vitals",
       "categories": [
-        "design"
+        "testing"
       ]
     },
     {
@@ -338,8 +333,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill cro",
       "categories": [
-        "marketing",
-        "testing"
+        "marketing"
       ]
     },
     {
@@ -379,8 +373,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill directory-submissions",
       "categories": [
-        "marketing",
-        "agent-workflows"
+        "marketing"
       ]
     },
     {
@@ -440,8 +433,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill events",
       "categories": [
-        "marketing",
-        "agent-workflows"
+        "marketing"
       ]
     },
     {
@@ -707,7 +699,6 @@
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-loops",
       "categories": [
         "marketing",
-        "testing",
         "agent-workflows"
       ]
     },
@@ -820,8 +811,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill offers",
       "categories": [
-        "marketing",
-        "design"
+        "marketing"
       ]
     },
     {
@@ -862,8 +852,7 @@
       "url": "https://github.com/emilkowalski/skills",
       "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill pick-ui-library",
       "categories": [
-        "design",
-        "agent-workflows"
+        "design"
       ]
     },
     {
@@ -933,8 +922,7 @@
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/programmatic-seo",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill programmatic-seo",
       "categories": [
-        "marketing",
-        "agent-workflows"
+        "marketing"
       ]
     },
     {
@@ -1045,7 +1033,6 @@
       "installCommand": "npx skills add https://github.com/planetabhi/skills --skill responsive-design",
       "categories": [
         "design",
-        "marketing",
         "mobile"
       ]
     },
@@ -1301,7 +1288,6 @@
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-dev",
       "categories": [
-        "agent-workflows",
         "design"
       ]
     },
@@ -1332,8 +1318,7 @@
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-ui-generation",
       "categories": [
-        "design",
-        "agent-workflows"
+        "design"
       ]
     },
     {
@@ -1373,7 +1358,6 @@
       "url": "https://github.com/emilkowalski/skills",
       "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill ui-research",
       "categories": [
-        "agent-workflows",
         "design"
       ]
     },
@@ -1468,7 +1452,6 @@
       "url": "https://github.com/addyosmani/web-quality-skills",
       "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill web-quality-audit",
       "categories": [
-        "agent-workflows",
         "design",
         "marketing"
       ]
@@ -1491,8 +1474,6 @@
       "url": "https://github.com/emilkowalski/skills",
       "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill write-swift",
       "categories": [
-        "agent-workflows",
-        "design",
         "mobile"
       ]
     },
