@@ -1,34 +1,34 @@
 {
-  "agent-workflows": {
-    "title": "Agent workflows",
-    "count": 24
+  "marketing": {
+    "title": "Marketing",
+    "count": 57
   },
   "design": {
     "title": "Design",
-    "count": 14
+    "count": 42
   },
-  "marketing": {
-    "title": "Marketing",
-    "count": 12
+  "agent-workflows": {
+    "title": "Agent workflows",
+    "count": 41
   },
   "databases": {
     "title": "Databases",
-    "count": 11
+    "count": 16
+  },
+  "testing": {
+    "title": "Testing",
+    "count": 16
+  },
+  "react": {
+    "title": "React",
+    "count": 13
+  },
+  "mobile": {
+    "title": "Mobile",
+    "count": 8
   },
   "nextjs": {
     "title": "Next.js",
     "count": 7
-  },
-  "react": {
-    "title": "React",
-    "count": 7
-  },
-  "testing": {
-    "title": "Testing",
-    "count": 5
-  },
-  "mobile": {
-    "title": "Mobile",
-    "count": 3
   }
 }

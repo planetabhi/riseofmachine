@@ -1,12 +1,45 @@
 {
-  "generatedAt": "2026-12-26T06:48:32.942Z",
+  "generatedAt": "2027-01-02T12:41:14.186Z",
   "skills": [
+    {
+      "slug": "ab-testing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ab-testing",
+      "categories": [
+        "marketing",
+        "testing"
+      ]
+    },
+    {
+      "slug": "accessibility",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to \"improve accessibility\", \"a11y audit\", \"WCAG compliance\", \"screen reader support\", \"keyboard navigation\", or \"make accessible\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill accessibility",
+      "categories": [
+        "design"
+      ]
+    },
     {
       "slug": "ad-creative",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads. For landing pages, see copywriting.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/ad-creative",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ad-creative",
+      "categories": [
+        "marketing",
+        "react",
+        "testing"
+      ]
+    },
+    {
+      "slug": "ads",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ads",
       "categories": [
         "marketing"
       ]
@@ -38,7 +71,104 @@
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/ai-seo",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill ai-seo",
       "categories": [
+        "marketing",
+        "agent-workflows",
+        "databases"
+      ]
+    },
+    {
+      "slug": "analytics",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill analytics",
+      "categories": [
+        "marketing",
+        "testing"
+      ]
+    },
+    {
+      "slug": "animate-expo",
+      "source": "emilkowalski/skills",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `emil-design-eng`.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill animate-expo",
+      "categories": [
+        "design",
+        "mobile",
+        "react"
+      ]
+    },
+    {
+      "slug": "animation-vocabulary",
+      "source": "emilkowalski/skills",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill animation-vocabulary",
+      "categories": [
+        "agent-workflows",
+        "design"
+      ]
+    },
+    {
+      "slug": "apple-design",
+      "source": "emilkowalski/skills",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill apple-design",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "ask-emil",
+      "source": "emilkowalski/skills",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill ask-emil",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "ask-sonner",
+      "source": "emilkowalski/skills",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill ask-sonner",
+      "categories": [
+        "design",
+        "react"
+      ]
+    },
+    {
+      "slug": "aso",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-creative. For web pages that drive installs, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill aso",
+      "categories": [
         "marketing"
+      ]
+    },
+    {
+      "slug": "attribution",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill attribution",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "best-practices",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill best-practices",
+      "categories": [
+        "testing"
       ]
     },
     {
@@ -49,6 +179,17 @@
       "installCommand": "npx skills add https://github.com/obra/superpowers --skill brainstorming",
       "categories": [
         "agent-workflows"
+      ]
+    },
+    {
+      "slug": "break-ui",
+      "source": "emilkowalski/skills",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use improve-animations.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill break-ui",
+      "categories": [
+        "design",
+        "testing"
       ]
     },
     {
@@ -72,11 +213,31 @@
       ]
     },
     {
+      "slug": "choreograph",
+      "source": "emilkowalski/skills",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill choreograph",
+      "categories": [
+        "design"
+      ]
+    },
+    {
       "slug": "churn-prevention",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/churn-prevention",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill churn-prevention",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "co-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill co-marketing",
       "categories": [
         "marketing"
       ]
@@ -92,6 +253,36 @@
       ]
     },
     {
+      "slug": "community-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marketing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill community-marketing",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "competitor-profiling",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle cards, see sales-enablement. For accounts you sell to, see prospecting. For how a competitor grew, see reverse-engineer-marketing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill competitor-profiling",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "competitors",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle cards, see sales-enablement.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill competitors",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "content-strategy",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, see social.",
@@ -102,11 +293,62 @@
       ]
     },
     {
+      "slug": "conversion-tracking",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives; diagnose before changing; offer free paths and disclose partner tools. For tracking plans, see analytics. For attribution, see attribution. For bidding, see ads.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill conversion-tracking",
+      "categories": [
+        "marketing",
+        "testing"
+      ]
+    },
+    {
+      "slug": "copy-editing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit to that line only. For new copy, see copywriting.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill copy-editing",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "copywriting",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/copywriting",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill copywriting",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "core-web-vitals",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Optimize Core Web Vitals (LCP, INP, CLS) for better page experience using field and lab evidence. Use when asked to \"improve Core Web Vitals\", \"fix LCP\", \"reduce CLS\", \"optimize INP\", \"page experience optimization\", or \"fix layout shifts\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill core-web-vitals",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "cro",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For popups, see popups. For running the test, see ab-testing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill cro",
+      "categories": [
+        "testing"
+      ]
+    },
+    {
+      "slug": "customer-research",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For acting on it in pages, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill customer-research",
       "categories": [
         "marketing"
       ]
@@ -132,6 +374,16 @@
       ]
     },
     {
+      "slug": "directory-submissions",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker. For the broader launch, see launch. For other link building, see link-building.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill directory-submissions",
+      "categories": [
+        "agent-workflows"
+      ]
+    },
+    {
       "slug": "dispatching-parallel-agents",
       "source": "obra/superpowers",
       "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
@@ -152,13 +404,44 @@
       ]
     },
     {
+      "slug": "emails",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding. For texts, see sms.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill emails",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "emil-design-eng",
       "source": "emilkowalski/skill",
-      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+      "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a popover, dropdown, tooltip, modal, toast, button, or card, or when asked what would make a component or page feel better. For React Native use animate-expo.",
       "url": "https://www.skills.sh/emilkowalski/skill/emil-design-eng",
       "installCommand": "npx skills add https://github.com/emilkowalski/skill --skill emil-design-eng",
       "categories": [
         "design"
+      ]
+    },
+    {
+      "slug": "enrich-tool-detail",
+      "source": "planetabhi/riseofmachine",
+      "description": "Write a detailed About description and FAQs for one tool in the Rise of Machine catalog, based only on the tool's own site. Use when the user says \"enrich <tool or slug>\" or \"add FAQs for <tool>\". One tool at a time. Saves to src/data/tool-details/<slug>.json after approval.",
+      "url": "https://github.com/planetabhi/riseofmachine",
+      "installCommand": "npx skills add https://github.com/planetabhi/riseofmachine --skill enrich-tool-detail",
+      "categories": [
+        "agent-workflows"
+      ]
+    },
+    {
+      "slug": "events",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill events",
+      "categories": [
+        "agent-workflows",
+        "marketing"
       ]
     },
     {
@@ -179,6 +462,27 @@
       "installCommand": "npx skills add https://github.com/arvindrk/extract-design-system --skill extract-design-system",
       "categories": [
         "design"
+      ]
+    },
+    {
+      "slug": "figma-agent",
+      "source": "planetabhi/figma-mcp-server",
+      "description": "Use this whenever a user shares a Figma design link or mentions Figma and wants to build UI from a design, turn a frame into code, extract design tokens or a theme, export icons or images, inspect a node for measurements, sync a component and token library to code, generate documentation specs or usage guidelines for a component or pattern, or review a design and leave feedback as Figma comments. Trigger it even when the user does not say the word Figma, as long as they paste a figma.com link or refer to a design frame, component, variables, or design tokens.",
+      "url": "https://github.com/planetabhi/figma-mcp-server",
+      "installCommand": "npx skills add https://github.com/planetabhi/figma-mcp-server --skill figma-agent",
+      "categories": [
+        "design",
+        "agent-workflows"
+      ]
+    },
+    {
+      "slug": "find-me-a-prompt",
+      "source": "emilkowalski/skills",
+      "description": "Look at a project and find which prompts from aiforui.dev/prompts are worth running on it, then run the one you pick.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill find-me-a-prompt",
+      "categories": [
+        "agent-workflows"
       ]
     },
     {
@@ -222,6 +526,27 @@
       ]
     },
     {
+      "slug": "fix-layout-shift",
+      "source": "emilkowalski/skills",
+      "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift, CLS, or jumpy content, even in a small snippet, and for flicker on load. For a whole app, it loads every page on a slow connection at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video. For motion that feels wrong or drops frames use improve-animations.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill fix-layout-shift",
+      "categories": [
+        "design",
+        "mobile"
+      ]
+    },
+    {
+      "slug": "free-tools",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill free-tools",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "frontend-design",
       "source": "anthropics/skills",
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
@@ -232,6 +557,28 @@
       ]
     },
     {
+      "slug": "gestures",
+      "source": "emilkowalski/skills",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill gestures",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "grounded-design-system",
+      "source": "noemuch/skills",
+      "description": "Makes a team's design system AI-ready inside their own repository, so agents building UI read answers instead of guessing. Audits where the system is silent, sets up the context layer, catalog, enforcement and gap log one phase at a time, logs missing pieces instead of inventing around them, and runs readiness tests. Use when the user asks to make a design system AI-ready or agent-ready, audit a design system or component library for agents, write or fix AGENTS.md, CLAUDE.md or DESIGN.md for UI work, add component metadata or a registry, enforce tokens or lint rules for agents in CI, log a missing component or pattern, or test whether agents follow the design system.",
+      "url": "https://github.com/noemuch/skills",
+      "installCommand": "npx skills add https://github.com/noemuch/skills --skill grounded-design-system",
+      "categories": [
+        "design",
+        "agent-workflows",
+        "react"
+      ]
+    },
+    {
       "slug": "hand-drawn-svg",
       "source": "planetabhi/skills",
       "description": "Load this skill when turning SVG icons, illustrations, or path data into a hand-drawn, sketchy look with the kalakar package. Triggers on \"kalakar\", \"hand-drawn\", \"sketchy\", \"rough SVG\", \"make this icon look drawn\", \"hachure\", and \"crosshatch\". Covers the `render` function, every `Style` option, painting the returned `Artwork`, deterministic seeds, and roughening whole SVG documents without a DOM.",
@@ -239,6 +586,37 @@
       "installCommand": "npx skills add https://github.com/planetabhi/skills --skill hand-drawn-svg",
       "categories": [
         "agent-workflows"
+      ]
+    },
+    {
+      "slug": "image",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill image",
+      "categories": [
+        "marketing",
+        "design"
+      ]
+    },
+    {
+      "slug": "improve-animations",
+      "source": "emilkowalski/skills",
+      "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupted, when there's too much animation, or to find what should animate and doesn't. For building one new animation use emil-design-eng.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill improve-animations",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "influencer-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affiliate payouts, see referrals. For community advocacy, see community-marketing. For creator content as ads, see ad-creative.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill influencer-marketing",
+      "categories": [
+        "marketing"
       ]
     },
     {
@@ -253,11 +631,41 @@
       ]
     },
     {
+      "slug": "launch",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, see marketing-ideas. For the offer, see offers.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill launch",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "lead-magnets",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-up sequence, see emails. For popups that capture emails, see popups.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/lead-magnets",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill lead-magnets",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "learn-taste",
+      "source": "emilkowalski/skills",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill learn-taste",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "link-building",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid links, state Google's rule (rel=sponsored or nofollow) and the risk, then let the user decide. For press, see public-relations. For directories, see directory-submissions. For reviews, see referrals. For communities, see community-marketing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill link-building",
       "categories": [
         "marketing"
       ]
@@ -273,6 +681,48 @@
       ]
     },
     {
+      "slug": "marketing-council",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute, hand off to the relevant skill.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-council",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "marketing-ideas",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others). For a full plan, see marketing-plan.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-ideas",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "marketing-loops",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-testing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-loops",
+      "categories": [
+        "marketing",
+        "testing",
+        "agent-workflows"
+      ]
+    },
+    {
+      "slug": "marketing-plan",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-marketing. For ideas only, see marketing-ideas.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-plan",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "marketing-psychology",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see copywriting.",
@@ -280,6 +730,18 @@
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-psychology",
       "categories": [
         "marketing"
+      ]
+    },
+    {
+      "slug": "mobile-native",
+      "source": "emilkowalski/skills",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, the keyboard covering a submit button, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use emil-design-eng; for React Native use animate-expo.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill mobile-native",
+      "categories": [
+        "design",
+        "mobile",
+        "react"
       ]
     },
     {
@@ -325,7 +787,7 @@
     {
       "slug": "neon-postgres",
       "source": "neondatabase/agent-skills",
-      "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\". Don't use for SQLite or MySQL.",
+      "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"slow queries\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\". Don't use for SQLite or MySQL.",
       "url": "https://www.skills.sh/neondatabase/agent-skills/neon-postgres",
       "installCommand": "npx skills add https://github.com/neondatabase/agent-skills --skill neon-postgres",
       "categories": [
@@ -353,6 +815,58 @@
       ]
     },
     {
+      "slug": "offers",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price and tiers, see pricing. For the page, see copywriting. For the launch, see launch. For sales collateral, see sales-enablement.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill offers",
+      "categories": [
+        "design",
+        "marketing"
+      ]
+    },
+    {
+      "slug": "onboarding",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "paywalls",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, see cro. For pricing decisions, see pricing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill paywalls",
+      "categories": [
+        "mobile"
+      ]
+    },
+    {
+      "slug": "performance",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Optimize web performance for faster loading and better user experience. Use when asked to \"speed up my site\", \"optimize performance\", \"reduce load time\", \"fix slow loading\", \"improve page speed\", or \"performance audit\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill performance",
+      "categories": [
+        "testing"
+      ]
+    },
+    {
+      "slug": "pick-ui-library",
+      "source": "emilkowalski/skills",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill pick-ui-library",
+      "categories": [
+        "design",
+        "agent-workflows"
+      ]
+    },
+    {
       "slug": "playwright-best-practices",
       "source": "currents-dev/playwright-best-practices-skill",
       "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file uploads/downloads, date/time mocking, WebSockets, geolocation, permissions, multi-tab/popup flows, mobile/responsive layouts, touch gestures, GraphQL, error handling, offline mode, multi-user collaboration, third-party services (payments, email verification), console error monitoring, global setup/teardown, test annotations (skip, fixme, slow), test tags (@smoke, @fast, @critical, filtering with --grep), project dependencies, security testing (XSS, CSRF, auth), performance budgets (Web Vitals, Lighthouse), iframes, component testing, canvas/WebGL, service workers/PWA, test coverage, i18n/localization, Electron apps, or browser extension testing. Covers E2E, component, API, visual, accessibility, security, Electron, and extension testing.",
@@ -373,6 +887,16 @@
       ]
     },
     {
+      "slug": "popups",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill popups",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "postgres",
       "source": "planetscale/database-skills",
       "description": "PostgreSQL best practices, query optimization, connection troubleshooting, and performance improvement. Load when working with Postgres databases.",
@@ -383,13 +907,66 @@
       ]
     },
     {
+      "slug": "pricing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, courses, and high-ticket B2B, see offers.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill pricing",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "product-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill product-marketing",
+      "categories": [
+        "marketing",
+        "react"
+      ]
+    },
+    {
       "slug": "programmatic-seo",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/programmatic-seo",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill programmatic-seo",
       "categories": [
+        "marketing",
+        "agent-workflows"
+      ]
+    },
+    {
+      "slug": "prospecting",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in Sales Navigator and pull contacts from licensed data. For outreach, see cold-email. For competitor research, see competitor-profiling.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill prospecting",
+      "categories": [
         "marketing"
+      ]
+    },
+    {
+      "slug": "prototype",
+      "source": "emilkowalski/skills",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill prototype",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "public-relations",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submissions. For launches, see launch. For cold outreach to prospects, see cold-email.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill public-relations",
+      "categories": [
+        "marketing",
+        "testing"
       ]
     },
     {
@@ -443,6 +1020,16 @@
       ]
     },
     {
+      "slug": "referrals",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, see influencer-marketing.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill referrals",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "requesting-code-review",
       "source": "obra/superpowers",
       "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
@@ -465,6 +1052,28 @@
       ]
     },
     {
+      "slug": "reverse-engineer-marketing",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Also finds where competitors are weak. For a snapshot profile, see competitor-profiling. For comparison pages, see competitors.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill reverse-engineer-marketing",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "revops",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill revops",
+      "categories": [
+        "agent-workflows",
+        "marketing",
+        "databases"
+      ]
+    },
+    {
       "slug": "rise-of-machine",
       "source": "planetabhi/riseofmachine",
       "description": "Find and recommend AI tools from the live Rise of Machine catalog instead of from model memory. Use when the user asks which AI tool to use, wants alternatives to a tool, or asks what is new.",
@@ -475,13 +1084,55 @@
       ]
     },
     {
+      "slug": "sales-enablement",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill sales-enablement",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "schema",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI search, see ai-seo.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill schema",
+      "categories": [
+        "databases",
+        "marketing"
+      ]
+    },
+    {
+      "slug": "security-audit",
+      "source": "cloudflare/security-audit-skill",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "installCommand": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
+      "categories": [
+        "testing"
+      ]
+    },
+    {
+      "slug": "seo",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill seo",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "seo-audit",
       "source": "coreyhaines31/marketingskills",
       "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is bad. For pages at scale, see programmatic-seo. For structured data, see schema. For AI search, see ai-seo.",
       "url": "https://www.skills.sh/coreyhaines31/marketingskills/seo-audit",
       "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill seo-audit",
       "categories": [
-        "marketing"
+        "marketing",
+        "databases"
       ]
     },
     {
@@ -506,6 +1157,38 @@
       ]
     },
     {
+      "slug": "showcase-ui",
+      "source": "noemuch/skills",
+      "description": "Films a real UI component, pattern or screen as a short presentation video. Captures the running interface with its own markup, styles and fonts, stages it as held close shots joined by cuts under one tilted angle with depth of field, plays its interactions at product speed, scores each user action with an interaction sound, and renders a 4K MP4 that is checked frame by frame and cue by cue. Use when the user asks to showcase, present, film or demo a component or a screen, to make a product video, a launch clip, a motion teaser or a social video of an interface, to add interaction sounds to such a film, or to check or re-score a film made with this skill.",
+      "url": "https://github.com/noemuch/skills",
+      "installCommand": "npx skills add https://github.com/noemuch/skills --skill showcase-ui",
+      "categories": [
+        "design",
+        "marketing"
+      ]
+    },
+    {
+      "slug": "signup",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill signup",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "site-architecture",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill site-architecture",
+      "categories": [
+        "databases",
+        "marketing"
+      ]
+    },
+    {
       "slug": "skill-creator",
       "source": "anthropics/skills",
       "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
@@ -524,6 +1207,26 @@
       "categories": [
         "design",
         "mobile"
+      ]
+    },
+    {
+      "slug": "sms",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill sms",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
+      "slug": "social",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill social",
+      "categories": [
+        "marketing"
       ]
     },
     {
@@ -598,6 +1301,50 @@
       ]
     },
     {
+      "slug": "transitions-dev",
+      "source": "Jakubantalik/transitions.dev",
+      "description": "Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel reveals, page transitions, card resizes, number pop-ins, subtle number changes, text swaps, icon swaps, success checks, avatar group hovers, error state shakes, search/input clear, skeleton loaders, shimmer text, sliding tabs, tooltips, staggered text reveals, card hover tilt, plus-to-menu morph, accordions, toasts, like buttons, learn-more hovers, checkbox checks, spinning counters, toggles, AI thinking states, reasoning streams, streaming text, matrix dot loaders, banner stacking, button press and loading states, focus rings, floating labels, radios, drawers and sheets, progress bars, spinners, chips, list row enter and exit, carousels, pagination, file dropzones, rating stars, copy to clipboard, or table sort reorder. Triggers on \"add a transition\", \"animate the dropdown\", \"make the modal open smoothly\", \"swap icon\", \"page slide\", \"stagger animation\", \"open / close transition\", \"make it animate\", \"fade between\", \"success animation\", \"form error\", \"shake on invalid\", \"hover lift\", \"avatar stack hover\", \"clear the search\", \"skeleton loader\", \"loading shimmer\", \"shimmer text\", \"sliding tabs\", \"segmented control\", \"tooltip\", \"reveal text\", \"tilt card\", \"3D hover tilt\", \"cursor glare\", \"plus to menu\", \"FAB morph\", \"accordion\", \"collapsible\", \"expand / collapse\", \"disclosure\", \"toast\", \"snackbar\", \"like button\", \"heart animation\", \"learn more arrow\", \"checkbox\", \"check animation\", \"spinning counter\", \"subtle number change\", \"live stat update\", \"odometer\", \"slot machine digits\", \"toggle\", \"switch\", \"thinking states\", \"AI status line\", \"agent reasoning\", \"reasoning stream\", \"streaming text\", \"stream words in\", \"matrix loader\", \"dot loader\", \"banner stack\", \"stacked toasts\", \"button press\", \"pressable\", \"loading button\", \"focus ring\", \"focus-visible\", \"floating label\", \"radio\", \"bottom sheet\", \"drawer\", \"drag to dismiss\", \"progress bar\", \"spinner\", \"chip\", \"tag input\", \"remove tag\", \"animated list\", \"row enter / exit\", \"carousel\", \"slider gallery\", \"pagination\", \"pager\", \"dropzone\", \"file upload\", \"star rating\", \"copy button\", \"copied tooltip\", \"sort table\", \"FLIP\". Also \"motion tokens\", \"scan for ad-hoc transitions\", \"replace hardcoded durations with motion tokens\", \"tokenize my animations\", and the commands transitions reveal, transitions review, transitions apply, transitions refine.",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-dev",
+      "categories": [
+        "agent-workflows",
+        "design",
+        "marketing"
+      ]
+    },
+    {
+      "slug": "transitions-ds",
+      "source": "Jakubantalik/transitions.dev",
+      "description": "Motion for design-system components, from transitions.dev. Every state of buttons, icon buttons, inputs, floating labels, checkboxes, radios, switches, ratings, dropzones, date pickers, selects, dropdowns, popovers, dialogs, sheets, drawers, tooltips, toasts, toast stacks, tabs, accordions, pagination, page-by-page flows, carousels, sidebars, steppers, progress bars, spinners, dot loaders, skeletons, shimmer text, streaming text, badges, chips, table rows, table sort and number changes, plus semantic motion tokens (--motion-*), a component state matrix (hover, press, focus, disabled, loading, open, closed, enter, exit) and Radix / shadcn data-state adapters. Use when building or auditing a component library or design system, wiring shadcn/ui or Radix animations, adding hover, press, focus or loading states, or setting up motion tokens. Triggers on \"design system motion\", \"component states\", \"motion tokens for my design system\", \"animate shadcn\", \"Radix data-state animation\", \"tw-animate-css\", \"button press\", \"loading button\", \"focus ring\", \"floating label\", \"sheet / drawer animation\", \"table row enter exit\", \"sidebar collapse\", \"stepper\", \"date picker animation\", \"page by page\", \"loading text\", \"streaming text\", \"dot loader\", \"reduced motion for components\", \"scan my design system\", \"propose transitions for my components\", and the commands transitions ds scan, transitions ds reveal, transitions ds audit, transitions ds apply, transitions ds tokens.",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-ds",
+      "categories": [
+        "design"
+      ]
+    },
+    {
+      "slug": "transitions-polish",
+      "source": "Jakubantalik/transitions.dev",
+      "description": "Polish and refine existing motion against the transitions.dev motion-token scale — duration, distance, scale, blur, and easing — plus the rules for WHEN each token applies (open/close asymmetry, hover-in vs hover-out, stagger offsets, and intent delays). An add-on to the transitions-dev skill, focused on tuning what already animates rather than adding new transitions. Use when the user asks to \"polish my transitions\", \"refine the motion\", \"tune the timing / easing\", \"make the animation feel better / less janky\", \"tighten the durations\", \"fix the stagger\", \"align to the motion tokens\", \"audit the motion\", \"review my animations\", \"scan for ad-hoc transitions\", \"tokenize my animations\", or runs the commands transitions review or transitions polish. Also drives the Refine panel's Small refinement feature. Triggers on \"motion polish\", \"transition polish\", \"refine motion\", \"timing feels off\", \"too slow / too fast\", \"stagger\", \"delay\", \"open close timing\", \"hover in out\".",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-polish",
+      "categories": [
+        "design",
+        "marketing"
+      ]
+    },
+    {
+      "slug": "transitions-ui-generation",
+      "source": "Jakubantalik/transitions.dev",
+      "description": "Make any UI, headline or image appear as if an AI agent is generating it, or show an agent working on UI already on screen. Variants: ui (a dotted wireframe drawn from the element's own structure, then the real UI behind a scan line), generation (the same in finer dots, the UI fading straight in), text (each glyph traced along its outline in flowing dots), small-text, image (sketch, halftone, colour dots, then the photo), auto, transform (an old UI morphing into a new one), scan (a band of dots sweeping over a UI on screen) and analyze (its parts tracked and labelled). Modes: skeleton, and skeleton + generation texts. Any framework. Use for a \"generation animation\", \"AI generating the UI\", \"agent building the component\", \"wireframe to UI reveal\", \"make it look generated\", \"headline generation\", \"image generation reveal\", \"morph old UI into new\", \"agent scanning the UI\", \"analyzing the screen\", or AI output being built. Commands: transitions generate, transitions generate texts, transitions generate preview.",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "installCommand": "npx skills add https://github.com/Jakubantalik/transitions.dev --skill transitions-ui-generation",
+      "categories": [
+        "design",
+        "agent-workflows"
+      ]
+    },
+    {
       "slug": "turborepo",
       "source": "vercel/turborepo",
       "description": "Configure and troubleshoot Turborepo repositories. Use when working with turbo.json, task pipelines, caching, Remote Cache, the turbo CLI, filtering, environment variables, package boundaries, monorepo structure, or CI workflows.",
@@ -625,6 +1372,17 @@
       "installCommand": "npx skills add https://github.com/wshobson/agents --skill typescript-advanced-types",
       "categories": [
         "react"
+      ]
+    },
+    {
+      "slug": "ui-research",
+      "source": "emilkowalski/skills",
+      "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another agent. Use when the user asks to research a component, pattern, flow, or interaction, asks \"how do the best apps do this?\", wants references, prior art, or inspiration before designing, or asks for UI research to hand off. Not for research unrelated to interfaces. For building several versions to compare use prototype; for naming an effect use animation-vocabulary.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill ui-research",
+      "categories": [
+        "agent-workflows",
+        "design"
       ]
     },
     {
@@ -692,6 +1450,16 @@
       ]
     },
     {
+      "slug": "video",
+      "source": "coreyhaines31/marketingskills",
+      "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "installCommand": "npx skills add https://github.com/coreyhaines31/marketingskills --skill video",
+      "categories": [
+        "marketing"
+      ]
+    },
+    {
       "slug": "web-design-guidelines",
       "source": "vercel-labs/agent-skills",
       "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
@@ -699,6 +1467,18 @@
       "installCommand": "npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines",
       "categories": [
         "design"
+      ]
+    },
+    {
+      "slug": "web-quality-audit",
+      "source": "addyosmani/web-quality-skills",
+      "description": "Run an evidence-led web quality audit covering performance, accessibility, SEO, best practices, and agentic browsing. Use when asked to \"audit my site\", \"review web quality\", \"run lighthouse audit\", \"check page quality\", or \"optimize my website\".",
+      "url": "https://github.com/addyosmani/web-quality-skills",
+      "installCommand": "npx skills add https://github.com/addyosmani/web-quality-skills --skill web-quality-audit",
+      "categories": [
+        "agent-workflows",
+        "design",
+        "marketing"
       ]
     },
     {
@@ -710,6 +1490,18 @@
       "categories": [
         "react",
         "testing"
+      ]
+    },
+    {
+      "slug": "write-swift",
+      "source": "emilkowalski/skills",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+      "url": "https://github.com/emilkowalski/skills",
+      "installCommand": "npx skills add https://github.com/emilkowalski/skills --skill write-swift",
+      "categories": [
+        "agent-workflows",
+        "design",
+        "mobile"
       ]
     },
     {

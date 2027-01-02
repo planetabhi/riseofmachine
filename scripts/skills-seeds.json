@@ -6,5 +6,34 @@
   {
     "repo": "planetabhi/riseofmachine",
     "categories": ["agent-workflows"]
+  },
+  {
+    "repo": "planetabhi/figma-mcp-server",
+    "categories": ["design"]
+  },
+  {
+    "repo": "noemuch/skills",
+    "categories": ["design"]
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "categories": ["design"],
+    "exclude": ["emil-design-eng"]
+  },
+  {
+    "repo": "Jakubantalik/transitions.dev",
+    "categories": ["design"]
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "categories": ["marketing"]
+  },
+  {
+    "repo": "addyosmani/web-quality-skills",
+    "categories": ["testing"]
+  },
+  {
+    "repo": "cloudflare/security-audit-skill",
+    "categories": ["testing"]
   }
 ]

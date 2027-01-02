@@ -1,7 +1,7 @@
 ---
 // Inline (non-modal) MCP server detail panel — the MCP analogue of DetailPanel.
-// Slides in as a flex sibling of .app-content, populated entirely from the
-// clicked card's data-* (zero fetch). Opening updates the URL to
+// Slides in as a flex sibling of .app-content, populated from the clicked card's
+// data-*, then filled in from /mcp-details/{category}.json. Opening updates the URL to
 // /mcp/servers/{slug} (Back closes). Keyed off a[data-mcp-link] so it never
 // conflicts with the tools DetailPanel (which keys off a[data-tool-link]).
 import { detailIcon } from './detail-icons';
@@ -23,9 +23,15 @@ import { detailIcon } from './detail-icons';
         <h2 class="detail-title nu-c-h5 nu-u-text--primary" id="mcp-detail-title"></h2>
         <div class="detail-meta">
             <a class="detail-category" id="mcp-detail-category"></a>
+            <span class="detail-also" id="mcp-detail-also"></span>
             <span class="detail-sep" aria-hidden="true">·</span>
             <span class="detail-added" id="mcp-detail-updated"></span>
         </div>
+
+        <section class="detail-section">
+            <p class="detail-label">About</p>
+            <p class="detail-body nu-u-text--secondary" id="mcp-detail-body"></p>
+        </section>
 
         <section class="detail-section" id="mcp-detail-config-section" hidden>
             <p class="detail-label">Config</p>
@@ -44,32 +50,36 @@ import { detailIcon } from './detail-icons';
             <span class="visually-hidden" id="mcp-detail-copy-status" role="status"></span>
         </section>
 
-        <section class="detail-section">
-            <p class="detail-label">About</p>
-            <p class="detail-body nu-u-text--secondary" id="mcp-detail-body"></p>
-        </section>
-
         <div class="detail-snapshot">
+            <article class="detail-fact">
+                <Fragment set:html={detailIcon('list')} />
+                <p class="detail-label">Packages</p>
+                <div class="detail-value" id="mcp-detail-packages"></div>
+            </article>
             <article class="detail-fact">
                 <Fragment set:html={detailIcon('plug')} />
                 <p class="detail-label">Transports</p>
                 <p class="detail-value" id="mcp-detail-transports"></p>
             </article>
             <article class="detail-fact">
-                <Fragment set:html={detailIcon('list')} />
-                <p class="detail-label">Registries</p>
-                <p class="detail-value" id="mcp-detail-registries"></p>
-            </article>
-            <article class="detail-fact">
                 <Fragment set:html={detailIcon('tag')} />
                 <p class="detail-label">Version</p>
                 <p class="detail-value" id="mcp-detail-version"></p>
+            </article>
+            <article class="detail-fact" id="mcp-detail-name-fact" hidden>
+                <Fragment set:html={detailIcon('globe')} />
+                <p class="detail-label">Registry name</p>
+                <p class="detail-value" id="mcp-detail-name"></p>
             </article>
         </div>
 
         <section class="detail-section" id="mcp-detail-envs-section" hidden>
             <p class="detail-label">Environment variables</p>
             <ul class="detail-envs" id="mcp-detail-envs"></ul>
+            <details class="detail-envs-more" id="mcp-detail-envs-more" hidden>
+                <summary id="mcp-detail-envs-summary"></summary>
+                <ul class="detail-envs" id="mcp-detail-envs-rest"></ul>
+            </details>
         </section>
 
         <section class="detail-section" id="mcp-detail-links-section" hidden>
@@ -167,13 +177,20 @@ import { detailIcon } from './detail-icons';
         margin-bottom: var(--spacing-06);
     }
 
-    .detail-category {
+    .detail-category,
+    .detail-also :global(a) {
         color: var(--content-secondary);
         text-decoration: none;
     }
 
-    .detail-category:hover {
+    .detail-category:hover,
+    .detail-also :global(a:hover) {
         color: var(--accent);
+    }
+
+    .detail-also:empty,
+    .detail-fact[hidden] {
+        display: none;
     }
 
     .detail-sep {
@@ -222,6 +239,11 @@ import { detailIcon } from './detail-icons';
         row-gap: var(--spacing-01);
         padding-bottom: var(--spacing-04);
         box-shadow: inset 0 -0.5px 0 var(--background-secondary);
+    }
+
+    .detail-fact:not(:has(~ .detail-fact:not([hidden]))) {
+        box-shadow: none;
+        margin-block-end: var(--spacing-06);
     }
 
     /* Tiles are injected via set:html, so they miss Astro's scope attribute. */
@@ -338,17 +360,60 @@ import { detailIcon } from './detail-icons';
 
     .detail-envs {
         margin: 0;
-        padding-left: var(--spacing-05);
+        padding: 0;
+        list-style: none;
         display: flex;
         flex-direction: column;
-        gap: var(--spacing-01);
+        gap: var(--spacing-04);
         color: var(--content-secondary);
         font-size: var(--desktop-body-sm);
         line-height: var(--lh-desktop-body-sm);
     }
 
-    .detail-envs code {
+    /* Rows are created in JS, so they miss Astro's scope attribute. */
+    .detail-envs :global(code) {
+        color: var(--content-primary);
         font-family: var(--monospace);
+        font-size: var(--desktop-code);
+        overflow-wrap: anywhere;
+    }
+
+    .detail-envs :global(p) {
+        margin: var(--spacing-01) 0 0;
+        color: var(--content-secondary-alt);
+        overflow-wrap: anywhere;
+    }
+
+    .detail-envs-more summary {
+        width: fit-content;
+        cursor: pointer;
+        color: var(--content-secondary);
+        font-size: var(--desktop-body-sm);
+        line-height: var(--lh-desktop-body-sm);
+    }
+
+    .detail-envs-more summary:hover {
+        color: var(--content-primary);
+    }
+
+    .detail-envs-more[open] summary {
+        margin-block-end: var(--spacing-04);
+    }
+
+    .detail-envs-more summary:focus-visible,
+    .detail-also :global(a:focus-visible),
+    #mcp-detail-packages :global(a:focus-visible) {
+        outline: 1px solid var(--button-primary);
+        outline-offset: 2px;
+    }
+
+    #mcp-detail-packages :global(a) {
+        color: var(--accent);
+        text-decoration: none;
+    }
+
+    #mcp-detail-packages :global(a:hover) {
+        text-decoration: underline;
     }
 
     .detail-link {
@@ -467,8 +532,109 @@ import { detailIcon } from './detail-icons';
         return JSON.stringify({ mcpServers: { [key]: entry } }, null, 2);
     }
 
+    type Env = [name: string, required: 0 | 1, description: string];
+    type Detail = { n: string; p: [type: string, label: string, url: string][]; e?: Env[]; c?: [slug: string, title: string][] };
+    const ENV_LIMIT = 8;
+    const detailShards = new Map<string, Promise<Record<string, Detail>>>();
+    let currentSlug = '';
+
+    function loadDetails(category: string): Promise<Record<string, Detail>> {
+        if (!/^[a-z0-9-]+$/.test(category)) return Promise.resolve({});
+        let shard = detailShards.get(category);
+        if (!shard) {
+            shard = fetch(`/mcp-details/${category}.json`)
+                .then((r) => {
+                    if (!r.ok) throw new Error(`mcp details ${r.status}`);
+                    return r.json();
+                })
+                .catch(() => {
+                    detailShards.delete(category); // allow a retry on the next open
+                    return {};
+                });
+            detailShards.set(category, shard);
+        }
+        return shard;
+    }
+
+    function envRow([name, required, description]: Env): HTMLLIElement {
+        const li = document.createElement('li');
+        const code = document.createElement('code');
+        code.textContent = name;
+        li.append(code);
+        if (required) li.append(' (required)');
+        if (description) {
+            const p = document.createElement('p');
+            p.textContent = description;
+            li.append(p);
+        }
+        return li;
+    }
+
+    function renderEnvs(envs: Env[]) {
+        const section = document.getElementById('mcp-detail-envs-section');
+        const more = document.getElementById('mcp-detail-envs-more') as HTMLDetailsElement | null;
+        if (!section || !more) return;
+        const rest = envs.slice(ENV_LIMIT);
+        document.getElementById('mcp-detail-envs')?.replaceChildren(...envs.slice(0, ENV_LIMIT).map(envRow));
+        document.getElementById('mcp-detail-envs-rest')?.replaceChildren(...rest.map(envRow));
+        setText('mcp-detail-envs-summary', `Show ${rest.length} more`);
+        more.hidden = rest.length === 0;
+        section.hidden = envs.length === 0;
+    }
+
+    function renderDetail(detail: Detail | undefined) {
+        setText('mcp-detail-name', detail?.n ?? '');
+        const nameFact = document.getElementById('mcp-detail-name-fact');
+        if (nameFact) nameFact.hidden = !detail?.n;
+
+        const also = document.getElementById('mcp-detail-also');
+        also?.replaceChildren(
+            ...(detail?.c ?? []).flatMap(([slug, title], i) => {
+                const a = document.createElement('a');
+                a.href = `/mcp/${slug}`;
+                a.textContent = title;
+                return i ? [', ', a] : ['· Also in ', a];
+            }),
+        );
+        if (!detail) return;
+
+        document.getElementById('mcp-detail-packages')?.replaceChildren(
+            ...detail.p.map(([type, label, url]) => {
+                const row = document.createElement('div');
+                const href = safeHref(url);
+                if (href) {
+                    const a = document.createElement('a');
+                    a.href = href;
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer nofollow';
+                    a.textContent = label;
+                    row.append(a);
+                } else {
+                    row.append(label);
+                }
+                row.append(` (${type})`);
+                return row;
+            }),
+        );
+        if (detail.e) renderEnvs(detail.e);
+    }
+
+    // "github.com/owner/repo" reads better than a bare host for a repository.
+    const repoLabel = (url: string) => {
+        try {
+            const [owner, repo] = new URL(url).pathname.split('/').filter(Boolean);
+            return owner && repo ? `${owner}/${repo.replace(/\.git$/, '')}` : domainOf(url);
+        } catch {
+            return 'repository';
+        }
+    };
+
+    const sameUrl = (a: string, b: string) => a.replace(/(\.git)?\/?$/, '').toLowerCase() === b.replace(/(\.git)?\/?$/, '').toLowerCase();
+
     function populate(link: HTMLAnchorElement) {
         const d = link.dataset;
+        const slug = d.slug ?? '';
+        currentSlug = slug;
         setText('mcp-detail-title', d.title ?? '');
         setText('mcp-detail-body', d.body || 'No description provided.');
 
@@ -488,7 +654,7 @@ import { detailIcon } from './detail-icons';
 
         // Facts.
         setText('mcp-detail-transports', (d.transports || '').split(',').filter(Boolean).join(', ') || 'Not provided');
-        setText('mcp-detail-registries', (d.registries || '').split(',').filter(Boolean).join(', ') || 'Not provided');
+        setText('mcp-detail-packages', (d.registries || '').split(',').filter(Boolean).join(', ') || 'Not provided');
         setText('mcp-detail-version', d.version || 'Not provided');
 
         // Client config block (mcpServers JSON) derived from the install command.
@@ -502,31 +668,28 @@ import { detailIcon } from './detail-icons';
         }
         if (configCopy) configCopy.classList.remove('is-copied');
 
-        // Environment variable names (never values); required ones carry a '*'.
-        const envSection = document.getElementById('mcp-detail-envs-section');
-        const envList = document.getElementById('mcp-detail-envs');
-        if (envSection && envList) {
-            const envs = (d.envs || '').split(',').filter(Boolean);
-            envList.replaceChildren();
-            for (const raw of envs) {
-                const required = raw.endsWith('*');
-                const name = required ? raw.slice(0, -1) : raw;
-                const li = document.createElement('li');
-                const code = document.createElement('code');
-                code.textContent = name;
-                li.appendChild(code);
-                if (required) li.appendChild(document.createTextNode(' (required)'));
-                envList.appendChild(li);
-            }
-            envSection.hidden = envs.length === 0;
-        }
+        // Names come with the card; the fetch below adds descriptions. Required ones carry a '*'.
+        renderEnvs(
+            (d.envs || '')
+                .split(',')
+                .filter(Boolean)
+                .map((raw): Env => (raw.endsWith('*') ? [raw.slice(0, -1), 1, ''] : [raw, 0, '']))
+                .sort((a, b) => b[1] - a[1]),
+        );
+        const more = document.getElementById('mcp-detail-envs-more') as HTMLDetailsElement | null;
+        if (more) more.open = false;
+        renderDetail(undefined);
+        void loadDetails(d.category ?? '').then((shard) => {
+            if (currentSlug === slug) renderDetail(shard[slug]);
+        });
 
         // Links — website + source repository.
         const site = document.getElementById('mcp-detail-site') as HTMLAnchorElement | null;
         const repo = document.getElementById('mcp-detail-repo') as HTMLAnchorElement | null;
         const linksSection = document.getElementById('mcp-detail-links-section');
-        const siteHref = safeHref(d.website || (d.repo ? '' : d.url) || '');
         const repoHref = safeHref(d.repo);
+        const websiteHref = safeHref(d.website || (d.repo ? '' : d.url) || '');
+        const siteHref = repoHref && sameUrl(websiteHref, repoHref) ? '' : websiteHref;
         if (site) {
             if (siteHref) {
                 site.textContent = `Website (${domainOf(siteHref) || 'link'})`;
@@ -538,7 +701,7 @@ import { detailIcon } from './detail-icons';
         }
         if (repo) {
             if (repoHref) {
-                repo.textContent = `Source (${domainOf(repoHref) || 'repository'})`;
+                repo.textContent = `Source (${repoLabel(repoHref)})`;
                 repo.href = repoHref;
                 repo.hidden = false;
             } else {

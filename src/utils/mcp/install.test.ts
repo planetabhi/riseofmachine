@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { buildInstallCommand, catalogInstallCommand, selectPrimaryPackage } from './install';
+import { buildInstallCommand, catalogInstallCommand, packagePageUrl, selectPrimaryPackage } from './install';
 import type { McpPackage, McpRemote } from '../../types/mcp';
 
 const pkg = (over: Partial<McpPackage>): McpPackage => ({
@@ -7,6 +7,28 @@ const pkg = (over: Partial<McpPackage>): McpPackage => ({
     identifier: 'demo',
     transport: 'stdio',
     ...over,
+});
+
+describe('packagePageUrl', () => {
+    it.each([
+        ['npm', '@scope/mcp', 'https://www.npmjs.com/package/@scope/mcp'],
+        ['pypi', 'agami-core', 'https://pypi.org/project/agami-core/'],
+        ['nuget', 'Devart.Mcp', 'https://www.nuget.org/packages/Devart.Mcp'],
+        ['oci', 'docker.io/acme/server:0.1.1', 'https://hub.docker.com/r/acme/server'],
+        ['oci', 'ghcr.io/acme/server:1.0', 'https://ghcr.io/acme/server'],
+        ['mcpb', 'https://github.com/a/b/releases/download/v1/b.mcpb', 'https://github.com/a/b/releases/download/v1/b.mcpb'],
+    ] as const)('links %s %s', (registryType, identifier, url) => {
+        expect(packagePageUrl(pkg({ registryType, identifier }))).toBe(url);
+    });
+
+    it.each([
+        ['npm', '../../evil'],
+        ['npm', 'a b?x=1'],
+        ['oci', 'registry.example.com/acme/server:1.0'],
+        ['mcpb', 'javascript:alert(1)'],
+    ] as const)('returns nothing for %s %s', (registryType, identifier) => {
+        expect(packagePageUrl(pkg({ registryType, identifier }))).toBe('');
+    });
 });
 
 describe('selectPrimaryPackage', () => {

@@ -35,6 +35,29 @@ function args(pkg: McpPackage): string {
     return all.length ? ' ' + all.join(' ') : '';
 }
 
+// Public page for a package, or '' when there isn't one we can build safely.
+export function packagePageUrl(pkg: Pick<McpPackage, 'registryType' | 'identifier'>): string {
+    const id = pkg.identifier;
+    if (pkg.registryType === 'mcpb') return URL.canParse(id) && new URL(id).protocol === 'https:' ? id : '';
+    if (!/^@?[\w.-]+(\/[\w.-]+)*(:[\w.-]+)?(@sha256:[a-f0-9]+)?$/.test(id) || id.includes('..')) return '';
+    switch (pkg.registryType) {
+        case 'npm':
+            return `https://www.npmjs.com/package/${id}`;
+        case 'pypi':
+            return `https://pypi.org/project/${id}/`;
+        case 'nuget':
+            return `https://www.nuget.org/packages/${id}`;
+        case 'oci': {
+            const image = id.replace(/@sha256:.*$/, '').replace(/:[\w.-]+$/, '');
+            if (image.startsWith('ghcr.io/')) return `https://${image}`;
+            const hub = image.replace(/^docker\.io\//, '');
+            return /^[\w-]+\/[\w.-]+$/.test(hub) ? `https://hub.docker.com/r/${hub}` : '';
+        }
+        default:
+            return '';
+    }
+}
+
 // Build the copyable command for a single package method (used on the detail page).
 export function commandForPackage(pkg: McpPackage): string {
     const env = envPrefix(pkg);

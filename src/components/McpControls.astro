@@ -5,9 +5,16 @@ import './Controls.css';
 // Static sort/filter control bar for the MCP vertical. Servers are all active +
 // stdio-only, so only Sort and Registry remain useful. Behavior is handled by
 // McpEnhancer via delegated [data-mcp-control] clicks (keyboard-operable).
+interface Props {
+    updatedFirst?: boolean;
+}
+
+const { updatedFirst = false } = Astro.props;
+const byName = { value: 'name', label: 'A–Z' };
+const byUpdated = { value: 'updated', label: 'Updated' };
+// The first option is the default, and must match defaultSort() in McpEnhancer.
 const sorts: Array<{ value: string; label: string }> = [
-    { value: 'name', label: 'A–Z' },
-    { value: 'updated', label: 'Updated' },
+    ...(updatedFirst ? [byUpdated, byName] : [byName, byUpdated]),
     { value: 'published', label: 'Published' },
 ];
 const facets: Array<{ kind: string; label: string; options: string[] }> = [
