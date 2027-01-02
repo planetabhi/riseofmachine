@@ -1,7 +1,7 @@
 {
   "art": {
     "title": "Art",
-    "count": 88
+    "count": 90
   },
   "audio": {
     "title": "Audio",
@@ -65,7 +65,7 @@
   },
   "productivity": {
     "title": "Productivity",
-    "count": 113
+    "count": 114
   },
   "prompts": {
     "title": "Prompts",
@@ -85,10 +85,10 @@
   },
   "video": {
     "title": "Video",
-    "count": 154
+    "count": 155
   },
   "xtras": {
     "title": "Xtras",
-    "count": 68
+    "count": 69
   }
 }

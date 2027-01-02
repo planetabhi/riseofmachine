@@ -8,7 +8,8 @@
   "slug": "replypick",
   "related": [
     "chatgpt-writer",
-    "ocrmd"
+    "ocrmd",
+    "roadreply"
   ],
   "links": {
     "pricing": "https://replypick.com/pricing",

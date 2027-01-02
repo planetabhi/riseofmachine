@@ -56,6 +56,14 @@
     "slug": "coloring-book-creator"
   },
   {
+    "title": "ColoringBook Forge",
+    "body": "Generates KDP-ready coloring book PDFs.",
+    "tag": "From $12.99",
+    "url": "https://colorforgeai.com/?ref=riseofmachine.com",
+    "date-added": "2027-01-01",
+    "slug": "coloringbook-forge"
+  },
+  {
     "title": "ColorPage.ai",
     "body": "Create coloring pages.",
     "tag": "Freemium",
@@ -494,6 +502,14 @@
     "url": "https://mycoloring.ai?ref=riseofmachine.com",
     "date-added": "2026-09-15",
     "slug": "mycoloringai"
+  },
+  {
+    "title": "Nano Banana 3",
+    "body": "Generates images from text prompts.",
+    "tag": "Freemium",
+    "url": "https://nanobanana-3.me/?ref=riseofmachine.com",
+    "date-added": "2027-01-01",
+    "slug": "nano-banana-3"
   },
   {
     "title": "Nano Banana Pro",

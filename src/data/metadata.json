@@ -6099,5 +6099,35 @@
     "title": "Video Grid AI: Online AI Video Generator & Studio",
     "description": "Video Grid AI is an online AI video generator with 9 models (Seedance, Kling, Veo, Wan, LTX). Turn text or photos into video with sound and clear credits.",
     "ogImage": "https://videogrid-ai.com/og.png"
+  },
+  "coloringbook-forge": {
+    "slug": "coloringbook-forge",
+    "title": "AI Coloring Book Generator for KDP | ColoringBook Forge",
+    "description": "Type a theme, get a whole 40-design coloring book as a KDP-ready PDF with cover and commercial rights for $12.99. Try free sample pages — no sign-up.",
+    "ogImage": "https://colorforgeai.com/samples/og.jpg"
+  },
+  "nano-banana-3": {
+    "slug": "nano-banana-3",
+    "title": "Free Nano Banana 3 – AI Image Generator and Photo Editor",
+    "description": "Try Nano Banana 3 free online. Generate images from text prompts or edit photos with simple instructions, no design skills needed. Try it free.",
+    "ogImage": "https://nanobanana-3.me/icon.png"
+  },
+  "roadreply": {
+    "slug": "roadreply",
+    "title": "RoadReply: AI Guest Messaging for Turo Hosts",
+    "description": "AI that answers your Turo guests from your own notes. Replies start as drafts you approve, and you choose what goes on auto. $16.99 per vehicle/month.",
+    "ogImage": "https://roadreply.io/og.png?v=20261116"
+  },
+  "cleancut-for-mac": {
+    "slug": "cleancut-for-mac",
+    "title": "CleanCut for Mac: Your Movie Library, Looked After",
+    "description": "Makes your videos play on your TV, adds subtitles, checks your drives, keeps a backup, and mutes swearing if you want. 3 videos free, then $5 a month.",
+    "ogImage": "https://builtuseful.com/assets/share.png"
+  },
+  "wishlistgpt": {
+    "slug": "wishlistgpt",
+    "title": "WishlistGPT — Free wish list maker in ChatGPT, no sign-up for givers",
+    "description": "Someone asks what you want? Send one link. Keep a wishlist by chatting in ChatGPT, with things from any store, for birthdays, Christmas or any day. Friends and family open it without an account.",
+    "ogImage": "https://wishlistgpt.com/opengraph-image?f3c286c6346127b6"
   }
 }

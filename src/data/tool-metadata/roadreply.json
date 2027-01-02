@@ -1,0 +1,18 @@
+{
+  "title": "RoadReply: AI Guest Messaging for Turo Hosts",
+  "description": "AI that answers your Turo guests from your own notes. Replies start as drafts you approve, and you choose what goes on auto. $16.99 per vehicle/month.",
+  "category": "productivity",
+  "url": "https://roadreply.io/?ref=riseofmachine.com",
+  "tag": "From $16.99/mo",
+  "date-added": "2027-01-02",
+  "slug": "roadreply",
+  "related": [
+    "dola-calendar-assistant",
+    "autotab",
+    "replypick"
+  ],
+  "links": {
+    "privacy": "https://roadreply.io/privacy",
+    "terms": "https://roadreply.io/terms"
+  }
+}

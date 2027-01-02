@@ -13,8 +13,8 @@
     "video-grid-ai",
     "video-to-video-ai",
     "dance-ai-generator",
-    "mict",
-    "step-video-t2v"
+    "step-video-t2v",
+    "mict"
   ],
   "links": {
     "pricing": "https://video2prompt.io/pricing",
