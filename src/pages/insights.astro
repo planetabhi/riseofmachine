@@ -58,7 +58,7 @@ const charts = [
       {charts.map((c) => (
         <figure class="ag-card" aria-labelledby={`ins-${c.id}-title`}>
           <figcaption class="ag-card-head ins-card-head">
-            <h2 class="ag-title nu-c-h6 nu-u-text--secondary" id={`ins-${c.id}-title`}><Fragment set:html={agIcon(c.icon)} />{c.title}</h2>
+            <h2 class="ag-title nu-u-text--secondary" id={`ins-${c.id}-title`}><Fragment set:html={agIcon(c.icon)} />{c.title}</h2>
             <ul class="ins-legend" aria-label={c.legendLabel}>
               {c.legend.map((l) => (
                 <li>

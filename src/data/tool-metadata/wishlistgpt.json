@@ -1,0 +1,16 @@
+{
+  "title": "WishlistGPT — Free wish list maker in ChatGPT, no sign-up for givers",
+  "description": "Someone asks what you want? Send one link. Keep a wishlist by chatting in ChatGPT, with things from any store, for birthdays, Christmas or any day. Friends and family open it without an account.",
+  "category": "xtras",
+  "url": "https://wishlistgpt.com/?ref=riseofmachine.com",
+  "tag": "Free",
+  "date-added": "2027-01-01",
+  "slug": "wishlistgpt",
+  "related": [
+    "fluent-app"
+  ],
+  "links": {
+    "privacy": "https://wishlistgpt.com/privacy",
+    "terms": "https://wishlistgpt.com/terms"
+  }
+}

@@ -20,6 +20,9 @@
   "coloring-book-creator": [
     "art"
   ],
+  "coloringbook-forge": [
+    "art"
+  ],
   "colorpageai": [
     "art"
   ],
@@ -183,6 +186,9 @@
     "art"
   ],
   "mycoloringai": [
+    "art"
+  ],
+  "nano-banana-3": [
     "art"
   ],
   "nano-banana-pro": [
@@ -2507,6 +2513,9 @@
   "riley-parenting": [
     "productivity"
   ],
+  "roadreply": [
+    "productivity"
+  ],
   "runbear": [
     "productivity"
   ],
@@ -2949,6 +2958,9 @@
     "video"
   ],
   "cleanbleep": [
+    "video"
+  ],
+  "cleancut-for-mac": [
     "video"
   ],
   "clipmake-ai": [
@@ -3579,6 +3591,9 @@
     "xtras"
   ],
   "vibeflow": [
+    "xtras"
+  ],
+  "wishlistgpt": [
     "xtras"
   ]
 }

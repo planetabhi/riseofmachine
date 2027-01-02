@@ -6,7 +6,9 @@
   "tag": "Freemium",
   "date-added": "2026-12-01",
   "slug": "cleanbleep",
-  "related": [],
+  "related": [
+    "cleancut-for-mac"
+  ],
   "links": {
     "pricing": "https://www.cleanbleep.com/pricing",
     "privacy": "https://www.cleanbleep.com/privacy",

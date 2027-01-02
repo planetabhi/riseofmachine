@@ -12,8 +12,8 @@
     "openrouter",
     "atlara",
     "coderplan",
-    "litellm",
     "giga-ml",
+    "litellm",
     "llamaindex"
   ],
   "links": {
