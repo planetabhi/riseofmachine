@@ -19,6 +19,12 @@ const DAY_MS = 86_400_000;
 
 const isHttps = (url: string) => URL.canParse(url) && new URL(url).protocol === 'https:';
 
+// Date rolls impossible days over (February 31 becomes March 3), so compare it with the input.
+function isCalendarDate(value: string): boolean {
+    const date = new Date(value);
+    return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
+
 export function alternativesErrors(slug: string, picks: string[], listed: Set<string>): string[] {
     const errors = [slug, ...picks].filter((s) => !listed.has(s)).map((s) => `"${s}" isn't in tools.json`);
     if (picks.length < MIN_PICKS) errors.push(`has ${picks.length} picks, needs at least ${MIN_PICKS}`);
@@ -31,7 +37,7 @@ export function enrichmentErrors(page: Enrichment, slug: string, picks: string[]
     if (!picks) return [`"${slug}" isn't in alternatives.json`];
     const errors: string[] = [];
     if (page.slug !== slug) errors.push(`slug "${page.slug}" doesn't match the file name`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(page.checked) || Number.isNaN(Date.parse(page.checked))) {
+    if (!isCalendarDate(page.checked)) {
         errors.push('"checked" isn\'t a YYYY-MM-DD date');
     }
     if (!page.answer) errors.push('"answer" is empty');

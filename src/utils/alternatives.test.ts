@@ -83,8 +83,12 @@ describe('enrichmentErrors', () => {
         expect(enrichmentErrors({ ...valid, target }, 'target', picks)).toEqual(['"target" needs HTTPS sources']);
     });
 
-    it('reports an invalid date', () => {
-        expect(enrichmentErrors({ ...valid, checked: '2027-13-02' }, 'target', picks)).toHaveLength(1);
+    it.each(['2027-13-02', '2027-02-31', '2027-02-29', '2027-1-2', ''])('rejects the date "%s"', (checked) => {
+        expect(enrichmentErrors({ ...valid, checked }, 'target', picks)).toEqual(['"checked" isn\'t a YYYY-MM-DD date']);
+    });
+
+    it.each(['2027-02-28', '2028-02-29'])('accepts the date "%s"', (checked) => {
+        expect(enrichmentErrors({ ...valid, checked }, 'target', picks)).toEqual([]);
     });
 });
 
