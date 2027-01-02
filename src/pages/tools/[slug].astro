@@ -9,6 +9,7 @@ import categoryIndex from "../../data/category-index.json";
 import { categorySeo, sharedNames, toolPageTitle, truncateDescription } from "../../utils/seo";
 import { sortTools } from "../../utils/sorting";
 import allTools from "../../data/tools.json";
+import alternatives from "../../data/alternatives.json";
 
 export async function getStaticPaths() {
   // Use slug-map for efficient path generation (no need to load full tools.json)
@@ -104,6 +105,8 @@ const relatedTools = (
   )
 ).filter((x): x is { slug: string; title: string } => !!x);
 
+const hasAlternativesPage = (slug as string) in alternatives;
+
 const breadcrumbs = [
   { name: "Home", url: "https://riseofmachine.com" },
   { name: categoryTitle, url: `https://riseofmachine.com/${category}` },
@@ -157,7 +160,8 @@ const breadcrumbs = [
           ))}
         </ul>
       )}
-      {relatedTools.length > 0 && (
+      {hasAlternativesPage && <a href={`/alternatives/${slug}`}>Compare {tool.title} alternatives</a>}
+      {!hasAlternativesPage && relatedTools.length > 0 && (
         <nav class="tool-alternatives" aria-label={`${tool.title} alternatives`}>
           <h2>{tool.title} alternatives</h2>
           <ul>

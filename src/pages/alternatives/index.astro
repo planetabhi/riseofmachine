@@ -1,0 +1,137 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import BreadcrumbSchema from "../../components/schema/BreadcrumbSchema.astro";
+import { SITE_URL } from "../../components/agents/data";
+import { comparisonGroups, comparisons, hasIcon } from "../../components/alternatives/data";
+import { categoryIcon, chevron } from "../../components/sidebar-icons";
+import "../../components/agents/agents.css";
+
+const breadcrumbs = [
+  { name: "Home", url: SITE_URL },
+  { name: "Alternatives" },
+];
+---
+
+<Layout
+  site="Rise of Machine - Alternatives"
+  title="AI tool alternatives"
+  tagline="Pick a tool to see others that do the same job"
+  pageTitle="AI Tool Alternatives"
+  pageDescription={`Find alternatives to ${comparisons.slice(0, 5).map((c) => c.tool.title).join(", ")}, and other AI tools. See what each one does and how it's priced.`}
+  showHero={true}
+  showActionBar={false}
+>
+  <BreadcrumbSchema items={breadcrumbs} />
+  <main id="main-content">
+    <div class="ag">
+      <nav class="ag-jump" aria-label="Categories on this page">
+        {comparisonGroups.map((g) => (
+          <a class="ag-chip" href={`#${g.category}`} data-spy={g.category} data-ruido="select">{g.title}</a>
+        ))}
+      </nav>
+
+      <div class="ag-sections alt-groups">
+        {comparisonGroups.map((g) => (
+          <section id={g.category} class="alt-group" aria-labelledby={`alt-${g.category}-title`}>
+            <h2 class="ag-title nu-c-h6 nu-u-text--secondary alt-title" id={`alt-${g.category}-title`}>
+              <span class="ag-icon" aria-hidden="true" set:html={categoryIcon(g.category)} />
+              {g.title}
+            </h2>
+            <ul role="list" class="alt-list">
+              {g.items.map(({ tool, picks }) => (
+                <li>
+                  <a class="alt-row t-learn" href={`/alternatives/${tool.slug}`} data-ruido="select">
+                    {hasIcon(tool.slug) ? <img src={`/favicons/${tool.slug}.png`} width="20" height="20" alt="" loading="lazy" /> : <span></span>}
+                    <span class="alt-name">{tool.title}<span class="ag-sr-only"> alternatives: </span></span>
+                    <span class="alt-others">{picks.map((p) => p.title).join(", ")}</span>
+                    <Fragment set:html={chevron} />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </div>
+  </main>
+</Layout>
+
+<script>
+  import { initAgents } from "../../components/agents/main.ts";
+  // On a client-side navigation this module can load after astro:page-load has fired; initAgents is idempotent.
+  initAgents();
+  document.addEventListener("astro:page-load", initAgents);
+</script>
+
+<style>
+  .alt-groups {
+    gap: var(--spacing-00);
+  }
+
+  .alt-group {
+    min-width: 0;
+    scroll-margin-top: var(--spacing-06);
+  }
+
+  .alt-title {
+    padding-block-end: var(--spacing-03);
+    border-bottom: 0.5px solid var(--border-muted);
+  }
+
+  .alt-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .alt-list li + li {
+    border-top: 0.5px solid var(--border-muted);
+  }
+
+  .alt-row {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 12rem) minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--spacing-04);
+    padding-block: var(--spacing-04);
+    color: var(--content-primary);
+    text-decoration: none;
+    font-size: var(--desktop-body-sm);
+    line-height: var(--lh-desktop-body-sm);
+  }
+
+  .alt-row img {
+    border-radius: var(--spacing-16);
+  }
+
+  .alt-others {
+    overflow: hidden;
+    color: var(--content-secondary-alt);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .alt-row:is(:hover, :focus-visible) .alt-others {
+    color: var(--content-secondary);
+  }
+
+  .alt-row:is(:hover, :focus-visible) :global(.sidebar-item-chevron) {
+    color: inherit;
+  }
+
+  .alt-row:focus-visible {
+    outline: 1px solid var(--button-primary);
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 48rem) {
+    .alt-row {
+      grid-template-columns: 20px minmax(0, 1fr) auto;
+      row-gap: var(--spacing-01);
+    }
+
+    .alt-others {
+      grid-area: 2 / 2;
+    }
+  }
+</style>

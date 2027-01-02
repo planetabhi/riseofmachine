@@ -1,0 +1,54 @@
+{
+  "slug": "suno",
+  "checked": "2027-01-02",
+  "answer": "For full songs with vocals, start with Song Maker, MakeASong, or ToMusic. For background music in videos, look at Mubert or Soundraw. Stable Audio includes a commercial license on its free plan.",
+  "target": {
+    "freePlan": "50 credits a day, no downloads",
+    "paidFrom": "$10/mo",
+    "sources": ["https://suno.com/pricing"]
+  },
+  "picks": [
+    {
+      "slug": "song-maker",
+      "why": "Makes songs from a text description or lyrics. It also creates covers and removes vocals. Songs made on a paid plan keep their commercial rights after the plan ends.",
+      "freePlan": "Trial with 20 credits a day",
+      "paidFrom": "$10.49/mo, billed yearly",
+      "sources": ["https://www.aisongmaker.io/pricing"]
+    },
+    {
+      "slug": "makeasong",
+      "why": "Returns two full-length versions for every request. It also sells one-time credit packs, which suits people who make songs now and then.",
+      "freePlan": "30 credits once, enough for 4 songs",
+      "paidFrom": "$5.90 one-time, or $9.90/mo",
+      "sources": ["https://makeasong.io/pricing"]
+    },
+    {
+      "slug": "tomusic",
+      "why": "Turns text or lyrics into songs of up to 8 minutes on paid plans. It suits people who make a lot of songs, and has a plan with unlimited generation.",
+      "freePlan": "100 songs once, up to 4 minutes each",
+      "paidFrom": "$6.99/mo, billed yearly",
+      "sources": ["https://tomusic.ai/pricing"]
+    },
+    {
+      "slug": "mubert",
+      "why": "Generates background tracks for videos, podcasts, and ads. Songs with vocals are included on paid plans. Its tracks can't be released on Spotify or other streaming services.",
+      "freePlan": "25 tracks and 5 downloads a month",
+      "paidFrom": "$14/mo",
+      "sources": ["https://mubert.com/render/pricing"]
+    },
+    {
+      "slug": "stable-audio",
+      "why": "Generates music, loops, and samples of up to six minutes, and can start from uploaded audio. A plugin brings it into music production software. It suits producers.",
+      "freePlan": "50 credits a month, commercial license",
+      "paidFrom": "$12/mo",
+      "sources": ["https://www.stableaudio.com/pricing", "https://www.stableaudio.com/"]
+    },
+    {
+      "slug": "soundraw",
+      "why": "Generates beats and background music by genre, with controls for length, energy, and instruments. Its models are trained on music made by its own team. It suits video creators and artists who add their own vocals.",
+      "freePlan": "Free to try",
+      "paidFrom": "$5.99/mo, billed yearly",
+      "sources": ["https://soundraw.io/pricing", "https://soundraw.io/"]
+    }
+  ]
+}

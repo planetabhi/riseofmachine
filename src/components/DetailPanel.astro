@@ -89,6 +89,8 @@ import { agIcon } from './agents/icons';
             <div class="detail-faq-list" id="detail-faq-list"></div>
         </section>
 
+        <a class="detail-value detail-link detail-alternatives" id="detail-alternatives" hidden></a>
+
         <section class="detail-section detail-similar" id="detail-similar" hidden>
             <p class="detail-label">Similar tools</p>
             <div class="detail-similar-list" id="detail-similar-list"></div>
@@ -457,6 +459,10 @@ import { agIcon } from './agents/icons';
         display: none;
     }
 
+    .detail-alternatives {
+        align-self: flex-start;
+    }
+
     .detail-similar {
         margin-top: var(--spacing-02);
     }
@@ -581,8 +587,8 @@ import { agIcon } from './agents/icons';
     let originUrl = '';
 
     // Panel-open payload from /tool-descriptions.json: fuller description (d) +
-    // precomputed related slugs (r) + FAQs (f). Loaded once and cached.
-    type Panel = { d?: string; r?: string[]; f?: [string, string][] };
+    // precomputed related slugs (r) + FAQs (f) + has an /alternatives page (a). Loaded once and cached.
+    type Panel = { d?: string; r?: string[]; f?: [string, string][]; a?: 1 };
     let descMap: Record<string, Panel> | null = null;
     let descPromise: Promise<Record<string, Panel>> | null = null;
     let currentSlug = '';
@@ -840,12 +846,22 @@ import { agIcon } from './agents/icons';
         section.hidden = !list.childElementCount;
     }
 
+    function renderAlternatives(slug: string, title: string, show: boolean) {
+        const el = document.getElementById('detail-alternatives') as HTMLAnchorElement | null;
+        if (!el) return;
+        el.hidden = !show;
+        el.textContent = show ? `Compare ${title} alternatives` : '';
+        if (show) el.href = `/alternatives/${slug}`;
+        else el.removeAttribute('href');
+    }
+
     function populate(link: HTMLAnchorElement) {
         const d = link.dataset;
         setText('detail-title', d.title ?? '');
         setText('detail-body', d.body ?? '');
         setText('detail-tag', d.tag || 'Not provided');
         renderFaq(undefined);
+        renderAlternatives('', '', false);
 
         // Swap in the fuller fetched description when available (instant if cached).
         currentSlug = d.slug ?? '';
@@ -860,11 +876,13 @@ import { agIcon } from './agents/icons';
             if (descMap?.[slug]) {
                 if (descMap[slug]!.d) setText('detail-body', descMap[slug]!.d!);
                 renderFaq(descMap[slug]!.f);
+                renderAlternatives(slug, title, !!descMap[slug]!.a);
             } else {
                 void ensureDescMap().then((m) => {
                     if (currentSlug !== slug) return;
                     if (m[slug]?.d) setText('detail-body', m[slug]!.d!);
                     renderFaq(m[slug]?.f);
+                    renderAlternatives(slug, title, !!m[slug]?.a);
                 });
             }
         }

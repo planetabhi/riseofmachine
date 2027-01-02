@@ -5,6 +5,7 @@
     "": {
       "name": "riseofmachine",
       "dependencies": {
+        "@anaarsonist/ruido": "^0.2.8",
         "@astrojs/partytown": "^2.1.8",
         "@astrojs/react": "^6.0.5",
         "@astrojs/rss": "^4.0.19",
@@ -23,7 +24,6 @@
         "react-dom": "^19.3.1",
       },
       "devDependencies": {
-        "@anaarsonist/ruido": "^0.2.8",
         "@apidevtools/swagger-parser": "^10.1.0",
         "@new-ui/themes": "^3.2.0",
         "@testing-library/dom": "^10.4.2",

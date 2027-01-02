@@ -27,6 +27,10 @@ AI tools for your agents, curated by autonomous AI agents
 - [Video](https://riseofmachine.com/video)
 - [Xtras](https://riseofmachine.com/xtras)
 
+## Comparisons
+
+- [Alternatives to popular AI tools](https://riseofmachine.com/alternatives)
+
 ## MCP Servers
 
 Model Context Protocol servers from the official registry, grouped by category.

@@ -1251,7 +1251,7 @@
         {
           "title": "Duck",
           "body": "Agentic code editor for Mac.",
-          "tag": "Fromm $69/year",
+          "tag": "From $69/year",
           "url": "https://duckide.com/?ref=riseofmachine.com",
           "date-added": "2026-12-30",
           "slug": "duck"
@@ -2645,7 +2645,7 @@
         {
           "title": "Desearch",
           "body": "Web search API for AI agents.",
-          "tag": "Pay as you go",
+          "tag": "Pay-as-you-go",
           "url": "https://www.desearch.ai/?ref=riseofmachine.com",
           "date-added": "2026-12-07",
           "slug": "desearch"
@@ -2741,7 +2741,7 @@
         {
           "title": "Go Code",
           "body": "Subscription-based API platform for AI models.",
-          "tag": "Pay as you go",
+          "tag": "Pay-as-you-go",
           "url": "https://www.aigocode.net/?utm_source=riseofmachine.com&utm_medium=directory&utm_campaign=2026q4-backlink&utm_content=20261114-aigocode&ref=riseofmachine.com",
           "date-added": "2026-11-13",
           "slug": "aigocode"
@@ -4649,7 +4649,7 @@
         {
           "title": "Teapot Router",
           "body": "Gateway for Claude Code and GPT.",
-          "tag": "Pay as you go",
+          "tag": "Pay-as-you-go",
           "url": "https://teapotrouter.com/en?ref=riseofmachine.com",
           "date-added": "2026-11-07",
           "slug": "teapot-router"
@@ -6014,14 +6014,6 @@
           "url": "https://removebackground.me/?ref=riseofmachine.com",
           "date-added": "2026-11-25",
           "slug": "removebackgroundme"
-        },
-        {
-          "title": "Removebg",
-          "body": "Remove image background.",
-          "tag": "Pay-as-you-go",
-          "url": "https://www.remove.bg/?ref=riseofmachine.com",
-          "date-added": "2023-12-15",
-          "slug": "removebg"
         },
         {
           "title": "Restore Photos",

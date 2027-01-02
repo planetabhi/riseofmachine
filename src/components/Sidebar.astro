@@ -85,6 +85,16 @@ const isSkills = basePath === '/skills' || current === '/skills' || current.star
             {!isMcp && !isSkills && (
                 <>
                     <a
+                        href="/alternatives"
+                        data-astro-prefetch
+                        data-ruido="select"
+                        class:list={['sidebar-item', 't-learn', { 'is-active': current === '/alternatives' }]}
+                    >
+                        <Fragment set:html={icon('flow-branch')} />
+                        <span class="sidebar-item-label">Alternatives</span>
+                        <Fragment set:html={chevron} />
+                    </a>
+                    <a
                         href="/insights"
                         data-astro-prefetch
                         data-ruido="select"

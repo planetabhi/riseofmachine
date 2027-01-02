@@ -8,11 +8,11 @@
   "slug": "preset-generator",
   "related": [
     "anime-generator",
-    "removebg",
     "hama",
     "photo",
     "gemini-flash-image",
-    "bg-eraser"
+    "bg-eraser",
+    "bulkgen-ai"
   ],
   "links": {
     "x": "https://x.com/Legendaryprese",
